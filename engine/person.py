@@ -1,5 +1,6 @@
 """State orang, validasi keputusan, dan pembaruan atribut tahunan."""
 import copy
+import math
 
 from . import params as P
 from . import living as L
@@ -306,7 +307,14 @@ def update_attributes(p, ctx):
     hp += ctx.get("social_rank_bonus", 0)
     if p["with_parents"] and p["age"] >= 25:
         hp -= 5
+    if ctx.get("soft_happy"):
+        hp = soft_ceiling(hp)
     a["kebahagiaan"] = clip(0.5 * a["kebahagiaan"] + 0.5 * clip(hp))
+
+
+def soft_ceiling(x, knee=70.0, room=30.0):
+    """Di bawah `knee` tetap; di atasnya makin sulit naik dan tidak pernah mencapai 100 (mentah 100 -> 89, 112 -> 92)."""
+    return x if x <= knee else knee + room * (1 - math.exp(-(x - knee) / room))
 
 
 def job_stress(p):

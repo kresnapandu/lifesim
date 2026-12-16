@@ -6,6 +6,7 @@
   python -m engine montecarlo [--seeds 30]        banyak run bot, ringkasan kekayaan riil per jurusan
   python -m engine summary RUN_DIR                ringkasan akhir + grafik kekayaan harian (HTML)
   python -m engine compare RUN_DIR [--seeds 60]   pembanding bot (seed sama + Monte Carlo) untuk grafik
+  python -m engine mc2 [--worlds 60 --personas 30] Monte Carlo dua lapis: dunia × kepribadian bot acak
 """
 import argparse
 import json
@@ -166,6 +167,17 @@ def cmd_compare(a):
     print("Pembanding disimpan: " + os.path.join(a.run_dir, "bot_compare.json") + " dan grafik diperbarui.")
 
 
+def cmd_mc2(a):
+    from . import mc2, mc2_report
+    rules = None
+    if a.rules_from:
+        rules = sim.load_state(a.rules_from).get("rules")
+    if not a.report_only:
+        print(f"Monte Carlo dua lapis: {a.worlds} dunia × ({a.personas} kepribadian + bot default)")
+        mc2.run(a.out, a.worlds, a.personas, a.jobs, rules)
+    print("Laporan: " + mc2_report.write(a.out, a.compare_run))
+
+
 def main():
     ap = argparse.ArgumentParser(prog="engine")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -175,10 +187,14 @@ def main():
     s.add_argument("--reports", action="store_true")
     s = sub.add_parser("montecarlo"); s.add_argument("--seeds", type=int, default=30)
     s = sub.add_parser("summary"); s.add_argument("run_dir")
+    s = sub.add_parser("mc2"); s.add_argument("--worlds", type=int, default=60)
+    s.add_argument("--personas", type=int, default=30); s.add_argument("--jobs", type=int, default=None)
+    s.add_argument("--out", default="runs/mc2"); s.add_argument("--rules-from", default="runs/run1")
+    s.add_argument("--compare-run", default="runs/run1"); s.add_argument("--report-only", action="store_true")
     s = sub.add_parser("compare"); s.add_argument("run_dir"); s.add_argument("--seeds", type=int, default=60)
     a = ap.parse_args()
     {"new": cmd_new, "step": cmd_step, "bot": cmd_bot, "montecarlo": cmd_mc,
-     "summary": lambda a: summary.write(a.run_dir), "compare": cmd_compare}[a.cmd](a)
+     "summary": lambda a: summary.write(a.run_dir), "compare": cmd_compare, "mc2": cmd_mc2}[a.cmd](a)
 
 
 if __name__ == "__main__":

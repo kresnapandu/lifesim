@@ -620,3 +620,8 @@ python -m engine summary runs/run1              # ringkasan + grafik harian
   - Setelah KPR FLPP lunas, rumah bebas disewakan.
   - Aturan ini dikendalikan oleh `rules.flpp_wajib_huni_from_turn`. Run baru memakainya dari awal. Di run1 nilainya 99 (tidak berlaku) supaya riwayatnya tetap sama.
   - **Dampak kalau aturan ini berlaku sejak awal run1** (keputusan agent sama): Citra −8,9 jt, Hadi −7,5 jt, Fajar −7,0 jt riil. Subsidi mereka dicabut di 2038, 2039 dan 2040. Peringkat tidak berubah. Bot tidak membeli rumah subsidi, jadi Monte Carlo tidak berubah.
+
+- **Koreksi ketujuh (16 Des 2026), bot dan engine:**
+  - *Bot yang sedang kuliah/PPDS terus punya anak.* Selama status mahasiswa, bot melewati aturan keluarga sehingga niat `coba_anak` lama tidak pernah dimatikan. Bot Bunga bisa punya 6 anak. Sekarang `coba_anak` dihitung ulang setiap tahun. Akibatnya bot default di seed 2027 berubah: Bunga 1.375 → 1.246 jt, Dimas 1.716 → 1.844 jt (pasar kerja bersama ikut bergeser).
+  - *Engine error kalau keluarga lebih besar dari kontrakan terbesar (7 orang).* Sekarang keluarga seperti itu tinggal berdesakan di kontrakan besar.
+- **Koreksi kedelapan (16 Des 2026), skala kebahagiaan:** nilai mentah kebahagiaan bisa melewati 100 (agent run1 sampai 108) lalu dipotong, sehingga "sangat baik" dan "baik sekali" sama-sama tampil 97–100. Sekarang dipakai plafon lunak: di bawah 70 tetap, di atasnya `70 + 30 × (1 − e^(−(x−70)/30))` (mentah 100 → 89, 112 → 92). Kebahagiaan tidak memengaruhi uang, jadi kekayaan tidak berubah. Aturan ini dikendalikan oleh `rules.bahagia_plafon_lunak_from_turn`; di run1 nilainya 99 (tidak berlaku). Kalau berlaku sejak awal, skor akhir agent run1 menjadi: Eka 90, Andi 88, Bunga 88, Hadi 88, Citra 87, Gita 86, Fajar 83, Dimas 78.

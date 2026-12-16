@@ -24,6 +24,8 @@ python -m engine summary runs/run1            # summary.md + kekayaan_harian.htm
 python -m engine bot runs/bot1 --seed 42      # 22 tahun penuh dengan bot (cek engine, tanpa LLM)
 python -m engine montecarlo --seeds 60        # sebaran kekayaan umur 40 per jurusan, kebijakan bot
 python -m engine compare runs/run1 --seeds 60  # pembanding bot (seed sama + 60 seed) di kekayaan_harian.html
+python -m engine mc2 --worlds 60 --personas 30  # Monte Carlo dua lapis: dunia × kepribadian acak → runs/mc2/laporan.md
+bash tools/turn.sh runs/run1                    # jalankan satu tahun kalau 8 keputusan sudah lengkap
 ```
 
 ## Protokol run dengan subagent (satu subagent = satu orang)

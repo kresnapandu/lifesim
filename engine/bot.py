@@ -4,6 +4,7 @@ from . import params as P
 from . import finance as F
 from . import market as M
 from .careers import TRACK
+from .persona import DEFAULT as DEFAULT_PERSONA
 from .person import is_student
 from .report import template
 from .sim import job_monthly_gross, monthly_living_cost
@@ -11,6 +12,7 @@ from .sim import job_monthly_gross, monthly_living_cost
 
 def decide(st, pid):
     p = st["people"][pid]
+    q = st.get("bot_persona", {}).get(pid) or DEFAULT_PERSONA
     eco = st["eco"]
     prices = eco["prices"]
     d = template(p)
@@ -28,12 +30,13 @@ def decide(st, pid):
         if p["major"] == "hukum" and p["status"] == "kuliah" and p["study"]["year"] >= p["study"]["total"]:
             k["studi_lanjut"] = "advokat"
         d["gaya_hidup"] = "hemat"
+        fam = p["family"]       # selama kuliah/PPDS: jangan biarkan niat punya anak lama terus berlaku
+        h["coba_anak"] = fam["married"] and len(fam["children"]) < q["target_anak"] and age >= q["umur_anak"]
         fin["alokasi_sisa"] = {"deposito": 60, "saham": 25, "emas": 15}
         fin["dana_darurat_bulan"] = 3
         return d
-    d["waktu"] = {"kerja_utama": 65, "belajar_skill": 10, "bahasa_inggris": 5, "sampingan": 5, "jaringan": 5,
-                  "istirahat_keluarga": 10, "lembur": 5}
-    if p["major"] in ("informatika", "dkv"):
+    d["waktu"] = {**q["waktu"], "lembur": q["lembur"]}
+    if p["major"] in ("informatika", "dkv") and q is DEFAULT_PERSONA:
         d["waktu"].update({"sampingan": 10, "istirahat_keluarga": 5})
     # lamaran
     if p["status"] != "internsip":
@@ -41,15 +44,19 @@ def decide(st, pid):
         j = p["job"]
         if not j:
             home = [o for o in vis if p["major"] in TRACK[o["track"]].majors] or vis
+            if q["mobilitas"] == "lokal" and p.get("unemployed_years", 0) < 1:
+                home = [o for o in home if o["city"] == p["city"]] or home
             by_sal = sorted(home, key=lambda o: -o["salary_hi"])[:2]
             rest = [o for o in home if o not in by_sal]
             easy = sorted(rest, key=lambda o: o["npc"] / o["slots"])[:3]
             k["lamar"] = [o["id"] for o in by_sal + easy]
         else:
             cur = job_monthly_gross(p, prices)
-            better = [o for o in vis if o["salary_lo"] > cur * 1.2 and p["major"] in TRACK[o["track"]].majors]
+            better = [o for o in vis if o["salary_lo"] > cur * (1 + q["ambang_pindah_kerja"])
+                      and p["major"] in TRACK[o["track"]].majors
+                      and (q["mobilitas"] == "bebas" or o["city"] == p["city"])]
             better.sort(key=lambda o: -o["salary_lo"])
-            k["lamar"] = [o["id"] for o in better[:2]]
+            k["lamar"] = [o["id"] for o in better[:q["jumlah_lamaran"]]]
     # sertifikasi / studi
     if p["major"] == "akuntansi" and "cpa" not in certs and p["pengalaman"] >= 2 and p["job"]:
         k["studi_lanjut"] = "cpa"
@@ -60,7 +67,7 @@ def decide(st, pid):
             k["studi_lanjut"] = "ppg"
         elif not p["job"] or p["job"]["track"] in ("gr_honorer", "gr_swasta"):
             k["studi_lanjut"] = "seleksi_pppk"
-    if "dokter" in certs and "spesialis" not in certs and p["pengalaman"] >= 2 and age <= 33:
+    if q["kejar_spesialis"] and "dokter" in certs and "spesialis" not in certs and p["pengalaman"] >= 2 and age <= 33:
         k["studi_lanjut"] = "ppds_universitas" if liquid >= 150e6 * eco["cpi"] else "ppds_rs"
     # gaya hidup
     net = job_monthly_gross(p, prices) * 0.85 + p["flags"].get("last_self_income", 0)
@@ -78,7 +85,7 @@ def decide(st, pid):
         p["spend"].update({k: pr[k] for k in ("makan", "transport", "hiburan", "liburan")})
         if p["housing"]["hunian"] not in ("rumah_sendiri", "dengan_ortu"):
             p["housing"]["hunian"] = pr["keluarga"] if fam_size else pr["lajang"]
-        if monthly_living_cost(p, eco["cpi"], prices) <= 0.65 * net:
+        if monthly_living_cost(p, eco["cpi"], prices) <= q["rasio_hidup"] * net:
             d["gaya_hidup"] = ls
     p["lifestyle"], p["family"]["married"], p["spend"], p["housing"] = saved
     # kalau tahun lalu tekor, hidup prihatin: makan minim, tanpa mudik/sedekah
@@ -88,31 +95,37 @@ def decide(st, pid):
                             "transport": "umum", "hiburan": "hemat"}
     else:
         pr = P.PRESETS[d["gaya_hidup"]]
-        d["pengeluaran"] = {**{k: pr[k] for k in ("makan", "transport", "hiburan", "liburan")}, "mudik": True,
-                            "sedekah_persen": 2.5}
+        d["pengeluaran"] = {**{k: pr[k] for k in ("makan", "transport", "hiburan", "liburan")}, "mudik": q["mudik"],
+                            "sedekah_persen": q["sedekah"]}
     if d["gaya_hidup"] != "hemat" and p["job"] and not f["kendaraan"] and liquid > 3 * P.BIG_COSTS["motor"] * eco["cpi"]:
         fin.setdefault("beli", []).append({"jenis": "motor"})
     if not p["job"] and p["status"] == "menganggur":
         d["tempat_tinggal"] = {"kota": "kota_menengah", "hunian": "dengan_ortu"}
-    fin["dana_darurat_bulan"] = 6
-    fin["alokasi_sisa"] = {"deposito": 20, "sbn": 20, "saham": 40, "emas": 15, "bitcoin": 5}
+    fin["dana_darurat_bulan"] = q["dana_darurat"]
+    fin["alokasi_sisa"] = dict(q["alokasi"])
+    hist = eco.get("history") or []
+    if q["jual_panik"] > 0 and hist and hist[-1]["returns"]["saham"] < -0.20 and f["units"]["saham"] > 0:
+        fin["jual"] = {"saham": round(100 * q["jual_panik"])}
     # keluarga
-    h["cari_pasangan"] = age >= 23
+    h["cari_pasangan"] = q["mau_menikah"] and age >= 23
     fam = p["family"]
-    if fam["partner"] and not fam["married"] and age >= 25 and liquid > 80e6 * eco["cpi"]:
+    if q["mau_menikah"] and fam["partner"] and not fam["married"] and age >= q["umur_menikah"] \
+            and liquid > 80e6 * eco["cpi"]:
         h["menikah"] = "sederhana" if liquid < 250e6 * eco["cpi"] else "menengah"
-    h["coba_anak"] = fam["married"] and len(fam["children"]) < 2 and age >= 27
+    h["coba_anak"] = fam["married"] and len(fam["children"]) < q["target_anak"] and age >= q["umur_anak"]
     if fam["parents_need"]:
-        h["bantu_ortu_per_bulan"] = round(min(fam["parents_need"]["amount"], net * 0.15))
+        h["bantu_ortu_per_bulan"] = round(min(fam["parents_need"]["amount"], net * q["bantu_ortu_maks"]))
     if fam["pending_parent_bill"]:
-        h["bayar_biaya_ortu"] = liquid > 2 * fam["pending_parent_bill"]
+        h["bayar_biaya_ortu"] = liquid > q["bayar_ortu_kali"] * fam["pending_parent_bill"]
     # rumah
-    if not f["rumah"] and age >= 28 and p["job"] and p["city"] in ("jakarta", "kota_menengah", "daerah"):
-        tipe = "rumah_kecil"
+    if q["beli_rumah"] and not f["rumah"] and age >= q["umur_rumah"] and p["job"] \
+            and p["city"] in ("jakarta", "kota_menengah", "daerah"):
+        tipe = q["tipe_rumah"]
         price = P.PROPERTY_TYPES[tipe]["price"][P.CITY_TIER[p["city"]]] * 1e6 * prices["rumah"]
-        if liquid > 0.30 * price:
+        if liquid > (q["dp_persen"] + 10) / 100 * price:
             fin["beli"] = fin.get("beli", []) + [{"jenis": "rumah", "tipe": tipe, "kota": p["city"], "zona": "pinggiran",
-                                                  "kondisi": "baru", "dp_persen": 20, "tenor": 20, "dihuni": True}]
+                                                  "kondisi": "baru", "dp_persen": q["dp_persen"], "tenor": 20,
+                                                  "dihuni": True}]
     if F.total_debt(f) > 0 and f["utang"]["kta"] + f["utang"]["cc"] > 0:
         fin["alokasi_sisa"] = {"pelunasan_utang": 50, "deposito": 50}
     d["jurnal"] = "(bot)"

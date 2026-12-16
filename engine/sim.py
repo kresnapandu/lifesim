@@ -1162,6 +1162,7 @@ class Year:
             c["comfort_happy"] = L.comfort_happiness(p) - (5 if c["crisis_months"] >= 3 else 0)
             c["comfort_stress"] = L.comfort_stress(p)
             c["comfort_health"] = L.health_effect(p, c["crisis_months"])
+            c["soft_happy"] = self.turn >= self.st.get("rules", {}).get("bahagia_plafon_lunak_from_turn", 0)
             update_attributes(p, c)
             a = p["attr"]
             p["flags"]["stress_high_years"] = p["flags"]["stress_high_years"] + 1 if a["stres"] > 80 else 0

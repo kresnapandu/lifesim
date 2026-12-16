@@ -68,8 +68,8 @@ def resolve_housing(p, notes=None):
         if own:
             new = "rumah_sendiri"
         else:
-            new = next(k for k in ("kos_murah", "kos_ac", "kontrak_kecil", "kontrak_menengah", "kontrak_besar")
-                       if P.HOUSING_CAPACITY[k] >= size)
+            new = next((k for k in ("kos_murah", "kos_ac", "kontrak_kecil", "kontrak_menengah", "kontrak_besar")
+                        if P.HOUSING_CAPACITY[k] >= size), "kontrak_besar")   # keluarga sangat besar: berdesakan
         if notes is not None:
             notes.append(f"Tempat tinggal diganti otomatis ke {P.HOUSING_LABEL[new]}: {why}.")
         hs["hunian"] = kind = new
