@@ -26,3 +26,12 @@ eka a6b505c8c0a672314
 fajar a1bb9463b2403447d
 gita a42db1d20fa4e973d
 hadi a2f8d6ea5339162c6
+# generasi 4 (mulai 2038; setelah koreksi gender & pasangan lawan jenis)
+andi aed036c6db20a7934
+bunga a7f83dd9ee65fe9ac
+citra a26bf1b091b399da8
+dimas ae608e77cfc2f7006
+eka a8f0066bbdcdc71e4
+fajar ac3eaa11970536324
+gita abcfbcf7b14ae7a65
+hadi ac0894be0e107e6f9

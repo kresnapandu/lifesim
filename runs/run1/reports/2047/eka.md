@@ -9,7 +9,7 @@ Tahun lalu (2046/2047): ekonomi tumbuh normal (PDB +5,0%), inflasi 2,5%, BI-Rate
 - Jurusan: Hukum; IPK: 3.21; pengalaman kerja: 16.0 thn; sertifikat: advokat
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pusat); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART ya, asuransi swasta ya, BPJS mandiri kelas 1, zakat/sedekah 1.5% penghasilan
-- Keluarga: menikah dengan Nadia (bekerja, Rp20,8 jt/bln); anak: 4 thn, 2 thn (sekolah negeri)
+- Keluarga: menikah dengan Arif (bekerja, Rp20,8 jt/bln); anak: 4 thn, 2 thn (sekolah negeri)
 - Atribut (0–100): skill bidang 87, jaringan 94, bahasa Inggris 81, portofolio 0, kesehatan 99, stres 23, kebahagiaan 99
 
 ## Keuangan

@@ -9,7 +9,7 @@ Tahun lalu (2032/2033): ekonomi tumbuh normal (PDB +5,7%), inflasi 4,1%, BI-Rate
 - Jurusan: Manajemen Bisnis; IPK: 2.9; pengalaman kerja: 1.3 thn; sertifikat: -
 - Tinggal di: Kota menengah, tinggal bersama orang tua (kota asal) (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Arif (bekerja, Rp6,9 jt/bln)
+- Keluarga: berpacaran dengan Nadia (bekerja, Rp6,9 jt/bln)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 61, jaringan 32, bahasa Inggris 60, portofolio 0, kesehatan 92, stres 26, kebahagiaan 64
 

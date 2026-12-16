@@ -9,7 +9,7 @@ Tahun lalu (2034/2035): ekonomi tumbuh normal (PDB +5,1%), inflasi 4,0%, BI-Rate
 - Jurusan: Teknik Sipil; IPK: 3.15; pengalaman kerja: 4.0 thn; sertifikat: -
 - Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport motor, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Rizky (tidak bekerja)
+- Keluarga: berpacaran dengan Dewi (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 69, jaringan 40, bahasa Inggris 66, portofolio 0, kesehatan 92, stres 20, kebahagiaan 80
 

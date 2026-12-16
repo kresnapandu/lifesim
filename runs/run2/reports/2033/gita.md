@@ -9,7 +9,7 @@ Tahun lalu (2032/2033): ekonomi tumbuh normal (PDB +5,7%), inflasi 4,1%, BI-Rate
 - Jurusan: Desain Komunikasi Visual; IPK: 2.98; pengalaman kerja: 2.0 thn; sertifikat: -
 - Tinggal di: Daerah/kabupaten, kos murah (non-AC, KM luar) (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Dewi (tidak bekerja)
+- Keluarga: berpacaran dengan Rizky (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 62, jaringan 19, bahasa Inggris 59, portofolio 22, kesehatan 91, stres 21, kebahagiaan 70
 
@@ -43,7 +43,7 @@ Tahun lalu (2032/2033): ekonomi tumbuh normal (PDB +5,7%), inflasi 4,1%, BI-Rate
 
 ## Yang terjadi tahun lalu
 - Semua lamaran awal tahun belum berhasil.
-- Bertemu pasangan: Dewi (saat itu tidak bekerja).
+- Bertemu pasangan: Rizky (saat itu tidak bekerja).
 - Lamaran awal tahun: L2032-1090: peringkat 2 dari 12 pelamar untuk 1 kursi; L2032-1083: peringkat 5 dari 11 pelamar untuk 1 kursi
 
 ## Kabar teman seangkatan (obrolan grup alumni)

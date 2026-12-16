@@ -9,7 +9,7 @@ Tahun lalu (2036/2037): ekonomi resesi (PDB -1,9%), inflasi 3,1%, BI-Rate 6,00%.
 - Jurusan: Teknik Informatika; IPK: 3.02; pengalaman kerja: 4.3 thn; sertifikat: -
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 2, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Yoga (tidak bekerja)
+- Keluarga: menikah dengan Rani (tidak bekerja)
 - Atribut (0–100): skill bidang 73, jaringan 37, bahasa Inggris 67, portofolio 25, kesehatan 93, stres 29, kebahagiaan 80
 
 ## Keuangan
@@ -45,7 +45,7 @@ Tahun lalu (2036/2037): ekonomi resesi (PDB -1,9%), inflasi 3,1%, BI-Rate 6,00%.
 - **pilihanmu sekarang: Rp29,3 jt**
 
 ## Yang terjadi tahun lalu
-- MENIKAH dengan Yoga (resepsi sederhana, total Rp108,6 jt, bagianmu Rp54,3 jt).
+- MENIKAH dengan Rani (resepsi sederhana, total Rp108,6 jt, bagianmu Rp54,3 jt).
 - Semua lamaran awal tahun belum berhasil.
 - Menjual aset untuk menutup kekurangan kas (8x sepanjang tahun).
 - Lamaran awal tahun: L2036-1007: peringkat 11 dari 13 pelamar untuk 1 kursi; L2036-1002: peringkat 2 dari 11 pelamar untuk 1 kursi; L2036-1008: peringkat 16 dari 18 pelamar untuk 1 kursi

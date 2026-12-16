@@ -9,7 +9,7 @@ Tahun lalu (2035/2036): ekonomi tumbuh normal (PDB +5,1%), inflasi 3,0%, BI-Rate
 - Jurusan: Akuntansi; IPK: 3.34; pengalaman kerja: 5.0 thn; sertifikat: cpa
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 1, zakat/sedekah 1.5% penghasilan
-- Keluarga: menikah dengan Dewi (bekerja, Rp20,0 jt/bln); anak: 1 thn (sekolah negeri)
+- Keluarga: menikah dengan Rizky (bekerja, Rp20,0 jt/bln); anak: 1 thn (sekolah negeri)
 - Atribut (0–100): skill bidang 70, jaringan 39, bahasa Inggris 66, portofolio 0, kesehatan 93, stres 24, kebahagiaan 94
 
 ## Keuangan

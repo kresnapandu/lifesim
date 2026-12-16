@@ -9,7 +9,7 @@ Tahun lalu (2038/2039): ekonomi tumbuh normal (PDB +5,1%), inflasi 1,5%, BI-Rate
 - Jurusan: Hukum; IPK: 3.21; pengalaman kerja: 8.0 thn; sertifikat: advokat
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pusat); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan nyaman, liburan asia_tenggara, mudik ya, ART tidak, asuransi swasta ya, BPJS mandiri kelas 1, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Nadia (bekerja, Rp16,7 jt/bln)
+- Keluarga: berpacaran dengan Arif (bekerja, Rp16,7 jt/bln)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 76, jaringan 63, bahasa Inggris 74, portofolio 0, kesehatan 91, stres 36, kebahagiaan 83
 
@@ -48,7 +48,7 @@ Tahun lalu (2038/2039): ekonomi tumbuh normal (PDB +5,1%), inflasi 1,5%, BI-Rate
 
 ## Yang terjadi tahun lalu
 - Semua lamaran awal tahun belum berhasil.
-- Bertemu pasangan: Nadia (bekerja, penghasilan Rp16,3 jt/bln).
+- Bertemu pasangan: Arif (bekerja, penghasilan Rp16,3 jt/bln).
 - NAIK JABATAN menjadi Senior Associate.
 - Lamaran awal tahun: L2038-1066: peringkat 10 dari 15 pelamar untuk 1 kursi; L2038-1067: peringkat 13 dari 15 pelamar untuk 1 kursi; L2038-1062: peringkat 9 dari 34 pelamar untuk 1 kursi
 

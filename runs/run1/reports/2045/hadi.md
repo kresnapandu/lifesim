@@ -9,7 +9,7 @@ Tahun lalu (2044/2045): ekonomi tumbuh normal (PDB +6,0%), inflasi 0,5%, BI-Rate
 - Jurusan: Pendidikan (Guru); IPK: 3.04; pengalaman kerja: 13.0 thn; sertifikat: ppg
 - Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan hemat, liburan domestik, mudik ya, ART ya, asuransi swasta tidak, BPJS mandiri kelas 1, zakat/sedekah 2.0% penghasilan
-- Keluarga: menikah dengan Bayu (bekerja, Rp22,7 jt/bln); anak: 9 thn, 6 thn (sekolah negeri)
+- Keluarga: menikah dengan Sari (bekerja, Rp22,7 jt/bln); anak: 9 thn, 6 thn (sekolah negeri)
 - Atribut (0–100): skill bidang 82, jaringan 60, bahasa Inggris 74, portofolio 10, kesehatan 100, stres 11, kebahagiaan 98
 
 ## Keuangan

@@ -9,7 +9,7 @@ Tahun lalu (2034/2035): ekonomi tumbuh normal (PDB +5,7%), inflasi 5,0%, BI-Rate
 - Jurusan: Teknik Informatika; IPK: 3.02; pengalaman kerja: 2.3 thn; sertifikat: -
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 2, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Yoga (tidak bekerja)
+- Keluarga: berpacaran dengan Rani (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 68, jaringan 28, bahasa Inggris 63, portofolio 23, kesehatan 91, stres 28, kebahagiaan 72
 
@@ -48,7 +48,7 @@ Tahun lalu (2034/2035): ekonomi tumbuh normal (PDB +5,7%), inflasi 5,0%, BI-Rate
 ## Yang terjadi tahun lalu
 - Membeli rumah subsidi FLPP (baru, pinggiran) di Jakarta seharga Rp183,5 jt (DP 1%, cicilan Rp1,2 jt/bln).
 - Semua lamaran awal tahun belum berhasil.
-- Bertemu pasangan: Yoga (saat itu tidak bekerja).
+- Bertemu pasangan: Rani (saat itu tidak bekerja).
 - NAIK JABATAN menjadi Mid Engineer.
 - Lamaran awal tahun: L2034-1010: peringkat 7 dari 27 pelamar untuk 2 kursi
 

@@ -9,7 +9,7 @@ Tahun lalu (2043/2044): ekonomi tumbuh normal (PDB +5,5%), inflasi 2,0%, BI-Rate
 - Jurusan: Akuntansi; IPK: 3.34; pengalaman kerja: 13.0 thn; sertifikat: cpa
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan hemat, liburan domestik, mudik ya, ART ya, asuransi swasta ya, BPJS mandiri kelas 1, zakat/sedekah 1.5% penghasilan
-- Keluarga: menikah dengan Dewi (tidak bekerja); anak: 9 thn, 7 thn (sekolah negeri)
+- Keluarga: menikah dengan Rizky (tidak bekerja); anak: 9 thn, 7 thn (sekolah negeri)
 - Atribut (0–100): skill bidang 83, jaringan 82, bahasa Inggris 76, portofolio 0, kesehatan 100, stres 28, kebahagiaan 98
 
 ## Keuangan
@@ -52,7 +52,7 @@ Tahun lalu (2043/2044): ekonomi tumbuh normal (PDB +5,5%), inflasi 2,0%, BI-Rate
 - Menjual saham senilai Rp150,0 jt.
 - Membayar biaya pengobatan orang tua Rp385,7 jt.
 - Semua lamaran awal tahun belum berhasil.
-- Pasanganmu (Dewi) kehilangan pekerjaan.
+- Pasanganmu (Rizky) kehilangan pekerjaan.
 - Lamaran awal tahun: L2043-1034: peringkat 7 dari 11 pelamar untuk 1 kursi
 
 ## Kabar teman seangkatan (obrolan grup alumni)

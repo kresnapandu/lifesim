@@ -9,7 +9,7 @@ Tahun lalu (2033/2034): ekonomi tumbuh normal (PDB +5,2%), inflasi 4,9%, BI-Rate
 - Jurusan: Teknik Sipil; IPK: 3.15; pengalaman kerja: 3.0 thn; sertifikat: -
 - Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport motor, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Rizky (tidak bekerja)
+- Keluarga: berpacaran dengan Dewi (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 66, jaringan 37, bahasa Inggris 63, portofolio 0, kesehatan 91, stres 20, kebahagiaan 79
 
@@ -48,7 +48,7 @@ Tahun lalu (2033/2034): ekonomi tumbuh normal (PDB +5,2%), inflasi 4,9%, BI-Rate
 
 ## Yang terjadi tahun lalu
 - Membeli rumah subsidi FLPP (baru, pinggiran) di Kota menengah seharga Rp177,2 jt (DP 10%, cicilan Rp1,1 jt/bln).
-- Bertemu pasangan: Rizky (saat itu tidak bekerja).
+- Bertemu pasangan: Dewi (saat itu tidak bekerja).
 - Menjual aset untuk menutup kekurangan kas (1x sepanjang tahun).
 
 ## Kabar teman seangkatan (obrolan grup alumni)

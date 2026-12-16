@@ -9,7 +9,7 @@ Tahun lalu (2034/2035): ekonomi tumbuh normal (PDB +5,1%), inflasi 4,0%, BI-Rate
 - Jurusan: Desain Komunikasi Visual; IPK: 2.98; pengalaman kerja: 4.0 thn; sertifikat: -
 - Tinggal di: Jakarta, kontrakan rumah 2KT sederhana (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan nyaman, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Dewi (bekerja, Rp17,4 jt/bln)
+- Keluarga: menikah dengan Rizky (bekerja, Rp17,4 jt/bln)
 - Atribut (0–100): skill bidang 67, jaringan 21, bahasa Inggris 63, portofolio 31, kesehatan 91, stres 25, kebahagiaan 76
 
 ## Keuangan
@@ -41,7 +41,7 @@ Tahun lalu (2034/2035): ekonomi tumbuh normal (PDB +5,1%), inflasi 4,0%, BI-Rate
 - **pilihanmu sekarang: Rp15,6 jt**
 
 ## Yang terjadi tahun lalu
-- MENIKAH dengan Dewi (resepsi sederhana, total Rp58,9 jt, bagianmu Rp29,4 jt).
+- MENIKAH dengan Rizky (resepsi sederhana, total Rp58,9 jt, bagianmu Rp29,4 jt).
 - Semua lamaran awal tahun belum berhasil.
 - Menjual aset untuk menutup kekurangan kas (1x sepanjang tahun).
 - Lamaran awal tahun: L2034-1089: peringkat 7 dari 13 pelamar untuk 1 kursi; L2034-1083: peringkat 8 dari 15 pelamar untuk 1 kursi

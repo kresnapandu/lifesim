@@ -9,7 +9,7 @@ Tahun lalu (2041/2042): ekonomi tumbuh normal (PDB +4,6%), inflasi 2,3%, BI-Rate
 - Jurusan: Teknik Informatika; IPK: 3.02; pengalaman kerja: 9.3 thn; sertifikat: -
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta ya, BPJS mandiri kelas 2, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Yoga (tidak bekerja); anak: 4 thn (sekolah negeri)
+- Keluarga: menikah dengan Rani (tidak bekerja); anak: 4 thn (sekolah negeri)
 - Orang tua butuh bantuan rutin ±Rp7,4 jt/bln (kamu sekarang mengirim Rp7,5 jt/bln)
 - Atribut (0–100): skill bidang 82, jaringan 57, bahasa Inggris 73, portofolio 32, kesehatan 96, stres 22, kebahagiaan 90
 
@@ -51,7 +51,7 @@ Tahun lalu (2041/2042): ekonomi tumbuh normal (PDB +4,6%), inflasi 2,3%, BI-Rate
 - Rumah #1 terjual; uang bersih setelah melunasi KPR Rp64,6 jt.
 - Membeli rumah tapak kecil (LB ≤60 m²) (baru, pinggiran) di Jakarta seharga Rp696,8 jt (DP 40%, cicilan Rp3,8 jt/bln, KPR syariah).
 - Semua lamaran awal tahun belum berhasil.
-- Pasanganmu (Yoga) kehilangan pekerjaan.
+- Pasanganmu (Rani) kehilangan pekerjaan.
 - Lamaran awal tahun: L2041-1015: peringkat 3 dari 19 pelamar untuk 1 kursi; L2041-1011: peringkat 15 dari 20 pelamar untuk 1 kursi
 
 ## Kabar teman seangkatan (obrolan grup alumni)

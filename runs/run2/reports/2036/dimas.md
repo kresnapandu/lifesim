@@ -9,7 +9,7 @@ Tahun lalu (2035/2036): ekonomi tumbuh normal (PDB +5,7%), inflasi 3,5%, BI-Rate
 - Jurusan: Teknik Sipil; IPK: 3.15; pengalaman kerja: 5.0 thn; sertifikat: -
 - Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport motor, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 2, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Rizky (tidak bekerja)
+- Keluarga: menikah dengan Dewi (tidak bekerja)
 - Atribut (0–100): skill bidang 71, jaringan 42, bahasa Inggris 68, portofolio 0, kesehatan 92, stres 20, kebahagiaan 84
 
 ## Keuangan
@@ -46,7 +46,7 @@ Tahun lalu (2035/2036): ekonomi tumbuh normal (PDB +5,7%), inflasi 3,5%, BI-Rate
 - **pilihanmu sekarang: Rp13,5 jt**
 
 ## Yang terjadi tahun lalu
-- MENIKAH dengan Rizky (resepsi sederhana, total Rp61,2 jt, bagianmu Rp30,6 jt).
+- MENIKAH dengan Dewi (resepsi sederhana, total Rp61,2 jt, bagianmu Rp30,6 jt).
 - NAIK JABATAN menjadi Ahli Muda.
 
 ## Kabar teman seangkatan (obrolan grup alumni)

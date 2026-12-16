@@ -9,7 +9,7 @@ Tahun lalu (2033/2034): ekonomi tumbuh normal (PDB +5,2%), inflasi 4,9%, BI-Rate
 - Jurusan: Akuntansi; IPK: 3.27; pengalaman kerja: 3.0 thn; sertifikat: -
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan hemat, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Lestari (tidak bekerja)
+- Keluarga: menikah dengan Tomi (tidak bekerja)
 - Atribut (0–100): skill bidang 67, jaringan 26, bahasa Inggris 63, portofolio 0, kesehatan 91, stres 27, kebahagiaan 78
 
 ## Keuangan
@@ -46,7 +46,7 @@ Tahun lalu (2033/2034): ekonomi tumbuh normal (PDB +5,2%), inflasi 4,9%, BI-Rate
 
 ## Yang terjadi tahun lalu
 - Mendaftar ujian sertifikasi CPA.
-- MENIKAH dengan Lestari (resepsi sederhana, total Rp56,1 jt, bagianmu Rp28,1 jt).
+- MENIKAH dengan Tomi (resepsi sederhana, total Rp56,1 jt, bagianmu Rp28,1 jt).
 - Belum lulus CPA (butuh pengalaman >=2 thn dan persiapan).
 - Menjual aset untuk menutup kekurangan kas (1x sepanjang tahun).
 

@@ -9,7 +9,7 @@ Tahun lalu (2031/2032): ekonomi tumbuh normal (PDB +5,5%), inflasi 2,7%, BI-Rate
 - Jurusan: Akuntansi; IPK: 3.27; pengalaman kerja: 1.0 thn; sertifikat: -
 - Tinggal di: Jakarta, kos murah (non-AC, KM luar) (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Lestari (tidak bekerja)
+- Keluarga: berpacaran dengan Tomi (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 61, jaringan 17, bahasa Inggris 58, portofolio 2, kesehatan 90, stres 20, kebahagiaan 68
 

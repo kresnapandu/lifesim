@@ -9,7 +9,7 @@ Tahun lalu (2033/2034): ekonomi tumbuh normal (PDB +5,2%), inflasi 4,9%, BI-Rate
 - Jurusan: Manajemen Bisnis; IPK: 2.9; pengalaman kerja: 2.3 thn; sertifikat: -
 - Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Arif (bekerja, Rp7,4 jt/bln)
+- Keluarga: menikah dengan Nadia (bekerja, Rp7,4 jt/bln)
 - Atribut (0–100): skill bidang 64, jaringan 38, bahasa Inggris 62, portofolio 0, kesehatan 92, stres 27, kebahagiaan 74
 
 ## Keuangan
@@ -45,7 +45,7 @@ Tahun lalu (2033/2034): ekonomi tumbuh normal (PDB +5,2%), inflasi 4,9%, BI-Rate
 
 ## Yang terjadi tahun lalu
 - Membeli rumah subsidi FLPP (baru, pinggiran) di Kota menengah seharga Rp177,2 jt (DP 1%, cicilan Rp1,2 jt/bln).
-- MENIKAH dengan Arif (resepsi sederhana, total Rp56,1 jt, bagianmu Rp28,1 jt).
+- MENIKAH dengan Nadia (resepsi sederhana, total Rp56,1 jt, bagianmu Rp28,1 jt).
 - Menjual aset untuk menutup kekurangan kas (2x sepanjang tahun).
 
 ## Kabar teman seangkatan (obrolan grup alumni)

@@ -9,7 +9,7 @@ Tahun lalu (2033/2034): ekonomi melambat (PDB +4,3%), inflasi 4,5%, BI-Rate 11,0
 - Jurusan: Akuntansi; IPK: 3.34; pengalaman kerja: 3.0 thn; sertifikat: -
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Dewi (bekerja, Rp18,1 jt/bln)
+- Keluarga: menikah dengan Rizky (bekerja, Rp18,1 jt/bln)
 - Atribut (0–100): skill bidang 65, jaringan 29, bahasa Inggris 63, portofolio 0, kesehatan 92, stres 20, kebahagiaan 87
 
 ## Keuangan
@@ -46,7 +46,7 @@ Tahun lalu (2033/2034): ekonomi melambat (PDB +4,3%), inflasi 4,5%, BI-Rate 11,0
 
 ## Yang terjadi tahun lalu
 - Mendaftar ujian sertifikasi CPA.
-- MENIKAH dengan Dewi (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt).
+- MENIKAH dengan Rizky (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt).
 - Belum lulus CPA (butuh pengalaman >=2 thn dan persiapan).
 - Menjual aset untuk menutup kekurangan kas (2x sepanjang tahun).
 

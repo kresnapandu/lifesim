@@ -9,7 +9,7 @@ Tahun lalu (2045/2046): ekonomi resesi (PDB -3,8%), inflasi 0,5%, BI-Rate 3,00%.
 - Jurusan: Akuntansi; IPK: 3.34; pengalaman kerja: 15.0 thn; sertifikat: cpa
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan hemat, liburan domestik, mudik ya, ART tidak, asuransi swasta ya, BPJS mandiri kelas 1, zakat/sedekah 1.5% penghasilan
-- Keluarga: menikah dengan Dewi (tidak bekerja); anak: 11 thn, 9 thn (sekolah negeri)
+- Keluarga: menikah dengan Rizky (tidak bekerja); anak: 11 thn, 9 thn (sekolah negeri)
 - Atribut (0–100): skill bidang 85, jaringan 93, bahasa Inggris 78, portofolio 0, kesehatan 100, stres 26, kebahagiaan 94
 
 ## Keuangan

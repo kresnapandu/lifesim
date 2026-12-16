@@ -8,7 +8,7 @@ Tahun lalu (2030/2031): ekonomi tumbuh normal (PDB +5,4%), inflasi 2,8%, BI-Rate
 - Jurusan: Manajemen Bisnis; IPK: 2.9; pengalaman kerja: 0.0 thn; sertifikat: -
 - Tinggal di: Kota menengah, tinggal bersama orang tua (kota asal) (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Arif (tidak bekerja)
+- Keluarga: berpacaran dengan Nadia (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 54, jaringan 22, bahasa Inggris 55, portofolio 0, kesehatan 92, stres 17, kebahagiaan 67
 
@@ -41,9 +41,9 @@ Tahun lalu (2030/2031): ekonomi tumbuh normal (PDB +5,4%), inflasi 2,8%, BI-Rate
 
 ## Yang terjadi tahun lalu
 - Lamaran magang tidak diterima.
-- Bertemu pasangan: Arif (bekerja, penghasilan Rp19,8 jt/bln).
+- Bertemu pasangan: Nadia (bekerja, penghasilan Rp19,8 jt/bln).
 - LULUS S1 dengan IPK 2.90. Untuk sementara pulang ke rumah orang tua.
-- Pasanganmu (Arif) kehilangan pekerjaan.
+- Pasanganmu (Nadia) kehilangan pekerjaan.
 
 ## Kabar teman seangkatan (obrolan grup alumni)
 - Andi (Teknik Informatika): Menganggur / mencari kerja

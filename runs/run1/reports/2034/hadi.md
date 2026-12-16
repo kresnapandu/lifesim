@@ -9,7 +9,7 @@ Tahun lalu (2033/2034): ekonomi melambat (PDB +4,3%), inflasi 4,5%, BI-Rate 11,0
 - Jurusan: Pendidikan (Guru); IPK: 3.04; pengalaman kerja: 2.0 thn; sertifikat: ppg
 - Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Bayu (tidak bekerja)
+- Keluarga: menikah dengan Sari (tidak bekerja)
 - Atribut (0–100): skill bidang 63, jaringan 26, bahasa Inggris 63, portofolio 8, kesehatan 90, stres 24, kebahagiaan 79
 
 ## Keuangan
@@ -46,8 +46,8 @@ Tahun lalu (2033/2034): ekonomi melambat (PDB +4,3%), inflasi 4,5%, BI-Rate 11,0
 
 ## Yang terjadi tahun lalu
 - Membeli rumah subsidi FLPP (baru, pinggiran) di Kota menengah seharga Rp165,6 jt (DP 1%, cicilan Rp1,1 jt/bln).
-- MENIKAH dengan Bayu (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt).
-- Pasanganmu (Bayu) kehilangan pekerjaan.
+- MENIKAH dengan Sari (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt).
+- Pasanganmu (Sari) kehilangan pekerjaan.
 - Menjual aset untuk menutup kekurangan kas (5x sepanjang tahun).
 
 ## Kabar teman seangkatan (obrolan grup alumni)

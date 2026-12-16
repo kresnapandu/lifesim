@@ -9,7 +9,7 @@ Tahun lalu (2031/2032): ekonomi tumbuh normal (PDB +5,2%), inflasi 9,5%, BI-Rate
 - Jurusan: Akuntansi; IPK: 3.34; pengalaman kerja: 1.0 thn; sertifikat: -
 - Tinggal di: Jakarta, kos murah (non-AC, KM luar) (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Dewi (tidak bekerja)
+- Keluarga: berpacaran dengan Rizky (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 59, jaringan 19, bahasa Inggris 60, portofolio 0, kesehatan 90, stres 20, kebahagiaan 70
 
@@ -44,7 +44,7 @@ Tahun lalu (2031/2032): ekonomi tumbuh normal (PDB +5,2%), inflasi 9,5%, BI-Rate
 ## Yang terjadi tahun lalu
 - Tempat tinggal diganti otomatis ke kos murah (non-AC, KM luar): tinggal dengan orang tua hanya bisa di kota asal (kota menengah) dan selama belum menikah.
 - DITERIMA KERJA (awal tahun): Pemeriksa Ahli Pertama di PNS DJP/BPK, Jakarta, gaji Rp18,6 jt/bln.
-- Bertemu pasangan: Dewi (saat itu tidak bekerja).
+- Bertemu pasangan: Rizky (saat itu tidak bekerja).
 - Lamaran awal tahun: L2031-1034: peringkat 1 dari 59 pelamar untuk 5 kursi; L2031-1025: peringkat 19 dari 31 pelamar untuk 3 kursi; L2031-1027: peringkat 15 dari 20 pelamar untuk 3 kursi; L2031-1028: peringkat 2 dari 7 pelamar untuk 1 kursi; L2031-1036: peringkat 7 dari 34 pelamar untuk 2 kursi
 
 ## Kabar teman seangkatan (obrolan grup alumni)

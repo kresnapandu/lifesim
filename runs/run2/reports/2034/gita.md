@@ -9,7 +9,7 @@ Tahun lalu (2033/2034): ekonomi tumbuh normal (PDB +5,2%), inflasi 4,9%, BI-Rate
 - Jurusan: Desain Komunikasi Visual; IPK: 2.98; pengalaman kerja: 3.0 thn; sertifikat: -
 - Tinggal di: Jakarta, kos murah (non-AC, KM luar) (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Dewi (bekerja, Rp16,6 jt/bln)
+- Keluarga: berpacaran dengan Rizky (bekerja, Rp16,6 jt/bln)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 65, jaringan 17, bahasa Inggris 61, portofolio 27, kesehatan 91, stres 24, kebahagiaan 68
 

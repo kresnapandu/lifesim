@@ -9,7 +9,7 @@ Tahun lalu (2037/2038): ekonomi tumbuh normal (PDB +5,5%), inflasi 2,1%, BI-Rate
 - Jurusan: Teknik Informatika; IPK: 3.02; pengalaman kerja: 5.3 thn; sertifikat: -
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 2, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Yoga (tidak bekerja)
+- Keluarga: menikah dengan Rani (tidak bekerja)
 - Atribut (0–100): skill bidang 75, jaringan 41, bahasa Inggris 68, portofolio 28, kesehatan 93, stres 27, kebahagiaan 77
 
 ## Keuangan

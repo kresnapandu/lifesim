@@ -8,7 +8,7 @@ Tahun lalu (2036/2037): ekonomi tumbuh normal (PDB +4,9%), inflasi 3,8%, BI-Rate
 - Jurusan: Desain Komunikasi Visual; IPK: 2.98; pengalaman kerja: 5.0 thn; sertifikat: -
 - Tinggal di: Jakarta, kontrakan rumah 2KT sederhana (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Dewi (tidak bekerja)
+- Keluarga: menikah dengan Rizky (tidak bekerja)
 - Atribut (0–100): skill bidang 72, jaringan 29, bahasa Inggris 65, portofolio 38, kesehatan 92, stres 33, kebahagiaan 76
 
 ## Keuangan
@@ -48,7 +48,7 @@ Tahun lalu (2036/2037): ekonomi tumbuh normal (PDB +4,9%), inflasi 3,8%, BI-Rate
 - Berhenti dari pekerjaan (PHK).
 - Saldo JHT Rp4,8 jt dicairkan.
 - KENA PHK (bulan ke-7) dari UI/UX designer produk digital; pesangon Rp13,9 jt.
-- Pasanganmu (Dewi) kehilangan pekerjaan.
+- Pasanganmu (Rizky) kehilangan pekerjaan.
 - Lamaran awal tahun: L2036-1082: peringkat 6 dari 15 pelamar untuk 1 kursi; L2036-1085: peringkat 1 dari 12 pelamar untuk 1 kursi
 - Pencarian kerja otomatis (pertengahan tahun): L2036-3095: peringkat 18 dari 19 pelamar untuk 1 kursi; L2036-3090: peringkat 13 dari 17 pelamar untuk 1 kursi; L2036-3088: peringkat 3 dari 11 pelamar untuk 1 kursi
 

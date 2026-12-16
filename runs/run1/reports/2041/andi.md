@@ -9,7 +9,7 @@ Tahun lalu (2040/2041): ekonomi tumbuh normal (PDB +5,0%), inflasi 0,7%, BI-Rate
 - Jurusan: Teknik Informatika; IPK: 3.02; pengalaman kerja: 8.3 thn; sertifikat: -
 - Tinggal di: Jakarta, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan nyaman, liburan domestik, mudik ya, ART tidak, asuransi swasta ya, BPJS mandiri kelas 2, zakat/sedekah 1.0% penghasilan
-- Keluarga: menikah dengan Yoga (bekerja, Rp17,9 jt/bln); anak: 3 thn (sekolah negeri)
+- Keluarga: menikah dengan Rani (bekerja, Rp17,9 jt/bln); anak: 3 thn (sekolah negeri)
 - Orang tua butuh bantuan rutin ±Rp7,4 jt/bln (kamu sekarang mengirim Rp7,5 jt/bln)
 - Atribut (0–100): skill bidang 80, jaringan 53, bahasa Inggris 71, portofolio 32, kesehatan 95, stres 24, kebahagiaan 86
 

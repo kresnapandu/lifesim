@@ -9,7 +9,7 @@ Tahun lalu (2045/2046): ekonomi resesi (PDB -3,8%), inflasi 0,5%, BI-Rate 3,00%.
 - Jurusan: Pendidikan (Guru); IPK: 3.04; pengalaman kerja: 14.0 thn; sertifikat: ppg
 - Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan nyaman, transport umum, hiburan hemat, liburan domestik, mudik ya, ART ya, asuransi swasta tidak, BPJS mandiri kelas 1, zakat/sedekah 2.0% penghasilan
-- Keluarga: menikah dengan Bayu (bekerja, Rp23,1 jt/bln); anak: 10 thn, 7 thn (sekolah negeri)
+- Keluarga: menikah dengan Sari (bekerja, Rp23,1 jt/bln); anak: 10 thn, 7 thn (sekolah negeri)
 - Atribut (0–100): skill bidang 84, jaringan 64, bahasa Inggris 74, portofolio 9, kesehatan 100, stres 11, kebahagiaan 99
 
 ## Keuangan

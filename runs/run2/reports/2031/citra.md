@@ -8,7 +8,7 @@ Tahun lalu (2030/2031): ekonomi tumbuh normal (PDB +5,4%), inflasi 2,8%, BI-Rate
 - Jurusan: Akuntansi; IPK: 3.27; pengalaman kerja: 0.0 thn; sertifikat: -
 - Tinggal di: Kota menengah, tinggal bersama orang tua (kota asal) (zona pinggiran); gaya hidup dasar: hemat
 - Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: berpacaran dengan Lestari (tidak bekerja)
+- Keluarga: berpacaran dengan Tomi (tidak bekerja)
 - **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)
 - Atribut (0–100): skill bidang 57, jaringan 20, bahasa Inggris 55, portofolio 0, kesehatan 91, stres 18, kebahagiaan 64
 
@@ -41,7 +41,7 @@ Tahun lalu (2030/2031): ekonomi tumbuh normal (PDB +5,4%), inflasi 2,8%, BI-Rate
 
 ## Yang terjadi tahun lalu
 - Lamaran magang tidak diterima.
-- Bertemu pasangan: Lestari (saat itu tidak bekerja).
+- Bertemu pasangan: Tomi (saat itu tidak bekerja).
 - LULUS S1 dengan IPK 3.27. Untuk sementara pulang ke rumah orang tua.
 
 ## Kabar teman seangkatan (obrolan grup alumni)

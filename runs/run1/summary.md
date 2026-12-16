@@ -48,7 +48,7 @@
 - **2033 (umur 24)** Rp112 jt riil — Junior Engineer — Software engineer korporat/bank (Jakarta)
 - **2034 (umur 25)** Rp154 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta): Membeli rumah subsidi FLPP (baru, pinggiran) di Jakarta seharga Rp183,5 jt (DP 1%, cicilan Rp1,2 jt/bln). · NAIK JABATAN menjadi Mid Engineer.
 - **2035 (umur 26)** Rp201 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta)
-- **2036 (umur 27)** Rp115 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta): MENIKAH dengan Yoga (resepsi sederhana, total Rp108,6 jt, bagianmu Rp54,3 jt).
+- **2036 (umur 27)** Rp115 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta): MENIKAH dengan Rani (resepsi sederhana, total Rp108,6 jt, bagianmu Rp54,3 jt).
 - **2037 (umur 28)** Rp168 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta)
 - **2038 (umur 29)** Rp204 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta): Anak ke-1 lahir (bulan ke-6); biaya persalinan Rp3,1 jt.
 - **2039 (umur 30)** Rp460 jt riil — Senior Engineer — Software engineer korporat/bank (Jakarta): DITERIMA KERJA (awal tahun): Senior Engineer di Software engineer korporat/bank, Jakarta, gaji Rp77,8 jt/bln.
@@ -65,7 +65,7 @@
 Kutipan jurnal:
 > (2046) Resesi datang lagi. PDB minus 3,8%, IHSG jatuh 33%, dan gelombang PHK besar terjadi di mana-mana. Fajar, temanku sendiri, sekarang menganggur. Aku masih bekerja sebagai Senior Engineer dan kebahagiaanku naik ke 84, tapi aku belum lupa rasanya kena PHK dua tahun lalu. Karena itu dana darurat kunaikkan lagi ke dua belas bulan, dan kas serta deposito kami cukup untuk itu. Saham tidak kujual. Sudah ti
 > (2047) Tahun ini paling membahagiakan dalam hidupku. Anak kedua kami lahir dengan sehat. Aku juga pindah ke kantor baru dengan peringkat pertama dan gaji Rp127 juta, dan kebahagiaanku mencapai 92. Dua anak sudah cukup, jadi kami berhenti mencoba. Sekarang kami berempat tinggal di rumah kecil di bawah 60 m² yang sudah dua kali kebanjiran. Kas kami Rp749 juta, di atas dana darurat dua belas bulan, dan ekon
-> (2048) Umurku 39, dan ini rencana tahunan terakhir sebelum aku berumur 40. Aku menoleh ke belakang: dulu anak kos yang menganggur setahun setelah lulus di tengah krisis, sekarang Senior Engineer di startup dengan gaji Rp159 juta. Aku punya Yoga, dua anak, rumah yang lebih layak, dan orang tua yang terus kubantu. Kebahagiaanku 96, dan itu lebih berarti daripada angka kekayaan. IHSG jatuh 34% lagi, tapi ak
+> (2048) Umurku 39, dan ini rencana tahunan terakhir sebelum aku berumur 40. Aku menoleh ke belakang: dulu anak kos yang menganggur setahun setelah lulus di tengah krisis, sekarang Senior Engineer di startup dengan gaji Rp159 juta. Aku punya Rani, dua anak, rumah yang lebih layak, dan orang tua yang terus kubantu. Kebahagiaanku 96, dan itu lebih berarti daripada angka kekayaan. IHSG jatuh 34% lagi, tapi ak
 
 ## Bunga — Kedokteran
 - **2027 (umur 18)** Rp15 jt riil — Mahasiswa Kedokteran tahun ke-2
@@ -103,7 +103,7 @@ Kutipan jurnal:
 - **2030 (umur 21)** Rp29 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.34. Untuk sementara pulang ke rumah orang tua.
 - **2031 (umur 22)** Rp96 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta): DITERIMA KERJA (awal tahun): Pemeriksa Ahli Pertama di PNS DJP/BPK, Jakarta, gaji Rp18,6 jt/bln.
 - **2032 (umur 23)** Rp132 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta): Membeli rumah subsidi FLPP (baru, pinggiran) di Jakarta seharga Rp191,5 jt (DP 1%, cicilan Rp1,3 jt/bln).
-- **2033 (umur 24)** Rp182 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta): Mendaftar ujian sertifikasi CPA. · MENIKAH dengan Dewi (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt). · Belum lulus CPA (butuh pengalaman >=2 thn dan persiapan).
+- **2033 (umur 24)** Rp182 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta): Mendaftar ujian sertifikasi CPA. · MENIKAH dengan Rizky (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt). · Belum lulus CPA (butuh pengalaman >=2 thn dan persiapan).
 - **2034 (umur 25)** Rp270 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta): Mendaftar ujian sertifikasi CPA. · LULUS sertifikasi CPA.
 - **2035 (umur 26)** Rp333 jt riil — Ahli Muda — PNS DJP/BPK (Jakarta): Anak ke-1 lahir (bulan ke-2); biaya persalinan Rp1,2 jt. · NAIK JABATAN menjadi Ahli Muda.
 - **2036 (umur 27)** Rp440 jt riil — Senior Associate — Auditor KAP Big 4 (Jakarta): DITERIMA KERJA (awal tahun): Senior Associate di Auditor KAP Big 4, Jakarta, gaji Rp48,3 jt/bln.
@@ -122,8 +122,8 @@ Kutipan jurnal:
 
 Kutipan jurnal:
 > (2046) Aku naik jabatan jadi Manager di Big 4, dan gajiku sekarang Rp102 juta. Rasanya lega, karena keluarga kami masih bergantung pada satu gaji. Di sisi lain ekonomi resesi, IHSG jatuh 33%, PHK besar di mana-mana, dan Fajar menganggur lagi. Untung tahun lalu aku sempat mengambil untung saham Rp150 juta, jadi kekayaan kami hanya turun sedikit ke Rp3,59 miliar, dan emas naik 19% sebagai penyeimbang. Sepe
-> (2047) Dewi sudah bekerja lagi dengan gaji Rp44,5 juta, dan aku senang sekali melihatnya kembali percaya diri. Masa satu gaji kami lewati tanpa menyentuh tabungan. Ekonomi pulih, uang masuk hampir Rp1 miliar, dan kekayaan kami sekarang hampir Rp4 miliar. Saham sekitar 35% aset keuangan, jadi sudah seimbang. Karena itu porsi saham dari tabungan baru kukembalikan ke 30%, dan sisanya lebih banyak ke SBN. Ek
-> (2048) Umurku hampir 40. Kekayaan kami Rp4,57 miliar, kami bebas utang, Dewi bekerja, anak-anak sehat, dan kebahagiaanku 97. Anak kos hemat dari Jogja dulu tidak pernah membayangkan ini. IHSG jatuh 34% lagi, tapi deposito, SBN, dan emas yang naik 13% menahan kekayaan kami. Saham sekarang tinggal sekitar 27% aset keuangan, jadi seperti 2042 dan 2046, aku tidak menjual. Porsi saham dari tabungan baru kunai
+> (2047) Rizky sudah bekerja lagi dengan gaji Rp44,5 juta, dan aku senang sekali melihatnya kembali percaya diri. Masa satu gaji kami lewati tanpa menyentuh tabungan. Ekonomi pulih, uang masuk hampir Rp1 miliar, dan kekayaan kami sekarang hampir Rp4 miliar. Saham sekitar 35% aset keuangan, jadi sudah seimbang. Karena itu porsi saham dari tabungan baru kukembalikan ke 30%, dan sisanya lebih banyak ke SBN. E
+> (2048) Umurku hampir 40. Kekayaan kami Rp4,57 miliar, kami bebas utang, Rizky bekerja, anak-anak sehat, dan kebahagiaanku 97. Anak kos hemat dari Jogja dulu tidak pernah membayangkan ini. IHSG jatuh 34% lagi, tapi deposito, SBN, dan emas yang naik 13% menahan kekayaan kami. Saham sekarang tinggal sekitar 27% aset keuangan, jadi seperti 2042 dan 2046, aku tidak menjual. Porsi saham dari tabungan baru kuna
 
 ## Dimas — Teknik Sipil
 - **2027 (umur 18)** Rp15 jt riil — Mahasiswa Teknik Sipil tahun ke-2
@@ -167,7 +167,7 @@ Kutipan jurnal:
 - **2036 (umur 27)** Rp324 jt riil — Mid Associate — Law firm top-tier (Jakarta)
 - **2037 (umur 28)** Rp437 jt riil — Mid Associate — Law firm top-tier (Jakarta)
 - **2038 (umur 29)** Rp535 jt riil — Senior Associate — Law firm top-tier (Jakarta): NAIK JABATAN menjadi Senior Associate.
-- **2039 (umur 30)** Rp930 jt riil — Senior Associate — Law firm top-tier (Jakarta): MENIKAH dengan Nadia (resepsi menengah, total Rp386,9 jt, bagianmu Rp193,4 jt).
+- **2039 (umur 30)** Rp930 jt riil — Senior Associate — Law firm top-tier (Jakarta): MENIKAH dengan Arif (resepsi menengah, total Rp386,9 jt, bagianmu Rp193,4 jt).
 - **2040 (umur 31)** Rp1,343 jt riil — Senior Associate — Law firm top-tier (Jakarta)
 - **2041 (umur 32)** Rp1,405 jt riil — Senior Associate — Law firm top-tier (Jakarta)
 - **2042 (umur 33)** Rp2,009 jt riil — Senior Associate — Law firm top-tier (Jakarta)
@@ -179,7 +179,7 @@ Kutipan jurnal:
 - **2048 (umur 39)** Rp5,392 jt riil — Partner — Law firm top-tier (Jakarta)
 
 Kutipan jurnal:
-> (2046) Anak kedua kami lahir dengan selamat. Sekarang rumah kami ramai oleh dua anak kecil, umur tiga dan satu tahun, dan aku belum pernah sebahagia ini. Keluarga kami sudah lengkap, jadi aku dan Nadia berhenti mencoba punya anak lagi. Di luar, resesi datang lagi: IHSG jatuh 33%, PHK besar di mana-mana, dan Fajar kembali menganggur. Nilai sahamku turun hampir Rp700 juta, tapi kekayaan bersih kami tetap n
+> (2046) Anak kedua kami lahir dengan selamat. Sekarang rumah kami ramai oleh dua anak kecil, umur tiga dan satu tahun, dan aku belum pernah sebahagia ini. Keluarga kami sudah lengkap, jadi aku dan Arif berhenti mencoba punya anak lagi. Di luar, resesi datang lagi: IHSG jatuh 33%, PHK besar di mana-mana, dan Fajar kembali menganggur. Nilai sahamku turun hampir Rp700 juta, tapi kekayaan bersih kami tetap na
 > (2047) Tahun ini tenang dan hangat. Ekonomi pulih, gajiku sebagai partner naik ke Rp369,5 juta, dan kekayaan bersih kami Rp11,7 miliar meski IHSG turun 8%. Anak-anak sekarang empat dan dua tahun, dan apartemen 2BR mulai terasa sempit: mainan di mana-mana, kamar anak dan ART berebut ruang, dan si sulung sebentar lagi sekolah. Dulu aku berjanji akan memikirkan rumah yang lebih besar saat anak-anak mulai se
 > (2048) Setahun di rumah baru terasa sangat berbeda. Anak-anak punya ruang untuk berlari, si sulung sudah lima tahun dan mulai sekolah, dan aku bisa pulang cepat karena rumah kami dekat kantor. IHSG kembali jatuh 34% dan sahamku tergerus, tapi kekayaan bersih kami tetap naik ke Rp12,6 miliar, tanpa utang. Aku sempat kaget karena pembelian rumah secara tunai membuat kas menipis sampai ada aset yang harus d
 
@@ -248,7 +248,7 @@ Kutipan jurnal:
 - **2030 (umur 21)** Rp35 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.04. Untuk sementara pulang ke rumah orang tua.
 - **2031 (umur 22)** Rp27 jt riil — Menganggur / mencari kerja
 - **2032 (umur 23)** Rp47 jt riil — PPPK Gol. IX — Guru PPPK (Kota menengah): Mendaftar seleksi PPPK guru. · DITERIMA KERJA (awal tahun): Guru Honorer di Guru honorer sekolah negeri, Kota menengah, gaji Rp3,0 jt/bln. · Tertipu investasi bodong/penipuan online (bulan ke-7); rugi Rp20,7 jt. · LOLOS seleksi PPPK guru! Mulai tahun depan sebagai guru PPPK. (meninggalkan status honorer)
-- **2033 (umur 24)** Rp77 jt riil — PPPK Gol. IX — Guru PPPK (Kota menengah): Membeli rumah subsidi FLPP (baru, pinggiran) di Kota menengah seharga Rp165,6 jt (DP 1%, cicilan Rp1,1 jt/bln). · MENIKAH dengan Bayu (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt).
+- **2033 (umur 24)** Rp77 jt riil — PPPK Gol. IX — Guru PPPK (Kota menengah): Membeli rumah subsidi FLPP (baru, pinggiran) di Kota menengah seharga Rp165,6 jt (DP 1%, cicilan Rp1,1 jt/bln). · MENIKAH dengan Sari (resepsi sederhana, total Rp96,0 jt, bagianmu Rp48,0 jt).
 - **2034 (umur 25)** Rp103 jt riil — PPPK Gol. IX — Guru PPPK (Kota menengah)
 - **2035 (umur 26)** Rp126 jt riil — PPPK Gol. IX — Guru PPPK (Kota menengah): Tertipu investasi bodong/penipuan online (bulan ke-7); rugi Rp32,5 jt.
 - **2036 (umur 27)** Rp144 jt riil — Guru Ahli Pertama (IIIa) — Guru PNS (Kota menengah): DITERIMA KERJA (awal tahun): Guru Ahli Pertama (IIIa) di Guru PNS, Kota menengah, gaji Rp14,5 jt/bln. · Anak ke-1 lahir (bulan ke-1); biaya persalinan Rp20,2 jt.
