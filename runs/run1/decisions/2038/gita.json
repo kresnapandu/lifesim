@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 48,
+    "belajar_skill": 11,
+    "bahasa_inggris": 6,
+    "sampingan": 10,
+    "jaringan": 11,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1091", "L2038-1095"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 7,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 15
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anakku sekarang dua tahun dan sedang lucu-lucunya. Resesi sudah lewat, ekonomi tumbuh lagi, dan kekayaan bersih kami naik ke sekitar Rp887 juta, terutama karena emas melonjak. Aku bersyukur pekerjaanku aman, karena Fajar masih menganggur. Tapi aku sudah empat tahun di level Mid. Jaringan dan portofolioku pelan-pelan membaik, dan dua tahun lalu aku nyaris lolos di peringkat 3. Jadi tahun ini aku berani lagi melamar Senior/Art Director dan Mid Product Designer bergaji lebih tinggi, keduanya di Jakarta supaya keluarga tidak perlu pindah. Dana darurat kuturunkan sedikit ke 7 bulan karena kondisi sudah normal dan kas kami menumpuk terlalu banyak. Setelah emas naik tinggi, porsinya kukurangi supaya portofolio seimbang, sementara pelunasan KPR 9% kutambah. Aku juga mulai ambil asuransi kesehatan swasta. Dengan balita di rumah, aku tidak mau satu kali sakit berat menggerus tabungan kami."
+}

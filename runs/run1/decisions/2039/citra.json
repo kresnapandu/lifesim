@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 9,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2039-1034"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 30. Kami sudah tinggal di rumah baru yang lebih lega, dibeli tunai tanpa utang, dan rumah lama disewakan. Kekayaan kami Rp1,65 miliar, dan aku merasa hidup kami sudah sangat cukup. Tapi aku mengulang kesalahan lama: membeli rumah menguras kas, sehingga aset harus dijual lima kali untuk menutup kekurangan. Deposito dan emas kami hampir habis. Untungnya kas sekarang Rp252 juta, kira-kira sudah enam bulan pengeluaran, jadi tahun ini tidak ada pengeluaran besar dan alokasi rutin akan membangun lagi deposito dan emas. Bitcoin anjlok 73%, dan aku lega tidak pernah ikut. Lamaran Finance Manager gagal lagi, peringkat 14 dari 15. Rupanya aku belum siap untuk posisi itu, jadi waktu untuk skill dan jaringan sedikit kutambah, dan aku mencoba sekali lagi tanpa melepas Big 4. Dengan dua anak kecil yang bergantung padaku, aku mulai membeli asuransi swasta sebagai perlindungan. Pengeluaran ART memang besar, tapi itu yang menjaga stres kami tetap rendah dan kebahagiaan tinggi."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 9000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini penuh kejutan. Aku naik jabatan jadi Sales/Marketing Manager dengan gaji Rp64,7 juta, dua kali lipat gaji lamaku. Anak Teknik Sipil yang dulu tiga tahun menganggur sekarang memimpin tim penjualan. Tapi laporan keuangan kembali menamparku. Pengeluaran melonjak ke Rp478 juta, hampir sama dengan pemasukan. Kebutuhan pribadi, hiburan, dan tagihan rumah membengkak diam-diam. Ini pelajaran 2035 dan 2039 yang ketiga kalinya, jadi hiburan kukembalikan ke hemat. IHSG juga jatuh 34%, dan sahamku ikut terpangkas. Seperti biasa aku tidak panik dan tetap membeli dengan porsi 45%. Kabar terpenting, Ayah dan Ibu sudah pensiun dan butuh sekitar Rp8,6 juta per bulan. Tanpa ragu kirimanku kunaikkan ke Rp9 juta. Dulu mereka membiayai kuliahku dan biaya sakitku, dan gaji baruku cukup untuk menanggungnya sambil tetap menabung. Aku tidak melamar ke mana pun karena jabatan ini adalah puncak yang kubangun selama empat belas tahun. Dana darurat tetap 9 bulan, waktu untuk anak-anak tetap terjaga. Hidupku layak, aman, dan bahagia, persis yang kuinginkan waktu umur 18."
+}

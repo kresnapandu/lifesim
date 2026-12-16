@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 7,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 9,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anakku sudah dua tahun dan mulai belajar bicara. Kebahagiaanku naik lagi ke 76. Tapi angka keuangan tahun ini membuatku berhenti sejenak. Pengeluaran Rp387 juta hampir sama dengan pemasukan Rp390 juta, jadi praktis kami tidak menabung setahun penuh. Penyebabnya jelas: makan nyaman ternyata Rp11 juta sebulan, ditambah asuransi swasta, susu, dan popok. Ini mirip tahun 2035, ketika gaya hidup diam-diam membengkak. Jadi makan kembali ke hemat. Asuransi swasta kuhentikan karena BPJS kelas 1 sudah cukup untuk keluarga kami, sementara dana darurat 9 bulan dan kas Rp166 juta menjadi bantalan kalau ada yang sakit. Liburan domestik dan mudik tetap jalan supaya keluarga tetap bahagia. Lamaranku ke posisi Site Manager kemarin hanya peringkat 14 dari 15. Pelajarannya, tanpa portofolio di bidang sipil aku tidak kompetitif. Aku berhenti mengejar mimpi lama itu dan fokus pada karier sales yang memang sudah menghidupi keluarga, sementara Fajar masih menganggur. Kiriman untuk orang tua tetap Rp2 juta, dan sebagian sisa uang tetap untuk mempercepat pelunasan KPR."
+}

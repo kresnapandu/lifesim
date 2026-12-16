@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 6,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang dan baik. Aku makin mantap sebagai guru PNS, Bayu tetap bekerja, dan anak kami sudah dua tahun dan sehat. Kekayaan bersih kami naik ke Rp568 juta, dan setahun kami bisa menabung hampir Rp180 juta. Waktu umur 18 dulu, angka ini tidak pernah terbayang. Kebahagiaanku 84, dan stresku paling rendah selama ini. Karena fondasinya sudah kuat dan umurku 29, aku dan Bayu sepakat mencoba punya anak kedua, supaya jarak usia anak-anak tidak terlalu jauh. Untuk pertama kalinya sejak kuliah, kami juga akan berlibur keluarga di dalam negeri. Hidup hemat itu alat, bukan tujuan, dan kenangan bersama anak juga penting. Aku sempat berpikir pindah ke rumah yang lebih besar, karena rumah subsidi kami kecil dan rawan banjir. Tapi KPR-nya berbunga 5% tetap dan sangat ringan, sedangkan KPR baru bunganya mengambang sampai 11%. Jadi aku menunggu dulu sampai jelas apakah anak kedua datang, baru menghitung ulang kebutuhan ruang. Investasi tetap disiplin dengan alokasi yang sama, dan dana darurat tetap enam bulan."
+}

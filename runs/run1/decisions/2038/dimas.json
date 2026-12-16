@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 7,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 9,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1046"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir. Rasanya tidak bisa kugambarkan: lelah, haru, dan bahagia sekaligus. Kebahagiaanku naik ke 74, yang tertinggi sejak aku masuk kuliah. Keuangan juga sehat. Kekayaan bersih Rp527 juta dan dana darurat sudah penuh 9 bulan. Fajar masih menganggur, jadi aku tetap waspada. Tapi kami bisa sedikit lebih longgar. Makan kembali ke nyaman karena Rani menyusui dan kami butuh gizi yang baik. Aku juga menambah asuransi swasta untuk melindungi keluarga kecil ini, dan menambah waktu di rumah untuk si kecil. Untuk sementara cukup satu anak dulu. Kiriman untuk orang tua kunaikkan jadi Rp2 juta. Mereka dulu menanggung biaya sakitku, dan sekarang mereka sudah jadi kakek-nenek. Porsi pelunasan KPR kunaikkan, karena margin 9% lebih tinggi dari imbal hasil deposito. Soal karier, ada lowongan Site Manager di kotaku sendiri dengan gaji jauh di atas gajiku sekarang. Peluangku kecil, tapi tidak ada ruginya mencoba kembali ke dunia sipil tanpa harus pindah kota. Kalau gagal, aku tetap nyaman di posisiku sekarang."
+}

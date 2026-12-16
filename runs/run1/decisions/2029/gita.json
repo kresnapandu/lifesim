@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 48,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 10,
+    "jaringan": 12,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun kedua memberiku pelajaran. Proyek sampingan memang menambah uang, jadi kekayaanku naik ke Rp28 juta, dan skill desainku membaik. Tapi IPK-ku turun dari 3,46 ke 3,19. Itu alarm buatku. Portofolioku juga baru 7, masih jauh dari cukup. Sekarang aku sudah tahun ketiga dan boleh magang. Menurutku magang di studio desain atau agensi adalah cara terbaik membangun portofolio sekaligus pengalaman kerja nyata, jadi aku ambil. Waktu kuliah kunaikkan sedikit untuk memulihkan IPK. Sampingan kukurangi karena magang sudah memberi karya, dan waktu jaringan kutambah karena kenalan di industri penting untuk cari kerja nanti. Ekonomi mulai pulih dan BI-Rate turun, jadi aku menyebar tabungan ke SBN dan sedikit menambah saham untuk jangka panjang. Aku juga mulai membuka diri untuk kenal seseorang. Umurku 20 dan rasanya tidak apa-apa kalau hidup tidak cuma soal kerja."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 0,
+    "belajar_skill": 20,
+    "bahasa_inggris": 5,
+    "sampingan": 30,
+    "jaringan": 25,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1079", "L2040-1036", "L2040-1082", "L2040-1083", "L2040-1035"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 60000000},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tiga tahun menganggur. Toko online berjalan pelan tapi nilainya naik, dan portofolioku akhirnya mulai terisi. Lamaran-lamaranku selalu nyaris: peringkat 3 atau 4, tapi tidak pernah masuk. Kebahagiaanku turun ke 66. Untungnya kami tetap sehat dan rukun, dan IHSG yang naik 41% membuat kekayaan kami bertahan di Rp619 juta. Yang mengkhawatirkan, kas tinggal Rp31 juta. Aku tidak mau terpaksa menjual aset saat harga jatuh, jadi sekarang, ketika saham sedang tinggi, aku menjual Rp60 juta saham untuk memperkuat kas dan deposito. Porsi saham ke depan juga kukurangi selama belum ada gaji. Soal karier, aku harus realistis. Setelah bicara dengan Sari, kami siap pindah kalau memang itu jalannya. Lamaran tahun ini: Sales Executive dan Staff Accountant di kota sendiri yang pesaingnya sedikit, Key Account Manager di kota ini dan di daerah, serta Staff Accountant di Jakarta sebagai pilihan terakhir. Waktu sampingan kunaikkan supaya toko online bisa lebih menghasilkan."
+}

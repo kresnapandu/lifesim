@@ -1,0 +1,28 @@
+# generasi 3 (mulai 2041)
+andi a4bfaf685df7994e5
+bunga a1ac2d8de282cc962
+citra ab688bea90e1f852b
+dimas a2470f652c2ab3530
+eka a45f1db954b866829
+fajar ab797e1a0e884eda8
+gita ad60113a499709b5a
+hadi ab67f81f04d54145a
+# generasi 2 (2036–2040)
+andi ab08e5cf43786043e
+bunga a8b67367186d625f1
+citra a88e36b51ae4aac4a
+dimas a1788b7f7bf151dba
+eka a127babc1277e0066
+fajar a81597f90cb902ae9
+gita affc8c20a9dc5848c
+hadi a075b7cc07f60071f
+# generasi 1 (2027–2035): ab85f3953c9983ad9 a491006b0416b0f2f ac034c95e7ee86946 a380d25afa707623f a82467b34769d7195 a069561110a78d8d2 ae4d0fbc1c4976493 a91e7af1f10042f0d
+# generasi 4 (mulai 2045)
+andi a857ad8b26121e44a
+bunga a5a4215df95d0a34b
+citra a5369b89f05978f5e
+dimas a628cc7e4f9c92bac
+eka a93146d5af5557561
+fajar a47ca50bc339c7e9c
+gita aa6ee73bc909fc390
+hadi a6ce47f79e351b596

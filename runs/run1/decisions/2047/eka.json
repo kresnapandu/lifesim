@@ -1,0 +1,80 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 5,
+    "bahasa_inggris": 2,
+    "sampingan": 0,
+    "jaringan": 6,
+    "istirahat_keluarga": 29,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 50,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_kecil",
+        "kota": "jakarta",
+        "zona": "pusat",
+        "kondisi": "baru",
+        "dp_persen": 100,
+        "tenor": 0,
+        "dihuni": true,
+        "syariah": false
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 10000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang dan hangat. Ekonomi pulih, gajiku sebagai partner naik ke Rp369,5 juta, dan kekayaan bersih kami Rp11,7 miliar meski IHSG turun 8%. Anak-anak sekarang empat dan dua tahun, dan apartemen 2BR mulai terasa sempit: mainan di mana-mana, kamar anak dan ART berebut ruang, dan si sulung sebentar lagi sekolah. Dulu aku berjanji akan memikirkan rumah yang lebih besar saat anak-anak mulai sekolah, dan sekarang waktunya. Kami membeli rumah kecil di pusat Jakarta seharga Rp1,45 miliar, dibayar tunai dari kas dan deposito, jadi kami tetap tanpa utang. Tetap di pusat supaya aku tidak habis waktu di jalan dan bisa pulang menemani anak-anak. Apartemen lama tidak kujual; biarkan disewakan sebagai pemasukan kecil yang stabil. Tahun ini kami juga mengajak anak-anak liburan pertama ke Asia Tenggara. Aku tidak melamar ke mana pun. Ayah dan Ibu makin tua, jadi kiriman untuk mereka kunaikkan jadi Rp10 juta sebulan."
+}

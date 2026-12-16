@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 48,
+    "belajar_skill": 12,
+    "bahasa_inggris": 7,
+    "sampingan": 11,
+    "jaringan": 11,
+    "istirahat_keluarga": 11,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1095", "L2036-1093"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun pertama menikah dengan Arif berjalan hangat. Kami tinggal di apartemen sendiri, gajiku naik ke Rp23,5 juta, dan kekayaan bersihku sekitar Rp555 juta meski sempat harus menjual aset tiga kali untuk menutup biaya pernikahan dan DP. Yang menampar adalah lamaranku: peringkat 24 dari 25, 17 dari 19. Jelas skill-ku cukup, tapi portofolio dan jaringanku lemah sekali. Jadi tahun ini waktu untuk proyek sampingan dan jaringan kutambah, supaya ada karya yang bisa ditunjukkan dan orang yang mengenalku. Aku tetap mencoba Senior Product Designer dan Mid Product Designer di Jakarta, tanpa berharap terlalu tinggi. Aku dan Arif sepakat mulai mencoba punya anak; umurku 27, keuangan kami stabil, dan satu kamar memang sudah disiapkan. Karena itu BPJS kunaikkan ke kelas 2. Sebagian sisa uang kupakai mencicil lebih cepat KPR yang marginnya 9%, karena itu imbal hasil pasti. Kiriman untuk Ayah dan Ibu kunaikkan jadi Rp2 juta; mereka sudah banyak berkorban untukku."
+}

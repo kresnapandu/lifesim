@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Teknik Sipil di Jogja. Bangga, tapi juga deg-degan. Berita ekonomi suram: IHSG anjlok 40%, rupiah terlemah, PHK di mana-mana, dan BUMN Karya lesu, padahal itu calon tempat kerjaku. Ayah dan Ibu sudah berkorban membiayai UKT dan memberi uang saku Rp2,5 juta, jadi aku tidak mau boros. Kos murah di pinggiran cukup, makan hemat, naik transport umum. Biaya hidupku sedikit di atas uang saku, jadi aku sisihkan waktu sedikit untuk sampingan seperti les privat matematika. Prioritas utamaku tahun ini kuliah dan IPK bagus, ditambah bahasa Inggris dan skill teknis karena pasar kerja sedang sulit. Tabungan Rp10 juta kusimpan sebagian sebagai dana darurat. Sisanya kubagi ke deposito, SBN, emas, dan sedikit lebih banyak ke saham karena harganya sedang jatuh dan horizonku masih panjang. Aku tidak mau berspekulasi, cukup pelan-pelan belajar berinvestasi."
+}

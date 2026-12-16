@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 9,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1037"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 15
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini ada dua pukulan. IHSG jatuh 47%, dan aku tertipu investasi bodong sampai rugi Rp62,8 juta. Yang kedua itu paling menyakitkan, karena aku akuntan dan seharusnya tahu bahwa imbal hasil yang terlalu bagus pasti ada apa-apanya. Mulai sekarang aturanku tegas: uang hanya masuk ke instrumen resmi yang kupahami, yaitu deposito, SBN, saham, dan emas. Untung tahun lalu aku sempat mengambil untung saham. Kekayaan kami tetap naik sedikit ke Rp2,48 miliar. Saham sekarang tinggal sekitar 29% dari aset keuangan. Aku sudah tiga kali melihat pasar jatuh lalu pulih, jadi aku tidak menjual. Porsi saham dari tabungan baru justru kunaikkan ke 35% untuk membeli selagi harganya murah, sedangkan porsi deposito dan emas kukurangi. Pelunasan KPR FLPP tetap jalan. Lamaran Finance Manager kemarin hampir berhasil, aku peringkat 3 dari 14, jadi aku melamar lagi. Stresku sedikit naik, tapi kebahagiaan masih tinggi, dan anak-anak sehat. Gaya hidup tidak kuubah."
+}

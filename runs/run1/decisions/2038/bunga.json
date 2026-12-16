@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 0,
+    "jaringan": 4,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": false,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 20
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir tahun lalu. Rasanya luar biasa: kebahagiaanku 88, tertinggi sepanjang hidupku. Melihat Bayu menggendong si kecil membuatku yakin semua kerja keras ini ada artinya. Tapi pengeluaran melonjak, dari Rp331 juta jadi Rp410 juta, karena susu, popok, dan kebutuhan lain. Sisa uang kami tinggal sekitar Rp55 juta setahun. Jadi aku berhemat di pos yang paling mudah dipangkas, yaitu hiburan dan nongkrong, apalagi sekarang aku lebih suka di rumah bersama anak. BPJS kunaikkan ke kelas 1 karena kesehatan keluarga sekarang lebih penting. Untuk sementara kami tidak menambah anak dulu, supaya jaraknya sehat dan aku bisa fokus ke rencana PPDS lewat tugas belajar. BI-Rate turun ke 5,25%, jadi imbal hasil SBN dan deposito makin kecil, sementara margin KPR syariahku tetap 9%. Sebagian sisa uang kupakai untuk mencicil pelunasan KPR, karena itu imbal hasil pasti 9% tanpa risiko. Saham tetap kucicil untuk jangka panjang. Waktu untuk keluarga kutambah, belajar sedikit kukurangi."
+}

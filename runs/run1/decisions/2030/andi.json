@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 15,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat: PDB minus 13%, inflasi 42%, rupiah ambruk ke Rp35 ribu per dolar, dan IHSG jatuh 57%. Lamaran magangku ditolak karena lowongan menghilang. Kekayaanku secara nominal Rp30 juta, tapi daya belinya turun. Biaya hidup hemat sekarang Rp3,9 juta sebulan, jauh di atas uang saku. Aku juga cemas ayah bisa kena PHK. Tahun ini prioritasku bertahan dan lulus. Waktu untuk skripsi tetap besar karena IPK-ku terus turun. Sampingan kutambah karena aku butuh uang, dan dengan rupiah selemah ini, proyek freelance berbayar dolar sangat berharga. Aku coba lamar magang lagi. Dana darurat kunaikkan jadi enam bulan. Dengan BI-Rate 27,75%, deposito dan SBN memberi bunga tinggi yang kurang lebih menahan inflasi, jadi porsinya kunaikkan. Saham tetap kubeli sedikit karena harganya sangat murah, tapi tidak berlebihan. Urusan pasangan kutunda dulu."
+}

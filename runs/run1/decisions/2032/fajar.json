@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 15,
+    "jaringan": 12,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1056", "L2032-1055", "L2032-1023", "L2032-1019", "L2032-1022"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": {"jenis": "usaha", "bidang": "toko_online", "modal": 8000000, "penuh_waktu": false},
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 400000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun menganggur, dan semua lamaranku gagal. Rasanya berat melihat Citra sudah jadi PNS di BPK dan Eka bekerja di Jakarta, sementara aku masih di rumah orang tua. Kebahagiaanku turun. Tapi aku belajar dari data: di seleksi PNS dan BUMN dengan ratusan pelamar aku selalu ada di paruh bawah, sedangkan di lowongan swasta yang pelamarnya sedikit peluangku jauh lebih baik. Jadi tahun ini aku hanya membidik lowongan yang kompetisinya kecil: sales di daerah dan di kota menengah, staff accountant, dan associate Big 4. Portofolioku juga hampir nol, padahal itu yang membedakan aku dari pelamar lain. Karena itu aku membuka toko online kecil paruh waktu dengan modal Rp8 juta, sekitar 10% kekayaanku. Kalaupun gagal, aku masih aman, dan usaha ini bisa jadi bukti nyata kemampuan manajemenku. Kekayaanku Rp76 juta dan uang masuk masih lebih besar daripada pengeluaran, jadi kondisiku stabil. Kiriman ke orang tua kunaikkan jadi Rp400 ribu karena inflasi."
+}

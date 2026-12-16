@@ -1,0 +1,78 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_subsidi",
+        "kota": "jakarta",
+        "zona": "pinggiran",
+        "kondisi": "baru",
+        "dp_persen": 1,
+        "dihuni": true
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku tidak menyangka diterima sebagai Pemeriksa di DJP/BPK Jakarta, peringkat satu dari 59 pelamar, di saat kebanyakan teman seangkatanku masih menganggur. Gajiku sekarang Rp21,4 juta dan kekayaanku sekitar Rp185 juta. Aku juga bertemu Dewi dan merasa bahagia, tapi kami baru kenal setahun dan dia belum bekerja, jadi aku belum mau menikah tahun ini. Aku ingin mengenalnya lebih dalam dulu. Keputusan terbesarku adalah membeli rumah subsidi FLPP di pinggiran Jakarta dengan DP 1% dan langsung kutempati. Bunganya tetap 5% sepanjang tenor, padahal inflasi dan bunga pasar hampir 20%. Cicilannya kira-kira setara biaya kos, dan hak FLPP akan hilang kalau gajiku naik melewati batas. Kiriman ke orang tua kunaikkan jadi Rp1 juta. Aku juga sedikit melonggarkan diri dengan hiburan yang lebih layak dan liburan domestik, karena bahagia juga penting. Tahun depan aku mulai menyiapkan CPA."
+}

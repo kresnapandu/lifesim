@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 48,
+    "belajar_skill": 11,
+    "bahasa_inggris": 6,
+    "sampingan": 11,
+    "jaringan": 11,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1094"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 40
+    },
+    "jual": {
+      "emas": 100000000
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun menjadi satu-satunya pencari nafkah ternyata bisa kami jalani. Gajiku naik ke Rp36 juta dan kekayaan bersih kami sekarang sekitar Rp1,27 miliar, berkat saham dan emas yang naik tinggi. Tapi selisih pemasukan dan pengeluaran kami tipis, hanya sekitar Rp58 juta setahun, karena Arif belum bekerja. Aku tidak menyalahkannya. Pasar kerja memang keras, lihat saja Fajar. Lamaran Senior-ku tahun lalu berakhir di peringkat 17 dari 18. Aku sadar kelemahanku masih sama: portofolio. Jadi waktu untuk proyek sampingan kutambah lagi, dan aku tetap mencoba posisi Senior/Art Director di Jakarta. Emas sekarang terlalu besar porsinya setelah naik dua tahun berturut-turut, padahal BI-Rate rendah sehingga bunga deposito kecil. Karena itu aku menjual sebagian emas dan mengarahkan sebagian besar sisa uang untuk melunasi KPR bermargin 9%. Itu imbal hasil pasti, dan cicilan bulanan kami jadi lebih ringan selama Arif belum bekerja."
+}

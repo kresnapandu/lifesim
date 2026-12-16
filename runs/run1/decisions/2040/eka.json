@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 20
+    },
+    "jual": {},
+    "beli": [
+      {"jenis": "apartemen", "tipe": "apartemen_2br", "kota": "jakarta", "zona": "pusat", "kondisi": "baru", "dp_persen": 50, "tenor": 10, "dihuni": true, "syariah": true}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku resmi menikah dengan Nadia. Kebahagiaanku belum pernah setinggi ini. Pasar juga sangat baik: IHSG naik 41%, dan kekayaan bersih kami sekarang Rp2,37 miliar. Biaya resepsi cukup besar, tapi aku tidak menyesal. Studio kami terasa sempit untuk berdua, apalagi kami sepakat ingin mulai punya anak tahun ini. Karena itu kami membeli apartemen 2BR di pusat Jakarta seharga Rp904 juta, dekat kantor supaya aku tetap punya waktu untuk keluarga meski jam kerja law firm panjang. Aku sengaja memilih apartemen di pusat, bukan rumah di pinggiran yang rawan banjir dan macet. DP-nya 50% dengan KPR syariah tetap 10 tahun supaya cicilannya ringan dan pasti. Studio lama kujual. Hasil sewanya cuma sekitar 3,5%, sedangkan margin KPR-ku 9%, jadi lebih masuk akal dipakai untuk menutup utang. Karierku tidak kuubah karena posisi Senior Associate sudah lebih baik dari semua lowongan. Kiriman untuk Ayah dan Ibu tetap Rp4 juta."
+}

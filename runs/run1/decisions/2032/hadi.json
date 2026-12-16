@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 8,
+    "sampingan": 15,
+    "jaringan": 10,
+    "istirahat_keluarga": 7,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1074", "L2032-1076", "L2032-1072", "L2032-1075", "L2032-1073"],
+    "resign": false,
+    "studi_lanjut": "seleksi_pppk",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "PPG selesai, dan sertifikat pendidik sudah di tangan. Tapi tahun lalu tabunganku tergerus: penghasilan dari les privat cuma Rp25 juta, sementara pengeluaran hampir Rp40 juta. Kekayaanku turun ke Rp51 juta. Aku sadar tidak bisa terus menganggur dan hidup dari tabungan. Melihat Citra sudah jadi PNS di Jakarta bikin aku makin terpacu. Tahun ini aku mengejar PPPK guru dan CPNS guru di Jakarta, karena sertifikat PPG-ku jadi nilai tambah. Sebagai cadangan yang lebih realistis, aku melamar guru yayasan dan honorer di kotaku, juga di daerah. Gaji honorer kecil, tapi pengalaman kerja nyata akan membantu di seleksi berikutnya. Les privat tetap jalan. Kiriman ke orang tua kukurangi jadi Rp300 ribu sampai aku punya gaji. Ibu juga bilang tidak apa-apa. Dengan Bayu makin serius, tapi menikah tunggu aku bekerja dulu. Investasi tetap; bunga SBN masih jauh di atas inflasi."
+}

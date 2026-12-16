@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [{"jenis": "motor", "kredit": false}],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku diterima kerja! Jadi Sales/Marketing Executive di kota sendiri, peringkat satu dari sembilan pelamar. Strategi membidik lowongan yang saingannya sedikit terbukti benar. Setahun bekerja, gajiku Rp12,3 juta, dan dengan bonus penjualan uang masukku besar sekali. Kekayaanku sekarang Rp210 juta. Rencana toko online batal karena modalnya di bawah minimum, dan sekarang memang tidak perlu lagi. Aku mau fokus di pekerjaan: sales hidup dari relasi, jadi waktu untuk jaringan tetap tinggi, dan aku berhenti melamar ke tempat lain. Aku membeli motor tunai supaya mobilitas kerjaku lebih baik. Setelah bertahun-tahun hidup sangat hemat, aku mengizinkan diri sedikit lebih nyaman: makan lebih layak, sesekali hiburan, dan liburan domestik, karena kebahagiaan juga penting. Kiriman ke orang tua kunaikkan jadi Rp1 juta per bulan sebagai balas budi, karena aku masih tinggal di rumah mereka. Aku belum membeli rumah karena harga rumah masih turun dan tinggal bersama orang tua sangat menghemat. Sisanya tetap kuinvestasikan secara terdiversifikasi."
+}

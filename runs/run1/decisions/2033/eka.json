@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1055", "L2033-1056", "L2033-1057"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 45,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Dua tahun di legal in-house, gajiku naik ke Rp14,8 juta. Lamaran ke law firm top-tier gagal tipis: aku peringkat 5 dari 32 untuk 2 kursi. Sayang sekali, tapi itu tanda aku tidak jauh dari level mereka. Lamaran jaksa dan hakim gagal telak. Kos AC membuat hidupku jauh lebih nyaman dan aku lebih bahagia, tapi tabunganku tahun lalu cuma bertambah sedikit karena sewa makan hampir sepertiga gaji. Aku putuskan tetap di kos AC, karena kesehatan dan kenyamanan juga investasi, tapi aku tidak menambah pengeluaran lain. Tahun ini tidak ada lowongan law firm besar, jadi aku mencoba lagi jalur jaksa dan hakim, terutama di kota asal supaya bisa dekat orang tua. Kalau gagal, aku tetap di posisi sekarang. Waktu belajar skill hukum kutambah supaya tahun depan lebih siap bersaing ke law firm top-tier. SBN kunaikkan karena bunganya masih jauh di atas inflasi. Melihat Citra sudah punya rumah, aku sedikit iri, tapi aku belum mau terikat KPR di tengah bunga setinggi ini."
+}

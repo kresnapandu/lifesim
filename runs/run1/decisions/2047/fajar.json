@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2047-1076", "L2047-1073", "L2047-1077", "L2047-1075"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kontrak_menengah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 30
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Strategi lamaranku berhasil lagi. Aku diterima sebagai Key Account Manager di daerah, peringkat satu dari sepuluh, dengan gaji Rp55 juta, tepat di awal tahun, jadi hampir tidak sempat menganggur. Kekayaan bersih kami tembus Rp2 miliar dan stresku hanya 13. Yang mengganjal, aku dan anakku yang sudah sebelas tahun ternyata tinggal di kos AC. Itu tidak layak untuknya. Tahun ini kami pindah ke rumah kontrakan menengah. Aku memilih menyewa, bukan membeli, karena pekerjaanku sering berpindah kota dan dua rumahku sudah disewakan. Dengan penghasilan sebesar ini, makan dan hiburan kukembalikan ke nyaman, aku mengambil ART lagi, dan kami akan liburan domestik bersama. Kiriman Rp7,3 juta untuk orang tua tetap. Sisa KPR Jakarta yang bermargin 9% ingin kulunasi lebih cepat, jadi porsi pelunasan kunaikkan ke 30%. Soal karier, aku melamar Sales Manager dan Key Account Manager di kota asal, supaya dekat dengan ayah dan ibu yang makin tua. Sales Manager di daerah dan di Jakarta kujadikan cadangan. Sudah tiga tahun sejak perceraian, dan aku merasa cukup pulih untuk membuka hati lagi."
+}

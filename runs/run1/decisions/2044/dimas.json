@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kali ini PHK tidak lama. Awal tahun aku langsung diterima sebagai Sales Executive di kota ini, peringkat satu dari dua belas pelamar. Gajiku sekarang Rp24,5 juta, sedikit di bawah gaji lama, tapi aku lega. Tagihan pengobatan orang tua sudah lunas dan mereka pulih. Kekayaan bersih kami Rp1,44 miliar, hanya turun sedikit walaupun ada PHK dan biaya besar itu. Disiplin selama bertahun-tahun benar-benar terbayar. Lamaran ke Supervisor Lapangan nyaris berhasil di peringkat 2, tapi tahun ini posisi itu tidak ada di kotaku. Site Manager dan konsultan senior masih jauh dari jangkauanku, dan aku tidak mau pindah kota. Jadi aku fokus membangun karier lagi di perusahaan baru supaya naik jabatan, sementara waktu sampingan kukembalikan ke pekerjaan utama. Pencarian otomatis tetap kuaktifkan sebagai jaga-jaga. Saham sedikit turun, jadi porsinya kunaikkan ke 40% untuk jangka panjang, dan emas yang sudah naik kukurangi. Andi sekarang menganggur, pengingat bahwa dana darurat 9 bulan harus tetap ada. Gaya hidup tetap hemat dan kiriman untuk orang tua tetap Rp2 juta."
+}

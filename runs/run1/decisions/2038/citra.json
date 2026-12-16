@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 19,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1032"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [
+      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 100, "tenor": 20, "dihuni": true, "syariah": false}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir dengan sehat. Sekarang kami berempat, dan kebahagiaanku 96, setinggi-tingginya. Ekonomi pulih, dan kekayaan kami sudah Rp1,44 miliar. Tapi rumah subsidi kami mulai sesak untuk dua balita, dan stresku pelan-pelan naik. Keputusan terbesarku tahun ini adalah membeli rumah kecil di pinggiran Jakarta seharga sekitar Rp647 juta secara tunai. KPR sekarang 7% lalu mengambang sekitar 11%, lebih mahal dari imbal hasil deposito, jadi membayar tunai lebih rasional. Setelah itu dana darurat enam bulan masih aman. Rumah FLPP lama tetap kupegang dan akan disewakan, karena cicilannya murah dengan bunga 5% tetap. Kami juga mulai memakai ART supaya aku dan Dewi tidak kelelahan dan punya waktu untuk anak-anak, dan waktu keluarga kutambah. Dua anak sudah cukup, jadi kami berhenti mencoba. Kiriman untuk orang tua kunaikkan ke Rp2 juta karena mereka makin tua. Aku tetap mencoba melamar Finance Manager Jakarta, tanpa berharap banyak."
+}

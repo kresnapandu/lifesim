@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 10,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1066", "L2031-1063", "L2031-1073", "L2031-1067", "L2031-1064"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus S1 dengan IPK 3,06 dan sekarang pulang ke rumah orang tua sambil mencari kerja. Rasanya campur aduk: lega karena lulus tepat waktu, tapi cemas karena hampir semua teman seangkatan juga masih menganggur. Pasar kerja sedang dingin. Aku melamar lima lowongan. Prioritas pertama Sales/Marketing Executive di Jakarta, karena saingannya sedikit dan gajinya bisa naik tinggi sesuai performa, cocok dengan jurusanku. Lalu MT BUMN Jakarta, PNS analis, sales di daerah, dan MT BUMN di kota menengah sebagai cadangan. Sambil menunggu, aku ambil sampingan untuk mengisi portofolio, belajar skill, dan memperbaiki bahasa Inggris. Tinggal bersama orang tua membuat biaya hidupku cuma sekitar Rp2,3 juta. Dengan inflasi setinggi ini, aku memberi Rp300 ribu per bulan untuk dapur rumah, sebagai rasa terima kasih. Kekayaanku Rp62 juta, kebanyakan masih tunai. Dana darurat tetap 6 bulan. Sisanya lebih kuarahkan ke SBN dan deposito yang bunganya tinggi. Saham kukurangi jadi 30% karena aku belum punya penghasilan tetap."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 8,
+    "bahasa_inggris": 10,
+    "sampingan": 12,
+    "jaringan": 12,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat: PDB minus 13%, inflasi 42%, rupiah ambruk ke 35 ribu per dolar, PHK di mana-mana. Di atas kertas tabunganku naik jadi Rp40 juta, tapi daya belinya malah turun. Saham yang kubeli anjlok, dan lamaran magangku juga ditolak. Aku kepikiran Ayah yang kerja di swasta. Untungnya Ibu PNS, jadi keluarga masih punya pegangan. Karena itu dana daruratku kunaikkan jadi enam bulan. Dengan bunga setinggi ini, sisa uang paling banyak kutaruh di SBN untuk mengunci kupon tinggi. Saham tetap kucicil sedikit karena harganya sangat murah, tapi tidak berlebihan. Ini tahun terakhirku, jadi aku harus lulus tepat waktu. Aku coba magang lagi, memperbanyak les privat, dan menambah waktu untuk jaringan, karena di masa sulit lowongan sering datang lewat kenalan. Kalau Ayah terkena PHK, aku siap membantu."
+}

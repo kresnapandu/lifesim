@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi berlalu tanpa menyentuh pekerjaanku. Gajiku naik ke Rp31,4 juta, dan kekayaan bersih kami Rp1,87 miliar walaupun IHSG masih turun 8%. Fajar juga sudah bekerja lagi, dan aku ikut lega. Biaya sekolah anak-anak naik dua kali lipat karena mereka sudah 10 dan 7 tahun, tapi kami masih menyisihkan sekitar Rp160 juta. Karena keadaan sudah tenang, waktu kerja kukembalikan seperti biasa dan waktu untuk keluarga kutambah. Anak-anak sedang di umur yang tidak akan terulang. Hiburan kunaikkan sedikit ke nyaman supaya kami lebih sering jalan bareng. Makan tetap hemat, karena aku sudah dua kali belajar bahwa pos itu paling cepat membengkak. Orang tuaku makin tua, jadi kirimanku naik ke Rp2,5 juta. Lowongan Supervisor Lapangan di kotaku memang menggoda, tapi aku sudah dua tahun di jabatan ini dan karier sales-ku stabil. Aku tidak mau mempertaruhkannya demi mimpi lama. Saham yang sedang murah tetap kubeli dengan porsi 45%, dan dana darurat tetap 9 bulan."
+}

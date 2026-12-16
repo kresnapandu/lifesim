@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 48,
+    "belajar_skill": 9,
+    "bahasa_inggris": 5,
+    "sampingan": 10,
+    "jaringan": 12,
+    "istirahat_keluarga": 16,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 10,
+      "saham": 40,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun lalu aku di-PHK, dan sekarang aku Senior/Art Director dengan gaji Rp60 juta, peringkat 1 dari 14 pelamar. Rasanya seperti mimpi. Ternyata bertahun-tahun mencicil portofolio dan jaringan akhirnya terbayar. Kekayaan bersih kami hampir Rp2 miliar karena saham bangkit 42% setelah aku menambah porsinya saat jatuh. Tahun ini aku tidak melamar ke mana-mana. Lowongan yang ada tidak jauh lebih baik, dan aku ingin membangun reputasi di posisi baru, jadi waktu kerja utama sedikit kutambah. Dengan penghasilan sebesar ini dan Arif di rumah, aku dan Arif sepakat mencoba punya anak kedua. Anak kami sudah tujuh tahun, dan umurku 34, jadi rasanya ini saat yang tepat. Kiriman untuk Ayah dan Ibu kunaikkan jadi Rp3 juta karena mereka makin tua. Aku juga mengizinkan sedikit hiburan lebih nyaman, karena tahun lalu sangat melelahkan. Dana darurat tetap 9 bulan. Sisa uang kuarahkan ke SBN, saham, dan emas untuk jangka panjang."
+}

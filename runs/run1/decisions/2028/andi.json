@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 10,
+    "jaringan": 7,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama lewat dengan IPK 3,35. Lumayan, walau aku tahu masih bisa lebih baik. Kekayaanku naik ke Rp15,2 juta karena hidup hemat dan sedikit kerja sampingan. Emas naik 32%, saham sedikit turun, tapi porsiku masih kecil jadi tidak terlalu terasa. Yang bikin khawatir justru berita kerja: perusahaan menahan rekrutmen dan rupiah makin lemah. Kalau lulus nanti pasar masih sepi, aku harus punya bukti kemampuan, bukan cuma ijazah. Jadi tahun kedua ini kuliah tetap kujaga, tapi aku menambah waktu belajar skill dan proyek sampingan supaya portofolioku tidak nol lagi. Kalau bisa, aku mau dapat proyek freelance kecil seperti bikin web untuk UMKM. Gaya hidup tetap hemat karena itu yang membuatku tenang. Investasi kubiarkan dengan pola yang sama dan disiplin, toh horizonku panjang."
+}

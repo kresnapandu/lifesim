@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 8,
+    "jaringan": 14,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2043-1075", "L2043-1045", "L2043-1053", "L2043-1042", "L2043-1048"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": true
+  },
+  "jurnal": "Tahun ini dua pukulan datang sekaligus. Ayah dan Ibu sakit dengan tagihan Rp251,7 juta yang tidak ditanggung BPJS, lalu di bulan terakhir aku kena PHK setelah sembilan tahun bekerja. Rasanya seperti mimpi buruk 2031 terulang. Bedanya, sekarang aku siap. KPR sudah lunas, kekayaan bersih kami Rp1,5 miliar, kas Rp480 juta, dan pesangon serta JHT sudah cair. Tagihan orang tua kubayar penuh tanpa ragu. Dulu mereka menanggung biaya sakitku waktu aku belum bisa apa-apa, sekarang giliranku. Sisa kas masih cukup untuk dana darurat 9 bulan. Gaji Rani juga menutup sebagian biaya rutin. Aku tidak akan pindah kota karena Rani bekerja di sini dan anak-anak masih kecil. Jadi aku melamar lima lowongan di kota ini. Prioritas pertama sales executive, karena itu keahlianku yang terbukti, disusul beberapa posisi sipil sebagai kesempatan kembali ke bidangku. Pencarian otomatis kuaktifkan sebagai cadangan. Sambil menunggu, aku mengasah skill, memperluas jaringan, dan mengambil les privat. Gaya hidup tetap hemat dan kiriman Rp2 juta untuk orang tua tetap jalan."
+}

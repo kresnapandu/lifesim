@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "cpa",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku sudah resmi menikah dengan Dewi. Kebahagiaanku belum pernah setinggi ini. Resepsinya sederhana tapi tetap menghabiskan Rp96 juta, dan aku sempat harus menjual aset dua kali untuk menutup kas. Itu pelajaran penting buatku: pengeluaran besar perlu disiapkan dalam bentuk tunai. Penghasilan kami berdua sekarang sekitar Rp43 juta sebulan dan kekayaanku hampir Rp400 juta. IHSG naik 62%, jadi kesabaranku memegang saham saat jatuh terbayar. Aku belum lulus CPA tahun lalu, jadi aku daftar lagi dan tetap menyisihkan waktu belajar. Karier di DJP/BPK kupertahankan, karena stabil dan memungkinkan kami tetap di rumah ini. Lowongan menarik justru ada di kota menengah, dan Dewi bekerja di Jakarta. Dengan dua penghasilan PNS dan swasta, dana darurat empat bulan sudah cukup, jadi lebih banyak uang bisa bekerja di investasi. BPJS kunaikkan ke kelas 1 sebagai persiapan. Kami ingin punya anak, tapi menunggu satu tahun lagi supaya tabungan lebih siap."
+}

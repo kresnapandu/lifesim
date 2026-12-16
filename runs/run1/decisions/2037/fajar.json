@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 0,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 15,
+    "jaringan": 25,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1041", "L2037-1039", "L2037-1023"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini anak pertama kami lahir, dan menggendongnya adalah kebahagiaan terbesar dalam hidupku. Tapi di akhir tahun aku kena PHK karena resesi, IHSG anjlok 31%, dan lamaran Sales/Marketing Manager-ku juga gagal. Takut, tentu saja, apalagi sekarang ada bayi. Untungnya kebiasaan hemat bertahun-tahun menyelamatkan kami. Pesangon Rp109 juta dan JHT membuat kas kami Rp257 juta, cicilan rumah cuma Rp1 juta, dan Sari masih bekerja. Kami bisa bertahan bertahun-tahun tanpa panik. Dana darurat kunaikkan ke 12 bulan, liburan kuhentikan dulu, dan rencana anak kedua ditunda. Aku tidak mau pindah ke Jakarta meninggalkan Sari dan bayi kami. Jadi aku kembali ke strategi lama: melamar lowongan lokal yang saingannya sedikit, yaitu Sales Executive di kota ini (hanya 4 pelamar lain). Turun level tidak apa-apa, yang penting kembali bekerja. MT BUMN dan PNS kujadikan cadangan, dan pencarian otomatis kuaktifkan. Waktu luang kupakai untuk memperluas jaringan, belajar, sampingan, dan menemani anak. Saham sedang murah, jadi porsinya tetap 30%."
+}

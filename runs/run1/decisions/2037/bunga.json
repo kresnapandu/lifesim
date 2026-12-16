@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 12,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 16,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": false,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Alhamdulillah, belajar ekstra tahun lalu terbayar. Aku diterima jadi dokter PNS puskesmas di kotaku sendiri, peringkat 1 dari 20 pelamar, dengan gaji Rp25,7 juta. Kekayaan bersihku naik ke Rp408 juta, stresku turun, dan aku merasa paling bahagia sejak lama. Di luar sana ekonomi resesi dan PHK besar-besaran; Fajar bahkan menganggur. Aku bersyukur punya pekerjaan yang stabil. Karena itu dana darurat kunaikkan jadi 6 bulan, untuk jaga-jaga kalau pekerjaan Bayu terdampak. IHSG turun 31%, tapi justru saat begini aku tetap mencicil saham sesuai alokasi, seperti yang dulu kulakukan di 2027 dan 2030. Jalur spesialisku sekarang lebih jelas, yaitu tugas belajar PPDS lewat PNS setelah beberapa tahun mengabdi. Jadi aku dan Bayu sepakat mulai mencoba punya anak tahun ini. Teman-teman seangkatan sudah banyak yang punya anak, dan umurku 28, jadi waktunya terasa pas. Jam belajar sedikit kukurangi untuk istirahat dan keluarga, tapi tetap kujaga untuk persiapan seleksi PPDS nanti."
+}

@@ -1,0 +1,80 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_kecil",
+        "kota": "kota_menengah",
+        "zona": "pinggiran",
+        "kondisi": "baru",
+        "dp_persen": 30,
+        "tenor": 15,
+        "dihuni": true,
+        "syariah": true
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "menengah",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini luar biasa. Aku naik jabatan jadi Key Account Manager dengan gaji Rp20,5 juta, dan kekayaanku sudah Rp346 juta. Lucu juga, sarjana teknik sipil malah sukses di penjualan. Tapi aku menikmatinya. Sudah dua tahun bersama Rani, dan aku yakin dialah orangnya. Kami memutuskan menikah tahun ini dengan pesta menengah. Tidak berlebihan, tapi cukup untuk menghormati kedua keluarga. Setelah menikah kami tidak mungkin terus tinggal di rumah orang tua, jadi aku membeli rumah kecil di pinggiran kota sendiri. DP-nya 30%, dengan KPR syariah 15 tahun margin tetap 9%. Aku sengaja memilih syariah karena tidak mau terkena bunga mengambang. Aku masih trauma melihat BI-Rate pernah hampir 28%. Cicilannya jauh di bawah 35% penghasilan kami berdua. Belum mau punya anak dulu. BPJS kunaikkan ke kelas 1 karena aku masih ingat mahalnya biaya sakit dulu. Kiriman untuk orang tua tetap Rp1,5 juta."
+}

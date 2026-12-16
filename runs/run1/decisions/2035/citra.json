@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1034", "L2035-1028"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus CPA! Rasanya kerja keras dua tahun terbayar. Kekayaan kami sudah Rp613 juta, saham naik 28%, dan emas naik 32%. Sertifikat CPA membuka pintu baru. Ada lowongan Finance Manager di Jakarta dengan gaji Rp65–155 juta, lebih dari dua kali gajiku di DJP. Aku melamar posisi itu dan Senior Associate Big 4 Jakarta. Kalau tidak diterima, aku tetap tenang karena posisiku di PNS aman. Keluar dari PNS memang berisiko, tapi dengan tabungan besar, gaji Dewi, dan cicilan rumah yang kecil, aku sanggup menanggungnya. Tahun ini kami juga mulai mencoba punya anak. Umurku 26 dan keuangan sudah siap. BPJS kelas 1 sudah aktif. Aku sedikit menaikkan kualitas makan, sedekah, dan kiriman untuk orang tua. Bunga turun ke 9%, jadi porsi saham kunaikkan sedikit karena horizonku masih panjang."
+}

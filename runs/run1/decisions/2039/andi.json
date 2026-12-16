@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 13,
+    "bahasa_inggris": 4,
+    "sampingan": 3,
+    "jaringan": 7,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2039-1003", "L2039-1009", "L2039-1005"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir tahun lalu. Rasanya sulit dijelaskan, campuran bahagia, lelah, dan rasa tanggung jawab yang tiba-tiba berat. Kekayaanku naik ke Rp508 juta, dan walau ada biaya susu dan popok, kami tetap surplus sekitar Rp74 juta karena hidup hemat. Sekarang aku satu-satunya pencari nafkah untuk istri dan anak. Kalau aku sakit atau celaka, mereka tidak punya pegangan. Karena itu tahun ini aku mengambil asuransi swasta sebagai perlindungan keluarga. Waktu untuk keluarga kutambah karena anakku masih bayi dan Yoga butuh bantuan. Anak kedua belum dulu. Soal karier, aku sudah tujuh tahun di kantor yang sama dan empat tahun mentok di level Mid. Lamaranku makin mendekat (peringkat 5), jadi aku mencoba lagi Mid Engineer korporat Jakarta, Mid di startup, dan Senior korporat. Investasi tetap disiplin dengan pola yang sama, dan aku tidak panik walau IHSG turun 11%."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 6,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini adalah tahun terbaik dalam hidupku. Aku lolos CPNS di peringkat 3 dan sekarang resmi menjadi guru PNS di kotaku sendiri. Anak pertama kami lahir dengan sehat, dan Bayu sudah bekerja lagi. Kebahagiaanku sekarang 80. Tapi di luar, ekonomi sedang resesi: IHSG turun 31% dan PHK di mana-mana, sampai Fajar pun menganggur. Aku bersyukur statusku aman, tapi pekerjaan Bayu di swasta bisa saja terancam. Karena itu dana darurat tetap enam bulan dan gaya hidup dasar tetap hemat. Ada dua hal yang kunaikkan dengan sadar. Makan jadi nyaman demi gizi anak dan ibunya, dan BPJS naik ke kelas 1 supaya keluarga kami lebih terlindungi. Les privat kukurangi banyak karena waktu bersama anak di tahun pertamanya tidak bisa diulang. Saham sedang murah, jadi porsinya kunaikkan sedikit, karena waktuku masih panjang dan aku tidak akan panik. Kiriman ke orang tua kunaikkan jadi Rp1 juta, karena mereka sudah menua dan sekarang kami mampu. Untuk sementara kami belum mau menambah anak. Satu dulu, kami nikmati, sambil memperkuat fondasi keluarga."
+}

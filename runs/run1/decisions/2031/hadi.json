@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 8,
+    "sampingan": 15,
+    "jaringan": 10,
+    "istirahat_keluarga": 7,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1086", "L2031-1085", "L2031-1088"],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku sudah lulus, walaupun IPK-ku cuma 3,04, dan sekarang pulang ke rumah orang tua. Hampir semua teman seangkatan juga masih menganggur karena ekonomi belum pulih. Kabar baiknya, aku pacaran dengan Bayu. Dia baik dan sudah bekerja. Tapi aku belum mau menikah selama belum punya pekerjaan tetap, karena aku tidak mau memulai rumah tangga dalam keadaan bergantung. Langkah utamaku tahun ini ikut PPG. Gratis kalau lolos, dan sertifikat pendidik membuka jalan ke tunjangan profesi serta peluang PNS/PPPK yang jauh lebih baik. Sambil itu aku melamar CPNS guru, guru honorer di kotaku, dan guru yayasan di daerah, dan les privat kuperbanyak supaya tetap ada pemasukan. Biaya hidup di rumah murah, jadi aku menyumbang Rp500 ribu per bulan ke Ayah dan Ibu karena harga-harga naik gila-gilaan. Tabungan tetap disiplin: SBN berbunga tinggi, dan saham sedikit kutambah karena harganya sudah sangat jatuh."
+}

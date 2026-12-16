@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1066", "L2034-1065", "L2034-1070", "L2034-1071", "L2034-1063"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku disumpah menjadi advokat. Rasanya seperti menutup satu bab panjang sejak PKPA di masa menganggur dulu. Lamaran jaksa dan hakim kembali gagal. Aku mulai menerima bahwa jalur PNS bukan jalanku, dan itu tidak apa-apa. Kabar baiknya, IHSG naik 62% dan kekayaanku sekarang Rp175 juta. Dengan status advokat dan pengalaman tiga tahun, lowongan yang terbuka jauh lebih menarik. Aku melamar ke posisi Mid Associate dan Junior Associate di law firm top-tier, Legal Officer di Jakarta, dan dua posisi di kota asal. Posisi di kota asal gajinya lebih kecil, tapi aku bisa tinggal bersama orang tua dan menemani mereka yang makin tua. Gaya hidup tidak kuubah. Kos AC dan sesekali liburan sudah cukup membuatku bahagia. Alokasi saham sedikit kunaikkan karena BI-Rate mulai turun. Teman-teman mulai menikah dan punya rumah; kadang aku merasa tertinggal, tapi aku memilih fokus membangun karier dulu sambil tetap membuka hati."
+}

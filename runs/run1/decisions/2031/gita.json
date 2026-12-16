@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 15,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1074", "L2031-1075", "L2031-1066", "L2031-1067", "L2031-1064"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus dengan IPK 3,05. Tidak membanggakan, tapi aku lulus tepat waktu. Sekarang aku pulang ke rumah orang tua dan menganggur, sama seperti hampir semua teman seangkatan. Rasanya campur aduk: lega, malu, dan cemas. Magang dua kali ditolak, dan portofolioku masih tipis. Aku melamar ke posisi desainer dulu, Jakarta dan daerah, karena itu bidangku. Sales/marketing kujadikan cadangan karena pelamarnya sedikit dan bisa memberi pengalaman. Sambil menunggu, aku ambil proyek freelance desain sebanyak mungkin untuk menambah portofolio dan pemasukan. Bahasa Inggris juga kulatih, karena rupiah anjlok ke 40 ribu per dolar dan klien luar negeri bisa jadi peluang besar. Tinggal dengan orang tua membuat biaya hidupku hanya Rp2,3 juta. Aku tetap ingin ikut bantu Rp500 ribu per bulan karena krisis juga memukul mereka. Dana darurat kunaikkan jadi 6 bulan karena aku belum punya penghasilan tetap."
+}

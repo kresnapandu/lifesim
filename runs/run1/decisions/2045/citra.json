@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 9,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2045-1036"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 150000000},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun hidup dari satu gaji ternyata baik-baik saja. Gajiku naik ke Rp82,5 juta, pengeluaran tetap terkendali, dan kekayaan kami sekarang Rp3,66 miliar. Menghentikan ART memang keputusan yang tepat, dan stresku hanya 30. IHSG naik 33% lagi, sehingga saham kembali sekitar separuh aset keuangan kami. Dengan Dewi belum bekerja, porsi itu terlalu berisiko. Jadi seperti tahun 2040 dan 2043, aku mengambil untung sekitar Rp150 juta, dan tabungan baru lebih banyak kuarahkan ke deposito dan SBN. Emas turun 21%, tapi tetap kupegang sebagai penyeimbang. Bitcoin naik 99%, dan aku tetap tidak ikut, karena aku hanya memakai instrumen yang kupahami. Lamaran Finance Manager kemarin peringkat 5. Tahun ini lowongannya ada di kota menengah. Kalau diterima, kami bisa tinggal dekat Ayah dan Ibu yang makin tua, dan biaya hidup juga lebih murah. Kalau gagal, posisiku sebagai Supervisor di Big 4 sudah lebih dari cukup. Gaya hidup dan kiriman untuk orang tua tidak kuubah."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 0,
+    "belajar_skill": 20,
+    "bahasa_inggris": 5,
+    "sampingan": 30,
+    "jaringan": 25,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1034", "L2042-1076", "L2042-1074", "L2042-1030", "L2042-1080"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Baru delapan bulan bekerja di Jakarta, aku kena PHK lagi. Rasanya seperti mimpi buruk yang terulang. Lamaran untuk posisi manajer juga hancur: aku peringkat terakhir. Pelajarannya jelas, aku belum cukup kuat untuk level manajer. Untuk Key Account Manager aku dua kali peringkat 3, jadi peluangnya masih ada. Kabar baiknya, kami tidak panik. Sari tetap bekerja, kas dan deposito sekitar Rp400 juta, dan cicilan rumah hanya Rp1 juta. IHSG anjlok 47%, tapi aku tidak akan menjual saham di harga sedalam ini. Tahun ini aku hanya melamar posisi yang realistis di Jakarta: Staff Accountant yang dulu pernah kumenangkan, Key Account Manager, Sales Executive, Big 4, dan Associate startup. Pencarian otomatis juga kuaktifkan. Waktu sampingan kunaikkan untuk memperkuat toko online dan portofolio, yang selalu jadi titik lemahku. Kiriman ke orang tua terpaksa kuturunkan ke Rp5 juta. Berat rasanya, tapi kami harus menjaga napas keuangan sampai aku bekerja lagi."
+}

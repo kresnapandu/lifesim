@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 8,
+    "bahasa_inggris": 7,
+    "sampingan": 8,
+    "jaringan": 5,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 35,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat: PDB minus 13%, inflasi 42%, rupiah ambruk ke Rp35 ribu per dolar, dan PHK di mana-mana. Sahamku tinggal separuh. Kekayaanku memang naik jadi Rp25 juta, tapi daya belinya justru turun. Biaya hidup hemat sekarang Rp3,9 juta per bulan. Aku khawatir sama ayah yang kerja di swasta, dan bersyukur ibu PNS. Keputusanku: uang tunai kukurangi karena inflasi menggerusnya. Dengan BI-Rate hampir 28%, deposito dan SBN jadi tempat yang masuk akal. SBN bunga tinggi juga bisa mengunci imbal hasil kalau nanti suku bunga turun. Saham masih kucicil sedikit karena harganya sangat murah, tapi porsinya kukurangi karena aku belum boleh ambil risiko besar. Dana darurat kunaikkan jadi 4 bulan. Les privat kutambah supaya nggak terlalu bergantung pada orang tua. Kuliah tetap prioritas; IPK-ku turun sedikit, jadi aku harus tetap fokus."
+}

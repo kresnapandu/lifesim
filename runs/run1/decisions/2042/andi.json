@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 53,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 6,
+    "jaringan": 8,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1014", "L2042-1006"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kami sudah pindah ke rumah baru. Rumahnya kecil, tapi lebih layak untuk anak kami yang sekarang empat tahun, dan cicilan syariah 9% tetap membuatku tenang. Kabar buruknya, Yoga kehilangan pekerjaan dan IHSG jatuh 47%, sehingga nilai sahamku turun ke Rp337 juta. Meski begitu, kekayaan kami tetap naik ke Rp1,6 miliar karena uang masuk jauh di atas pengeluaran. Aku sudah dua kali melihat pasar jatuh lalu pulih, jadi aku tidak menjual. Porsi saham untuk uang baru malah kunaikkan sedikit karena harganya murah, sementara seperempat surplus tetap untuk melunasi KPR. Gajiku cukup untuk kami bertiga dan orang tua, jadi gaya hidup tidak kuubah dan kiriman Rp7,5 juta untuk ayah-ibu tetap jalan. Kami tetap mencoba anak kedua. Tahun lalu aku peringkat 3 dari 19 untuk posisi remote engineer, dan kali ini ada tiga kursi, jadi aku melamar lagi plus Senior korporat. Portofolioku stagnan di 32, jadi aku mulai sampingan kecil untuk memperkuatnya."
+}

@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 65,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 3,
+    "jaringan": 5,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 35,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus S.Ked dan sekarang resmi jadi dokter muda. Koas itu melelahkan: jaga malam, stase berpindah-pindah, stres mulai naik. Yang bikin miris, semua teman seangkatanku dari jurusan lain lulus lalu menganggur di tengah krisis ini. Aku bersyukur memilih kedokteran, karena jalurnya jelas dan dokter selalu dibutuhkan. Keuanganku justru membaik: kekayaanku Rp38,6 juta karena bunga deposito tinggi dan sisa uang saku. Saham terus jatuh, tapi porsinya kecil, jadi aku tetap mencicil pelan-pelan karena harganya sangat murah dan aku masih lama. Emas dan Bitcoin melonjak, tapi aku nggak mau mengejar harga. Inflasi masih 17% dan BI-Rate 24%, jadi deposito dan SBN tetap jadi andalan. Karena koas menyita waktu, les privat kukurangi dan porsi istirahat kutambah supaya nggak burnout. Hidup hemat tetap jalan."
+}

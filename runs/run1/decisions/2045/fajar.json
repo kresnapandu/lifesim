@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2045-1075"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun pertama sebagai ayah tunggal di Jakarta ternyata berjalan lebih baik daripada yang kutakutkan. Anakku sudah sembilan tahun, sehat, dan kami betah di rumah kecil kami. Kebahagiaanku 78 dan stresku rendah. Kekayaan bersih tembus Rp1,25 miliar karena IHSG naik 33%. Toko online akhirnya tutup dan modal Rp19 juta hilang. Aku menerimanya sebagai pelajaran: dengan pekerjaan dan anak, aku tidak punya waktu untuk usaha sampingan. Waktu sampingan kuhapus dan kupindahkan ke keluarga dan belajar skill. Lamaran Sales Manager tahun lalu membuatku peringkat 9 dari 13, jadi aku belum siap. Tahun ini aku hanya mencoba sekali lagi di Jakarta, tanpa berharap banyak, dan fokus menjaga posisi Key Account Manager. Bunga deposito cuma sekitar 4%, sedangkan margin KPR syariahku tetap 9%, jadi seperempat surplus kupakai untuk melunasi KPR lebih cepat. Dana darurat tetap 12 bulan karena aku dua kali kena PHK. ART, makan nyaman, dan kiriman Rp7,3 juta untuk orang tua tetap. Aku belum siap mencari pasangan baru, karena anakku masih butuh perhatian penuh."
+}

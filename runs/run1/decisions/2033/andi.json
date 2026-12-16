@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 8,
+    "sampingan": 5,
+    "jaringan": 7,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 5,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku diterima sebagai Junior Engineer di perusahaan korporat/bank di Jakarta, gajinya sekarang Rp17,9 juta. Rasanya lega sekali setelah lebih dari setahun ditolak di mana-mana. Tapi hidup di Jakarta mahal. Pengeluaranku naik jadi Rp100 juta setahun, stres naik, dan kebahagiaanku turun. Kos murah tanpa AC dengan kamar mandi luar bikin aku susah istirahat setelah kerja, jadi aku pindah ke kos AC. Itu biaya yang pantas untuk kesehatan dan produktivitas. Tahun ini fokus utamaku bekerja dengan baik dan mengumpulkan pengalaman, karena pengalaman kerjalah yang dulu membuatku kalah. Sampingan kukurangi dan belajar skill tetap jalan. Aku belum melamar ke tempat lain dulu. Kiriman ke orang tua kunaikkan jadi Rp1 juta. Rumah belum: KPR mengambang 21% terlalu berisiko. Dana darurat cukup lima bulan karena sekarang penghasilanku tetap. Sisanya ke SBN dan saham yang sedang murah."
+}

@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1024", "L2034-1018", "L2034-1025", "L2034-1017", "L2034-1023"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": false,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Internsip selesai dan aku resmi jadi dokter dengan STR. Rasanya lega sekali. Tahun lalu aku juga bertemu Bayu. Dia baik, mapan, dan aku bahagia bersamanya. Tapi kami baru kenal setahun, jadi belum saatnya menikah. Aku ingin mengenalnya lebih dalam dan punya penghasilan sendiri dulu. Sekarang aku belum bekerja, jadi prioritasku mencari kerja. Pilihan pertamaku dokter PNS/PPPK di kota sendiri, karena stabil dan ada peluang tugas belajar PPDS nanti. Cadanganku RS swasta di kota menengah supaya tetap tinggal bersama orang tua dan hemat, lalu opsi daerah dan Jakarta. PPDS universitas Rp46 juta per tahun tanpa gaji belum terjangkau dengan tabungan Rp60 juta, jadi aku mau kerja dua-tiga tahun dulu sambil menabung dan belajar untuk seleksi. Waktu belajar dan bahasa Inggris kutambah. Saham naik 62%, tapi aku tetap disiplin dengan alokasi yang sama."
+}

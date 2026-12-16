@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 13,
+    "bahasa_inggris": 10,
+    "sampingan": 8,
+    "jaringan": 9,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku berhasil! Aku diterima sebagai UI/UX Designer di Jakarta, peringkat 2 dari 40 pelamar. Gajiku sekarang Rp16 juta, lebih dari dua kali gaji pertamaku. Tapi Jakarta mahal. Pengeluaranku melonjak ke Rp146 juta setahun, dan hiburan serta nongkrong saja sudah Rp17 juta. Itu terlalu boros untuk sesuatu yang tidak terlalu membuatku bahagia. Aku tergoda melamar kerja di kota asal supaya bisa tinggal dengan orang tua dan menabung banyak, tapi menurutku dua-tiga tahun pengalaman UI/UX di Jakarta jauh lebih berharga untuk karier jangka panjang. Jadi aku bertahan dulu. Aku pindah ke kos ber-AC supaya tidur dan kesehatanku terjaga di Jakarta yang panas, dan biayanya kututup dengan memangkas anggaran nongkrong. Kiriman ke orang tua kunaikkan jadi Rp1,5 juta. Rupiah terus melemah, jadi porsi emas kutambah. Bahasa Inggris juga terus kulatih, karena kemampuan bekerja dengan klien luar negeri makin berharga. Beli rumah belum dulu, karena bunga KPR mengambang masih sangat tinggi."
+}

@@ -1,0 +1,71 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 9,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2043-1034"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 5
+    },
+    "jual": {
+      "deposito": 200000000,
+      "saham": 150000000
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": true
+  },
+  "jurnal": "Orang tuaku sakit, dan tagihan pengobatannya Rp385,7 juta tidak ditanggung BPJS. Aku tidak ragu sedikit pun untuk membayar. Ayah dan Ibu sudah membiayai kuliahku dulu, dan sekarang giliranku. Untungnya kekayaan kami Rp3,1 miliar, jadi kami sanggup. Aku belajar dari 2034 dan 2039: pengeluaran besar harus disiapkan dalam bentuk tunai dulu supaya aset tidak terjual berkali-kali secara acak. Jadi aku menjual deposito Rp200 juta dan saham Rp150 juta. IHSG naik 42% dan saham sudah sekitar 40% dari aset keuangan, jadi sekalian kuambil untung dan kuseimbangkan lagi. Setelah tagihan dibayar, kas masih kira-kira lima bulan pengeluaran. Kiriman bulanan untuk orang tua kunaikkan ke Rp3 juta karena mereka butuh perawatan. KPR FLPP tinggal Rp13,5 juta dan sebentar lagi lunas, jadi porsi pelunasan utang kukecilkan. Lamaran Finance Manager kemarin peringkat 4 dari 16. Aku melamar lagi, tanpa memaksa. Hidup keluarga kami tetap seimbang."
+}

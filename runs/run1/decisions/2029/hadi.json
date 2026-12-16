@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 12,
+    "sampingan": 10,
+    "jaringan": 10,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaanku sekarang hampir Rp32 juta, lebih baik dari yang kubayangkan untuk anak kos. IHSG naik 14% dan saham yang kubeli waktu murah mulai berbuah. Tapi IPK-ku malah turun ke 3,12 walaupun waktu kuliah sudah kutambah. Ternyata menambah jam belajar tidak otomatis menaikkan nilai. Aku sadar, untuk calon guru, pengalaman nyata dan jaringan sama pentingnya dengan IPK. Karena sudah tahun ketiga, aku ambil magang di sekolah, sekalian membangun portofolio mengajar yang sampai sekarang hampir kosong. Waktu untuk jaringan kunaikkan: ikut organisasi, kenal guru, dosen, dan pengelola bimbel. Les privat tetap jalan. Aku juga mulai membuka diri untuk mencari pasangan. Umurku dua puluh, dan hidup bukan cuma belajar dan menabung. Investasi tetap disiplin: saham sedikit kunaikkan, SBN dan deposito dijaga, dan aku tidak ikut demam Bitcoin."
+}

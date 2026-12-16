@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 5,
+    "bahasa_inggris": 2,
+    "sampingan": 0,
+    "jaringan": 6,
+    "istirahat_keluarga": 29,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 55,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 8000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir dengan selamat. Sekarang rumah kami ramai oleh dua anak kecil, umur tiga dan satu tahun, dan aku belum pernah sebahagia ini. Keluarga kami sudah lengkap, jadi aku dan Nadia berhenti mencoba punya anak lagi. Di luar, resesi datang lagi: IHSG jatuh 33%, PHK besar di mana-mana, dan Fajar kembali menganggur. Nilai sahamku turun hampir Rp700 juta, tapi kekayaan bersih kami tetap naik ke Rp9,4 miliar berkat gaji partner. Aku sudah belajar dari 2037 dan 2042: pasar yang jatuh adalah kesempatan, bukan alasan panik. Karena BI-Rate cuma 3% dan horizon kami masih panjang, porsi sisa uang ke saham kunaikkan jadi 55% dan SBN kuturunkan ke 30%. Dana darurat tetap 6 bulan karena situasi kerja sedang rawan. Aku tidak melamar ke mana pun; tidak ada posisi yang mendekati posisiku. Waktu untuk keluarga sedikit kutambah karena dua anak kecil butuh ayahnya. Apartemen 2BR masih cukup untuk sekarang; soal rumah yang lebih besar akan kami pikirkan ketika anak-anak mulai sekolah."
+}

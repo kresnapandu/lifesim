@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 62,
+    "belajar_skill": 6,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi datang lagi. PDB minus 3,8%, IHSG jatuh 33%, dan gelombang PHK menyapu banyak sektor. Fajar, yang tahun lalu jabatannya sama denganku, kembali menganggur. Aku ingat betul rasanya kena PHK tiga tahun lalu. Syukurlah aku masih bertahan sebagai Key Account Manager, dan tahun lalu kami tetap menyisihkan sekitar Rp180 juta. Kekayaan bersih kami Rp1,72 miliar, hanya turun sedikit karena saham terpangkas. Aku tidak panik. Pelajaran 2027, 2032, 2037, dan 2042 selalu sama: saat pasar jatuh, belilah pelan-pelan dengan uang yang memang tidak dibutuhkan. Porsi saham untuk uang baru kunaikkan ke 45%, deposito kukurangi karena bunganya cuma sekitar 3%. Dana darurat tetap 9 bulan karena dua anak bergantung pada kami. Aku tidak melamar ke mana pun. Pindah kerja saat resesi berarti jadi orang baru yang paling mudah dilepas. Waktu kerja kutambah sedikit supaya aku tidak masuk daftar PHK, tapi waktu untuk anak-anak tetap terjaga. Gaya hidup tetap hemat dan kiriman Rp2 juta untuk orang tua tetap jalan."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 13,
+    "bahasa_inggris": 8,
+    "sampingan": 10,
+    "jaringan": 9,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1068", "L2032-1063"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku dapat kerja! Bulan kelima, aku diterima sebagai Junior Designer di sebuah kabupaten. Gajinya tidak besar, tapi rasanya lega sekali karena banyak teman seangkatan masih menganggur. Kekayaanku sekarang sekitar Rp118 juta. Freelance membantu, tapi hasilnya tidak sebesar yang kubayangkan, jadi gaji tetap tetap jadi andalan. Aku sempat peringkat 2 untuk lowongan desainer di Jakarta, jadi peluangku ternyata ada. Tahun ini aku mencoba naik level: melamar UI/UX Designer di Jakarta yang gajinya jauh lebih tinggi, dan Junior Designer di kota asalku supaya bisa dekat keluarga. Kalau tidak dapat, aku tetap bertahan dan menambah pengalaman. Waktu freelance kukurangi sedikit, lalu kualihkan ke belajar skill, terutama UI/UX, dan ke membangun jaringan, karena itu lebih menentukan karier jangka panjang. Aku tetap hidup hemat, tapi menaikkan sedikit anggaran hiburan supaya tidak jenuh. Kiriman untuk orang tua kunaikkan jadi Rp1 juta. Bunga SBN masih tinggi sementara inflasi turun, jadi porsi SBN kutambah."
+}

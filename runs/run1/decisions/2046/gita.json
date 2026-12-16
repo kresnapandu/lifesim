@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 9,
+    "jaringan": 10,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 5,
+      "sbn": 25,
+      "rdpt": 10,
+      "saham": 50,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku akhirnya kembali ke jalur produk digital! Aku diterima sebagai Senior Product Designer di Jakarta dengan gaji Rp73,7 juta, peringkat 1 dari 16 pelamar. Setelah bertahun-tahun mencoba, rasanya sangat lega. Kebahagiaanku 89, dan kekayaan bersih kami naik ke Rp2,7 miliar. Tapi di luar sana resesi lagi: IHSG jatuh 33%, ada gelombang PHK, dan Fajar menganggur lagi. Aku baru setahun di tempat ini, jadi posisiku belum kuat. Aku masih ingat PHK tahun 2042. Karena itu tahun ini aku tidak melamar ke mana pun. Waktu kerja utama kutambah supaya aku terbukti berharga di tim, dan sampingan sedikit kukurangi. Dana darurat kunaikkan lagi ke 9 bulan. Seperti tahun 2042, saham yang sedang jatuh justru kuanggap kesempatan jangka panjang, jadi porsinya kunaikkan ke 50%. Emas yang naik 19% kukurangi porsinya ke 10% supaya portofolio tetap seimbang. Gaya hidup tetap hemat, dan kiriman untuk Ayah dan Ibu tetap Rp3 juta."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 0,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 40
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaan bersih kami akhirnya menembus Rp1 miliar. Aku sempat tertegun mengingat dulu tiga tahun menganggur di rumah orang tua. Sisa KPR tinggal Rp55 juta dan tahun ini kemungkinan bisa lunas. Tapi IHSG jatuh 47% dan nilai sahamku ikut terpangkas. Fajar kembali menganggur, padahal tahun lalu dia sudah bekerja. Itu pengingat betapa rapuhnya pekerjaan. Aku tidak panik. Pengalaman 2027, 2032, dan 2037 mengajarkan bahwa saat pasar jatuh justru waktunya membeli pelan-pelan. Porsi saham kunaikkan ke 35% dan deposito kualihkan ke sana. Pelunasan KPR tetap 40% supaya utang 9% itu tuntas. Dana darurat tetap 9 bulan karena dua anak kecil bergantung pada kami. Lowongan sipil masih menuntut pengalaman lapangan, dan pindah kota dengan anak umur 5 dan 2 tahun tidak masuk akal, jadi aku bertahan di posisiku. Gaya hidup tetap hemat, waktu keluarga tetap banyak, dan kiriman untuk orang tua tetap Rp2 juta."
+}

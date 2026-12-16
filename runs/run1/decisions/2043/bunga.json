@@ -1,0 +1,84 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 8,
+    "bahasa_inggris": 2,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 27,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": false,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {
+      "sbn": 150000000,
+      "saham": 20
+    },
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_menengah",
+        "kota": "kota_menengah",
+        "zona": "pinggiran",
+        "kondisi": "baru",
+        "dp_persen": 50,
+        "tenor": 15,
+        "dihuni": true,
+        "syariah": true
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir tahun lalu, dan kebahagiaanku naik ke 94, angka tertinggi dalam hidupku. Melepas PPDS ternyata keputusan yang tepat. Aku punya waktu untuk dua anak, Bayu, dan pekerjaan yang kucintai di puskesmas. Keluarga kami sudah lengkap, jadi kami berhenti mencoba punya anak. Tapi rumah kecil kami di bawah 60 m² sekarang terasa sesak untuk empat orang, apalagi si sulung sudah 6 tahun. Kekayaan kami hampir Rp1,9 miliar berkat IHSG yang naik 42%, dan penghasilan berdua sekitar Rp60 juta sebulan. Karena itu kami memutuskan pindah ke rumah menengah di pinggiran kota. Rumah lama kami jual untuk melunasi KPR-nya, lalu rumah baru kami beli dengan DP 50% dan KPR syariah 9% tetap selama 15 tahun, supaya cicilannya tetap ringan. Untuk menambah dana, sebagian SBN kujual, dan saham kuambil 20% sekalian merebalans setelah kenaikan besar. Kami juga mulai memakai ART supaya bayi terurus selama kami berdua bekerja. Kiriman ke orang tua tetap jalan."
+}

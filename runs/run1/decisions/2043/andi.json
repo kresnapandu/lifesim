@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 53,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 6,
+    "jaringan": 8,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2043-1007", "L2043-1011"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 35
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Keputusanku tidak panik tahun lalu terbayar. IHSG naik 42%, saham yang kubeli saat murah sekarang bernilai Rp701 juta, dan kekayaan kami menembus Rp2 miliar. Tapi rumah baru kami kebanjiran dan perbaikannya Rp70 juta. Risiko yang dulu kubaca di laporan sekarang nyata. Aku belum mau pindah lagi karena biaya jual-beli besar, tapi kami harus siap. Saham sekarang terlalu dominan di kekayaan kami, jadi uang baru tidak kutambahkan banyak ke saham. Uang baru kuarahkan ke pelunasan KPR bermargin 9%, SBN, dan kas, supaya dana darurat kembali enam bulan setelah biaya banjir. Saham yang ada tidak kujual. Gaya hidup dan kiriman Rp7,5 juta untuk orang tua tetap. Lamaran remote ke perusahaan luar negeri kalah jauh (peringkat 30 dari 96), jadi tahun ini aku fokus ke Senior korporat Jakarta yang tahun lalu hampir dapat, plus startup sebagai percobaan. Anak kedua belum datang, dan kami tetap mencoba tanpa memaksakan."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 15,
+    "jaringan": 5,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1103"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun hidup berhemat ternyata berhasil. Walaupun Bayu belum bekerja lagi, kami masih bisa menabung sekitar Rp25 juta, dan kekayaan bersih kami sekarang Rp234 juta berkat saham dan emas yang naik. Aku bangga kami bisa melewatinya tanpa utang konsumtif. Tahun ini aku melamar CPNS guru di kotaku sendiri. Gajinya mirip PPPK, tapi status PNS memberi pensiun dan kepastian yang lebih baik, dan aku tidak perlu pindah dari rumah kami. Kami juga sudah berbicara panjang soal anak. Umurku 26, dana darurat kami enam bulan, cicilan rumah ringan, dan Bayu bisa fokus di rumah. Kami memutuskan mulai mencoba punya anak. Supaya siap dengan biaya tambahan, les privat tetap kujalani dan gaya hidup tetap hemat. Kiriman ke orang tua kukembalikan ke Rp500 ribu, karena mereka juga mulai menua. Investasi tetap pada alokasi yang sama."
+}

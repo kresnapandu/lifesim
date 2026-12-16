@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 9,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1040"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 120000000},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaan kami tembus Rp2 miliar. Aku hampir tidak percaya, mengingat dulu aku menghitung uang saku Rp2,5 juta. IHSG naik 41%, dan saham sekarang lebih dari setengah aset keuangan kami. Itu terlalu berat sebelah untuk keluarga dengan dua anak kecil. Pelajaran dari 2027 dan 2030 jelas: pasar bisa jatuh 30–40% kapan saja. Karena itu aku menjual sebagian saham, sekitar Rp120 juta, dan mengarahkan tabungan baru lebih banyak ke SBN dan deposito supaya porsinya kembali seimbang. Ini bukan panik, aku hanya mengambil sebagian untung saat harga tinggi. Lamaran Finance Manager gagal lagi, tapi peringkatku naik dari 14 ke 12. Skill dan jaringanku terus tumbuh, jadi aku melamar lagi. Kalau gagal pun, posisiku di Big 4 dan gaji Rp55 juta sudah lebih dari cukup. Hidup kami seimbang: stres rendah, kebahagiaan tinggi, anak-anak sehat. Tidak ada perubahan besar lain; kadang keputusan terbaik adalah tidak mengubah hal yang sudah berjalan baik."
+}

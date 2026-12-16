@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2046-1005", "L2046-1007"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi datang lagi. PDB minus 3,8%, IHSG jatuh 33%, dan gelombang PHK besar terjadi di mana-mana. Fajar, temanku sendiri, sekarang menganggur. Aku masih bekerja sebagai Senior Engineer dan kebahagiaanku naik ke 84, tapi aku belum lupa rasanya kena PHK dua tahun lalu. Karena itu dana darurat kunaikkan lagi ke dua belas bulan, dan kas serta deposito kami cukup untuk itu. Saham tidak kujual. Sudah tiga kali aku melihat pasar jatuh lalu pulih, jadi porsi uang baru untuk saham malah kunaikkan selagi harganya murah. Emas sudah naik, jadi porsinya kukurangi. Rumah kami kebanjiran lagi. Biayanya memang kecil, tapi ini sudah kedua kalinya. Aku tidak mau membeli rumah baru di tengah resesi dan ancaman PHK, jadi keputusan pindah kutunda sampai ekonomi lebih jelas. Gaya hidup dan kiriman untuk ayah-ibu tetap, karena surplus kami masih sekitar Rp300 juta. Aku mencoba melamar Senior di korporat dan startup Jakarta yang gajinya lebih tinggi. Kalau gagal, aku tetap di sini. Anak kedua belum datang, dan kami tetap mencoba."
+}

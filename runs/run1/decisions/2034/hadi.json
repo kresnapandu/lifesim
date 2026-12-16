@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 15,
+    "jaringan": 5,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku sudah menikah dengan Bayu, dan kami tinggal di rumah kecil kami sendiri. Kebahagiaanku belum pernah setinggi ini. Tapi tidak lama setelah menikah, Bayu kehilangan pekerjaan. Sekarang gajiku sebagai guru PPPK, sekitar Rp11 juta, harus menanggung kami berdua, padahal biaya hidup rumah tangga hampir sebesar itu. Aku harus mengencangkan ikat pinggang. Tahun ini tidak ada liburan, kiriman ke orang tua sementara kuturunkan jadi Rp300 ribu, dan aku kembali memperbanyak les privat sepulang mengajar. Untungnya cicilan rumah subsidi cuma Rp1,1 juta dengan bunga tetap. Keputusan tahun lalu itu terasa sangat tepat sekarang. Dana darurat enam bulan tetap kujaga, jadi kami tidak panik. Soal anak kami tunda dulu sampai Bayu bekerja lagi. Saham naik 62% tahun lalu. Aku tidak serakah dan tetap pada alokasi yang sama."
+}

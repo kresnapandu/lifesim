@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku benar-benar keluar dari PNS. Aku diterima sebagai Senior Associate di Big 4 Jakarta, peringkat satu dari sepuluh pelamar, dengan gaji Rp49 juta. Kekayaan kami sekarang tembus Rp1 miliar. Rasanya seperti mimpi untuk anak kos hemat dari Jogja. Tapi tahun ini ekonomi resesi, IHSG jatuh 31%, dan PHK di mana-mana. Fajar, teman seangkatanku, sekarang menganggur. Aku tidak lagi punya kenyamanan status PNS, jadi dana darurat kunaikkan ke enam bulan. Aku tidak melamar ke mana pun, karena tahun pertama di Big 4 perlu kubuktikan dulu, dan pindah saat resesi terlalu berisiko. Jam kerja utama sedikit kutambah supaya kinerjaku aman. Saham tidak kujual. Aku sudah dua kali melihat pasar jatuh lalu pulih, dan alokasi rutin justru membeli di harga murah. Rumah kecil kami masih cukup dengan bunga 5% tetap, jadi upgrade rumah kutunda sampai ekonomi lebih jelas. Anak kami sudah dua tahun dan keuangan kuat, jadi kami mulai mencoba anak kedua."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 5,
+    "bahasa_inggris": 10,
+    "sampingan": 10,
+    "jaringan": 15,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat: PDB anjlok 13%, inflasi 42%, rupiah tembus Rp35 ribu per dolar, dan PHK di mana-mana. Sahamku tergerus, tapi untungnya sebagian besar uangku ada di kas, deposito, dan emas. Magang tiga bulan kemarin memberiku pengalaman pertama dan sedikit pemasukan. Masalahnya, biaya hidup hematku sekarang Rp3,9 juta sebulan, jauh di atas uang saku. Aku tidak tega minta tambahan ke Ayah dan Ibu, karena mereka pasti juga kesulitan. Jadi aku kembali ambil sampingan dan magang lagi, sambil tetap mengejar skripsi supaya lulus tepat waktu. PKPA advokat kutunda dulu sampai keuangan lebih jelas, karena Rp7,5 juta terlalu besar untuk sekarang. Dengan BI-Rate hampir 28%, aku arahkan sisa uang ke deposito dan SBN yang bunganya tinggi dan aman, dan hanya sebagian kecil ke saham yang sedang sangat murah. Aku cemas soal lapangan kerja setelah lulus, tapi panik tidak akan menolong."
+}

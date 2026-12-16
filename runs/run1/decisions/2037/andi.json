@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 6,
+    "jaringan": 8,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1004", "L2037-1005", "L2037-1008"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku sudah menikah dengan Yoga, dan aku bahagia. Tapi laporan tahun ini menamparku. Pengeluaran kami Rp382 juta, padahal uang masuk hanya Rp265 juta. Aku sampai delapan kali menjual aset untuk menutup kas, IHSG jatuh 31%, dan kekayaanku merosot dari Rp470 juta ke Rp278 juta. Aku lupa bahwa semua pos berlipat ketika hidup berdua. Ini salahku, bukan nasib. Sekarang resesi dan PHK di mana-mana, jadi aku harus kembali ke diriku yang dulu: makan hemat, hiburan hemat, dan tahun ini tanpa liburan. Mudik tetap, karena keluarga penting. Targetnya pengeluaran sekitar Rp15 juta sebulan supaya ada surplus lagi. Uang baru kuarahkan ke deposito dan tunai untuk membangun ulang dana darurat. Saham tidak kujual saat murah. Dengan rupiah Rp54 ribu per dolar, aku mulai freelance lagi. Aku melamar Mid Engineer korporat karena tahun lalu hampir dapat (peringkat 2), plus Senior dan remote sebagai percobaan. Anak kami tunda sampai keuangan pulih."
+}

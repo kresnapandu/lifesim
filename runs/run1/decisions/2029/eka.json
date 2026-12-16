@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 15,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IPK-ku turun ke 3,17, dan itu jadi alarm buatku. Aku terlalu tersebar ke banyak hal. Ekonomi mulai pulih: IHSG naik 14% dan sahamku ikut naik, jadi kekayaanku sekarang hampir Rp21 juta. Aku lega strategi hemat dan sabar ternyata berhasil. Sekarang aku sudah tahun ketiga dan boleh magang. Ini kesempatan penting supaya punya pengalaman kerja nyata di kantor hukum atau LBH sebelum lulus, karena tanpa pengalaman, lulusan hukum sulit bersaing. Sampingan kuhentikan dulu supaya waktunya bisa dipakai untuk kuliah dan magang, dan porsi kuliah kunaikkan agar IPK kembali di atas 3,3. Jaringan juga kutambah karena di dunia hukum, kenalan sangat menentukan. Jujur, hidupku agak monoton dan kebahagiaanku stagnan. Aku mulai ingin punya seseorang untuk berbagi cerita, jadi aku membuka diri untuk mengenal orang baru, tanpa terburu-buru."
+}

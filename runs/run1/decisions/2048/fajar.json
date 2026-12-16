@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2048-1065", "L2048-1068", "L2048-1069"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kontrak_menengah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 10,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 40
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 39, dan hidupku sekarang paling tenang. Kebahagiaanku 84, yang tertinggi sejauh ini, dan stresku hanya 7. Pekerjaan Key Account Manager di daerah stabil dengan gaji Rp60 juta, anakku sudah dua belas tahun dan sehat, kiriman Rp7,3 juta untuk orang tua selalu terkirim, dan kekayaan bersihku Rp2,1 miliar. IHSG anjlok 34% lagi, tapi pengalaman sudah mengajariku untuk tidak menjual saat panik, jadi alokasi saham tetap. Pasar sedang bergejolak dan perusahaan banyak berhemat, jadi aku tidak akan bertaruh terlalu jauh. Aku hanya melamar posisi yang bisa membawaku pulang ke kota asal, dekat ayah dan ibu yang makin tua: Key Account Manager, tempat aku tahun lalu peringkat 3, dan Sales Manager di sana. Promosi ke Sales Manager di kota ini kujadikan cadangan. Jakarta kulepas, karena anakku butuh lingkungan yang stabil saat masuk SMP. Sisa KPR Jakarta bermargin 9% ingin kulunasi lebih cepat, jadi porsi pelunasan kunaikkan ke 40%. Aku tetap membuka hati untuk pasangan baru. Hidup tidak sempurna, tapi aku belajar bertahan dan menjaga orang-orang yang kusayangi."
+}

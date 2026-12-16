@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 7,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 9,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kembali ke pola hemat ternyata tepat. Tahun ini kami menyisihkan sekitar Rp124 juta. Saham yang kubeli waktu pasar jatuh naik 41%, dan kekayaan bersih kami sekarang hampir Rp760 juta. Sisa KPR tinggal Rp164 juta karena pelunasan dipercepat. Anak kami sudah tiga tahun, sehat dan ceria. Aku dan Rani sering membicarakan adik untuknya. Umur kami 31, keuangan kokoh, dan dana darurat 9 bulan sudah penuh. Jadi kami memutuskan mencoba punya anak kedua tahun ini. Aku tahu biaya susu dan popok akan naik lagi, tapi surplus kami lebih dari cukup. Gaya hidup tetap hemat, karena aku sudah dua kali belajar betapa cepatnya pengeluaran membengkak. Soal karier, aku tetap di posisiku. Lowongan sipil masih menuntut pengalaman lapangan yang tidak kupunya, dan Fajar yang masih menganggur jadi pengingat bahwa pekerjaan stabil itu berharga. Setelah IHSG naik tinggi, porsi saham sedikit kukurangi dan SBN kutambah. Pelunasan KPR terus jalan. Kiriman untuk orang tua tetap Rp2 juta."
+}

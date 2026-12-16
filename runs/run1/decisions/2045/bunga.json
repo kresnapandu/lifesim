@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 7,
+    "bahasa_inggris": 2,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 28,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": false,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 5,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 30
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 36. Kebahagiaanku 96 dan stresku 13. Rasanya hidup ini sudah lebih dari yang dulu kubayangkan waktu masih mahasiswa di kos murah Jogja. IHSG naik 33% dan kekayaan bersih kami tembus Rp2,1 miliar. Emas turun 21%, tapi itu memang fungsinya sebagai penyangga, jadi porsinya tetap 10%. Bitcoin naik 99%, dan aku tetap tidak tertarik. Sisa uang tahun lalu sekitar Rp57 juta, sedikit lebih baik dari perkiraanku. BI-Rate sekarang cuma 4%, jadi deposito hampir tidak menghasilkan apa-apa, sementara margin KPR syariahku tetap 9%. Karena itu porsi deposito kupangkas dan pelunasan KPR kunaikkan jadi 30%. Kas dan deposito kami sudah jauh di atas dana darurat 6 bulan. Si kecil baru 3 tahun, jadi ART masih kupertahankan setahun lagi. Tahun depan, waktu ia masuk PAUD, kami akan menimbang ulang. Aku tidak melamar ke mana pun karena aku mencintai pekerjaanku di puskesmas. Waktu untuk keluarga sedikit kutambah, karena anak-anak tumbuh cepat sekali."
+}

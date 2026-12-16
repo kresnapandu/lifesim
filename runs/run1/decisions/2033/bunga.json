@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 65,
+    "belajar_skill": 8,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": false,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Alhamdulillah, aku lulus profesi dokter dan lulus UKMPPD di percobaan pertama. Sekarang aku internsip di kota menengah dengan BBH Rp7,1 juta per bulan, gaji pertamaku. Teman-teman satu per satu juga mulai bekerja; Citra malah sudah punya rumah. Kekayaanku tertahan di sekitar Rp43 juta karena inflasi dan saham yang terus turun. Karena internsip di kota menengah, aku memilih tinggal bersama orang tua supaya hemat sewa, dan sebagai balasannya aku memberi Rp500 ribu per bulan untuk dapur. Rasanya senang bisa mulai berbalas budi. Les privat kuhentikan karena internsip menyita waktu dan hasilnya kecil. Hiburan sedikit kulonggarkan, karena kebahagiaanku stagnan beberapa tahun dan aku juga butuh hidup. Waktu belajar bahasa Inggris kutambah untuk persiapan beasiswa PPDS atau S2 nanti. Beli rumah belum masuk akal, karena bunga KPR mengambang 21%. Porsi SBN kunaikkan sedikit untuk mengunci bunga yang masih tinggi."
+}

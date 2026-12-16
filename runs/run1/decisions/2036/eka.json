@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 15,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1066", "L2036-1061"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pusat"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lamaranku ke Mid Associate tahun lalu gagal telak, peringkat 22 dari 23, tapi ternyata firma sendiri menaikkanku jadi Mid Associate dengan gaji Rp51,9 juta. Rasanya lucu dan sangat melegakan. IHSG naik 51% dan kekayaanku sekarang Rp622 juta. Di atas kertas besar, tapi kalau dihitung dengan rupiah 2027 nilainya sekitar Rp266 juta, jadi aku tidak mau jumawa. Tahun ini aku mencoba Legal Counsel in-house di Jakarta. Gajinya lebih tinggi, pesaingnya cuma sekitar sepuluh orang, dan jam kerjanya mungkin lebih manusiawi daripada law firm. Lamaran lateral Mid Associate kucoba juga. Gaya hidup tidak kuubah karena aku sudah nyaman dan bahagia. Emas turun dan porsinya kukurangi, sebagian kupindah ke deposito. Kiriman untuk Ayah dan Ibu kunaikkan ke Rp3 juta karena mereka makin tua. Semua teman sudah menikah dan punya rumah. Aku ingin lebih serius membuka hati, jadi waktu untuk bergaul kutambah. Soal rumah, aku mulai menghitung apartemen di pusat, tapi kutunggu sampai jelas akan menetap di mana dan dengan siapa."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 0,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 20,
+    "jaringan": 15,
+    "istirahat_keluarga": 35,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2046-1049", "L2046-1048", "L2046-1050", "L2046-1019", "L2046-1046"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Untuk ketiga kalinya aku kena PHK, kali ini di bulan kesebelas saat resesi. Ironisnya, lamaran Sales Manager-ku justru naik ke peringkat 2 dari 13, nyaris berhasil. Anehnya aku tidak hancur. Kebahagiaanku 80 dan stresku 25, karena pesangon Rp262 juta dan JHT membuat kasku Rp732 juta, sementara kekayaan bersih Rp1,64 miliar. Pelajaran dua kali menganggur dulu terbayar. Tahun ini aku memangkas gaya hidup: ART kuhentikan karena sekarang aku sendiri yang bisa mengurus anakku, makan dan hiburan kembali hemat, dan liburan ditiadakan dulu. Kiriman Rp7,3 juta untuk orang tua tetap, karena asetku jauh lebih dari cukup dan mereka bergantung padaku. Di Jakarta tidak ada lowongan sales, jadi aku melamar Sales Manager di kota menengah karena peringkatku sudah dekat, lalu Key Account Manager dan Sales Manager di daerah, Big 4 Jakarta, dan Sales Executive sebagai cadangan. Pindah dekat orang tua pun tidak buruk. IHSG anjlok 33%, jadi aku tidak menjual saham dan tetap membeli lewat alokasi rutin. Waktu luang kupakai untuk belajar, sampingan demi portofolio, dan anakku."
+}

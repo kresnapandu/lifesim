@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 15,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Akuntansi di Jogja. Senang sekali, tapi juga deg-degan. Berita ekonomi bikin cemas: IHSG anjlok sekitar 40%, rupiah paling lemah sepanjang sejarah, PHK di mana-mana. Ayah kerja di swasta, jadi aku tidak mau menambah beban orang tua. Uang saku Rp2,5 juta hampir pas dengan biaya hidup hemat Rp2,6 juta, jadi aku tetap di kos murah, makan hemat, naik transportasi umum. Selisihnya bisa kututup dari tabungan atau kerja sampingan kecil. Fokus utamaku tahun ini kuliah dan dapat IPK bagus, lalu memperbaiki bahasa Inggris karena itu modal penting untuk bisa masuk KAP besar nanti. Soal tabungan, dana darurat tiga bulan tetap aman. Sisanya kubagi ke deposito dan SBN supaya aman, ditambah sedikit saham karena harganya sedang jatuh dan horizon waktuku masih panjang. Sedikit emas buat jaga-jaga kalau rupiah melemah lagi. Pelan-pelan saja, yang penting tidak panik."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 10,
+    "jaringan": 13,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1034", "L2032-1028", "L2032-1036", "L2032-1055", "L2032-1056"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 40,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun menganggur. Semua lamaranku gagal, dan di lowongan yang pesaingnya sedikit pun aku sering di urutan bawah. Paling dekat cuma peringkat 2 dari 7. Melihat Citra jadi PNS dan Eka kerja di Jakarta, aku minder dan kebahagiaanku turun. Tapi aku tidak boleh menyerah. Tinggal di rumah, les privat, dan bunga deposito yang tinggi membuat tabunganku naik ke sekitar Rp64 juta. Tahun ini aku lebih realistis: melamar posisi sipil yang kursinya lebih banyak, yaitu konsultan di Jakarta, site engineer di daerah, dan tambang. Sebagai cadangan, aku melamar sales di kota sendiri dan daerah. Pengalaman kerja apa pun lebih baik daripada nol. Waktu untuk jaringan kutambah karena koneksi kakak tingkat mungkin kunci. Inflasi mulai turun dan saham sudah jatuh jauh, jadi porsi saham kunaikkan sedikit untuk jangka panjang. Kiriman untuk orang tua kunaikkan jadi Rp750 ribu. Mereka sudah menanggung biaya sakitku, tapi aku juga harus menjaga tabungan selama belum bergaji."
+}

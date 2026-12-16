@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 0,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 20,
+    "jaringan": 25,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1076", "L2038-1081", "L2038-1024", "L2038-1028", "L2038-1073"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun penuh menganggur, dan sembilan lamaran semuanya gagal. Lowongan yang kupikir paling aman, Sales Executive di kota ini, pun hanya membuatku peringkat 3 dari 5. Kebahagiaanku turun ke 70, walau stresku justru rendah karena keuangan kami kuat. Kekayaan bersih Rp664 juta, kas dan deposito masih Rp250 juta, dan Sari tetap bekerja. Kami hanya tekor sekitar Rp57 juta setahun, jadi tidak perlu panik. Tapi aku tidak mau terus begini. Ekonomi sudah pulih dan lowongan lebih banyak. Tahun ini aku memaksimalkan lima lamaran di kota ini. Prioritas utama Sales Executive yang punya tiga kursi, lalu peluang naik ke Sales Manager. Aku juga melebar ke posisi bisnis-keuangan yang pelamarnya sedikit: Associate Big 4, Staff Accountant, dan MT BUMN. Portofolioku yang hampir nol jelas jadi kelemahan, jadi waktu sampingan kunaikkan untuk proyek nyata yang bisa kutunjukkan. Aku tetap tidak mau pindah ke Jakarta, karena anak kami baru dua tahun. Pengeluaran tetap hemat dan investasi tidak kuubah."
+}

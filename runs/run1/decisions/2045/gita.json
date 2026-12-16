@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 47,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2045-1088"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 8,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 5,
+      "sbn": 25,
+      "rdpt": 10,
+      "saham": 40,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini terasa tenang dan penuh syukur. Arif akhirnya bekerja lagi dengan gaji Rp9,2 juta, dan aku bisa melihat dia kembali percaya diri. Gajiku naik ke Rp64,7 juta, dan kekayaan bersih kami menembus Rp2,5 miliar, terutama karena saham naik 33%. Setelah aku memangkas hiburan, pengeluaran turun jauh ke Rp475 juta, jadi sisa uang kami kembali sehat. Lamaran Senior Product Designer tahun lalu berakhir di peringkat 2 dari 24. Nyaris sekali. Jadi aku mencoba sekali lagi posisi yang sama di Jakarta dengan rentang gaji sampai Rp100 juta. Kalau gagal, aku tetap nyaman sebagai Art Director. Portofolio masih titik terlemahku, jadi waktu sampingan sedikit kutambah. Karena sekarang ada dua penghasilan, dana darurat kuturunkan sedikit ke 8 bulan; kas dan deposito kami sudah menumpuk. Emas turun 21% sementara saham naik tinggi, jadi alokasi emas kunaikkan sedikit untuk menjaga keseimbangan, bukan mengejar harga. Bitcoin tetap tidak kusentuh. Anak-anak, kesehatan, dan Ayah Ibu tetap prioritasku."
+}

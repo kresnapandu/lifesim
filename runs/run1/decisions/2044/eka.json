@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 8,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2044-1065"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 50,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 6000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami akhirnya lahir. Setelah bertahun-tahun menunggu, rasanya seperti mimpi. Aku belum pernah sebahagia ini, dan menggendongnya membuat semua jam kerja panjang terasa punya arti. Kekayaan bersih kami Rp6,4 miliar dan kami tanpa utang, jadi keuangan bukan masalah. Masalahnya waktu. Aku dan Nadia sama-sama bekerja, jadi kami mempekerjakan ART supaya ada yang membantu mengurus bayi dan rumah. Waktu bergaul dan belajar kukurangi supaya lebih banyak waktu untuk keluarga. Liburan tahun ini cukup domestik saja, karena bepergian jauh dengan bayi melelahkan. Aku mencoba sekali lagi melamar Legal Counsel in-house di Jakarta. Gajinya bisa lebih tinggi, dan jam kerja yang lebih manusiawi sangat berarti sekarang. Kalau gagal pun aku tetap bersyukur dengan posisiku. Untuk sementara kami tidak mencoba anak kedua dulu, karena ingin fokus membesarkan si kecil. Alokasi investasi tidak kuubah. Kiriman untuk Ayah dan Ibu, yang sekarang sudah jadi kakek dan nenek, tetap Rp6 juta sebulan."
+}

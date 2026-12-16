@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1034", "L2031-1025", "L2031-1027", "L2031-1028", "L2031-1036"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus S1 tepat empat tahun dengan IPK 3,34, lalu pulang ke rumah orang tua. Rasanya lega tapi juga cemas, karena hampir semua teman seangkatan masih menganggur. Ekonomi masih goyah: inflasi 17%, rupiah sudah Rp40 ribu per dolar, dan IHSG jatuh lagi. Untungnya kebiasaan hemat membuat kekayaanku Rp50 juta, dan biaya hidup di rumah hanya Rp2,3 juta. Aku melamar lima lowongan. Prioritas pertama PNS Pemeriksa di DJP/BPK Jakarta karena gajinya tinggi dan stabil di tengah krisis. Lalu Big 4 di kota menengah untuk jalur karier audit, staff accountant di Jakarta, staff accountant di kota asal yang peluangnya paling besar, dan DJP di daerah. Sambil menunggu, aku memperdalam skill dan bahasa Inggris, menjaga jaringan, dan mengambil sedikit kerja sampingan. Aku ikut menyumbang Rp500 ribu sebulan untuk rumah. Rasanya tidak pantas menumpang gratis saat ekonomi keluarga juga sedang tertekan."
+}

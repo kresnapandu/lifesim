@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 12,
+    "bahasa_inggris": 12,
+    "sampingan": 6,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Manajemen Bisnis di Jogja. Senang, tapi berita ekonomi bikin deg-degan: IHSG anjlok sekitar 40%, rupiah terlemah, PHK di mana-mana. Ayah kerja di swasta, jadi aku tahu keluarga juga sedang tertekan. Uang saku Rp2,5 juta sebulan, sedangkan biaya hidup hemat sekitar Rp2,6 juta, jadi aku tetap di kos murah pinggiran, makan hemat, dan naik transportasi umum. Selisih kecilnya akan kututup dari kerja sampingan ringan dan tabungan. Fokus utamaku kuliah, tapi aku juga mulai serius belajar bahasa Inggris dan skill praktis, plus membangun jaringan lewat organisasi kampus. Tabungan Rp10 juta kusisihkan dulu untuk dana darurat tiga bulan. Sisanya kutaruh sebagian besar di deposito dan SBN supaya aman, tapi karena pasar saham sedang jatuh dalam, aku menaikkan porsi saham sedikit. Jumlahnya kecil, jadi kalau salah pun aku tetap bisa belajar dari situ tanpa terlalu sakit. Tahun ini aku ingin beradaptasi, kenal orang baru, dan tidak membebani orang tua."
+}

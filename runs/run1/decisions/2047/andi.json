@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2047-1010", "L2047-1006"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 10,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 30
+    },
+    "jual": {},
+    "beli": [{"jenis": "rumah", "tipe": "rumah_menengah", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 50, "tenor": 15, "dihuni": true, "syariah": true}],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [2],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini paling membahagiakan dalam hidupku. Anak kedua kami lahir dengan sehat. Aku juga pindah ke kantor baru dengan peringkat pertama dan gaji Rp127 juta, dan kebahagiaanku mencapai 92. Dua anak sudah cukup, jadi kami berhenti mencoba. Sekarang kami berempat tinggal di rumah kecil di bawah 60 m² yang sudah dua kali kebanjiran. Kas kami Rp749 juta, di atas dana darurat dua belas bulan, dan ekonomi sudah pulih. Jadi aku memenuhi janji lama untuk pindah ke rumah yang lebih layak. Kami membeli rumah menengah baru di pinggiran Jakarta dengan DP 50% dan KPR syariah margin tetap 9% selama 15 tahun. Aku tetap tidak mau cicilan mengambang. Rumah lama kami jual, dan hasilnya serta 30% surplus kupakai untuk melunasi KPR lebih cepat. Selama masa transisi ini dana darurat kuturunkan ke sembilan bulan. Gaya hidup tidak kuubah, dan kiriman untuk ayah-ibu tetap jalan. Waktu untuk keluarga kutambah karena ada bayi di rumah. Aku hanya melamar remote dengan tiga kursi dan Senior startup, dan kalau gagal aku tetap tenang di sini."
+}

@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 17,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppds_rs",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": false,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku tidak lolos seleksi PPDS jalur RS. Sedih, tapi tidak mengejutkan, karena kursinya memang sedikit. Selain itu hidup kami baik-baik saja: anak kami sudah 3 tahun, kebahagiaanku tetap 88, dan kekayaan bersih kami hampir Rp1 miliar berkat IHSG yang naik 41% dan emas yang naik 22%. Kebiasaan mencicil saham saat harga jatuh ternyata terbayar. Tahun ini aku mencoba PPDS jalur RS sekali lagi, dan kali ini persiapannya lebih serius: jam belajar kutambah dan jaringan kuperluas sedikit. Kalau tahun depan gagal lagi, aku akan menimbang jalur universitas. Dengan tabungan sebesar ini, biayanya sebenarnya sudah terjangkau, tapi kehilangan gaji PNS selama 4–6 tahun tetap berat. Karena saham dan emas sudah naik banyak, alokasi tabungan baru kugeser lebih ke SBN dan deposito. Dengan begitu porsinya kembali seimbang dan dana likuid siap untuk masa pendidikan. Pelunasan KPR tetap jalan pelan-pelan. Anak kedua masih kami tunda sampai jalur spesialisku pasti."
+}

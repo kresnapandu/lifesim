@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 8,
+    "sampingan": 5,
+    "jaringan": 5,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama lewat dengan IPK 3,39. Lumayan, tapi aku tahu bisa lebih baik, apalagi nanti nilai berpengaruh ke internsip dan PPDS. Ternyata les privat cukup membantu: pemasukanku tahun lalu Rp36,7 juta dan pengeluaranku Rp32,1 juta, jadi ada sisa dan kekayaanku naik jadi Rp15 juta. Emas melonjak 32%, sementara saham masih lesu. Aku nggak mau ikut-ikutan mengejar emas yang sudah naik tinggi. Porsinya kubiarkan 10% sebagai pelindung, dan saham tetap kucicil karena jangka waktuku panjang. Sebagian deposito kualihkan ke SBN supaya imbal hasilnya sedikit lebih tinggi dan tetap aman. Ekonomi melambat dan ayah bekerja di swasta, jadi aku tetap hidup hemat. Tahun kedua ini materinya makin berat, jadi porsi waktu kuliah kunaikkan. Les privat tetap jalan sedikit, dan aku tetap menjaga tidur dan waktu untuk keluarga."
+}

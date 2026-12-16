@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1067"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 60,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "KPR apartemen kami akhirnya lunas. Aku dan Nadia sekarang bebas utang, dan rasanya sangat melegakan. IHSG justru jatuh 47%, jadi nilai sahamku tergerus ratusan juta. Untungnya kekayaan bersih kami tetap naik ke Rp3,68 miliar karena tabungan dari gaji besar. Aku tidak panik. Pengalaman 2027 dan 2037 mengajariku bahwa pasar yang jatuh biasanya kesempatan, apalagi horizon kami masih panjang. Porsi pelunasan utang yang kini tidak terpakai kualihkan ke saham, yang sedang murah, dan sebagian ke SBN supaya tetap ada bantalan aman. Dana darurat tetap 6 bulan, karena Fajar kembali menganggur dan aku tahu nasib bisa berbalik. Ada satu lowongan Legal Counsel in-house di Jakarta yang gajinya bisa melebihi gajiku sekarang, dengan jam kerja yang mungkin lebih manusiawi, jadi aku mencoba melamar. Kalau gagal pun tidak apa-apa. Kami belum dikaruniai anak, kadang itu membuatku dan Nadia sedih, tapi kami tetap berusaha dan saling menguatkan."
+}

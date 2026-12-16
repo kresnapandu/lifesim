@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 2,
+    "jaringan": 6,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 0,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IHSG jatuh 47% tahun lalu, dan saham kami menyusut dari Rp334 juta ke Rp202 juta. Rasanya perih melihat angkanya, tapi kekayaan bersih kami tetap di sekitar Rp1,1 miliar karena KPR terus berkurang dan rumah naik nilainya. Yang paling penting, hidup kami sendiri sedang sangat baik. Kebahagiaanku 96, stresku 15, dan anak-anak sehat. Si sulung mulai SD tahun ini. Pekerjaanku sebagai guru PNS aman, Bayu tetap bekerja, dan kami masih bisa menabung sekitar Rp60 juta setahun. Melihat Fajar menganggur lagi, aku bersyukur atas kepastian ini. Aku tidak akan panik menjual. Aku sudah dua kali melihat saham jatuh lalu pulih, dan waktuku masih panjang. Justru saat harga murah begini aku menaikkan porsi saham dari 30% ke 35% dan mengurangi porsi pelunasan KPR ke 25%. Sisa KPR syariah tinggal Rp72 juta, jadi tetap akan lunas lebih cepat. Dana darurat tetap enam bulan, gaya hidup tidak berubah, dan aturan anti-penipuanku tetap berlaku."
+}

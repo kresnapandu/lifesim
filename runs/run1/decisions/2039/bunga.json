@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 14,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 4,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppds_rs",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": false,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 30. Hidupku sedang baik: anak kami sudah 2 tahun, kebahagiaanku 88, stres rendah, dan kekayaan bersih kami Rp690 juta. Tahun lalu kami menyisihkan hampir Rp150 juta, dan sisa KPR turun ke Rp230 juta. Tapi sejak kuliah aku selalu bermimpi jadi dokter spesialis, dan kalau terus menunda, waktunya makin sempit. Tahun ini aku mendaftar PPDS jalur RS. Aku tetap digaji Rp5–10 juta per bulan dan tidak perlu membayar Rp46 juta per tahun seperti jalur universitas. Hitunganku, dengan gaji Bayu, gaji PPDS, dan tabungan, keluarga kami tetap aman bertahun-tahun meski hidup lebih hemat. Bayu mendukung. Jam belajar kutambah untuk persiapan seleksi. Anak kedua kami tunda sampai PPDS berjalan stabil. Di keuangan, porsi pelunasan KPR kukurangi supaya lebih banyak dana likuid untuk masa pendidikan. Emas sedikit kutambah sebagai penyangga, dan saham tetap kucicil walau IHSG turun. Bitcoin anjlok 73%; aku lega dari dulu tidak ikut-ikutan."
+}

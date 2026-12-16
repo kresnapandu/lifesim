@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 9,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 19,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2047-1032"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Dewi sudah bekerja lagi dengan gaji Rp44,5 juta, dan aku senang sekali melihatnya kembali percaya diri. Masa satu gaji kami lewati tanpa menyentuh tabungan. Ekonomi pulih, uang masuk hampir Rp1 miliar, dan kekayaan kami sekarang hampir Rp4 miliar. Saham sekitar 35% aset keuangan, jadi sudah seimbang. Karena itu porsi saham dari tabungan baru kukembalikan ke 30%, dan sisanya lebih banyak ke SBN. Ekonomi sudah stabil dan jaringanku 98, jadi aku melamar lagi Finance Manager Jakarta. Kalau gagal, posisi Manager di Big 4 sudah sangat baik. Anak-anak sekarang 12 dan 10 tahun, dan masa bersama mereka di rumah tinggal beberapa tahun lagi. Hiburan kunaikkan sedikit ke nyaman supaya kami lebih sering berkegiatan bersama, dan waktu keluarga sedikit kutambah. ART tetap tidak perlu karena anak-anak sudah besar. Kiriman untuk Ayah dan Ibu kunaikkan ke Rp4 juta karena mereka makin tua."
+}

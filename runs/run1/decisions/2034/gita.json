@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 13,
+    "bahasa_inggris": 8,
+    "sampingan": 6,
+    "jaringan": 9,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1097"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun yang manis. Aku naik jabatan menjadi Mid Product Designer dengan gaji Rp20,6 juta, dan kekayaanku hampir Rp289 juta. Yang paling tak terduga, aku bertemu Arif. Kami pacaran, dan aku bahagia. Laporan menanyakan apakah aku mau menikah tahun ini. Aku sayang Arif, tapi kami baru kenal sekitar setahun. Aku juga masih bingung soal pekerjaannya: catatan menyebut dia tidak bekerja, tapi info lain bilang dia bergaji Rp13 juta. Menikah adalah keputusan seumur hidup, jadi aku ingin mengenalnya lebih dalam dulu, termasuk cara dia mengatur uang dan rencana hidupnya. Mungkin tahun depan. Waktu untuk istirahat dan orang terdekat kutambah, dan aku mengizinkan diriku liburan domestik untuk pertama kalinya. Di karier, aku melamar posisi Mid Product Designer lain yang rentang gajinya lebih tinggi. Beli rumah kutunda sampai jelas apakah aku akan menikah dan tinggal di mana. Setelah emas naik terus, porsinya sedikit kuturunkan supaya portofolio tetap seimbang."
+}

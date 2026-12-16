@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 56,
+    "belajar_skill": 5,
+    "bahasa_inggris": 2,
+    "sampingan": 0,
+    "jaringan": 6,
+    "istirahat_keluarga": 31,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 50,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 12000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun di rumah baru terasa sangat berbeda. Anak-anak punya ruang untuk berlari, si sulung sudah lima tahun dan mulai sekolah, dan aku bisa pulang cepat karena rumah kami dekat kantor. IHSG kembali jatuh 34% dan sahamku tergerus, tapi kekayaan bersih kami tetap naik ke Rp12,6 miliar, tanpa utang. Aku sempat kaget karena pembelian rumah secara tunai membuat kas menipis sampai ada aset yang harus dijual. Itu pelajaran kecil bahwa kas harus selalu cukup, jadi dana darurat tetap 6 bulan. Aku tidak panik soal saham; aku sudah melewati 2027, 2037, 2042, dan 2046. Alokasi tidak kuubah, karena SBN dengan BI-Rate 6,25% dan saham yang murah sama-sama masuk akal. Tidak ada lowongan yang mendekati posisiku sebagai partner. Jam kerja sedikit kukurangi untuk keluarga, kiriman untuk Ayah dan Ibu kunaikkan jadi Rp12 juta, dan sedekah jadi 2%. Melihat ke belakang, dari menganggur di rumah orang tua sampai sekarang, aku hanya ingin bersyukur dan menjaga apa yang sudah kumiliki."
+}

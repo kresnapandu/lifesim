@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 12,
+    "sampingan": 5,
+    "jaringan": 13,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,34. Lumayan, tapi aku tahu bisa lebih baik. Ekonomi masih lesu, perusahaan menahan rekrutmen, rupiah makin lemah. Itu membuatku sadar bahwa saat lulus nanti persaingan akan ketat, jadi aku harus punya nilai lebih. Kabar baiknya, keuanganku sehat: kekayaanku naik ke Rp15,2 juta karena aku tetap hemat dan ada sedikit pemasukan sampingan. Emas melonjak 32%, saham sedikit turun, tapi aku tidak panik karena horizon waktuku masih panjang. Tahun ini gaya hidupku tetap sama. Waktu untuk jaringan kutambah sedikit: ikut organisasi, moot court, atau LBH kampus, supaya tahun depan lebih mudah dapat magang di kantor hukum. Bahasa Inggris tetap kulatih. Sebagian deposito kualihkan ke SBN karena bunganya lebih menarik saat BI-Rate tinggi. Aku merasa cukup tenang, walau kadang bosan dengan hidup yang serba irit."
+}

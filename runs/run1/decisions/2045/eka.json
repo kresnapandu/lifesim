@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 6,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 6,
+    "istirahat_keluarga": 27,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 8000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku tidak percaya: aku diangkat menjadi Partner, dengan gaji Rp351,9 juta sebulan. Anak yang dulu menganggur di rumah Ayah dan Ibu sekarang jadi partner di law firm top-tier. Lamaran in-house kemarin gagal lagi, dan kini aku benar-benar lega, karena tidak ada lowongan yang mendekati posisiku. Tahun ini aku tidak melamar ke mana pun. Kekayaan bersih kami Rp8,6 miliar tanpa utang, dan si kecil sudah dua tahun, sehat dan lucu. Aku tidak mau gaji besar mengubah gaya hidup kami secara berlebihan; pola sekarang sudah membuat kami sangat bahagia. Yang kuubah: waktu keluarga sedikit kutambah, jaringan kujaga karena sebagai partner aku harus membawa klien. Aku dan Nadia sepakat mulai mencoba anak kedua, karena si kecil sudah cukup besar dan kami tidak semakin muda. Saham sudah lebih dari separuh kekayaan, jadi porsi sisa uang ke SBN kunaikkan supaya lebih seimbang. Kiriman untuk Ayah dan Ibu kunaikkan jadi Rp8 juta, dan sedekah kunaikkan sedikit sebagai rasa syukur."
+}

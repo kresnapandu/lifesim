@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 16,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1007", "L2036-1002", "L2036-1008"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun lalu aku berjanji pada diriku sendiri untuk mengenal Yoga lebih dalam sebelum memutuskan menikah. Setahun ini kami banyak bicara soal uang, rumah, dan masa depan, dan aku makin yakin. Kekayaanku sekarang Rp470 juta, IHSG naik 51%, cicilan rumah FLPP cuma Rp1,2 juta, dan gajiku Rp23,3 juta. Walau Yoga belum bekerja, aku sanggup menanggung kami berdua tanpa mengorbankan rasa aman. Jadi tahun ini aku menikah dengan sederhana. Uangnya lebih baik untuk fondasi rumah tangga daripada pesta. Anak belum dulu; kami mau menyesuaikan diri sebagai pasangan. Di kantor aku masih kalah bersaing di lamaran startup tahun lalu (peringkat 10 dari 12), jadi aku menambah waktu belajar skill dan jaringan, berhenti sampingan, dan tetap mencoba melamar posisi Mid di startup dan korporat Jakarta supaya tidak perlu pindah dari rumah. Investasi tetap dengan pola yang sama, dana darurat enam bulan."
+}

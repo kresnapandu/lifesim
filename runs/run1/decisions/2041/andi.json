@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2041-1015", "L2041-1011"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {"deposito": 100},
+    "beli": [
+      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 40, "tenor": 20, "dihuni": true, "syariah": true}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun lalu aku berjanji melihat anggaran baru berjalan dulu sebelum memutuskan soal rumah. Hasilnya jelas: uang masuk Rp810 juta, pengeluaran Rp675 juta termasuk kiriman Rp7,5 juta untuk ayah-ibu, dan kekayaan kami Rp1,46 miliar. Yoga sekarang juga bekerja. Jadi saatnya keluar dari rumah FLPP yang kecil, jauh, dan rawan banjir. Kami membeli rumah kecil baru di pinggiran Jakarta seharga Rp697 juta dengan DP 40%, dibayar dari kas dan deposito. Sisanya KPR syariah dengan margin tetap 9%. Aku pernah melihat BI-Rate 27%, jadi aku tidak mau cicilan mengambang. Rumah FLPP kami jual karena kalau disewakan malah rugi. Karena margin 9% lebih tinggi dari imbal hasil SBN, seperempat surplus kupakai untuk melunasi KPR lebih cepat. Gaya hidup tetap seperti tahun lalu. Anak kami sudah tiga tahun, dan dengan rumah yang lebih layak kami siap mencoba anak kedua. Aku juga iseng melamar remote engineer dan Senior di startup. Kalau gagal, aku tetap tenang di kantor sekarang."
+}

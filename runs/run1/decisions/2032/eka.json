@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1042", "L2032-1050", "L2032-1052"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini penuh syukur. Di awal tahun aku diterima sebagai Legal Staff in-house di Jakarta, dan sekarang gajiku Rp13,5 juta. Aku juga lulus Ujian Profesi Advokat. Banyak teman seangkatanku masih menganggur, jadi aku sadar betapa beruntungnya aku. Kekayaanku sekarang hampir Rp93 juta, walau inflasi membuat nilainya tidak sebesar kelihatannya. Tahun ini aku mencoba melamar ke law firm top-tier yang gajinya jauh lebih tinggi, ditambah jaksa dan hakim sebagai jalur karier yang stabil. Kalau tidak diterima pun aku tetap aman di pekerjaanku sekarang. Setahun di kos non-AC Jakarta yang panas melelahkan, jadi aku pindah ke kos AC dan mengizinkan diri sekali liburan domestik. Hidup bukan cuma menabung. Kas yang menumpuk kualihkan ke SBN, yang bunganya masih jauh di atas inflasi, dan sebagian ke saham. Kiriman ke orang tua kunaikkan jadi Rp1 juta sebulan, karena sekarang giliranku membantu mereka."
+}

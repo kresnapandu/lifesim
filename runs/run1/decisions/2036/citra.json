@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1034", "L2036-1026", "L2036-1031"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir tahun ini, dan aku naik jabatan jadi Ahli Muda. Kebahagiaanku di puncak, rasanya hidup sudah utuh. Kekayaan kami Rp779 juta, saham naik 51% lagi, walau emas turun 19%. Tapi aku sadar satu hal: uang masuk Rp519 juta, pengeluaran Rp466 juta. Sisanya tipis sekali, padahal dulu aku bangga dengan hidup hemat. Sejak ada bayi, biaya hidup melonjak dan hiburan kami cukup boros. Jadi hiburan kuturunkan ke hemat; makan tetap nyaman karena itu menyangkut kesehatan anak dan Dewi. Lamaran tahun lalu gagal semua, dan aku cuma peringkat sembilan dan sebelas. Jaringanku masih lemah, jadi waktu untuk membangun jaringan kutambah. Aku tetap melamar Finance Manager, Senior Associate Big 4, dan Senior Accountant di Jakarta, karena keluarga kami di sini dan posisiku di PNS aman kalau gagal. Waktu keluarga juga kutambah, karena anak kecil hanya sekali. Anak kedua kami tunda dulu. Alokasi investasi tetap; aku tidak mengejar saham yang sudah naik tinggi."
+}

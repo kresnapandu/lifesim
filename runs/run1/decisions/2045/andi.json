@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2045-1012"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 7500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun lalu dimulai dengan ketakutan, tapi berakhir jauh lebih baik dari dugaanku. Di awal tahun aku diterima lagi sebagai Senior Engineer di korporat Jakarta dengan peringkat pertama, dan gajiku sekarang Rp100 juta sebulan. IHSG naik 33%, rumah kami bebas utang, dan kekayaan kami Rp3,28 miliar. PHK itu mengajariku bahwa pekerjaan tidak pernah benar-benar aman, jadi dana darurat tidak kuturunkan ke enam bulan. Aku pasang sembilan bulan karena Yoga belum bekerja dan aku satu-satunya pencari nafkah. Kas yang menumpuk Rp427 juta akan mengalir ke SBN dan saham. Gaya hidup kukembalikan seperti sebelum PHK: makan dan hiburan nyaman, liburan domestik bersama Yoga dan anak kami, transport tetap umum. Kiriman Rp7,5 juta untuk ayah-ibu tetap jalan. Dulu aku berjanji menunda anak kedua sampai bekerja lagi, dan sekarang aku sudah bekerja, jadi kami mencoba lagi. Soal rumah yang rawan banjir, aku mau melihat setahun dulu di kantor baru. Aku hanya iseng melamar posisi remote, karena gaji lowongan lain di bawah gajiku sekarang."
+}

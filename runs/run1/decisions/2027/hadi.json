@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 15,
+    "sampingan": 10,
+    "jaringan": 5,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 50,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Pendidikan di Jogja. Senang, tapi berita ekonomi bikin deg-degan: IHSG jatuh 40%, rupiah terlemah, PHK di mana-mana. Ayah kerja swasta, jadi aku tidak mau jadi beban tambahan. Uang saku Rp2,5 juta hampir pas dengan biaya hidup hemat Rp2,6 juta, jadi aku tetap di kos murah pinggiran, makan hemat, naik transport umum. Kekurangan kecilnya mau kututup dengan les privat untuk anak SD/SMP, sekalian latihan mengajar karena itu memang bidangku. Fokus utamaku tetap kuliah dan IPK, plus serius belajar bahasa Inggris, karena guru yang fasih berbahasa Inggris punya lebih banyak pilihan: sekolah internasional, bimbel, sampai beasiswa S2. Tabungan Rp10 juta kusisihkan sebagai dana darurat. Sisanya sebagian besar di deposito yang bunganya lumayan karena BI-Rate naik, dan sedikit kutaruh di saham, mumpung harganya sedang murah dan waktuku masih panjang. Aku belum mau pacaran dulu. Tahun pertama ini mau kupakai untuk beradaptasi dan membangun kebiasaan baik."
+}
