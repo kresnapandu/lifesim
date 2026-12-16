@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 15,
+    "bahasa_inggris": 12,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 11,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 25,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IPK-ku turun ke 3,28, dan itu jadi alarm. Sepertinya aku terlalu membagi perhatian. Di sisi lain kekayaanku sudah Rp20 juta, emas naik 28%, dan untung aku tidak pernah ikut-ikutan Bitcoin yang anjlok separuh. Rupiah makin lemah dan perusahaan masih menahan rekrutmen. Karena itu keputusan terbesarku tahun ini adalah magang. Portofolio dan pengalaman kerjaku masih nol, padahal saat lulus nanti aku harus bersaing di pasar kerja yang sepi. Aku berhenti kerja sampingan supaya waktunya bisa dipakai untuk magang tanpa mengorbankan kuliah lagi, dan aku sedikit menambah waktu istirahat agar tidak burnout. Dengan BI-Rate 6,75%, porsi SBN kunaikkan. Saham tetap kupegang dengan porsi kecil. Jujur, tiga tahun di Jogja aku merasa agak sepi. Kalau ada orang yang cocok, aku mau membuka diri, asal tidak mengganggu kuliah."
+}

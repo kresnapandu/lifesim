@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 63,
+    "belajar_skill": 7,
+    "bahasa_inggris": 5,
+    "sampingan": 3,
+    "jaringan": 7,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku resmi S.Ked dan sekarang jadi dokter muda. Pertama kali memakai jas putih di bangsal rasanya haru sekaligus menakutkan. Di grup alumni, semua temanku dari jurusan lain sedang menganggur dan mencari kerja. Aku sedih untuk mereka, tapi juga bersyukur jalurku masih panjang dan terarah. Koas jauh lebih melelahkan: jaga malam, stase berganti-ganti, dan stresku mulai naik. Karena itu jam les privat kukurangi, hampir semua energi kucurahkan ke stase, dan waktu istirahat kutambah supaya tidak burnout. Kalau pemasukan sampingan berkurang, tabunganku yang Rp25,7 jt cukup untuk menutup kekurangan kecil. Gaya hidup tetap hemat. Kos murah ini sudah seperti rumah kedua, walau panas. Investasi tidak kuubah: dana darurat enam bulan, sisanya tersebar di deposito, SBN, emas, dan sedikit saham. Targetku tahun ini sederhana: lulus semua stase dengan baik dan tetap sehat."
+}

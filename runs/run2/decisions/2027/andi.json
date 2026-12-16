@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 50,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya resmi jadi mahasiswa Teknik Informatika di Jogja. Senang, tapi berita ekonominya bikin deg-degan: IHSG anjlok 40%, rupiah terlemah, PHK di mana-mana, dan pasar kerja teknologi lagi lesu. Ayah karyawan swasta, jadi aku nggak mau jadi beban tambahan. Uang saku Rp2,5 jt sedikit di bawah biaya hidup hemat Rp2,6 jt, jadi aku tetap di kos murah pinggiran, makan hemat, naik transport umum, dan sisanya ditutup dari tabungan sambil coba cari sampingan kecil. Fokus utamaku kuliah dan belajar skill coding di luar kelas, karena kalau pasar kerja nanti tetap ketat, yang menang adalah yang paling siap. Bahasa Inggris dan jaringan juga kujaga. Tabungan Rp10 jt kusimpan sebagian besar di deposito sebagai dana darurat; porsi saham kunaikkan sedikit karena harga sedang murah setelah jatuh dalam, toh horizonku panjang dan jumlahnya kecil. Pacaran nanti dulu, tahun pertama aku mau menata diri."
+}

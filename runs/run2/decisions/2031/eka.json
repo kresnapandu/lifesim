@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1064", "L2031-1041", "L2031-1040", "L2031-1066", "L2031-1059"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku resmi Sarjana Hukum dengan IPK 3,33, dan sekaligus lulus Ujian Profesi Advokat. Rasanya lega, tapi sekarang aku pulang ke rumah orang tua dan menganggur, seperti hampir semua teman seangkatan selain Bunga. Untungnya tinggal di rumah membuat biaya hidupku cuma sekitar Rp1,5 juta sebulan, dan tabunganku Rp32 juta cukup untuk bertahan lama. Aku melamar lima lowongan. Pertama law firm top-tier di Jakarta. Peluangnya kecil, tapi kalau tembus, kariernya melesat. Lalu pemeriksa BPK/DJP, yang gajinya bagus dan stabil. Terakhir legal in-house dan law firm di kota asal sebagai jaring pengaman, supaya aku tetap bisa tinggal bersama orang tua dan mengumpulkan pengalaman hukum dua tahun untuk diangkat jadi advokat. Waktu luang kupakai untuk mengasah skill dan bahasa Inggris. Investasi tidak kuubah. Emas naik 20%, dan pembagian yang ada sudah cukup seimbang."
+}

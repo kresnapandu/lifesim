@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1034", "L2034-1030"],
+    "resign": false,
+    "studi_lanjut": "cpa",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku resmi menikah dengan Lestari. Resepsinya sederhana tapi hangat, dan aku bahagia. Sayangnya angka tahun ini jadi peringatan. Pengeluaran naik ke Rp161 juta, hampir sama dengan uang masuk, dan aku sempat harus menjual aset untuk menutup kas. Kekayaan bersihku turun ke Rp214 juta. Pos terbesar adalah makan, Rp6,4 juta sebulan untuk berdua, jadi aku menurunkannya ke hemat. Kami bisa lebih sering masak di rumah. Karena Lestari belum bekerja, satu gaji harus menopang dua orang, dan aku perlu penghasilan yang lebih tinggi. Aku melamar posisi Senior Accountant di Jakarta karena gajinya bisa jauh di atas gajiku sekarang dan pelamarnya sedikit. Aku juga mencoba Senior Associate di KAP Big 4. Kalau tidak diterima, aku tetap aman di DJP. Persiapan CPA kulanjutkan dengan menambah jam belajar. Anak belum dulu sampai arus kas kami sehat. Porsi aset aman sedikit kunaikkan."
+}

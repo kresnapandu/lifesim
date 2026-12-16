@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 45,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,33. Lumayan, walau aku tahu masih bisa lebih baik. Skill teknikku naik dari 20 ke 31 berkat belajar software di luar kelas. Kekayaanku malah tumbuh jadi Rp14,3 juta karena aku hidup hemat dan ada pemasukan kecil dari sampingan. Pasar saham turun lagi 36%, jadi porsi sahamku yang kecil ikut merah. Rasanya agak perih, tapi nominalnya cuma sekitar Rp1,7 juta dan horizonku masih belasan tahun. Membeli sedikit demi sedikit saat harga jatuh justru masuk akal, selama dana darurat aman. Emas naik 10% dan menolong saat rupiah melemah ke Rp20 ribu per dolar. Aku memutuskan tidak mengubah apa pun. Pembagian waktu tetap fokus kuliah, belajar skill, bahasa Inggris, dan ikut himpunan. Kos murah tetap, karena aku nyaman dan orang tuaku juga sedang menghadapi ekonomi yang berat. Tahun depan aku ingin mulai menyiapkan portofolio proyek dan mencari tempat magang lebih awal."
+}

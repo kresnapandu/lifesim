@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [{"jenis": "motor", "kredit": false}],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku tidak percaya awalnya: diterima PNS Kementerian PU di kota asalku, peringkat 2 dari 68 pelamar. Gajinya Rp13,1 juta, dan karena tinggal bersama orang tua, hampir semuanya bisa kutabung. Kekayaanku melonjak jadi Rp183 juta. Rasanya lega sekali setelah setahun cemas. Aku tidak akan melamar ke tempat lain. Bagiku stabilitas PNS di kota sendiri, dekat keluarga, lebih berharga daripada gaji tambang yang sedikit lebih tinggi. Keputusan terbesarku tahun ini adalah mulai menikmati hasil kerja secukupnya: membeli motor tunai supaya tidak bergantung angkot, makan dan hiburan sedikit lebih nyaman, dan sekali liburan domestik. Aku juga mulai memberi orang tua Rp1 juta per bulan sebagai terima kasih atas kuliahku. Aku juga mulai membuka diri untuk mencari pasangan. Investasi tetap rutin, dan porsi saham sedikit kunaikkan karena IHSG mulai pulih. Rumah subsidi FLPP kupertimbangkan tahun depan, selagi gajiku masih di bawah batas."
+}

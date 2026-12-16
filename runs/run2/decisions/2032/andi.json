@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 8,
+    "sampingan": 7,
+    "jaringan": 8,
+    "istirahat_keluarga": 7,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1008", "L2032-1001", "L2032-1081", "L2032-1011"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya kerja! Aku diterima sebagai UI/UX Designer di kotaku sendiri, peringkat satu dari enam belas pelamar. Gajinya baru Rp5,2 jt, tapi karena masih tinggal dengan orang tua, hampir semuanya bisa ditabung; kekayaanku sekarang sekitar Rp114 jt, jauh di atas bayanganku setahun lalu. Teman-teman juga mulai dapat kerja, banyak yang jadi PNS. Tahun ini aku ingin naik kelas: melamar Junior Engineer di startup Jakarta yang gajinya dua kali lipat, Junior Engineer bank di Jakarta yang pesaingnya sedikit, PNS analis di kotaku sebagai jalur aman, dan IT BUMN Jakarta. Kalau tidak tembus, aku tetap senang di sini sambil menambah pengalaman. Waktu kuprioritaskan untuk kerja dan belajar skill engineering supaya tidak terjebak di desain saja. Kiriman ke ibu kunaikkan jadi Rp500 ribu, dan aku sedikit melonggarkan hiburan karena hidupku terlalu kaku bertahun-tahun. Porsi saham sedikit kunaikkan karena horizonku panjang dan penghasilanku sekarang stabil."
+}

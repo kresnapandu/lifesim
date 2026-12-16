@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 7,
+    "sampingan": 18,
+    "jaringan": 7,
+    "istirahat_keluarga": 11,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1092", "L2033-1090", "L2033-1089", "L2033-1085", "L2033-1082"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Dua tahun jadi Junior Designer di kabupaten, gajiku baru Rp4,6 jt. Untungnya hidup hemat dan freelance membuat kekayaanku tembus Rp162 jt. Tahun lalu aku lagi-lagi peringkat 2 untuk UI/UX di kota asal. Rasanya dekat sekali, tapi tetap gagal. Aku sadar masalahnya portofolio: skill-ku sudah 62, tapi portofolioku baru 22. Jadi waktu untuk proyek sampingan dan jaringan kutambah, dan jam kerja utama sedikit kukurangi. Aku melamar lima posisi: Mid Product Designer dan UI/UX di kota asal (bisa tinggal dengan orang tua), UI/UX Jakarta yang punya dua kursi, lalu Graphic Designer di kabupaten ini yang gajinya jauh lebih baik, dan Junior Designer kota menengah sebagai cadangan. Aku juga sedang berpacaran dengan Dewi. Aku sayang dia, tapi kami baru setahun bersama, dia belum bekerja, dan gajiku belum cukup untuk berumah tangga. Menikah kutunda dulu sampai karierku lebih mapan. Ekonomi sudah pulih dan IHSG naik, jadi porsi saham kunaikkan sedikit untuk jangka panjang. Kiriman ke orang tua tetap jalan."
+}

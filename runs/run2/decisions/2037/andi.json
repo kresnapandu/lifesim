@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1004", "L2037-1006", "L2037-1007"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 5,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 10},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku naik jabatan jadi Ahli Muda dan gajiku sekarang Rp16,6 jt. Lamaran Mid Engineer kemarin nyaris tembus, peringkat dua dari delapan. Rasanya aku makin dekat. IHSG naik 41% dan kekayaanku melonjak ke sekitar Rp586 jt. Aku bersyukur, tapi juga sadar saham kini hampir separuh hartaku. Jadi aku ambil sebagian untung (jual 10%), dan alokasi uang baru kugeser lebih ke SBN dan emas yang sedang turun. Kabar Gita menganggur membuatku sedih sekaligus waspada. AI benar-benar menggerus desain, jadi aku tidak akan kembali ke jalur itu. Tahun ini aku mencoba lompatan: Senior Engineer di bank Jakarta yang pesaingnya cuma delapan, Mid Engineer di startup, dan Senior startup sebagai tembakan jauh. Lowongan remote bergaji besar menggoda, tapi lokasinya di kota menengah, sedangkan rumah FLPP-ku wajib kutempati. Kalau semua gagal, aku tetap nyaman jadi PNS. Aku masih berharap bertemu seseorang."
+}

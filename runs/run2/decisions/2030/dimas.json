@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 15,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Magang tiga bulan kemarin membuka mataku. Aku melihat langsung pekerjaan lapangan dan mendapat uang tambahan, jadi kekayaanku naik jadi Rp30,8 juta. Tapi kabar ekonomi menakutkan: resesi, gelombang PHK besar, lowongan jauh berkurang, dan IHSG jatuh lagi. Tahun depan aku lulus tepat ke tengah pasar kerja yang buruk. Aku harus siap menganggur beberapa bulan tanpa merepotkan orang tua. Keputusan terbesarku adalah menaikkan dana darurat dari tiga ke enam bulan, sambil mengambil magang lagi supaya pengalaman dan relasiku bertambah sebelum melamar. IPK-ku sedikit turun ke 3,26. Waktu kuliah tetap kujaga untuk skripsi, dan jaringan tetap 15% karena di masa sulit lowongan sering datang lewat kenalan. Porsi SBN kunaikkan dan porsi saham sedikit kukurangi, karena aku makin butuh kepastian menjelang lulus. Aku tetap mencicil saham kecil-kecilan karena harganya sudah sangat murah. Bitcoin naik 118%, tapi aku tidak mau mengejar sesuatu yang tahun lalu turun 54%."
+}

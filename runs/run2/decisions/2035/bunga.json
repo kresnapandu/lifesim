@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppds_rs",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun ini rasanya seperti mimpi. Awal tahun aku langsung diterima sebagai dokter umum di klinik swasta di kota menengah, dan ternyata aku peringkat pertama di semua lamaran. Gaji sekarang Rp10,8 jt, dan karena aku tetap hemat, kekayaanku melonjak dari Rp28 jt ke Rp175 jt. Untuk pertama kalinya aku merasa aman secara finansial. Sekarang aku berani mengejar mimpi berikutnya: menjadi spesialis. Aku mendaftar PPDS jalur RS karena tetap digaji, jadi tabunganku tidak habis seperti di jalur universitas yang biayanya Rp46 jt per tahun. Kalau gagal, aku tetap praktik dan mencoba lagi tahun depan. Hidupku juga sedikit kunaikkan: pindah ke kos ber-AC, makan lebih layak, sesekali liburan domestik, dan BPJS naik ke kelas 2. Kesehatan dan kebahagiaan juga investasi. Mulai tahun ini aku mengirim Rp1 jt sebulan ke ayah ibu sebagai balasan kecil atas bertahun-tahun mereka membiayaiku. Investasi tetap terdiversifikasi."
+}

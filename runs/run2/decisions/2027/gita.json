@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 8,
+    "jaringan": 7,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 45,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa DKV di Jogja. Senang sekali, tapi berita ekonomi bikin deg-degan: IHSG anjlok 40%, rupiah terlemah, banyak PHK. Ayah kerja swasta, jadi aku tidak mau menambah beban orang tua. Uang saku Rp2,5 jt sebulan, sementara biaya hidup hemat sekitar Rp2,6 jt, jadi aku tetap di kos murah pinggiran, naik transport umum, dan makan hemat. Tabungan Rp10 jt kujadikan bantalan dana darurat. Waktuku kufokuskan ke kuliah, tapi aku juga sisihkan waktu untuk latihan software desain dan mulai membangun portofolio. Di DKV, portofolio lebih penting daripada ijazah. Aku coba ambil proyek kecil seperti desain poster atau logo UMKM untuk menutup selisih biaya dan menambah pengalaman. Bahasa Inggris juga kulatih supaya nanti bisa dapat klien luar negeri. Sisa uang kebanyakan kutaruh di deposito, sedikit di saham karena harganya sedang murah, dan sedikit di emas untuk jaga-jaga kalau rupiah melemah lagi. Pelan-pelan saja, yang penting aman."
+}

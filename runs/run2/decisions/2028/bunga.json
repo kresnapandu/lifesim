@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 10,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 5,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,42. Tidak buruk untuk anatomi dan biokimia yang bikin begadang, tapi aku tahu masih bisa lebih baik. Stresku ternyata terkendali, dan aku senang tubuhku tetap sehat. Soal uang, aku agak was-was: pengeluaranku sedikit lebih besar daripada uang masuk, jadi kekayaanku turun ke Rp9,5 jt. Saham yang kubeli ikut jatuh karena IHSG anjlok lagi, sedangkan emas naik. Porsinya kecil, jadi aku tidak panik dan tidak menjual di harga bawah. Uang itu memang untuk jangka panjang. Tahun ini aku mau coba sampingan kecil, misalnya les privat biologi untuk anak SMA, supaya ada tambahan dan tabunganku tidak terus terkikis. Waktunya kuambil sedikit dari jam belajar dan istirahat, tapi kuliah tetap prioritas utama. Gaya hidup tetap hemat. Aku tidak mau minta tambahan ke ayah ibu di tengah ekonomi yang sedang susah begini."
+}

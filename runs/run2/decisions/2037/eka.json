@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 14,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1053", "L2037-1056", "L2037-1057", "L2037-1059", "L2037-1061"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 10},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaanku melonjak ke Rp403 juta, terutama karena IHSG naik 41%. Tapi soal karier aku ditampar: di tiga lowongan Legal Counsel dan Legal Officer Jakarta aku peringkat terakhir. Rupanya aku terlalu cepat melompat. Satu tahun di level Legal Officer belum cukup untuk jadi Legal Counsel. Yang paling dekat justru Mid Associate law firm top (14 dari 32) dan Legal Counsel daerah (8 dari 12). Tahun ini aku lebih realistis: Mid Associate law firm top, Legal Officer Jakarta yang gajinya sedikit di atasku, Legal Officer di kota asal supaya bisa tinggal dengan orang tua, Legal Counsel kota asal sebagai percobaan, dan Jaksa kota asal yang kursinya enam. Kalau gagal, aku tetap di sini dan menambah jam kerja sebagai Legal Officer. Saham sekarang terlalu besar porsinya setelah naik tinggi, jadi kujual 10% dan uang baru lebih banyak kuarahkan ke SBN. Aku sempat menimbang rumah subsidi FLPP, tapi selama aku masih mungkin pindah ke kota asal, rumah itu wajib dihuni dan malah merepotkan. Jadi kutunda dulu."
+}

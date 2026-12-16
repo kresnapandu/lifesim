@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 18,
+    "bahasa_inggris": 8,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 9,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IPK-ku turun ke 2,99. Ini peringatan. Kurasa sampingan dan belajar di luar kelas sedikit menggerus kuliah, padahal banyak perusahaan menyaring kandidat dengan batas IPK 3,0. Tahun ketiga ini aku kembalikan fokus: waktu kuliah naik jadi 50%, sampingan kupangkas ke 5%. Aku juga ambil magang, karena pengalaman kerja nyata akan jauh lebih berharga daripada proyek kecil, apalagi saat pasar kerja sedang dingin. Soal uang, kekayaanku sudah sekitar Rp25 jt; aku bersyukur hidup hemat berjalan baik. Rupiah terus melemah dan BI-Rate naik ke 6,75%, jadi sebagian jatah deposito kualihkan ke SBN yang imbal hasilnya lebih tinggi dan aman. Saham tetap kucicil walau IHSG turun lagi; emas yang naik 28% membuatku lega masih punya sedikit lindung nilai. Bitcoin anjlok 54%, untung aku tidak ikut. Aku juga mulai membuka diri untuk kenalan dengan seseorang. Hidup bukan cuma soal IPK dan tabungan."
+}

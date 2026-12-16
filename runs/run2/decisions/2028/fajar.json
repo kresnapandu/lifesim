@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 12,
+    "sampingan": 8,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah lewat dengan IPK 3,1. Lumayan, tapi aku tahu bisa lebih baik. Ternyata hidup hemat di Jogja cukup nyaman, dan aku malah bisa menabung sekitar Rp4–5 juta, jadi kekayaanku naik ke Rp14,4 juta. Saham turun lagi 36%. Sakit juga melihat porsi kecilku tergerus, tapi jumlahnya kecil dan aku masih punya waktu puluhan tahun, jadi aku tidak panik menjual. Emas naik dan cukup menolong. Tahun ini aku tetap beli saham sedikit-sedikit, menambah SBN supaya dapat bunga tetap yang aman, dan mengurangi porsi deposito. Kabar perusahaan menahan rekrutmen bikin aku sadar harus mulai membangun nilai jual sejak sekarang: lebih banyak belajar skill praktis seperti Excel, analisis data, dan pemasaran digital, menambah sampingan kecil untuk portofolio, dan terus melatih bahasa Inggris. Gaya hidup tetap hemat; aku tidak merasa kekurangan."
+}

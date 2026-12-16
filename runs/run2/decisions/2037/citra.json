@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 8,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 16,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1023", "L2037-1027"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Dua lamaranku gagal lagi. Untuk Finance Manager aku peringkat terakhir, jadi jelas posisi itu masih terlalu tinggi untukku. Di Senior Associate Big 4 aku peringkat 3 dari 11, sudah dekat. Karena itu tahun ini aku melamar lagi ke Senior Associate Big 4 Jakarta, ditambah Senior Accountant Jakarta yang lebih realistis. Kalau tidak diterima, aku tetap di DJP. Gajiku naik ke Rp22,3 juta, dan itu juga baik. Kabar keuangan bagus: saham naik 41% dan kekayaan bersih kami Rp456 juta. Surplus tahun lalu sekitar Rp65 juta, padahal Lestari tidak bekerja. Anak kami sudah dua tahun dan sehat, arus kas kuat, dana darurat penuh, jadi Lestari dan aku sepakat mencoba punya anak kedua. Jarak usianya akan pas. Waktu untuk jaringan kunaikkan karena relasiku masih lemah dan itu mungkin yang membuatku kalah. Gaya hidup tetap hemat, alokasi investasi tetap, dan kiriman ke orang tua jalan terus."
+}

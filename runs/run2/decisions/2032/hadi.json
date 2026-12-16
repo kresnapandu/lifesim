@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 13,
+    "jaringan": 7,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1098", "L2032-1097", "L2032-1099", "L2032-1095", "L2032-1096"],
+    "resign": false,
+    "studi_lanjut": "seleksi_pppk",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 20,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"deposito": 6000000},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lolos PPG dan sekarang punya sertifikat pendidik. Itu kabar yang paling membanggakan tahun ini. Tapi lamaran kerjaku belum ada yang tembus, sementara hampir semua teman sudah bekerja. Citra dan Dimas bahkan sudah jadi PNS. Jujur, aku minder. Tabunganku turun dari Rp62,9 juta ke Rp51,3 juta karena pemasukan tahun lalu hanya Rp11 juta dan kas tinggal Rp0,8 juta, jadi aku mencairkan Rp6 juta deposito supaya tetap ada uang pegangan. Tahun ini aku all-in di jalur guru dengan sertifikat PPG: ikut seleksi PPPK, melamar guru PNS di kabupaten (pesaingnya lebih sedikit, dan aku siap pindah) maupun di kotaku, plus guru yayasan dan honorer sebagai pijakan pengalaman. Les privat kutambah untuk menutup biaya hidup. Kiriman ke Ibu tetap jalan karena aku masih tinggal di rumah. Porsi saham di tabungan baru sedikit kukurangi sampai aku punya gaji tetap."
+}

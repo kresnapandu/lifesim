@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 6,
+    "jaringan": 8,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1073", "L2037-1070"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 7,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lega sekali: di awal tahun aku diterima lagi sebagai Sales/Marketing Executive di kota sendiri, peringkat satu dari lima belas pelamar. Gajinya Rp9 juta, memang turun dari jabatan lamaku, tapi aku bekerja lagi tanpa harus meninggalkan Arif dan si kecil. IHSG naik 41% dan kekayaan kami sekarang Rp688 juta. Stresku rendah dan aku merasa bahagia. Masa menganggur mengajarkan bahwa pekerjaan swasta tidak pernah benar-benar aman. Karena itu aku mencoba CPNS analis di kota ini yang kursinya lima, juga melamar Sales Manager walaupun peluangnya kecil, karena tidak ada ruginya. Belajar skill dan proyek sampingan tetap kujalankan supaya portofolioku tidak nol lagi. Anak kami sudah tiga tahun, jaraknya sudah cukup, dan keuangan kami kuat, jadi kami siap mencoba anak kedua. Liburan domestik kuhidupkan lagi karena keluarga juga butuh senang-senang. Dana darurat kuturunkan ke tujuh bulan, dan porsi saham sedikit kunaikkan untuk dana pendidikan anak."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 13,
+    "bahasa_inggris": 5,
+    "sampingan": 8,
+    "jaringan": 9,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1094"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku belajar pelajaran mahal. Di awal tahun aku tertipu investasi bodong online dan rugi hampir Rp35 juta. Aku malu dan kesal pada diri sendiri, karena selama ini aku selalu berhati-hati dan tidak ikut-ikutan. Aturanku sekarang: kalau imbal hasilnya terlalu bagus untuk jadi kenyataan, pasti penipuan. Aku hanya memakai deposito, SBN, reksa dana resmi, saham lewat sekuritas terdaftar, dan emas. Untungnya pasar saham naik 33%, jadi kekayaanku tetap tumbuh ke Rp242 juta. Seleksi guru PNS tahun lalu gagal, aku peringkat 34 dari 107. Tahun ini aku mencoba lagi di kotaku, sambil menambah waktu belajar supaya kemampuan mengajarku makin tajam. Posisi PPPK-ku tetap aman, jadi tidak ada ruginya mencoba. Ada lowongan wakasek di Jakarta, tapi aku belum mau meninggalkan orang tua dan stabilitas di sini. Aku masih tinggal di rumah, rutin mengirim uang ke Ibu, dan masih berharap bertemu seseorang."
+}

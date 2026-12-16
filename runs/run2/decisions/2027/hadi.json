@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 15,
+    "sampingan": 10,
+    "jaringan": 5,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Pendidikan di Jogja. Senang, tapi juga deg-degan. Berita ekonomi suram: IHSG anjlok sekitar 40%, rupiah rekor terlemah, PHK di mana-mana. Ayah kerja di swasta, jadi aku tidak mau menambah beban. Uang saku Rp2,5 juta sementara biaya hidup hemat Rp2,6 juta, jadi aku tetap di kos murah, makan hemat, naik transport umum. Selisihnya mau kututup dari les privat kecil-kecilan, cocok juga untuk latihan mengajar. Fokus utamaku kuliah, plus bahasa Inggris, karena guru yang fasih berbahasa Inggris peluangnya lebih luas. Tabungan Rp10 juta kusisihkan dulu tiga bulan untuk dana darurat. Sisanya kebanyakan deposito dan SBN supaya aman. Sebagian kecil kutaruh di saham karena harganya sedang jatuh dan aku masih punya waktu panjang, plus sedikit emas untuk jaga-jaga kalau rupiah melemah. Pelan-pelan saja, yang penting tidak boros."
+}

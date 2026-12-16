@@ -1,0 +1,28 @@
+# run2, seed 1030 (dunia median dari 60 dunia Monte Carlo). Semua aturan baru berlaku sejak awal.
+# generasi 1 (mulai 2027)
+andi a350e4307af71aa84
+bunga a381ff2f2fa5df5bd
+citra ae995d7dd8e1b0540
+dimas ae2dfe5db84a2cf9a
+eka a09858035ec02cfb2
+fajar af4569c5f3615f8ac
+gita a2d3fbb21b1c41626
+hadi a4223a3cd8761b355
+# generasi 2 (mulai 2033)
+andi a4a918b55b4c7aa17
+bunga a414b01418b2460d4
+citra ab9db1a9f676546f3
+dimas ac2def9273e014603
+eka afe90078c993c48d9
+fajar a395f319873809695
+gita ae34ad3e83e08bbe9
+hadi ae54b2f7ca396e8c1
+# generasi 3 (mulai 2036)
+andi abedfd7ba0b86cfa4
+bunga af166326e1f57b1bb
+citra a35da1effa67572fe
+dimas a9b41488a02df1367
+eka a6b505c8c0a672314
+fajar a1bb9463b2403447d
+gita a42db1d20fa4e973d
+hadi a2f8d6ea5339162c6

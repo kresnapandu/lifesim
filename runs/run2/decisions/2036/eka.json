@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 13,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 15,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1065", "L2036-1066", "L2036-1062", "L2036-1067", "L2036-1059"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku naik jabatan jadi Legal Officer, padahal semua lamaran ke luar gagal. Gajiku sekarang Rp15,1 juta dan kekayaanku hampir Rp250 juta. Kembali ke pola hemat terbukti benar: pengeluaran turun dari Rp93 juta ke Rp72 juta, tapi kebahagiaanku tetap terjaga. Tidak ada penipuan tahun ini, jadi aturan mutlakku jalan. Dengan lima tahun pengalaman dan status advokat, sekarang aku bisa melamar Legal Counsel. Urutanku: Legal Counsel Jakarta yang gajinya paling tinggi, Legal Counsel di kota asal supaya bisa tinggal lagi dengan orang tua dan menabung besar, Legal Officer Jakarta yang rentang gajinya di atas gajiku sekarang, Legal Counsel di daerah, lalu Mid Associate law firm top sebagai percobaan terakhir. Aku belum beli rumah. Kalau aku pindah kota, KPR malah jadi beban, jadi kutunggu sampai kariernya jelas. Jaringanku masih lemah, jadi waktunya kutambah. Investasi tidak kuubah. IHSG turun 4%, tapi itu biasa untuk jangka panjang. Aku masih terbuka kalau bertemu orang yang cocok."
+}

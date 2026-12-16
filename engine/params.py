@@ -19,6 +19,20 @@ PEOPLE = [
     ("gita", "Gita", "dkv"),
     ("hadi", "Hadi", "pendidikan"),
 ]
+GENDER = {"andi": "L", "bunga": "P", "citra": "P", "dimas": "L", "eka": "P", "fajar": "L", "gita": "P", "hadi": "L"}
+GENDER_LABEL = {"L": "laki-laki", "P": "perempuan"}
+# Pasangan selalu NPC lawan jenis. Urutan sama dengan daftar lama supaya pemakaian angka acak tidak berubah:
+# nama yang terpilih ditukar dengan pasangannya di kolom lain kalau gendernya sama dengan si agent.
+PARTNER_NAMES = ["Rani", "Yoga", "Sari", "Bayu", "Dewi", "Rizky", "Nadia", "Arif", "Lestari", "Tomi"]
+PARTNER_SWAP = {"Rani": "Yoga", "Yoga": "Rani", "Sari": "Bayu", "Bayu": "Sari", "Dewi": "Rizky", "Rizky": "Dewi",
+                "Nadia": "Arif", "Arif": "Nadia", "Lestari": "Tomi", "Tomi": "Lestari"}
+PARTNER_GENDER = {"Rani": "P", "Sari": "P", "Dewi": "P", "Nadia": "P", "Lestari": "P",
+                  "Yoga": "L", "Bayu": "L", "Rizky": "L", "Arif": "L", "Tomi": "L"}
+
+
+def partner_name_for(pid, name):
+    """Nama pasangan NPC untuk agent `pid`: selalu lawan jenis."""
+    return PARTNER_SWAP[name] if PARTNER_GENDER.get(name) == GENDER.get(pid) else name
 
 MAJOR_LABEL = {
     "informatika": "Teknik Informatika", "kedokteran": "Kedokteran", "akuntansi": "Akuntansi",

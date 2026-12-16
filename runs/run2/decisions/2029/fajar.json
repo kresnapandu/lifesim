@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 12,
+    "bahasa_inggris": 12,
+    "sampingan": 6,
+    "jaringan": 15,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ketiga. Kekayaanku naik ke Rp23 juta karena aku tetap hidup hemat, dan emas yang naik 28% cukup membantu. Saham masih turun, tapi aku tetap mencicil pelan-pelan. Yang mengganggu: IPK-ku turun sedikit ke 3,07, portofolioku nyaris nol, dan perusahaan masih menahan rekrutmen. Tahun ini aku ambil magang. Menurutku pengalaman kerja nyata dan koneksi akan lebih menentukan nasibku setelah lulus daripada selisih kecil IPK. Waktu untuk jaringan kutambah, sampingan kukurangi sedikit, dan kuliah tetap kujaga supaya IPK tidak turun lagi. BI-Rate 6,75% membuat SBN menarik, jadi porsinya kunaikkan dan kas menganggur kukurangi. Aku juga mulai membuka diri untuk kenal seseorang. Umurku sudah 20, stresku rendah, dan rasanya hidup tidak cuma soal belajar dan menabung."
+}

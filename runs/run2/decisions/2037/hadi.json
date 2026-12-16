@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 10,
+    "jaringan": 7,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1089"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama menikah dengan Lestari membuatku bahagia. Rumah kecil kami di pinggiran memang sederhana, tapi milik sendiri, dengan cicilan hanya Rp1,3 juta dan bunga tetap. Gajiku juga naik ke Rp12,7 juta. Yang membuatku kaget, pengeluaran rutin tahun lalu Rp165,8 juta, lebih besar dari uang masuk, sampai aku harus menjual aset sebelas kali untuk menutup kas. Hidup berdua dengan satu penghasilan ternyata jauh berbeda dari hidup numpang di rumah orang tua. Karena itu tahun ini aku berhemat: hiburan kukurangi, liburan ditunda dulu, dan aku menambah les privat sore hari. Porsi tunai sedikit kunaikkan supaya tidak perlu menjual aset terus. Kiriman ke Ibu tetap jalan karena itu janjiku. Aku mencoba lagi seleksi guru PNS di kotaku. Tahun lalu peringkatku sudah 16, dan status PNS dengan pensiunnya lebih aman untuk keluarga. Lestari dan aku juga sepakat mulai mencoba punya anak. Umur kami sudah pas, dan rumahnya sudah ada."
+}

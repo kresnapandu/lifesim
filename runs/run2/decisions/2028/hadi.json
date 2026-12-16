@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 12,
+    "bahasa_inggris": 12,
+    "sampingan": 10,
+    "jaringan": 8,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah lewat dengan cukup baik. IPK 3,11, belum istimewa tapi aman. Les privat ternyata menolong: uang masuk Rp41,8 juta dan pengeluaran Rp32,2 juta, jadi kekayaanku naik ke sekitar Rp19 juta. Saham yang kubeli turun lagi karena IHSG jatuh 36%, tapi porsinya kecil dan aku tidak panik. Aku tidak akan menjual di harga dasar, dan tetap menyisihkan 20% ke saham sedikit demi sedikit karena horizonku masih panjang. Porsi SBN kunaikkan sedikit karena imbal hasilnya lumayan dan aman. Emas naik 10% dan cukup jadi pelindung saat rupiah melemah. Tahun ini aku mau menambah waktu untuk mengasah keterampilan mengajar dan membangun portofolio, misalnya bahan ajar dan pengalaman les. Aku juga ingin aktif di organisasi kampus supaya jaringanku tidak terlalu sempit. Gaya hidup tetap hemat, karena aku merasa cukup bahagia begini."
+}

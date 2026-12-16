@@ -1017,7 +1017,7 @@ class Year:
         elif kind == "pasangan":
             employed = rng.random() > P.PARTNER["p_unemployed"]
             income = P.PARTNER["income_median"] * self.eco["wage_index"] * math.exp(rng.gauss(0, P.PARTNER["income_sigma"]))
-            name = rng.choice(["Rani", "Yoga", "Sari", "Bayu", "Dewi", "Rizky", "Nadia", "Arif", "Lestari", "Tomi"])
+            name = P.partner_name_for(pid, rng.choice(P.PARTNER_NAMES))   # selalu NPC lawan jenis
             fam["partner"] = {"name": name, "employed": employed, "income": income if employed else 0.0,
                               "met_turn": self.turn}
             c["event_happy"] += 6

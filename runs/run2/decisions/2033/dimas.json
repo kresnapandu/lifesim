@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [
+      {"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 10, "tenor": 20, "dihuni": true, "syariah": false}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Dua tahun jadi PNS PU, dan kekayaanku sudah Rp300 juta. Rasanya tidak percaya, mengingat dua tahun lalu aku masih menganggur dan cemas. IHSG naik 18% dan porsi sahamku yang kucicil sejak harga jatuh akhirnya berbuah. Kesabaran itu terbayar. Kabar pemangkasan anggaran infrastruktur membuatku bersyukur memilih PNS, bukan kontraktor. Keputusan terbesarku tahun ini adalah membeli rumah subsidi FLPP di pinggiran kota asalku. Gajiku masih di bawah batas Rp15 juta, dan kesempatan ini bisa hilang begitu gajiku naik. Bunga 5% tetap selama 20 tahun itu murah sekali, sementara harga rumah terus naik. Aku pakai DP 10% supaya cicilannya ringan, sekitar Rp1 jutaan sebulan, dan sisa uangku tetap diinvestasikan. Rumahnya masih sekota dengan orang tua, jadi aku tetap bisa sering pulang dan tetap mengirim Rp1 juta per bulan. Aku juga ingin belajar mandiri dan menyiapkan diri kalau nanti bertemu pasangan. Tahun lalu kasku dua kali kurang dan aset harus dijual, jadi dana darurat enam bulan tetap kujaga. Karier tetap: aku tidak melamar ke mana pun."
+}

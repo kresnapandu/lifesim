@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 14,
+    "bahasa_inggris": 6,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "cpa",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun lalu aku berjanji pada diriku sendiri: rumah dan tabungan ditata dulu, baru menikah. Sekarang rumah FLPP sudah kutempati, cicilannya ringan, dan kekayaan bersihku Rp229 juta. Gajiku naik ke Rp14,5 juta dan pekerjaan di DJP stabil. Jadi tahun ini aku menikahi Lestari secara sederhana. Pesta mewah tidak perlu, yang penting keluarga hadir dan kami mulai hidup tanpa utang konsumtif. Lestari belum bekerja, jadi pengeluaran rumah tangga akan naik. Karena itu gaya hidupku tetap hemat, dana darurat tetap 6 bulan, dan aku belum mencoba punya anak sampai keuangan kami sebagai pasangan lebih jelas. Untuk karier, aku sudah punya pengalaman dua tahun, jadi aku mulai ujian CPA sambil bekerja. Sertifikat itu menambah nilai di DJP dan membuka pintu kalau suatu hari aku pindah ke KAP. Aku tidak melamar kerja lain karena tempat ini aman. Kiriman ke orang tua tetap Rp1 juta sebulan, dan investasiku tetap terdiversifikasi."
+}

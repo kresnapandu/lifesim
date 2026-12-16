@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1004", "L2036-1007"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 5,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 50,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 27. Lamaran Mid Engineer tahun lalu berakhir di peringkat lima dari sebelas. Tidak buruk, tapi belum cukup. Kekayaanku sekarang sekitar Rp410 jt dan rumah kecilku makin terasa seperti rumah. Berita tahun ini bikin aku waspada: AI generatif memangkas banyak posisi desain dan administrasi junior, dan Gita yang UI/UX pasti ikut merasakannya. Untung aku sudah di jalur engineering dan PNS, jadi posisiku relatif aman. Aku tetap tidak mau berhenti berkembang. Portofolioku masih 26, itu kelemahan terbesarku, jadi waktu sampingan kunaikkan untuk proyek nyata. Aku melamar lagi Mid Engineer di bank Jakarta karena pesaingnya cuma tujuh, plus Senior Engineer sebagai tembakan jauh. Kalau gagal, aku tetap tenang di sini. Emas sudah naik 21%, jadi porsinya kukurangi sedikit dan kugeser ke SBN. Kiriman ke ibu kunaikkan jadi Rp1 jt karena orang tua makin tua. Waktu istirahat dan bertemu orang juga kutambah; aku masih berharap bertemu seseorang."
+}

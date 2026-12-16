@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 56,
+    "belajar_skill": 14,
+    "bahasa_inggris": 8,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1059", "L2035-1054", "L2035-1060", "L2035-1065", "L2035-1055"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku kena tipu online lagi, rugi Rp18 juta. Malu sekali, padahal aku sudah berjanji pada diri sendiri. Mulai sekarang aturannya mutlak: tidak menanggapi tawaran apa pun lewat chat atau telepon, dan semua transaksi hanya lewat aplikasi resmi. Untungnya IHSG naik 33%, jadi kekayaanku tetap naik ke Rp193 juta. Yang mengganggu, pengeluaranku melonjak ke Rp93 juta. Hiburan dan belanja pribadi membengkak, padahal kebahagiaanku tidak naik sama sekali. Jadi hiburan kukembalikan ke hemat. Soal karier, semua lamaran gagal. Law firm top makin jauh, aku turun ke peringkat 15, jadi tahun ini tidak kucoba dulu. Aku fokus ke target yang realistis: Legal Officer Jakarta, Associate di law firm menengah Jakarta, Legal Officer di kota asal, Jaksa di kota asal (dulu aku nyaris lolos), dan law firm di kota asal. Kalau dapat yang di kota asal, aku bisa tinggal lagi dengan orang tua dan menabung lebih banyak. Waktu belajar skill kutambah supaya lebih kompetitif. Aku masih terbuka untuk bertemu pasangan. Teman-teman satu per satu sudah menikah, tapi aku tidak mau terburu-buru."
+}

@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [
+      {"jenis": "motor", "kredit": false}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir. Rasanya tidak bisa dijelaskan, capek tapi bahagia, dan kebahagiaanku memang tertinggi sejauh ini. Kekayaan kami naik ke Rp384 juta karena saham melonjak 33% dan kami tetap hemat. Lamaranku ke posisi Key Account Manager di perusahaan lain gagal telak, peringkat 8 dari 9. Pelajarannya, tanpa portofolio dan jaringan yang kuat aku belum bisa bersaing di level itu. Untuk sekarang aku bertahan di pekerjaan yang stabil dengan gaji Rp12,4 juta. Tahun ini prioritasku keluarga, jadi waktu untuk istri dan anak kutambah dan aku tidak melamar ke mana-mana. Aku membeli motor secara tunai karena naik angkutan umum sambil membawa bayi terlalu repot, dan biaya perawatannya murah. Sekarang ada anak yang bergantung padaku, jadi aku juga mulai ikut asuransi swasta. Adik untuk si kecil kami tunda dulu supaya jaraknya cukup. Porsi saham sedikit kunaikkan untuk dana pendidikan jangka panjang anak."
+}

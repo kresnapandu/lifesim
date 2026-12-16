@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 15,
+    "jaringan": 5,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1096", "L2031-1095", "L2031-1089", "L2031-1088", "L2031-1090"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku lulus, meski IPK-ku cuma 2,98, dan sekarang pulang ke rumah orang tua. Magang tiga bulan kemarin sangat berharga. Hampir semua teman seangkatan juga masih menganggur, jadi aku tidak merasa sendirian, tapi tetap cemas. Kabar baiknya, kekayaanku sudah Rp71 jt dan biaya hidup di rumah cuma sekitar Rp1,5 jt sebulan, jadi aku punya napas panjang. Aku melamar lima posisi desain. Prioritas pertama UI/UX di kota sendiri, karena bisa tetap tinggal bersama orang tua dan menabung banyak. Setelah itu UI/UX Jakarta yang gajinya lebih besar, lalu beberapa posisi junior designer. Sambil menunggu, waktu sampingan kupakai untuk freelance dan membangun portofolio. Rupiah hampir Rp30 ribu per dolar, jadi satu klien luar negeri nilainya besar sekali. Bahasa Inggris dan skill UI/UX terus kulatih. Aku juga mulai memberi orang tua Rp500 ribu sebulan. Aku sudah dewasa, tinggal di rumah mereka, dan ayah juga kerja di swasta di tengah ekonomi yang belum pasti."
+}

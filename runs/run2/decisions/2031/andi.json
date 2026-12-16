@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 30,
+    "belajar_skill": 25,
+    "bahasa_inggris": 10,
+    "sampingan": 15,
+    "jaringan": 12,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1001", "L2031-1014", "L2031-1002", "L2031-1096", "L2031-1010"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus tepat empat tahun dengan IPK 3,15. Lega, tapi magang dua kali gagal dan sekarang aku pulang ke rumah orang tua sebagai pengangguran. Hampir semua teman seangkatan juga menganggur, jadi aku tidak sendirian, tapi tetap malu setiap ditanya tetangga. Untungnya hidup hemat selama kuliah membuatku punya tabungan sekitar Rp37 jt, dan biaya hidup di rumah cuma Rp1,5 jt sebulan. Aku melamar lima posisi: Junior Engineer di kotaku sendiri jadi prioritas karena sesuai jurusan dan pesaingnya sedikit, lalu PNS pranata komputer yang gajinya bagus dan stabil walau pelamarnya seratus lebih, Junior Engineer di daerah yang kursinya tiga, UI/UX di kota menengah, dan IT BUMN Jakarta sebagai tembakan jauh. Sambil menunggu, aku ambil proyek freelance kecil untuk menambah portofolio yang masih tipis, terus belajar, dan memperluas kenalan. Aku juga mulai menyumbang Rp300 ribu sebulan ke ibu; tidak banyak, tapi aku tidak mau cuma menumpang."
+}

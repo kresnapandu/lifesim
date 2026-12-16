@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppds_rs",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku gagal seleksi PPDS jalur RS. Waktu membaca hasilnya rasanya seperti ditampar, tapi aku cepat sadar bahwa kursinya memang sedikit dan banyak dokter baru lolos di percobaan kedua atau ketiga. Kabar baiknya, hidupku stabil: gaji naik ke Rp11,3 jt, kekayaanku Rp225 jt, aku sehat, dan stres terkendali. Jadi aku mencoba PPDS jalur RS lagi. Kali ini persiapannya lebih serius: jam belajar mandiri kutambah, dan aku lebih aktif membangun jaringan dengan dokter spesialis dan konsulen, karena jaringanku masih lemah dan rekomendasi itu penting. Jam kerja sedikit kukurangi tanpa meninggalkan klinik. Aku belum mau membeli rumah karena kalau lolos PPDS, mungkin aku harus pindah kota. Uangnya tetap kutabung dan kuinvestasikan. Porsi emas kukurangi sedikit karena harganya sudah naik banyak, lalu kupindah ke SBN. Kiriman Rp1 jt untuk ayah ibu tetap jalan. Aku juga masih membuka hati kalau bertemu orang yang cocok."
+}

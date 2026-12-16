@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 3,
+    "sampingan": 16,
+    "jaringan": 8,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1082", "L2036-1085"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 22,
+      "rdpt": 0,
+      "saham": 28,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini terasa campur aduk. Semua lamaranku gagal, bahkan dua di antaranya aku peringkat terakhir. Itu menampar. Gelombang AI generatif juga membuat banyak perusahaan memangkas posisi desain junior, dan aku takut bidangku menyempit. Untungnya aku masih bekerja sebagai UI/UX Designer di Jakarta, gajiku naik ke Rp11,5 jt, Dewi juga naik, dan kekayaan kami Rp562 jt. Kami masih berusaha punya anak. Aku sadar mengejar posisi senior dengan portofolio 35 itu tidak realistis. Jadi tahun ini fokusku adaptasi: waktu belajar skill kutambah untuk menguasai alat desain berbasis AI, dan proyek sampingan tetap jalan supaya portofolio benar-benar tebal. Aku hanya melamar dua posisi yang masuk akal di Jakarta: Graphic Designer (+AI) dan UI/UX dengan rentang gaji lebih tinggi. Kami tetap mengontrak karena membeli rumah masih jauh lebih mahal daripada sewa. Emas sudah naik 21%, jadi aku tidak mengejarnya; porsi uang baru sedikit kugeser ke SBN. Kiriman ke orang tua tetap jalan."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1068", "L2032-1057", "L2032-1067"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kerja sebagai legal staff in-house di kota asal. Gajinya memang tidak besar, tapi karena tinggal bersama orang tua, sebagian besar bisa kutabung, dan kekayaanku naik jadi Rp68 juta. Yang memalukan: aku tertipu investasi bodong online dan rugi Rp13,5 juta. Aku marah pada diri sendiri. Pelajarannya jelas: mulai sekarang aku hanya pakai instrumen resmi (deposito, SBN, reksa dana, saham di bursa, emas) dan tidak tergiur janji untung cepat. Hasil lamaran tahun lalu menunjukkan aku belum bisa bersaing di law firm top dan BPK. Jadi tahun ini aku coba jalur Jaksa di kota asal, sambil iseng lagi ke law firm top dan Jaksa Jakarta. Kalau tidak tembus, aku tetap di pekerjaan ini supaya pengalaman hukum dua tahun tercapai untuk diangkat jadi advokat. Aku mulai memberi orang tua Rp500 ribu sebulan karena sudah numpang. Porsi saham kunaikkan untuk jangka panjang, dan dana darurat jadi 6 bulan. Aku juga mulai terbuka untuk mencari pasangan."
+}

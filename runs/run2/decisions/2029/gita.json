@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 12,
+    "jaringan": 13,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Sekarang aku sudah tahun ketiga dan IPK-ku naik sedikit jadi 3,14. Tabunganku hampir Rp31 jt, lebih dari tiga kali lipat modal awal, berkat hidup hemat dan proyek desain kecil. Emas naik 28% dan ikut membantu. Tapi portofolioku baru 8, dan itu yang paling kukhawatirkan. Ekonomi melambat, rupiah tembus Rp24 ribu per dolar, dan perusahaan menahan rekrutmen. Lulusan DKV tanpa karya nyata akan sulit bersaing. Karena itu tahun ini aku ambil magang. Pengalaman kerja sungguhan dan koneksi industri jauh lebih berharga daripada sekadar menambah nilai. Waktu untuk membangun jaringan juga kutambah. Rupiah yang lemah sebenarnya peluang: kalau bahasa Inggris dan portofolioku kuat, aku bisa ambil klien luar negeri yang bayar dalam dolar. Untuk investasi, aku tidak mau mengejar emas yang sudah naik tinggi. Porsinya kukurangi sedikit dan kupindah ke SBN, yang imbal hasilnya sekarang bagus. Aku juga mulai membuka diri kalau ada orang yang cocok, pelan-pelan saja."
+}

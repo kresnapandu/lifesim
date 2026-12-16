@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 14,
+    "bahasa_inggris": 10,
+    "sampingan": 8,
+    "jaringan": 11,
+    "istirahat_keluarga": 7,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun lalu aku magang tiga bulan saat libur semester, pengalaman pertamaku berdiri di depan kelas sungguhan. Rasanya melelahkan tapi menyenangkan. Kekayaanku sekarang Rp45 juta, jumlah yang tidak pernah kubayangkan untuk mahasiswa. Kabar buruknya, Indonesia masuk resesi, PHK terjadi di mana-mana, dan lowongan menyusut. Aku akan lulus tahun depan di tengah pasar kerja yang sepi, jadi dana daruratku kunaikkan dari tiga menjadi enam bulan. Aku juga diam-diam khawatir soal Ayah yang bekerja di swasta. Untungnya Ibu PNS, jadi keluarga masih punya pegangan. Tahun ini aku magang lagi karena portofolioku masih tipis, dan waktu untuk membangun jaringan kutambah: dosen, guru pamong, dan kenalan sekolah bisa membuka jalan saat aku melamar nanti. Bitcoin naik 118%, tapi aku tidak tergoda mengejarnya. Saham tetap kucicil karena harganya sudah jatuh tiga tahun berturut-turut."
+}

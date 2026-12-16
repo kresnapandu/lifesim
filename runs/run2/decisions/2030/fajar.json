@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 12,
+    "bahasa_inggris": 10,
+    "sampingan": 12,
+    "jaringan": 16,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini berat. Lamaran magangku ditolak, IPK turun ke 2,99, dan ekonomi masuk resesi dengan gelombang PHK besar. Jujur aku takut lulus tanpa pengalaman di pasar kerja sesepi ini. Aku juga memikirkan Ayah yang kerja di swasta. Tapi aku harus tenang dan berpikir jernih. Tabunganku naik ke Rp28,7 juta, jadi aku tidak dalam bahaya. Dana darurat kunaikkan jadi enam bulan, karena setelah lulus uang saku akan berhenti dan mencari kerja bisa lama. Tahun ini aku coba magang lagi, menambah waktu sampingan supaya punya portofolio nyata (proyek pemasaran atau keuangan untuk UMKM), dan memperbanyak jaringan lewat dosen dan alumni. Kuliah tetap kujaga agar IPK kembali di atas 3. Saham sudah jatuh bertahun-tahun; aku tetap mencicil kecil dan tidak menjual di harga murah."
+}

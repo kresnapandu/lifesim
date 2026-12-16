@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 38,
+    "belajar_skill": 15,
+    "bahasa_inggris": 8,
+    "sampingan": 17,
+    "jaringan": 12,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lamaran magangku ditolak, dan rasanya cukup menampar. Ekonomi resmi resesi, PHK di mana-mana, lowongan menyusut. Aku sudah tahun keempat dan sebentar lagi lulus ke pasar kerja yang dingin. Untungnya kekayaanku sudah Rp42 jt dan aku tidak punya utang. Pelajarannya jelas: portofolioku (11) terlalu tipis untuk bersaing. Tahun ini aku mencoba magang lagi, tapi tidak mau bergantung padanya. Waktu untuk proyek sampingan kutambah supaya ada karya klien nyata yang bisa dipamerkan, terutama klien luar negeri, karena dolar sekarang sangat mahal dalam rupiah. Waktu kuliah sedikit kukurangi untuk skripsi saja, karena IPK yang turun ke 3,05 tidak akan banyak menentukan nasibku di DKV. Dana darurat kunaikkan jadi 6 bulan, karena setelah lulus uang saku dari orang tua bisa berhenti dan mencari kerja mungkin lama. Saham turun lagi, tapi aku tetap mencicil sedikit karena harganya sudah sangat murah. Bitcoin naik dua kali lipat, tapi aku tidak ikut-ikutan."
+}

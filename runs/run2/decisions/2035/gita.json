@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 16,
+    "jaringan": 8,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1089", "L2035-1084", "L2035-1087", "L2035-1081"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 28,
+      "emas": 12,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku sudah resmi menikah dengan Dewi. Resepsinya sederhana, tapi hangat. Aku bahagia, dan hidup berdua di kontrakan kecil di pinggiran Jakarta terasa pas. Kekayaanku sekarang Rp400 jt berkat dua gaji dan IHSG yang naik 33%. Lamaran naik level tahun lalu gagal, dua-duanya di peringkat tengah, jadi portofolioku jelas masih kurang. Tahun ini aku tetap mencoba posisi Senior dan Mid di Jakarta sambil terus mengerjakan proyek sampingan. Aku sempat menghitung untuk beli rumah kecil di Jakarta. Harganya Rp676 jt, sedangkan harga rumah cuma naik 3% setahun. Bunga KPR, biaya beli, dan perawatannya jauh lebih mahal daripada sewa Rp2,7 jt sebulan, jadi kami tetap mengontrak dan uangnya diinvestasikan. Keputusan terbesarku tahun ini: Dewi dan aku mulai mencoba punya anak. Umur kami pas, penghasilan berdua stabil, dan kontrakan 2 kamar cukup untuk bayi. Kami juga akan liburan domestik sekali, hadiah kecil untuk tahun pertama pernikahan. Kiriman ke orang tua tetap jalan."
+}

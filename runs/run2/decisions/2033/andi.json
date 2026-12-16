@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 15,
+    "bahasa_inggris": 8,
+    "sampingan": 8,
+    "jaringan": 10,
+    "istirahat_keluarga": 7,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1004", "L2033-1091", "L2033-1014", "L2033-1013"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun di Jakarta sebagai Junior Engineer di bank. Gajiku naik ke Rp9,7 jt, dan walau harus kos murah tanpa AC, aku betah: kesehatan bagus, stres rendah, dan kekayaanku sudah sekitar Rp167 jt. IHSG naik 18%, jadi kesabaran mencicil saham waktu harga jatuh akhirnya terbayar. Tahun ini aku ingin naik ke level Mid Engineer di Jakarta; pesaingnya cuma sekitar sepuluh orang. Aku juga melamar Mid Product Designer karena pengalaman UI/UX-ku masih berguna, plus PNS pranata komputer di kotaku dan di Jakarta sebagai jalur aman. Kalau dapat PNS di rumah, aku bisa dekat ayah-ibu dan menabung jauh lebih banyak. Kelemahanku jelas: jaringan dan portofolio masih tipis, jadi waktu untuk keduanya kutambah. Kas yang menumpuk terlalu banyak, jadi alokasi sisa uang kugeser ke saham dan SBN; dana darurat enam bulan tetap aman. Kiriman ke ibu kunaikkan jadi Rp750 ribu. Belum ada pasangan, tapi aku tetap membuka diri."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1058", "L2034-1062", "L2034-1063", "L2034-1057"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun yang besar: aku pindah ke Jakarta sebagai legal staff in-house dan disumpah jadi advokat. Waktu melamar, aku peringkat satu, dan untuk law firm top aku sudah peringkat 4 dari 23, jadi aku mulai percaya diri. Kekayaanku sekarang Rp165 juta, walaupun biaya hidup di Jakarta jauh lebih mahal dan kos murahku sempit. Dengan status advokat dan tiga tahun pengalaman, aku sekarang bisa melamar posisi Legal Officer. Urutanku: Mid Associate law firm top-tier (gajinya sangat tinggi, peluangnya kecil tapi nyata), Legal Officer Jakarta yang pesaingnya cuma sekitar 6 orang, Legal Officer di kota asal supaya bisa tinggal lagi dengan orang tua dan menabung banyak, lalu Associate di law firm kota asal. Kalau semua gagal, aku tetap di sini dan terus menabung. Jaringanku justru turun sejak pindah, jadi waktu untuk membangun jaringan kutambah. Aku juga sedikit melonggarkan hiburan, karena hidup terlalu sepi di kota besar dan aku ingin lebih sering bertemu orang, siapa tahu ketemu pasangan. Investasi tetap disiplin di instrumen resmi. Emas turun 13%, tapi aku tidak panik."
+}

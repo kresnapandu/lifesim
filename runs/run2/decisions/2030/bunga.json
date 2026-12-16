@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 8,
+    "bahasa_inggris": 8,
+    "sampingan": 5,
+    "jaringan": 7,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini negara masuk resesi dan PHK terjadi di mana-mana. Setiap kali telepon ke rumah, aku diam-diam khawatir soal kantor ayah. Untungnya aku sendiri baik-baik saja: IPK naik lagi ke 3,36, les privat jalan terus, dan tabunganku tumbuh ke Rp19,5 jt. Ini tahun terakhir preklinik sebelum skripsi dan koas, jadi pola belajarku kupertahankan. Aku sedikit menambah waktu untuk jaringan, karena kenalan dengan kakak tingkat dan dosen akan penting saat koas dan internsip nanti. Karena ekonomi sedang rapuh, dana daruratku kunaikkan jadi enam bulan pengeluaran. Kalau keluarga tiba-tiba butuh, aku ingin bisa bertahan sendiri tanpa minta kiriman. Bitcoin naik dua kali lipat, tapi aku tidak tergoda mengejarnya. Itu terlalu spekulatif untuk tabungan mahasiswa. Saham tetap kucicil sedikit karena harganya sudah turun bertahun-tahun, dan sisanya tetap di deposito, SBN, dan emas."
+}

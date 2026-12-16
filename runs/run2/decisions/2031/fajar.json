@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1079", "L2031-1078", "L2031-1086", "L2031-1080", "L2031-1029"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus S1, lebih cepat dari jatah, tapi IPK-ku cuma 2,90 dan dua kali gagal magang. Sekarang aku pulang ke rumah orang tua dan menganggur, sama seperti hampir semua teman seangkatan. Rasanya campur aduk. Di sisi lain aku bertemu Arif dan bahagia bersamanya, tapi dia baru kehilangan pekerjaan. Kami berdua belum bekerja, jadi menikah tahun ini tidak masuk akal. Kami jalani dulu dan saling menguatkan. Prioritasku sekarang mendapat pekerjaan pertama. Aku melamar sales/marketing di kota menengah supaya bisa tetap tinggal hemat bersama orang tua, juga di Jakarta karena potensi gajinya besar, plus associate startup, posisi di daerah yang pesaingnya sedikit, dan Big 4 sebagai percobaan. Tinggal bersama orang tua membuat biaya hidupku hanya Rp1,5 juta. Tabungan Rp43 juta cukup sebagai bantalan, jadi aku tidak panik. Aku memberi orang tua Rp300 ribu per bulan sebagai tanda terima kasih."
+}

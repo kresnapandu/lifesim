@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [{"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku tidak menyangka: aku diterima sebagai Pemeriksa di DJP/BPK Jakarta, peringkat 2 dari 41 pelamar! Gajiku sekarang Rp13,9 juta, dan kekayaanku melonjak ke Rp137 juta karena aku tetap hidup di kos murah. Keputusan terbesarku tahun ini adalah membeli rumah subsidi FLPP di pinggiran Jakarta. Bunganya tetap 5% dan DP-nya cuma 1%, jadi cicilannya sekitar Rp1,2 juta, lebih murah dari sewa kos ber-AC. Gajiku masih di bawah batas FLPP, dan kesempatan seperti ini mungkin tidak datang lagi setelah aku naik gaji. Risikonya mutasi, tapi rumah tetap jadi aset. Aku juga memberi orang tua Rp1 juta sebulan sebagai balas budi, makan sedikit lebih layak, dan sesekali liburan domestik. Soal Lestari, aku serius, tapi aku ingin setahun lagi untuk menata rumah dan tabungan sebelum menikah sederhana. Aku tidak melamar kerja lain karena pekerjaan ini stabil dan cocok dengan jurusanku."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 10,
+    "jaringan": 5,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1105", "L2031-1103", "L2031-1079", "L2031-1104", "L2031-1101"],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku resmi lulus S1 dengan IPK 3,03 dan pulang ke rumah orang tua. Rasanya campur aduk: lega sudah sarjana, tapi juga malu karena belum bekerja. Hampir semua teman seangkatan juga masih menganggur, jadi ini bukan cuma soal aku, pasar kerjanya memang berat. Tabunganku Rp62,9 juta dan biaya hidup di rumah hanya Rp1,5 juta per bulan, jadi aku punya napas panjang. Langkah utamaku adalah ikut PPG. Sertifikat pendidik adalah kunci tunjangan profesi dan memperkuat peluangku jadi PNS atau PPPK, dan biayanya gratis kalau lolos. Sambil itu aku melamar sebagai guru yayasan di kotaku, guru PNS di Jakarta, sales sebagai cadangan, dan guru honorer. Les privat tetap jalan supaya ada pemasukan dan aku terus terlatih. Aku mulai memberi Rp300 ribu sebulan ke Ibu sebagai tanda terima kasih, karena aku tinggal dan makan di rumah. Investasi tidak kuubah."
+}

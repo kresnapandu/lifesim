@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1073"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun pertama menikah dengan Arif ternyata membahagiakan. Kami tinggal di rumah subsidi kami sendiri, cicilannya cuma Rp1,2 juta dengan bunga tetap 5%, dan kekayaanku naik ke Rp237 juta walaupun biaya resepsi dan pindah rumah sempat memaksaku menjual sebagian aset. Emas turun 13%, tapi aku tidak panik karena itu hanya bagian kecil dari portofolio. Gajiku naik jadi Rp11,5 juta. Tahun ini aku mencoba melamar posisi Key Account Manager di perusahaan lain di kota ini karena rentang gajinya lebih tinggi, tanpa harus pindah dari rumah dan keluarga. Kalau gagal, aku tetap aman di tempat sekarang. Keputusan terbesarku: aku dan Arif siap mencoba punya anak. Pekerjaan kami stabil, rumah sudah ada, dan dana darurat cukup. Untuk persiapan, BPJS kunaikkan ke kelas 2. Kami juga merencanakan satu liburan domestik kecil berdua, karena hidup juga perlu dinikmati. Kiriman ke orang tua tetap Rp500 ribu, dan KPR tidak kulunasi lebih cepat karena bunganya murah."
+}

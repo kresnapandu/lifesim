@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 6,
+    "sampingan": 8,
+    "jaringan": 9,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1096"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun pertama sebagai guru PPPK berjalan tenang dan menyenangkan. Gajiku naik jadi Rp9,1 juta dan kekayaanku melonjak ke Rp185 juta, karena aku masih tinggal bersama orang tua. Aku merasa lebih bahagia: bisa mengirim Rp1 juta tiap bulan ke Ibu, sesekali jalan-jalan, dan tidak lagi minder. Emas turun 13% dan saham datar, tapi aku tidak panik. Itu memang naik turun, jadi alokasiku tetap. Tahun ini aku ikut seleksi guru PNS di kotaku sendiri. Pesaingnya banyak, tapi status PNS lebih aman dan ada pensiun, dan kalau gagal aku tetap punya posisi PPPK. Waktu untuk jaringan sedikit kutambah, karena selain berguna untuk karier, aku juga ingin bertemu lebih banyak orang. Teman-teman mulai menikah dan punya rumah. Aku sempat menimbang rumah subsidi FLPP, tapi selama masih lajang aku lebih memilih menabung di rumah orang tua dulu, dan membeli rumah saat rencana hidupku lebih jelas. Sedekah kunaikkan sedikit sebagai rasa syukur."
+}

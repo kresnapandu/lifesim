@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1054", "L2031-1056", "L2031-1049", "L2031-1043", "L2031-1050"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus S1 dengan IPK 3,15. Tidak spektakuler, tapi tepat waktu. Lamaran magang kedua ditolak, dan sekarang aku pulang ke rumah orang tua sebagai pengangguran. Hampir semua teman seangkatan juga masih mencari kerja, jadi aku tidak merasa sendirian, walau tetap ada rasa malu dan cemas. Untungnya tabunganku Rp37,7 juta, dan tinggal bersama orang tua membuat biaya hidupku cuma Rp1,5 juta sebulan, jadi aku bisa bertahan lebih dari setahun. Keputusan terbesarku adalah strategi melamar. Aku memilih lowongan yang peluangnya realistis dan sesuai jurusan. Engineer tambang bergaji tinggi dengan pesaing sedikit kutaruh paling atas, walau lokasinya di daerah. Berikutnya PNS PU di kota asal untuk stabilitas jangka panjang, lalu konsultan di Jakarta dan kota menengah, serta site engineer kontraktor. Sambil menunggu, aku terus mengasah skill software teknik dan bahasa Inggris, dan mencari proyek kecil sebagai sampingan supaya punya portofolio. Investasi tetap seperti rencana. Saat ini aku tidak butuh mencairkan apa pun."
+}

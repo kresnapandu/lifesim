@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 12,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 50,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Manajemen Bisnis di Jogja. Bangga, tapi berita ekonomi bikin deg-degan: IHSG anjlok sekitar 40%, rupiah terlemah, PHK di mana-mana. Ayah kerja swasta, jadi aku tidak mau menambah beban orang tua. Uang saku Rp2,5 juta sementara biaya hidup hemat sekitar Rp2,6 juta, jadi aku tetap di kos murah dan hidup sederhana, sisanya kututup dari kerja sampingan kecil. Tahun pertama ini fokusku kuliah, memperbaiki bahasa Inggris, dan mulai kenal orang lewat organisasi. Tabungan Rp10 juta kujaga sebagai dana darurat tiga bulan. Sisanya sebagian besar di deposito, tapi karena saham sedang jatuh dalam dan aku masih muda dengan horizon panjang, aku sisihkan sedikit lebih banyak ke saham dan emas. Kecil saja, sekalian belajar. Aku belum mau pacaran dulu, mau beradaptasi dulu."
+}
