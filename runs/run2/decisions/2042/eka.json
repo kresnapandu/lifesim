@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 14,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1063", "L2042-1069", "L2042-1066", "L2042-1070"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaanku sekarang hampir Rp2 miliar, dan sisa KPR tinggal Rp37 juta. Menjual sebagian saham tahun lalu terasa tepat: IHSG hanya naik 9%, sedangkan emas naik 26%. Tahun ini KPR akan lunas dari alokasi pelunasan sebelum bunganya berubah jadi mengambang. Porsi saham sekarang sekitar sepertiga dan emas sudah cukup besar, jadi uang baru kuarahkan lebih banyak ke SBN dan saham, dan emas kukurangi. Soal karier, aku lagi-lagi peringkat 2 untuk Mid Associate law firm top, dan peringkat 2 untuk Legal Officer Jakarta. Rasanya tinggal selangkah. Jadi aku coba lagi: Mid Associate, Legal Counsel Jakarta, Legal Officer Jakarta yang gajinya bisa sampai Rp40 juta, dan Legal Counsel daerah sebagai percobaan. Legal Officer di kota asal kulewati karena gajinya jauh di bawahku. Kebahagiaanku naik ke 75. Untuk pertama kalinya aku mau liburan ke Asia Tenggara. Aku sudah bekerja keras sebelas tahun, dan biayanya kecil dibanding tabunganku. Aku masih lajang dan tetap terbuka bertemu orang yang cocok."
+}

@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 14,
+    "jaringan": 10,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2041-1007", "L2041-1014", "L2041-1012"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 60,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 25},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 32 dan kekayaanku hampir Rp2 miliar. IHSG naik 78% dalam setahun, dan jujur saja itu membuatku lebih waspada daripada gembira. Saham sekarang lebih dari separuh hartaku, padahal aku masih ingat bagaimana IHSG jatuh berkali-kali waktu aku kuliah. Jadi tahun ini aku ambil untung lebih besar: jual seperempat saham dan uang baru kuarahkan lebih banyak ke SBN. Lamaran Remote Engineer kemarin berakhir di peringkat 37 dari 38, tamparan yang jelas bahwa portofolioku yang cuma 40 belum cukup untuk pasar global. Tahun ini prioritasku realistis: Senior Engineer bank Jakarta yang pesaingnya sedikit dan gajinya bisa lebih tinggi, lalu remote dan startup sebagai percobaan. Waktu sampingan kutambah untuk proyek nyata. Kiriman ke ibu kunaikkan jadi Rp2 jt; ayah-ibu makin tua dan aku mampu. Gita masih menganggur, semoga dia cepat bangkit. Semua temanku sudah berkeluarga, dan aku masih berharap bertemu seseorang."
+}

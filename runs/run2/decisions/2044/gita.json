@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 8,
+    "bahasa_inggris": 2,
+    "sampingan": 12,
+    "jaringan": 12,
+    "istirahat_keluarga": 24,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2044-1093"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Awal tahun ini aku sakit berat. Biayanya Rp361 jt, untung sebagian besar ditanggung BPJS, tapi aku tetap harus membayar Rp84 jt sendiri dan sempat menjual aset untuk menutup kas. Rasanya menakutkan, karena aku sadar betapa rapuhnya semua ini kalau aku jatuh. Anak-anakku masih tujuh dan dua tahun. Syukurlah kekayaan kami tetap naik ke Rp2,19 miliar, Rizky bekerja dengan gaji bagus, dan rumah kami sudah lunas. Pelajaran tahun ini soal kesehatan, bukan karier. Jadi aku mulai ikut asuransi kesehatan swasta sebagai pelengkap BPJS, dan waktu istirahat dan keluarga kutambah, sedangkan jam belajar dan jaringan sedikit kukurangi. Posisi Art Director ini sudah pas, dekat orang tua, dan stresku rendah. Aku hanya melamar satu tembakan jauh, Senior Product Designer di kota ini, tanpa berharap banyak. Alokasi investasi tetap karena sudah seimbang. Bitcoin anjlok 76%, dan aku lega tidak pernah ikut-ikutan. Kiriman ke orang tua tetap Rp1,6 jt."
+}

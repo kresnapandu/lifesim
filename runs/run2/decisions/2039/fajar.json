@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 10,
+    "bahasa_inggris": 3,
+    "sampingan": 3,
+    "jaringan": 7,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku sudah 30. Tahun ini tenang dan justru itu yang kusyukuri: gajiku sebagai PNS naik jadi Rp12,4 juta, Nadia Rp9 juta, anak-anak sehat di umur lima dan dua tahun, stresku paling rendah selama ini dan kebahagiaanku 85. Kekayaan kami Rp875 juta. Pasar biasa saja, saham naik sedikit, Bitcoin melonjak lagi, tapi aku tidak tergoda mengejar sesuatu yang dulu jatuh 40% hanya setahun sebelumnya. Aku sempat menimbang pindah ke rumah yang lebih besar, karena rumah subsidi kami mulai terasa sempit. Tapi menjual rumah FLPP berarti kehilangan KPR bunga tetap 5% yang sangat murah dan memakai lebih dari separuh aset likuid kami. Anak-anak masih kecil, jadi kutunda sampai si sulung masuk SD dan kebutuhan ruangnya jelas. Tahun ini aku tidak melamar ke mana-mana; aku mau fokus berkembang di PNS supaya naik ke Ahli Muda seperti Dimas. Waktu jaringan sedikit kutambah, sisanya untuk keluarga. Pengaturan uang tetap, karena memang sudah berjalan baik."
+}

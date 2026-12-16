@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 43,
+    "belajar_skill": 12,
+    "bahasa_inggris": 3,
+    "sampingan": 16,
+    "jaringan": 10,
+    "istirahat_keluarga": 16,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1087"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 28,
+      "sbn": 32,
+      "rdpt": 0,
+      "saham": 22,
+      "emas": 8,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": true
+  },
+  "jurnal": "Tahun ini aku akhirnya naik level. Aku diterima sebagai Mid Product Designer di Jakarta, peringkat satu dari 15 pelamar, dan gajiku sekarang Rp20,4 jt. Kerja keras membangun portofolio bertahun-tahun akhirnya terbayar. Kekayaan kami pun tembus Rp1 miliar. Tapi kabar sedihnya, orang tuaku sakit dan ada tagihan pengobatan Rp103,8 jt yang tidak ditanggung BPJS. Aku tidak ragu sedikit pun: tagihan itu kubayar penuh. Untuk inilah aku menabung selama ini, dan mereka sudah membiayaiku kuliah. Kiriman bulanan juga kunaikkan jadi Rp1 jt. Karena gajiku naik jauh dan tabungan kami kuat, aku dan Rizky sepakat mulai mencoba punya anak kedua. Anak pertama sudah tiga tahun, dan satu gaji sekarang cukup untuk empat orang dengan gaya hidup hemat. Kami juga akan liburan domestik sekali, hadiah kecil untuk keluarga. Waktu untuk keluarga kutambah. Kami tetap mengontrak karena harga rumah malah turun. Untuk karier, aku cuma melamar satu posisi Senior/Art Director sebagai tembakan jauh. Emas turun 9%, jadi porsinya sedikit kunaikkan lagi."
+}

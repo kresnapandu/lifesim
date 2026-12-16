@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 14,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1062", "L2040-1063"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {"sbn": 30},
+    "beli": [
+      {"jenis": "apartemen", "tipe": "apartemen_2br", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 50, "tenor": 10, "dihuni": true, "syariah": false}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaanku menembus Rp1 miliar. Rasanya sulit dipercaya untuk anak kos yang dulu menganggur di rumah orang tua. Pindah ke kos AC dan makan lebih layak ternyata menaikkan kebahagiaanku dari 66 ke 70, dan tabunganku tetap tumbuh deras. Di law firm top aku peringkat 2 dari 24 untuk Mid Associate, nyaris sekali, tapi tahun ini lowongannya tidak ada. Junior Associate gajinya di bawah gajiku sekarang, jadi kulewati. Aku tetap mencoba Legal Counsel Jakarta dan kota asal. Keputusan terbesarku: setelah enam tahun di Jakarta dan karier yang stabil, aku membeli apartemen 2BR di pinggiran Jakarta dengan DP 50% dan KPR 10 tahun. Cicilannya ringan dibanding gajiku, dan kalaupun nanti aku pindah ke kota asal, apartemen itu bisa disewakan. Aku ingin punya tempat sendiri yang aman dan cukup luas kalau suatu saat berkeluarga. Sebagian SBN kujual untuk DP. Uang baru 10% kuarahkan untuk mempercepat pelunasan."
+}

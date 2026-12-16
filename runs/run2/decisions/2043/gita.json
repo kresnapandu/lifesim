@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 10,
+    "bahasa_inggris": 2,
+    "sampingan": 12,
+    "jaringan": 14,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"deposito": 400000000},
+    "beli": [
+      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 100, "tenor": 0, "dihuni": true, "syariah": false}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini rasanya semua kepingan hidupku jatuh di tempat yang pas. Aku diterima sebagai Art Director di kota menengah, peringkat satu, dan gajiku sekarang Rp26,8 jt. Anak kedua kami lahir sehat, dan Rizky akhirnya bekerja lagi dengan gaji Rp30,5 jt. Kami juga lebih dekat dengan orang tuaku yang sudah pensiun. Kekayaan kami hampir Rp1,8 miliar. Selama di Jakarta aku selalu menolak membeli rumah karena hitungannya tidak masuk akal. Di sini lain ceritanya. Rumah kecil di pinggiran harganya Rp468 jt, sementara bunga deposito cuma sekitar 4%. Membeli tunai hampir setara biaya sewa, dan anak-anak butuh rumah yang tetap. Jadi tahun ini kami membeli rumah kecil baru secara tunai, tanpa KPR, dengan sebagian deposito. Dua anak sudah cukup, jadi kami berhenti mencoba punya anak. Aku tidak melamar ke mana-mana karena posisi ini sudah sesuai harapanku. Waktu untuk keluarga dan membangun jaringan di kota baru kutambah. Dana darurat kembali 6 bulan, dan porsi saham untuk uang baru sedikit kunaikkan."
+}

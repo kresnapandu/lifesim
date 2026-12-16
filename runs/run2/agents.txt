@@ -35,3 +35,30 @@ eka a8f0066bbdcdc71e4
 fajar ac3eaa11970536324
 gita abcfbcf7b14ae7a65
 hadi ac0894be0e107e6f9
+# generasi 5 (mulai 2041)
+andi abfb8d33bbcc52f2a
+bunga a0bcbee6cadf60d2e
+citra a734dc7454e69da2b
+dimas a4f62b0fae9efa905
+eka a771a45a1c9b38b59
+fajar a5cc8e04a4937a9a6
+gita af589a674e0ae0cfc
+hadi a9d39f5f05ab8de4c
+# generasi 6 (mulai 2044)
+andi a7cf930b15716b173
+bunga aa0125864e8f247eb
+citra a779e1c1c8e28c329
+dimas ab6d6b36816da1dc3
+eka a7ebed555078beb99
+fajar a00f4844aa9f4bd04
+gita aea8294b090932405
+hadi a4517f5af9f8dc5ef
+# generasi 7 (mulai 2047)
+andi ab3ecd6d46cccb545
+bunga af41bc681657aa85c
+citra ab391ceefb35ab2d7
+dimas ad22a0af190ff598c
+eka a8122d2578e9ead5a
+fajar abd8c7740b8d7f410
+gita a25f9b7a829c87c5a
+hadi aace6d9f75f605340

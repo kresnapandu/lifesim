@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 6,
+    "bahasa_inggris": 2,
+    "sampingan": 1,
+    "jaringan": 4,
+    "istirahat_keluarga": 35,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 5,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"emas": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 39, tahun terakhir sebelum kepala empat. Hidupku tenang: stres 8, kebahagiaan 87, Rani dan anak-anak yang berumur 14 dan 11 tahun akur, dan aku tetap aman di PNS walau resesi dan PHK masih berlangsung. Tapi ada pelajaran kecil. Tahun lalu aku menaikkan makan ke 'nyaman', dan ternyata biaya makan hampir dua kali lipat, Rp11,6 juta sebulan, sampai uang masuk dan keluar nyaris impas. Kebahagiaan kami tidak berubah karena itu, jadi aku kembali ke makan hemat. Liburan dan sedekah tetap. IHSG jatuh 34% sementara emas naik 29%. Seperti dulu saat kuliah, aku tidak menjual saham di harga murah. Sebaliknya, aku menjual 15% emas yang sedang tinggi dan mengarahkan tabungan baru sedikit lebih banyak ke saham untuk dana kuliah anak-anak yang sebentar lagi tiba. Aku tidak melamar ke mana pun. Keamanan, keluarga, dan hidup tanpa utang sudah cukup bagiku."
+}

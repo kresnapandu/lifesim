@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 26,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 10,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaan bersih kami sekarang Rp2,27 miliar, tanpa utang. Gajiku naik ke Rp31,5 juta dan Tomi Rp22,1 juta. Stresku cuma 12, kesehatan prima, dan anak-anak sudah 9 dan 7 tahun. Bitcoin anjlok 76% lagi, dan aku makin yakin dengan sikapku selama ini. Aku tidak melihat alasan untuk mengubah hal besar. Lowongan Finance Manager memang menggoda, tapi dulu aku pernah peringkat terakhir, dan yang lebih penting, ketenangan serta waktu bersama anak-anak jauh lebih berharga. Aku tetap di DJP. Satu penyesuaian kecil: BI-Rate cuma 3,75%, jadi deposito hampir tidak memberi imbal riil. Porsinya kuturunkan ke 10% dan saham kunaikkan ke 30% untuk dana pendidikan dan pensiun yang horizonnya masih panjang, sementara SBN dan emas tetap jadi penyangga. Apartemen 2 kamar masih cukup untuk kami, jadi aku tidak mau membeli rumah tapak yang rawan banjir. Orang tuaku makin tua, jadi kirimannya kunaikkan ke Rp2,5 juta, dan sedekah sedikit kutambah sebagai rasa syukur. Liburan keluarga ke Asia Tenggara tetap jalan."
+}

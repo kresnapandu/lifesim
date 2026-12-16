@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 5,
+    "istirahat_keluarga": 21,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 15
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang, dan aku bersyukur karena tidak ada kabar buruk. Gajiku Rp20,3 juta, Lestari Rp9,5 juta, dan kekayaan kami Rp1,17 miliar. Tidak ada penipuan lagi; aturan ketatku dengan Lestari ternyata bekerja. Si sulung sudah tujuh tahun dan adiknya empat tahun, keduanya sehat dan ceria. Karena itu aku tidak mengubah banyak hal: tetap PNS di kotaku, tidak melamar ke mana pun, waktu keluarga tetap banyak. Ada tiga penyesuaian. Pertama, BPJS kunaikkan ke kelas 1, karena dengan dua anak kecil dan orang tua yang menua, layanan kesehatan yang lebih baik itu penting dan biayanya kecil. Kedua, bunga deposito sekarang lebih rendah dari bunga KPR 5%, jadi sebagian tabungan baru kupakai untuk mencicil pelunasan KPR lebih cepat, dan porsi deposito dan tunai kukurangi. Ketiga, Ayah dan Ibu makin tua, jadi kiriman bulanan kunaikkan ke Rp1,5 juta. Lestari setuju dengan semuanya."
+}

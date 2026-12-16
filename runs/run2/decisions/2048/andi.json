@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 44,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 6,
+    "jaringan": 11,
+    "istirahat_keluarga": 24,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 55,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"emas": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 39, tahun terakhir sebelum 40. Resesi berlanjut dan IHSG jatuh 34%, sehingga kekayaanku sedikit turun ke sekitar Rp5,8 miliar. Anehnya aku tenang. Aku sudah melihat IHSG jatuh berkali-kali sejak kuliah, dan dulu justru mencicil saat murah yang membuatku sampai di sini. Emas naik 29% dan kini hampir seperlima hartaku, sedangkan saham turun ke sekitar 34%. Jadi aku menyeimbangkan ulang: jual 20% emas, dan uang baru kuarahkan lebih banyak ke saham selagi harganya jatuh, sisanya ke SBN. Dana darurat dua belas bulan tetap kujaga. Di tengah gelombang PHK aku tidak melamar ke mana pun; posisiku sebagai Senior Engineer di bank stabil dan lowongan yang ada tidak lebih baik. Kiriman ke ibu kunaikkan jadi Rp4 jt karena ayah-ibu makin tua dan aku mampu. Melihat ke belakang, dari pengangguran di rumah ibu sampai hidup aman seperti sekarang, aku bersyukur. Satu-satunya yang kurang masih sama: seseorang untuk berbagi. Aku belum menyerah."
+}

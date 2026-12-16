@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 4,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"emas": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2800000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini umurku 39, tahun terakhir sebelum kepala empat. Resesi masih berlanjut dan IHSG jatuh 34%, tapi keluarga kami baik-baik saja. Gajiku naik ke Rp27,1 juta, dan yang paling membuatku lega, Lestari sudah bekerja lagi dengan gaji Rp8,3 juta. Ayah dan Ibu menerima Rp2,8 juta tiap bulan, cukup untuk kebutuhan mereka, dan janji itu tetap kujaga. Kekayaan kami sedikit turun ke Rp1,74 miliar karena saham, tapi aku tidak panik. Dulu waktu saham naik tinggi aku mengunci untung, jadi sekarang saat emas naik 29% dan saham murah, aku melakukan kebalikannya: menjual seperlima emas, lalu tabungan baru lebih banyak kuarahkan ke saham secara bertahap. Semua lewat aplikasi resmi dan sudah kubicarakan dengan Lestari. Karier tidak kuubah, aku tetap guru PNS di kotaku. Les sore sedikit kukurangi dan waktu keluarga kutambah, karena anak-anak cepat sekali besar dan itulah kebahagiaan yang paling ingin kujaga."
+}

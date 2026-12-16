@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 6,
+    "bahasa_inggris": 2,
+    "sampingan": 1,
+    "jaringan": 4,
+    "istirahat_keluarga": 35,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 5,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku menikah dengan Rani dalam resepsi sederhana, persis seperti yang kujanjikan. Rumah kecil kami kini berisi empat orang dan terasa hangat; stresku cuma 10 dan kebahagiaanku 86. Aku juga menerima warisan Rp440 juta. Rasanya campur aduk, karena warisan selalu datang bersama kehilangan, dan itu membuatku makin ingin menjaga keluarga yang masih ada. Kekayaanku sekarang Rp1,6 miliar. Ekonomi kembali resesi dan PHK di mana-mana, jadi aku sangat bersyukur ada di PNS. Lowongan manajer bergaji tinggi tidak kulirik; keamanan lebih berharga. Aku dan Rani sudah bicara soal anak, dan kami sepakat mencurahkan perhatian untuk dua anakku yang sedang menuju remaja. Rumah kecil ini masih cukup, dan harga rumah sedang turun, jadi aku tidak buru-buru pindah. Alokasi uang tetap karena sudah seimbang. Satu hal kecil kuubah: makan sedikit lebih nyaman dan sedekah naik jadi 2%, karena kami mampu dan hidup juga perlu dinikmati serta dibagi. Waktu untuk keluarga kutambah."
+}

@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 14,
+    "jaringan": 10,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1003", "L2042-1007"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 60,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 33 dan kekayaanku sudah sekitar Rp2,4 miliar. Menjual seperempat saham tahun lalu ternyata tepat waktu: porsinya sekarang sekitar 44%, jauh lebih seimbang, dan SBN tumbuh jadi bantalan yang tenang. Emas naik 26%, jadi porsi uang baru untuk emas kukurangi dan sebagian kugeser ke saham yang kenaikannya cuma 9%. Lamaran kemarin belum tembus, tapi Senior Engineer bank Jakarta berakhir di peringkat empat dari tiga belas, jadi aku makin dekat. Tahun ini aku melamar lagi ke posisi itu, plus Senior startup sebagai tembakan jauh. Remote Engineer kali ini lokasinya di kota menengah, sedangkan rumah FLPP-ku wajib kutempati, jadi kulewatkan. Waktu sampingan tetap tinggi karena portofolio masih kelemahanku. Aku senang Gita sudah kerja lagi sebagai desainer. Kiriman Rp2 jt ke ibu tetap jalan. Hidupku stabil dan aku bahagia, walau masih berharap bertemu seseorang."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 10,
+    "jaringan": 5,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini anak pertama kami lahir, dan rasanya semua capek terbayar setiap kali melihatnya tertawa. Lestari luar biasa menjaganya. Keuangan juga membaik setelah tahun lalu sempat kaget: uang masuk Rp174 juta, pengeluaran Rp131,7 juta, jadi berhemat dan les sore ternyata berhasil. Kekayaanku sekarang Rp376 juta. Seleksi PNS gagal lagi, peringkat 27 dari 77. Tahun ini tidak ada formasi guru PNS di kotaku, dan aku tidak mau melamar ke kabupaten atau Jakarta karena rumah FLPP kami wajib dihuni dan Ayah Ibu dekat di sini. Posisi PPPK-ku sudah aman, jadi aku memilih fokus mengajar dan keluarga. Waktu untuk keluarga sedikit kutambah, jaringan sedikit kukurangi. Untuk anak kedua kami sepakat menunggu dulu sampai si kecil lebih besar dan tabungan pendidikan lebih kuat. Kas sudah cukup tebal, jadi porsi tunai di tabungan baru kukurangi dan kupindah ke SBN. Kiriman Rp1 juta ke Ibu tetap jalan, itu janjiku."
+}

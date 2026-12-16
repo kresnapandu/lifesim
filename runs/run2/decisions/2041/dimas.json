@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 3,
+    "sampingan": 3,
+    "jaringan": 4,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir di awal tahun, dan rumah kecil kami sekarang ramai oleh tangis bayi dan tawa si sulung yang sudah lima tahun. Kekayaanku menembus Rp1 miliar, terutama karena IHSG melonjak 78%. Angka itu membuatku bersyukur, tapi juga waspada. Saham sekarang hampir 40% dari kekayaanku, jadi seperti dulu setelah lonjakan besar, 20% saham kujual untuk mengamankan untung dan mengembalikan porsinya ke tempat semula. Lamaran Remote Engineer gagal lagi, kali ini peringkat terakhir. Aku menerima kenyataan: tanpa portofolio aku tidak bersaing di sana, dan gaji PNS Ahli Madya sudah cukup untuk hidup tenang. Apalagi AI sedang memangkas banyak posisi swasta. Jadi tahun ini aku tidak melamar ke mana pun. Waktu sampingan dan bahasa Inggris kukurangi, dan waktu untuk keluarga kutambah karena ada bayi di rumah. Dua anak sudah cukup bagi kami, jadi kami berhenti mencoba punya anak. Orang tuaku makin sepuh, jadi kirimanku naik jadi Rp2 juta. Gaya hidup tetap hemat, dan KPR 5% tidak dipercepat."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 14,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2043-1065", "L2043-1070", "L2043-1071"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku pindah ke perusahaan baru sebagai Legal Officer dengan peringkat satu, dan gajiku naik ke Rp39 juta. Apartemenku juga sudah lunas, jadi aku benar-benar bebas utang. Kekayaanku Rp2,2 miliar, dan kebahagiaanku naik ke 76. Liburan ke Asia Tenggara ternyata menyenangkan tanpa mengganggu tabungan, jadi kuteruskan. Karena KPR sudah lunas, porsi pelunasan utang kualihkan ke saham dan SBN. IHSG turun 5% tahun lalu, jadi justru ini waktu yang baik untuk menambah saham bagi jangka panjang. Untuk Mid Associate law firm top, aku sudah tiga kali peringkat 2. Menyakitkan, tapi aku akan terus mencoba. Aku juga melamar Legal Counsel Jakarta dan Legal Counsel di kota asal, supaya bisa dekat orang tua yang makin tua. Legal Officer Jakarta kulewati karena gajinya tidak jauh di atas gajiku sekarang, dan baru setahun di tempat baru. Kiriman ke orang tua kunaikkan ke Rp2 juta. Aku masih lajang dan tetap terbuka bertemu orang yang cocok."
+}

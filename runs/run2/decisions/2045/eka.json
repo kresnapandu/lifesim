@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun terbaik dalam hidupku. Aku menikah dengan Arif, akhirnya diterima sebagai Legal Counsel di Jakarta dengan peringkat satu, dan gajiku melonjak ke Rp89,6 juta. Di akhir tahun anak pertama kami lahir. Kebahagiaanku naik ke 86, dan kekayaan kami Rp3,7 miliar. IHSG naik 36%, jadi saham sekarang lebih dari separuh portofolio. Pelajaran lama: jangan serakah setelah pasar naik tinggi, apalagi ekonomi melambat dan perusahaan mulai efisiensi. Jadi aku jual 20% saham dan uang baru lebih banyak ke SBN dan deposito. Dengan bayi dan kami berdua bekerja, aku memakai ART supaya anak terurus dan aku tidak kelelahan. Biayanya kecil dibanding gajiku. Waktu untuk keluarga kutambah banyak, dan aku tidak melamar ke mana-mana karena baru setahun di posisi ini. Kami masih ingin anak kedua selagi umurku memungkinkan. Apartemen 2BR masih cukup, jadi rumah tapak kutunda. Kiriman untuk orang tua kunaikkan ke Rp3 juta."
+}

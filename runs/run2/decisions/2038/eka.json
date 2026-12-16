@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 14,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1074", "L2038-1075", "L2038-1071", "L2038-1077", "L2038-1076"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaanku sekarang Rp531 juta, padahal IHSG turun 5%. Emas yang naik 20% menahan portofolioku, dan aku senang pembagian aset yang seimbang ternyata bekerja. Gajiku naik ke Rp17 juta, tapi semua lamaran gagal lagi. Yang paling menyakitkan, untuk Jaksa kota asal aku peringkat 9 dari 145 padahal kursinya 6. Nyaris lagi, seperti dulu. Sekarang aku sudah dua tahun di level Legal Officer dan tujuh tahun bekerja, jadi menurutku sudah waktunya mencoba Legal Counsel lagi. Urutanku: Legal Counsel Jakarta yang pesaingnya cuma sembilan, Legal Counsel kota asal, Legal Officer Jakarta dengan rentang gaji di atasku, Jaksa kota asal sekali lagi karena aku sudah dekat, lalu Legal Counsel daerah. Kalau gagal, aku tetap di sini dan terus menabung. Alokasi investasi tidak kuubah. Aku masih menunda beli rumah karena kota tinggalku belum pasti. Satu hal kecil kuubah: tahun ini aku mau liburan domestik sekali. Sudah bertahun-tahun aku tidak liburan, dan aku butuh jeda tanpa harus kembali boros."
+}

@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 5,
+    "istirahat_keluarga": 21,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {
+      "saham": 20
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun lagi lewat dengan tenang. Gajiku Rp21,1 juta, Lestari Rp9,9 juta, anak-anak sehat. Si sulung sudah delapan tahun dan adiknya mulai sekolah. Kekayaan kami melonjak ke hampir Rp1,5 miliar karena IHSG naik 36% dan emas naik 25%. Sekarang saham kembali hampir 37% dari kekayaan kami, jauh di atas rencanaku. Aku ingat pelajaran 2041: kenaikan setinggi ini bisa berbalik, apalagi berita bilang pasar bergejolak dan ekonomi melambat. Jadi aku menjual seperlima saham untuk mengunci sebagian keuntungan. BI-Rate naik ke 5,75%, jadi SBN dan deposito kembali menarik, dan bunganya sudah setara KPR FLPP 5%. Karena itu porsi pelunasan KPR kuturunkan dan porsi SBN kunaikkan. Selebihnya tetap: aku PNS di kotaku, tidak melamar ke mana pun, waktu keluarga banyak, BPJS kelas 1, dan kiriman Rp1,5 juta ke Ayah dan Ibu tetap jalan. Semua ini sudah kubicarakan dengan Lestari sesuai aturan kami."
+}

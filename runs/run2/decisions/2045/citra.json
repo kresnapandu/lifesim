@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 26,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 10,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "saham": 15
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IHSG naik 36% dan emas 25%, jadi kekayaan bersih kami melonjak ke Rp2,8 miliar. Rasanya seperti mimpi. Tapi laporan juga menyebut ekonomi melambat, pasar bergejolak, dan perusahaan mulai efisiensi. Saham kami sekarang Rp855 juta, sekitar 40% aset keuangan, dan porsi itu terlalu besar untuk keluarga dengan dua anak yang biaya kuliahnya akan datang dalam delapan sampai sepuluh tahun. Aku belajar dari 2041: jangan serakah saat pasar sedang euforia. Jadi aku menjual 15% saham untuk mengunci untung. BI-Rate naik ke 5,75%, sehingga SBN sekarang memberi imbal yang lumayan pasti. Porsi SBN kunaikkan ke 35% dan saham kukembalikan ke 25%. Karier tetap di DJP. Di tengah perusahaan yang berhemat, status PNS adalah ketenangan, dan stresku cuma 12. Gaya hidup tetap hemat, kiriman ke orang tua tetap Rp2,5 juta, dan liburan keluarga tetap jalan karena anak-anak sedang di usia yang paling menyenangkan untuk diajak jalan-jalan."
+}

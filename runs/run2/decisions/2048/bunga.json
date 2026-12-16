@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 5,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 10,
+      "sbn": 40,
+      "rdpt": 5,
+      "saham": 40,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"emas": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi berlanjut. IHSG jatuh 34% dan saham kami ikut terpangkas, sementara emas justru naik 29%. Kekayaan kami tetap sekitar Rp1,66 miliar, dan itu terasa menenangkan. Kali ini diversifikasi benar-benar menyelamatkan kami. Gajiku naik ke Rp30,8 jt, aku sehat, stres cuma 7, dan kebahagiaanku 89. Si sulung delapan tahun, adiknya lima. Ada lowongan Dokter Umum Senior swasta di kota ini, tapi di tengah gelombang PHK aku tidak mau menukar kepastian PNS dengan gaji yang belum tentu lebih tinggi. Sesuai kebiasaanku, aku tidak panik menjual saham di harga bawah. Emas yang melonjak kujual 15%, lalu sisa uang terus kuarahkan ke saham dan SBN supaya aku membeli saat harga murah. Uang ini untuk pendidikan anak-anak belasan tahun lagi, jadi aku bisa sabar. Dana darurat enam bulan, ART, asuransi, dan kiriman Rp3 jt untuk ayah ibu tetap jalan. Menjelang umur 40, aku merasa hidupku sudah utuh: pekerjaan yang bermakna, rumah tanpa utang, keluarga yang hangat, dan orang tua yang terurus."
+}

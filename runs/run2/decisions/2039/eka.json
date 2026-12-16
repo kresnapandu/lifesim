@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 14,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2039-1064", "L2039-1065", "L2039-1058", "L2039-1066"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini lompatan besar. Aku diterima sebagai Legal Officer di perusahaan baru di Jakarta, peringkat satu dari sepuluh, dan gajiku langsung naik dari Rp17 juta ke Rp28 juta, sekarang Rp29,3 juta. Kekayaanku menembus Rp790 juta. Tapi untuk Legal Counsel aku masih di urutan bawah, jadi realistisnya aku perlu satu atau dua tahun lagi membuktikan diri di tempat baru. Tetap kucoba Legal Counsel Jakarta, kota asal, Mid Associate law firm top, dan Legal Counsel daerah, tanpa berharap banyak. Aku sudah 30 tahun dan sebelas tahun tinggal di kos sempit tanpa AC. Dengan gaji sekarang, pindah ke kos AC dengan kamar mandi dalam dan makan lebih layak tidak akan mengganggu tabungan, dan kesehatanku perlu dijaga. Hiburan tetap hemat karena aku tahu itu tidak membuatku lebih bahagia. Kiriman untuk orang tua kunaikkan jadi Rp1 juta. Mereka makin tua, dan aku sekarang mampu. Rumah masih kutunda sampai jelas aku menetap di mana. Investasi tetap seimbang di instrumen resmi."
+}

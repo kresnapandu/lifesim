@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 26,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 5,
+      "sbn": 40,
+      "rdpt": 10,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"emas": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Ekonomi resmi resesi lagi: PDB minus 2,5%, PHK besar di banyak sektor, dan IHSG turun 8%. Tapi kekayaan bersih kami tetap naik ke Rp3,42 miliar, terutama karena emas naik 15%. Gajiku sekarang Rp34,9 juta dan Tomi Rp25 juta. Di tengah PHK seperti ini aku makin bersyukur jadi PNS, jadi aku sama sekali tidak melamar ke swasta. Emas sekarang hampir Rp595 juta, sekitar seperlima aset keuangan, padahal tahun lalu sudah kupangkas. Aku menjual 15% lagi untuk mengunci untung. Saham tidak kujual. Belajar dari 2028 dan 2043, aku tidak panik saat pasar turun. Justru porsi saham untuk sisa uang kunaikkan ke 30% supaya aku membeli selagi harganya lebih murah, dan porsi deposito kuturunkan ke 5% karena simpanan deposito kami sudah besar. SBN tetap 40% untuk dana kuliah anak-anak yang mulai dekat. Anak sulung sekarang SMP dan tetap di sekolah negeri. Orang tuaku makin tua dan resesi pasti terasa bagi mereka, jadi kirimannya kunaikkan ke Rp3,5 juta. Selebihnya tetap: hemat, tenang, dan banyak waktu untuk keluarga."
+}

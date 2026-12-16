@@ -1,0 +1,72 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 5,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 10,
+      "sbn": 40,
+      "rdpt": 5,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "saham": 15,
+      "emas": 15
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku belajar pelajaran yang memalukan. Di bulan kedua aku tertipu investasi bodong online dan rugi Rp32,7 jt. Aku yang selama ini merasa rasional ternyata bisa lengah juga. Aku marah pada diriku sendiri, tapi kerugiannya masih bisa kutanggung, dan aku berjanji hanya menaruh uang di instrumen resmi yang kupahami: SBN, deposito bank, reksa dana terdaftar, saham, dan emas. Di luar itu, pasar justru sedang bagus: saham naik 36% dan emas 25%, jadi kekayaan kami naik ke Rp1,43 miliar. Seperti kebiasaanku, aku tidak serakah. Aku menjual 15% saham dan 15% emas untuk mengunci untung, lalu memindahkannya ke SBN karena BI-Rate naik ke 5,75% dan imbalnya kembali menarik. Ekonomi melambat dan perusahaan mulai efisiensi, jadi aku bersyukur posisiku PNS. Kariernya tidak kuubah. Dengan dua anak kecil, aku menambah asuransi kesehatan swasta untuk keluarga sebagai pelindung tambahan. ART tetap, karena waktu bersama anak-anak terasa jauh lebih berharga. Kiriman Rp3 jt untuk ayah ibu tetap jalan."
+}

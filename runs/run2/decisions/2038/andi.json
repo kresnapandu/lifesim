@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 15,
+    "jaringan": 10,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1003", "L2038-1006", "L2038-1009"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 45,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 29. Tahun lalu semua lamaranku gagal, bahkan peringkat terbawah untuk Senior Engineer. Tamparan yang berguna: lompatan ke senior dan startup ternyata masih terlalu jauh dengan portofolio cuma 32. Gajiku naik ke Rp17,7 jt dan kekayaanku sekitar Rp718 jt, jadi aku tidak perlu terburu-buru. Tahun ini aku kembali realistis: prioritas Mid Engineer di bank Jakarta yang pesaingnya sedikit dan pernah nyaris kutembus, lalu Senior bank dan Mid startup sebagai percobaan. Remote bergaji besar tetap menggoda, tapi aku harus menempati rumah FLPP-ku. Waktu sampingan kunaikkan untuk membangun proyek nyata, karena portofolio adalah kelemahan terbesarku. Emas sudah naik 20%, jadi porsi uang baru untuk emas kukurangi dan deposito kuhentikan karena kas plus deposito sudah jauh melebihi dana darurat; sisanya ke SBN dan saham yang sedang turun. Kiriman ke ibu tetap jalan. Aku senang Gita sudah kerja lagi. Dan aku masih berharap bertemu seseorang."
+}

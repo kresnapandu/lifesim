@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 26,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 5,
+      "sbn": 40,
+      "rdpt": 10,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"emas": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini berat. Resesi berlanjut, IHSG anjlok 34%, dan Tomi kehilangan pekerjaannya. Aku kembali menjadi satu-satunya penopang keluarga, seperti di tahun-tahun awal pernikahan kami. Untungnya kami tidak punya utang, dana darurat penuh, dan kekayaan bersih masih Rp3,48 miliar karena emas naik 29%. Aku tidak panik. Saham tidak kujual, karena menjual setelah turun 34% sama saja mengunci kerugian, dan sisa uang tetap 30% ke saham selagi murah. Emas sekarang setara dengan saham, jadi aku menjual 20% emas untuk mengunci untung dan menyeimbangkan lagi ke SBN. Dengan satu gaji, aku menyesuaikan pengeluaran. Tomi sekarang di rumah, jadi kami berhenti memakai ART dan menghemat hampir Rp6 juta sebulan, dan liburan cukup domestik dulu. Aku sempat melihat lowongan Finance Manager bergaji besar, tapi dulu aku pernah peringkat terakhir, dan di tengah resesi status PNS adalah ketenangan. Aku tetap di DJP. Kiriman ke orang tua tetap Rp3,5 juta. Umurku hampir 40, dan aku bersyukur hidupku aman, tenang, dan penuh keluarga."
+}

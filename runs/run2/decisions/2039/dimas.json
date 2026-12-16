@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 5,
+    "jaringan": 3,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lamaran Remote Engineer tahun lalu gagal telak: aku peringkat 59 dari 60 pelamar. Awalnya malu, tapi pelajarannya jelas. Skill dan bahasa Inggris saja tidak cukup kalau portofolioku masih nol. Perusahaan luar negeri ingin melihat bukti karya, bukan sekadar jabatan PNS. Jadi tahun ini aku tidak melamar ke mana pun. Sebagian kecil waktu belajar kualihkan ke proyek sampingan supaya pelan-pelan aku punya portofolio nyata, tanpa mengorbankan waktu dengan Dewi dan anak kami yang sekarang tiga tahun. Keuangan stabil: kekayaanku Rp625 juta. Tapi surplus tahun lalu tipis, hanya sekitar Rp10 juta, karena asuransi dan makan naik. Asuransi tetap kupertahankan, karena aku satu-satunya pencari nafkah dan ketenangan itu sepadan harganya. Kas menganggur kukurangi dan porsi SBN kutambah, karena dana daruratku sudah lebih dari cukup. Gaya hidup tetap hemat, KPR 5% tidak dipercepat, dan kiriman untuk orang tua tetap jalan. Hidupku tenang dan bahagia, dan itu yang terpenting."
+}

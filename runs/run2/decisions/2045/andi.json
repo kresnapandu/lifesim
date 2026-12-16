@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 44,
+    "belajar_skill": 11,
+    "bahasa_inggris": 6,
+    "sampingan": 9,
+    "jaringan": 10,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 65,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "saham": 15
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya tembus! Peringkat satu dari tiga belas, dan sekarang aku Senior Engineer di bank Jakarta yang baru dengan gaji Rp69,2 jt, dua kali lipat dari sebelumnya. Lamaran startup juga peringkat satu, tapi aku memilih bank yang lebih stabil. Kekayaanku sekarang sekitar Rp4,26 miliar. IHSG naik 36% sehingga saham kini lebih dari separuh hartaku, padahal ekonomi melambat dan perusahaan mulai efisiensi. Aku masih ingat IHSG jatuh berkali-kali waktu aku kuliah, jadi aku jual 15% saham dan uang baru kuarahkan lebih banyak ke SBN yang imbal hasilnya naik; emas yang naik 25% juga kukurangi porsinya. Dana darurat kunaikkan ke sembilan bulan. Tahun ini aku tidak melamar ke mana pun: baru setahun di tempat baru, aku ingin membuktikan diri, jadi waktu kerja utama kutambah. Kiriman ke ibu kunaikkan jadi Rp3 jt karena aku mampu dan ayah-ibu makin tua. Eka sudah menikah; tinggal aku yang lajang. Waktu istirahat dan bertemu orang kutambah lagi, semoga tahun ini aku bertemu seseorang."
+}

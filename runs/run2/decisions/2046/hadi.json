@@ -1,0 +1,84 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 5,
+    "istirahat_keluarga": 21,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "deposito": 300000000,
+      "saham": 20,
+      "emas": 20
+    },
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_kecil",
+        "kota": "kota_menengah",
+        "zona": "pusat",
+        "kondisi": "baru",
+        "dp_persen": 100,
+        "tenor": 10,
+        "dihuni": true,
+        "syariah": false
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun lalu rumah kecil kami kebanjiran di bulan kesembilan. Biaya perbaikannya Rp10,5 juta, tapi yang lebih membekas adalah wajah anak-anak saat air masuk ke kamar mereka. Sejak 2041 aku bilang akan memikirkan pindah rumah saat anak-anak lebih besar. Sekarang mereka sembilan dan enam tahun, dan kekayaan kami Rp1,7 miliar. Setelah berbicara panjang dengan Lestari, kami memutuskan pindah ke rumah kecil di pusat kota. Rumah itu lebih aman dari banjir, lebih dekat ke sekolah dan tempat kerja, dan tetap dekat Ayah Ibu. Kami membelinya tunai tanpa KPR baru, dari deposito, seperlima saham yang naik lagi, dan sebagian emas yang naik 18%. Rumah FLPP kami jual karena tidak boleh disewakan dan sudah berjasa sepuluh tahun. Harganya sekitar 40% kekayaan, tapi ini tempat anak-anak tumbuh, dan sisanya masih lebih dari satu miliar. Hal lain tetap: PNS, tidak melamar, waktu keluarga banyak, kiriman Rp1,5 juta ke orang tua."
+}

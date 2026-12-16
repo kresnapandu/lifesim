@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 6,
+    "bahasa_inggris": 1,
+    "sampingan": 6,
+    "jaringan": 8,
+    "istirahat_keluarga": 35,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini adalah tahun terberat dalam hidupku. Aku sakit berat lagi di bulan ketiga. Untung asuransi baru dan BPJS menanggung hampir semuanya, jadi aku hanya membayar Rp9 jt. Lalu di bulan kelima aku dan Rizky bercerai. Harta kami dibagi dua, dan kekayaanku turun ke Rp1,5 miliar. Sekarang aku ibu tunggal dengan anak berumur delapan dan tiga tahun. Kesehatanku turun, kebahagiaanku juga. Tapi aku masih punya pekerjaan yang stabil, rumah tanpa utang, dan orang tua di kota yang sama. Prioritasku tahun ini bukan karier, tapi memulihkan diri dan menjaga anak-anak. Aku tidak melamar ke mana-mana. Waktu sampingan, belajar, dan jaringan kukurangi, lalu waktu istirahat dan keluarga kutambah banyak. Aku memakai ART supaya bisa bekerja tanpa anak-anak terlantar dan tanpa aku sendiri ambruk. Karena sekarang hanya ada satu penghasilan, dana darurat kunaikkan jadi 9 bulan. IHSG naik 36% dan saham sudah lebih dari sepertiga kekayaanku, jadi 15% kujual dan kupindah ke yang lebih aman. Asuransi tetap kupertahankan. Kiriman ke orang tua tetap jalan."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 5,
+    "istirahat_keluarga": 21,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini bercampur. Kabar baiknya, aku naik jabatan jadi Guru Ahli Muda dan gajiku melonjak ke Rp20 juta. Renovasi rumah juga selesai, dan anak-anak sekarang punya kamar sendiri. Kabar buruknya, aku tertipu lagi dalam penipuan online dan rugi Rp57 juta. Aku sangat malu, karena delapan tahun lalu aku sudah bersumpah tidak akan tertipu lagi. Aturanku sekarang lebih ketat: semua transaksi keuangan harus lewat aplikasi resmi bank atau sekuritas yang kuketik sendiri, tidak pernah lewat tautan atau pesan masuk, dan setiap keputusan uang di atas sejuta kubicarakan dulu dengan Lestari. Kekayaan kami tetap tembus Rp1 miliar karena kami menabung lebih dari Rp100 juta setahun. Karena penghasilan naik, makan keluarga kunaikkan ke level nyaman. Anak-anak sedang tumbuh dan butuh gizi yang baik. Hal lain tetap: investasi seimbang, tidak melamar ke mana-mana, waktu keluarga sedikit kutambah, dan kiriman Rp1 juta ke Ibu tetap jalan."
+}

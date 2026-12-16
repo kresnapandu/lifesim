@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 3,
+    "sampingan": 3,
+    "jaringan": 4,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 20},
+    "beli": [
+      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 100, "tenor": 10, "dihuni": true, "syariah": false}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Si sulung sudah delapan tahun dan si bungsu empat. Rumah subsidi kami mulai terasa sesak, dan dua tahun lalu aku berjanji memikirkan rumah lebih besar kalau anak-anak sudah lebih besar. Sekarang waktunya. Kekayaan kami Rp1,4 miliar, surplus tahun lalu sekitar Rp85 juta, dan bunga deposito cuma sekitar 3,75%. Karena itu membeli rumah tunai lebih masuk akal daripada KPR komersial yang nanti mengambang hampir 10%. Keputusan terbesarku tahun ini: menjual rumah FLPP (aturannya melarang disewakan selama KPR berjalan), lalu membeli rumah kecil baru di pinggiran kota yang sama secara tunai. Dananya dari hasil jual rumah lama, kas, deposito, dan 20% saham. Dana darurat enam bulan tetap kujaga. Setelah itu kami tidak punya utang lagi. Karier tetap di PU dan aku tidak melamar ke mana pun. Kiriman Rp4 juta untuk orang tua tetap jalan, dan gaya hidup tetap hemat. Rumah ini untuk anak-anak, bukan untuk gengsi."
+}

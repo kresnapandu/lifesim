@@ -1,0 +1,71 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 5,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 10,
+      "sbn": 45,
+      "rdpt": 5,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "emas": 10
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang dan hangat. Si sulung sudah enam tahun dan mulai masuk SD, adiknya tiga tahun dan sedang lucu-lucunya. Stresku cuma 10, kebahagiaanku 89, dan aku sehat. Kekayaan kami naik ke Rp1,57 miliar. Tapi aku memperhatikan satu hal: pengeluaran rutin naik jadi Rp375 jt, sehingga sisa uang tahun lalu hanya sekitar Rp45 jt. ART, asuransi swasta, dan kebutuhan anak memang berat, tapi semuanya kupilih dengan sadar. ART memberiku waktu untuk anak-anak, dan asuransi melindungi keluarga dari biaya rumah sakit besar. Jadi kupertahankan, sambil menjaga pos lain tetap hemat. Emas naik 18% lagi, jadi aku menjual 10% emas dan mengalihkannya ke SBN yang imbalnya masih menarik di BI-Rate 5,5%. Gelombang AI memangkas banyak pekerjaan administrasi, dan aku bersyukur dokter puskesmas masih dibutuhkan. Lowongan di Jakarta gajinya lebih tinggi, tapi aku tidak mau memindahkan keluarga dan menjauh dari ayah ibu. Karier tidak kuubah, dan kiriman Rp3 jt untuk ayah ibu tetap jalan."
+}

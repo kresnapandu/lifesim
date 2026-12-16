@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 8,
+    "jaringan": 11,
+    "istirahat_keluarga": 23,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "jauh",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 65,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "emas": 15
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 37. Tahun kedua sebagai Senior Engineer di bank baru berjalan tenang, gajiku naik ke Rp73,7 jt dan kekayaanku sekarang sekitar Rp5,3 miliar. Menjual sebagian saham tahun lalu membuat porsinya turun ke sekitar 47%, masih wajar, jadi tidak kujual lagi. Emas naik 18% setelah tahun sebelumnya naik 25%, sehingga porsinya membengkak; aku jual 15% emas dan uangnya masuk ke SBN. AI kembali memangkas posisi desain, dan aku bersyukur dulu meninggalkan jalur itu. Lowongan Senior startup bergaji besar menggoda, tapi gajiku sekarang sudah tinggi dan stabil, jadi tahun ini aku tidak melamar. Aku ingin menikmati hasil kerja kerasku sedikit: untuk pertama kalinya aku mau liburan jauh. Kiriman Rp3 jt ke ibu tetap jalan. Semua temanku sudah punya dua anak, dan aku masih sendiri. Waktu istirahat dan bertemu orang kutambah lagi, karena aku masih berharap bertemu seseorang."
+}

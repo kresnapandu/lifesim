@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 7,
+    "bahasa_inggris": 1,
+    "sampingan": 8,
+    "jaringan": 10,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun setelah perceraian, aku mulai bisa bernapas lagi. Tidak ada sakit berat, stresku turun ke titik terendah dalam bertahun-tahun, dan kesehatan serta kebahagiaanku pelan-pelan pulih. Keputusan memakai ART ternyata tepat. Biayanya Rp52 jt setahun, tapi berkat itu aku bisa bekerja dengan tenang dan tetap punya waktu untuk anak-anak. Kekayaanku naik lagi ke Rp1,8 miliar. Gelombang AI kembali memangkas posisi desain, jadi aku bersyukur posisiku sebagai Art Director tetap aman. Aku tidak mau mempertaruhkan masa kerja empat tahun di sini dengan pindah ke posisi setara, jadi aku tidak melamar ke mana-mana. Tahun lalu pembagian waktuku salah hitung, jadi sekarang kurapikan supaya totalnya pas. Waktu keluarga sedikit kukurangi untuk belajar, proyek sampingan, dan jaringan, supaya skill-ku tidak tertinggal oleh AI. Aku juga mulai membuka hati lagi. Bukan buru-buru mencari suami, hanya tidak lagi menutup diri. Investasi kubiarkan seimbang seperti sekarang. Kiriman ke orang tua tetap jalan."
+}

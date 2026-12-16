@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 10,
+    "jaringan": 5,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2039-1100"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 30 sekarang. Tahun ini tenang: si kecil sudah dua tahun dan mulai cerewet, Lestari sehat, dan aku masih menikmati mengajar. Gajiku naik ke Rp13,8 juta dan kami menabung sekitar Rp38 juta setahun, jadi kekayaan kami Rp437 juta. Akhirnya ada lagi formasi guru PNS di kotaku sendiri, 2 kursi untuk sekitar 33 pelamar. Aku melamar lagi. Gaji awalnya mungkin tidak lebih tinggi dari PPPK, tapi status PNS dan pensiunnya lebih aman untuk keluarga jangka panjang, dan kalau gagal aku tetap punya posisi sekarang. Aku tidak melamar ke luar kota karena rumah FLPP wajib kami huni dan orang tua dekat. Karena keuangan sudah stabil dan dana darurat aman, tahun ini aku ingin sekali liburan domestik sederhana bersama Lestari dan anak kami. Sudah tiga tahun kami tidak liburan, dan kebahagiaan keluarga juga penting. Anak kedua masih kami tunda, investasi tetap seperti biasa, dan kiriman ke Ibu tetap jalan."
+}

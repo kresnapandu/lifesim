@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 57,
+    "belajar_skill": 6,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 29,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "emas": 20
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Di tengah resesi dan gelombang PHK, justru aku naik jabatan jadi Legal Manager dengan gaji Rp117,5 juta. Aku bersyukur sekali, dan sedikit tidak percaya. Kekayaan kami Rp5,3 miliar, kebahagiaanku tetap 89, dan stresku rendah. IHSG anjlok 34%, tapi emas naik 29%, jadi portofolio yang seimbang lagi-lagi menyelamatkanku. Sekarang emas hampir sebesar saham, jadi aku menjual 20% emas, dan uang baru lebih banyak kuarahkan ke saham yang sedang murah. Itu pelajaran lama: jangan serakah setelah naik, jangan panik setelah jatuh. Aku tidak melamar ke mana pun. Semua lowongan Legal Counsel gajinya di bawah gajiku sekarang, dan aku baru di posisi ini, jadi jam kerja kutambah sedikit untuk membuktikan diri. Dana darurat tetap 12 bulan selama PHK masih ramai. Rumah, gaya hidup, dan kiriman untuk orang tua tidak kuubah. Waktu untuk Arif dan anak-anak tetap jadi prioritas. Umurku hampir 40, dan hidup yang tenang ini persis yang dulu kuimpikan."
+}

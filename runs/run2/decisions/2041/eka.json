@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 14,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2041-1070", "L2041-1064", "L2041-1071", "L2041-1067", "L2041-1072"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 30
+    },
+    "jual": {"saham": 30},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IHSG naik 78% dan kekayaanku melonjak ke Rp1,59 miliar. Tapi sahamku sekarang hampir setengah portofolio, terlalu berat sebelah. Pelajaran lama: jangan serakah setelah pasar naik tinggi. Jadi aku jual 30% saham dan alokasi uang baru kuarahkan lebih banyak ke pelunasan KPR. Bunga tetap 7% hanya tinggal sekitar dua tahun, setelah itu mengambang sekitar 10,5%, jadi lebih baik utang itu kukecilkan sekarang selagi ada untung. Sisanya ke SBN dan deposito yang aman. Lamaran Legal Counsel tahun lalu masih di tengah, tapi pengalamanku sudah sepuluh tahun dan tiga tahun di level ini, jadi kucoba lagi: Legal Counsel Jakarta, Mid Associate law firm top yang dulu nyaris, Legal Counsel kota asal dekat orang tua, Legal Officer Jakarta dengan gaji lebih tinggi, dan Legal Counsel daerah. Kalau pindah, apartemen bisa disewakan. Aku mulai pakai asuransi swasta dan naik ke BPJS kelas 1, karena kesehatan adalah aset yang harus dilindungi sekarang aku mampu. Kiriman ke orang tua kunaikkan ke Rp1,5 juta. Aku masih lajang dan tetap terbuka bertemu orang yang cocok."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 43,
+    "belajar_skill": 13,
+    "bahasa_inggris": 8,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1011", "L2040-1008"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 50,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 10},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku naik jadi Senior Engineer dengan gaji Rp29,6 jt, dan kekayaanku sudah lewat Rp1,2 miliar. Kalau kuingat lagi masa menganggur di rumah ibu sembilan tahun lalu, rasanya seperti mimpi. Lamaran startup kemarin cuma peringkat sembilan dari dua puluh dua, jadi aku tidak berlebihan menilai diri. Tahun ini untuk pertama kalinya ada lowongan Remote Engineer di Jakarta. Itu artinya aku bisa melamar tanpa meninggalkan rumah FLPP-ku, dan gajinya bisa dua-tiga kali lipat. Kucoba, bersama Senior startup Jakarta, dan waktu bahasa Inggris kutambah karena kliennya luar negeri. Kalau gagal pun aku senang di posisi sekarang. Saham sudah hampir separuh hartaku setelah IHSG naik 14%, jadi aku jual 10% dan uang baru kuarahkan lebih banyak ke SBN, plus emas yang sedang turun. Tahun ini aku juga ingin liburan ke Asia Tenggara untuk pertama kalinya. Teman-teman sudah berkeluarga semua, jadi aku menambah waktu istirahat dan bertemu orang. Aku masih berharap bertemu seseorang."
+}

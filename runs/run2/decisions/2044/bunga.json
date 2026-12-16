@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 5,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 15,
+      "sbn": 30,
+      "rdpt": 5,
+      "saham": 35,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir di bulan kesebelas. Sekarang rumah kecil kami ramai dengan dua anak, si sulung empat tahun dan adiknya yang baru setahun. Aku sehat, stres hanya 15, dan kebahagiaanku 88. Kekayaan kami Rp1,23 miliar, dan KPR rumah ini akhirnya lunas, rasanya seperti beban yang lama kupikul akhirnya diangkat. Karena tidak ada utang lagi, porsi pelunasan utang kualihkan ke investasi jangka panjang untuk pendidikan anak-anak: SBN dan saham jadi porsi terbesar, ditemani emas, deposito, dan sedikit reksa dana pendapatan tetap. BI-Rate cuma 3,75%, jadi deposito tidak perlu besar. Bitcoin jatuh 76%, dan aku lega tidak pernah menyentuhnya. Dengan dua anak kecil dan aku tetap bekerja, tahun ini kami memakai ART supaya aku dan Rizky punya waktu dan tenaga untuk anak-anak, bukan habis untuk pekerjaan rumah. Keluarga kami sudah lengkap, jadi kami berhenti mencoba punya anak. Karier tidak kuubah: PNS puskesmas stabil, dekat ayah ibu, dan memberi waktu pulang. Kiriman Rp3 jt untuk ayah ibu tetap jalan."
+}

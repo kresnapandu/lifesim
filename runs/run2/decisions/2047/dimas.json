@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 3,
+    "sampingan": 3,
+    "jaringan": 4,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi datang lagi: PDB minus 2,5%, gelombang PHK besar, lowongan jauh berkurang. Untuk kesekian kalinya aku bersyukur tetap di PU. Gajiku sekarang Rp34,5 juta, Dewi tetap bekerja, dan kekayaan kami Rp1,91 miliar. IHSG turun 8%, tapi emas naik 15% dan menahan portofolio, jadi diversifikasi menolong lagi. Yang perlu kuwaspadai adalah surplus tahun lalu yang menipis jadi sekitar Rp25 juta, karena makan, kebutuhan anak, dan hiburan naik. Tapi kami tanpa utang, dan kas ditambah deposito sekitar Rp340 juta, jauh di atas dana darurat enam bulan. Keputusan terbesarku tahun ini adalah tidak panik dan tidak mengubah apa pun. Aku tidak menjual saham saat harganya turun. Tabungan baru tetap masuk sesuai alokasi, jadi aku ikut mencicil saham yang sedang murah, dengan SBN tetap sebagai jangkar. Lowongan tambang dan site manager tetap tidak kulirik karena anak-anak, yang sekarang 11 dan 7 tahun, masih butuh ayah yang pulang setiap hari. Hiburan tetap nyaman, karena kebersamaan dengan mereka itulah tujuan uang ini. Kiriman Rp4 juta untuk orang tua tetap jalan."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 6,
+    "jaringan": 5,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 25},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir dengan selamat di awal tahun, dan rumah kecil kami sekarang ramai sekali. Lestari dan aku sepakat dua anak sudah cukup, jadi kami berhenti mencoba. Kekayaan kami melonjak ke Rp797 juta, terutama karena IHSG naik 78%. Saham sekarang hampir separuh kekayaan, padahal rencanaku hanya seperempat. Aku belajar dari tahun-tahun jatuh dulu: kenaikan setinggi ini bisa berbalik. Jadi aku menjual seperempat saham untuk mengunci sebagian keuntungan dan memindahkannya ke SBN dan deposito, dan porsi saham di tabungan baru kuturunkan. Bitcoin anjlok 75%, sekali lagi aku bersyukur tidak ikut. Aku sudah PNS, jadi tidak ada yang perlu dilamar. Waktu keluarga kutambah karena ada bayi, dan les sore sedikit kukurangi. Rumah FLPP memang mulai sempit untuk empat orang, tapi bunganya tetap 5% dan dekat orang tua, jadi pindah rumah kupikirkan nanti saat anak-anak lebih besar. Kiriman Rp1 juta ke Ibu tetap jalan, itu janjiku."
+}

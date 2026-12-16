@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 12,
+    "bahasa_inggris": 3,
+    "sampingan": 18,
+    "jaringan": 12,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2041-1099", "L2041-1101", "L2041-1093", "L2041-1096"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 12,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 30},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhir tahun ini aku kena PHK lagi, tepat di bulan ke-12, sementara Rizky masih belum bekerja. Rasanya seperti 2037 terulang, dan gelombang AI masih menggerus posisi desain. Tapi kali ini aku jauh lebih siap: kekayaan kami Rp1,42 miliar berkat IHSG yang naik 78%, ditambah pesangon dan JHT. Saham sekarang hampir separuh kekayaan, terlalu berisiko untuk keluarga tanpa gaji, jadi 30% kujual untuk mengamankan untung dan kupindah ke deposito serta SBN. Dana darurat kunaikkan jadi 12 bulan. Orang tua sudah pensiun dan butuh Rp1,6 jt sebulan; itu kupenuhi, mereka prioritas. Liburan kuhapus dulu dan rencana anak kedua kutunda sampai ada gaji lagi, karena aku tidak mau hamil saat kami berdua menganggur. Untuk karier aku melamar yang realistis di Jakarta: Mid Product Designer sebagai prioritas, Senior Product Designer sebagai tembakan, lalu Graphic Designer (+AI) yang pelamarnya sedikit, dan Senior/Art Director. Pencarian otomatis tetap kunyalakan. Sambil menunggu, freelance, belajar alat AI, dan jaringan kutambah."
+}

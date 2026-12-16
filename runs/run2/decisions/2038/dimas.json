@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 7,
+    "sampingan": 0,
+    "jaringan": 3,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1014"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anakku sudah dua tahun dan mulai berlari ke pintu setiap aku pulang kerja. Itu alasan terbesarku tetap di kota ini. Kabar baiknya, langkah merapikan keuangan tahun lalu berhasil: uang masuk Rp228 juta, pengeluaran Rp192 juta, jadi kas kembali surplus. Kekayaanku naik ke Rp586 juta, terutama karena emas naik 20% saat IHSG turun 5%. Diversifikasi terbukti menolong lagi. Tahun ini ada lowongan Remote Engineer untuk perusahaan luar negeri dengan kantor di kota menengah. Gajinya berkali lipat dari gaji PNS-ku dan aku tetap bisa pulang setiap hari. Skill dan bahasa Inggrisku sudah cukup kuat, jadi aku mencoba melamar ke situ saja. Kalau tidak diterima, aku tetap nyaman di PU. Waktu bahasa Inggris sedikit kutambah. Keputusan penting lainnya: sebagai satu-satunya pencari nafkah untuk istri dan anak, aku mulai mengambil asuransi swasta supaya keluarga terlindungi kalau terjadi sesuatu padaku. Gaya hidup tetap hemat, investasi tetap rutin, KPR 5% tidak dipercepat, dan kiriman untuk orang tua tetap jalan."
+}

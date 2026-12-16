@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 6,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 6,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir dengan sehat, dan kabar yang paling melegakan: Tomi akhirnya bekerja dengan gaji Rp18,7 juta. Setelah bertahun-tahun satu gaji menopang semuanya, rumah tangga kami sekarang punya dua penghasilan, dan kekayaan bersih naik ke Rp553 juta. Lamaranku ke swasta gagal lagi, malah peringkatnya lebih buruk dari tahun sebelumnya. Aku mulai jujur pada diriku sendiri: mengejar Big 4 dengan dua balita di rumah, dengan jam kerja auditor yang panjang, mungkin bukan yang paling membuatku bahagia. Gajiku di DJP terus naik, stabil, dan kebahagiaanku sedang tinggi. Jadi tahun ini aku berhenti melamar, mengurangi waktu jaringan dan belajar, dan memberi jauh lebih banyak waktu untuk keluarga. Karena kami berdua bekerja, kami mengambil ART untuk membantu menjaga anak. Anak sudah cukup dua, jadi kami berhenti mencoba. Rumah kami kebanjiran lagi. Aku mulai memikirkan pindah ke rumah yang lebih besar dan aman dari banjir, tapi tahun ini aku menabung dulu dan menimbang dengan tenang."
+}

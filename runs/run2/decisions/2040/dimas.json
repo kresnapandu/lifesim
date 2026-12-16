@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 5,
+    "jaringan": 3,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1012"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini penuh syukur. Aku naik jabatan jadi Ahli Madya dengan gaji Rp26,3 juta. Dewi juga mulai bekerja, dan anak kami sudah empat tahun. Arus kas yang dulu defisit sekarang surplus sekitar Rp50 juta, dan kekayaanku naik ke Rp715 juta berkat IHSG yang naik 14%. Emas turun 9%, tapi itu wajar untuk aset pelindung. Pemangkasan anggaran infrastruktur sekali lagi membuatku lega masih PNS, bukan di kontraktor. Keputusan terbesarku tahun ini: Dewi dan aku sepakat mencoba punya anak kedua. Dulu kami berjanji memberi jarak beberapa tahun, dan sekarang jaraknya sudah cukup, pemasukan rumah tangga lebih kuat, dan dana darurat aman. Karena gajiku naik, kiriman untuk orang tua yang makin sepuh kunaikkan jadi Rp1,5 juta. Aku mencoba sekali lagi melamar Remote Engineer di kotaku, kali ini pesaingnya lebih sedikit, tanpa berharap terlalu tinggi karena portofolioku masih kosong. Proyek sampingan tetap jalan. Gaya hidup tetap hemat, dan KPR 5% tidak dipercepat."
+}

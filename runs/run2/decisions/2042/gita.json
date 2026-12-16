@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 12,
+    "bahasa_inggris": 3,
+    "sampingan": 15,
+    "jaringan": 11,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1096", "L2042-1091"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kecemasanku setelah PHK ternyata tidak lama. Awal tahun aku langsung diterima sebagai Graphic Designer (+AI) di Jakarta, dan sekarang gajiku Rp19 jt. Yang mengejutkan, untuk Senior/Art Director Jakarta aku juga peringkat satu, hanya saja urutan prioritasku membuatku mengambil posisi lain. Pelajarannya: portofolioku sekarang cukup untuk level senior di jalur agency, tapi untuk Senior Product Designer aku masih jauh di belakang. Tahun ini tidak ada lowongan Art Director di Jakarta, jadi aku melamar Senior Product Designer Jakarta sebagai tembakan jauh, lalu Art Director di kota menengah. Kalau diterima, pindah ke kota yang lebih murah dan lebih dekat orang tua yang sudah pensiun justru masuk akal, dan di sana kami bisa membeli rumah tanpa beban. Kekayaan kami Rp1,6 miliar dan ada gaji lagi, jadi rencana anak kedua kulanjutkan, umurku sudah 33. Dana darurat kuturunkan ke 9 bulan, porsi saham untuk uang baru sedikit kunaikkan, dan emas yang sudah naik 26% tidak kukejar. Liburan domestik kembali, hadiah kecil untuk keluarga. Kiriman ke orang tua tetap Rp1,6 jt."
+}

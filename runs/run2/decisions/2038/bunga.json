@@ -1,0 +1,71 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 15,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1021", "L2038-1023"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "kos_ac",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {"deposito": 70},
+    "beli": [
+      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 20, "tenor": 20, "dihuni": true, "syariah": true}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tiga kali gagal PPDS jalur RS. Anehnya, kali ini aku tidak hancur. Aku sudah berjanji pada diriku sendiri bahwa ini percobaan terakhir di jalur itu, dan aku mau menepatinya. Jalur universitas tetap tidak masuk akal buatku. Hidupku sebenarnya sudah baik: gaji Rp12,8 jt, kekayaan Rp347 jt, sehat, stres rendah, dan ada Rizky. Dia sekarang sudah bekerja dan aku makin yakin padanya, tapi kami baru setahun bersama, jadi aku ingin mengenalnya lebih dalam dulu. Kalau semuanya baik, tahun depan kami menikah sederhana. Sesuai janjiku tahun lalu, aku membeli rumah kecil di pinggiran kota ini dengan DP 20% dan KPR syariah. Marginnya tetap, jadi aku tidak perlu waswas kalau bunga naik. Cicilannya masih aman untuk gajiku, dan aku tetap dekat ayah ibu. Sebagian deposito kucairkan untuk DP, dan dana darurat enam bulan tetap terjaga. Aku melamar lagi Dokter Umum Senior di kota ini dan dokter puskesmas PNS. Tahun lalu aku cuma peringkat 4, jadi waktu untuk jaringan kutambah. Kiriman untuk ayah ibu tetap jalan."
+}

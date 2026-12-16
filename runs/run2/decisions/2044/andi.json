@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 11,
+    "bahasa_inggris": 8,
+    "sampingan": 13,
+    "jaringan": 10,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2044-1007", "L2044-1015", "L2044-1011"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 0,
+      "deposito": 0,
+      "sbn": 55,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 35. Lamaran Senior Engineer bank Jakarta lagi-lagi berhenti di peringkat dua, kali ini dari sebelas. Remote Engineer peringkat tiga dari sembilan belas, lumayan untuk pasar global. Gajiku sekarang Rp33,9 jt dan kekayaanku hampir Rp2,95 miliar, jadi sebenarnya aku tidak kekurangan apa-apa. Pasar tenang: IHSG naik 3%, emas turun sedikit, Bitcoin anjlok 76% dan aku lega tidak pernah ikut. Saham sekitar 44% dari hartaku, masih nyaman, jadi alokasi tidak kuubah. KPR FLPP 5% tetap kubiarkan berjalan karena SBN memberi hasil setara dan lebih likuid. Tahun ini aku mencoba lagi: Senior bank Jakarta yang pesaingnya dua belas, Remote Engineer Jakarta yang kini punya dua kursi, dan Senior startup sebagai tembakan jauh. Kalau gagal, aku tetap betah di sini. Semua temanku sudah berkeluarga, dan Gita pun kini menikah. Waktu kerja kukurangi sedikit untuk istirahat dan bertemu orang, karena di umur 35 aku sadar yang kurang dari hidupku bukan uang, tapi seseorang untuk berbagi."
+}

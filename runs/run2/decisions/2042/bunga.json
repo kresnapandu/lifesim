@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 5,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 50
+    },
+    "jual": {"emas": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Si kecil sudah dua tahun. Dia sudah berlari-lari di rumah kecil kami dan memanggilku 'Bu' dengan suara cadelnya. Tahun ini tenang: aku sehat, stres hanya 16, kebahagiaanku tetap 85, dan kekayaanku naik ke Rp931 jt. Sisa KPR tinggal Rp225 jt. Kali ini emas yang naik tinggi, 26%, jadi aku menjual 15% emas untuk menjaga keseimbangan, seperti yang kulakukan pada saham tahun lalu. Porsi pelunasan KPR kunaikkan lagi jadi 50%. Margin 9% tetap lebih mahal daripada imbal SBN atau deposito, dan aku ingin rumah ini lunas jauh sebelum anak-anak masuk SMA. Sesuai kesepakatan dengan Rizky tahun lalu, tubuhku sudah pulih dan si kecil sudah cukup besar, jadi kami mulai mencoba anak kedua. Umurku 33, dan aku tidak ingin menunggu terlalu lama. Karier tidak kuubah. Lowongan swasta memang menawarkan gaji lebih tinggi, tapi PNS puskesmas memberiku stabilitas, jam yang jelas, dan waktu untuk keluarga. Kiriman untuk ayah ibu tetap jalan."
+}

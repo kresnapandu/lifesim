@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 7,
+    "bahasa_inggris": 1,
+    "sampingan": 8,
+    "jaringan": 10,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku bertemu Arif. Rasanya hangat bisa jatuh cinta lagi setelah perceraian, tapi tak lama kemudian dia kehilangan pekerjaannya di tengah resesi dan gelombang PHK. Aku sayang dia, tapi aku belajar dari pernikahan pertamaku: jangan memutuskan hal sebesar itu terburu-buru, apalagi kami baru kenal setahun dan anak-anakku masih sepuluh dan lima tahun. Jadi menikah kutunda dulu. Aku ingin melihat bagaimana Arif melewati masa sulit ini, dan bagaimana dia dengan anak-anak. Posisiku sebagai Art Director tetap aman dengan gaji Rp28,3 jt, dan di tengah resesi aku tidak mau mempertaruhkan lima tahun masa kerja, jadi aku tidak melamar ke mana-mana. Kekayaanku Rp1,94 miliar, stres rendah, dan aku bahagia. Pembagian waktu tetap. Emas sudah naik 15%, jadi porsi uang baru untuk emas kukurangi dan kugeser ke saham yang sedang turun, untuk jangka panjang. ART, asuransi, dan kiriman ke orang tua tetap jalan."
+}

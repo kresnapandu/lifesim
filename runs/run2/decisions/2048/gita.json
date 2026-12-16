@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 7,
+    "bahasa_inggris": 1,
+    "sampingan": 8,
+    "jaringan": 10,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "emas": 25
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 39, dan aku merasa damai. Stresku paling rendah selama bertahun-tahun, kesehatan dan kebahagiaanku naik, anak-anakku sehat di umur sebelas dan enam, dan orang tuaku dekat. Posisi Art Director ini sudah enam tahun kupegang. Di tengah resesi dan gelombang PHK, aku tidak mau mempertaruhkannya, jadi aku tidak melamar ke mana-mana. Arif masih bersamaku, tapi sudah setahun dia belum bekerja lagi. Aku sayang dia, dan dia baik pada anak-anak. Tapi aku pernah bercerai, dan aku tahu menikah bukan hanya soal perasaan. Aku ingin melihatnya berdiri lagi dulu, jadi kami tetap berpacaran tanpa tergesa. IHSG anjlok 34% dan emas naik 29%, jadi emas kini terlalu besar. Seperempatnya kujual, lalu uang baru kuarahkan ke saham yang sedang murah. Itu disiplin yang sama yang menyelamatkanku sejak kuliah. Kekayaanku hampir Rp2 miliar, rumah lunas, tanpa utang. Hidup yang layak, aman, dan bahagia ternyata bisa kucapai dengan pelan-pelan."
+}

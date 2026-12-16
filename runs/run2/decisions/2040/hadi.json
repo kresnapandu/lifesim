@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 8,
+    "jaringan": 5,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": false
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 2
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Alhamdulillah, akhirnya aku jadi guru PNS di kotaku sendiri, peringkat satu dari 34 pelamar. Setelah gagal tiga kali, rasanya seperti mimpi. Ayah dan Ibu menangis waktu kuberi kabar. Gajiku sekarang Rp14,6 juta dan ada pensiun di ujung jalan. Lestari juga mulai bekerja dengan gaji Rp8,6 juta, jadi keluarga kami jauh lebih lega. Kekayaan kami sudah Rp510 juta dan liburan domestik tahun lalu sangat menyenangkan. Tahun ini tidak ada yang perlu dilamar lagi, aku mau fokus jadi guru yang baik dan naik pangkat pelan-pelan. Karena anak kami sudah tiga tahun, dua penghasilan, dan tabungan kuat, Lestari dan aku sepakat mulai mencoba anak kedua. Les sore sedikit kukurangi supaya ada lebih banyak waktu di rumah. Sedekah kunaikkan jadi 2% sebagai rasa syukur. Rumah FLPP dengan bunga tetap 5% tetap kami pertahankan, investasi tetap aman dan resmi, dan kiriman Rp1 juta untuk Ibu tetap jalan."
+}

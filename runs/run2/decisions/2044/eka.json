@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 13,
+    "bahasa_inggris": 6,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2044-1065"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "asia_tenggara",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "menengah",
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini hidupku berubah. Aku bertemu Arif, dan setahun bersamanya terasa tenang dan tulus. Dia bekerja, gajinya jauh di bawahku, tapi itu tidak penting buatku. Yang penting dia baik, stabil, dan membuatku bahagia; kebahagiaanku naik ke 79. Umurku 35, semua teman seangkatan sudah menikah dan punya dua anak, dan aku tidak mau menunda lagi hanya karena takut. Jadi aku memutuskan menikah dengan pesta menengah: layak untuk keluarga kami berdua, tapi tidak boros karena kekayaanku Rp2,5 miliar bukan untuk dihamburkan sehari. Kami tinggal di apartemenku yang sudah lunas, dan kami mulai mencoba punya anak, karena waktuku tidak panjang lagi. Soal karier, aku hanya melamar Legal Counsel Jakarta; lamaran ke kota lain kulewati supaya tidak memisahkan kami. Waktu untuk keluarga kutambah. Investasi tetap seimbang di instrumen resmi, dan kiriman Rp2 juta untuk orang tua tetap jalan."
+}
