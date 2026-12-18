@@ -42,8 +42,11 @@ def decide(st, pid):
     if p["status"] != "internsip":
         vis = M.visible_openings(p, st["openings"], limit=999)
         j = p["job"]
+        fav = q.get("track_favorit")     # klon agent: utamakan jalur karier yang dulu dipilih agent
         if not j:
             home = [o for o in vis if p["major"] in TRACK[o["track"]].majors] or vis
+            if fav and p.get("unemployed_years", 0) < 2:
+                home = [o for o in vis if o["track"] in fav] or home
             if q["mobilitas"] == "lokal" and p.get("unemployed_years", 0) < 1:
                 home = [o for o in home if o["city"] == p["city"]] or home
             by_sal = sorted(home, key=lambda o: -o["salary_hi"])[:2]
@@ -53,7 +56,7 @@ def decide(st, pid):
         else:
             cur = job_monthly_gross(p, prices)
             better = [o for o in vis if o["salary_lo"] > cur * (1 + q["ambang_pindah_kerja"])
-                      and p["major"] in TRACK[o["track"]].majors
+                      and (o["track"] in fav if fav else p["major"] in TRACK[o["track"]].majors)
                       and (q["mobilitas"] == "bebas" or o["city"] == p["city"])]
             better.sort(key=lambda o: -o["salary_lo"])
             k["lamar"] = [o["id"] for o in better[:q["jumlah_lamaran"]]]
