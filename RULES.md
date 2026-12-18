@@ -629,3 +629,21 @@ python -m engine summary runs/run1              # ringkasan + grafik harian
 - **Koreksi kesembilan (16 Des 2026), gender & pasangan:** keputusan desain dari user: tidak ada pernikahan sesama jenis, dan tidak ada pernikahan antar-agent (pasangan selalu NPC). Sebelumnya agent tidak punya gender dan nama pasangan diambil acak dari daftar campuran. Sekarang `params.GENDER` menetapkan laki-laki: Andi, Dimas, Fajar, Hadi; perempuan: Bunga, Citra, Eka, Gita, dan brief agent menyebut gendernya. Nama pasangan NPC tetap diundi dari daftar yang sama (pemakaian angka acak tidak berubah), lalu ditukar dengan nama lawan jenis di pasangannya (Rani↔Yoga, Sari↔Bayu, Dewi↔Rizky, Nadia↔Arif, Lestari↔Tomi). Pasangan yang sudah ada diganti namanya lewat `tools/fix_partners.py` (state, laporan, keputusan, ingatan): run1 Andi Yoga→Rani, Citra Dewi→Rizky, Eka Nadia→Arif, Hadi Bayu→Sari; run2 Citra Lestari→Tomi, Dimas Rizky→Dewi, Fajar Arif→Nadia, Gita Dewi→Rizky. Pasangan hanya nama + penghasilan, jadi angka tidak berubah (run1 diputar ulang: identik).
 
 - **Catatan (16 Des 2026), PPDS:** peluang lolos PPDS (`PPDS_ACCEPT`: universitas 12%, RS 6% per percobaan) masih `[ASUMSI]`, belum dikalibrasi dengan data. User memutuskan tidak dikalibrasi. Hasil Kedokteran (Bunga gagal 3× di run1 dan run2) sangat bergantung pada angka ini.
+
+- **Koreksi kesepuluh (18 Des 2026), imbal hasil saham/emas/RDPT:**
+  - **Masalahnya:** tabel §6.3 menetapkan rata-rata jangka panjang saham 10%, emas 8%, RDPT 6,5%. Engine memakai angka itu hanya untuk rezim *normal*, lalu menambahkan rezim tekanan, resesi, dan krisis yang jauh lebih buruk. Rezim tekanan sendiri −25% dan muncul di ±21% tahun. Akibatnya saham rata-rata cuma ±−2% per tahun, dengan CAGR 22 tahun median **−3,4%** nominal (lebih buruk dari deposito). Emas malah ±10,7% per tahun, dan RDPT ±4%. Karena itu di Monte Carlo porsi saham lebih besar justru merugikan (−99 jt per 1 sd).
+  - **Sekarang:** angka per rezim dipilih supaya rata-rata berbobot frekuensi rezim (±72% normal, 21% tekanan, 6% resesi, 1% krisis) sama dengan tabel:
+
+    | Aset | Normal | Tekanan | Resesi | Krisis |
+    |---|---|---|---|---|
+    | Saham | +16% | −2% | −12% | −45% |
+    | Emas (normal) | +4,5% | | | |
+    | RDPT | +8,5% | −1% | | |
+
+    Hasil cek di 100 dunia: rata-rata tahunan saham 10,0% (CAGR median 7,2%), emas 8,4% (7,3%), RDPT 5,9%, SBN setelah pajak 5,3%, inflasi 3,5%. Tahun IHSG jatuh >20% kini ±8%, mendekati sejarah (1997, 2008). Rumah (2% per tahun, tabel 3%) dan apartemen belum diubah.
+  - **run1 dan run2 tidak diubah:** hasil resminya tetap memakai return lama, karena agent memutuskan berdasarkan harga yang mereka lihat. Putar ulang dengan keputusan yang sama (`tools/replay.py`, agent tidak bereaksi ulang), kekayaan riil dalam juta:
+    - run1: Eka 5.392→6.564, Citra 1.803→2.091, Andi 1.507→1.770, Gita 1.221→1.426, Bunga 1.171→1.275, Hadi 728→874, Dimas 753→877, Fajar 777→867. Urutan tidak berubah.
+    - run2: Andi 3.080→4.117, Eka 3.084→3.688, Citra 1.702→2.066, Gita 1.045→1.314, Dimas 984→1.289, Hadi 942→1.210, Bunga 888→1.036, Fajar 840→1.041.
+  - **Monte Carlo diulang** (`runs/mc2`, `runs/mc_player`). Median per jurusan naik ±0,2–0,5 M (Informatika 2,98 M, Pendidikan 1,19 M). Pengaruh porsi saham sekarang **+98 jt** per 1 sd, dan jual panik −45 jt. Komponen dunia naik dari 29% ke 38% variasi.
+
+- **Cek (18 Des 2026), gaji PNS/CPNS:** dibandingkan dengan gaji pokok IIIa PP 5/2024 (Rp2,79–4,58 jt) ditambah tukin instansi: DJP peringkat 8 ±Rp8,5–12,7 jt (Perpres 37/2015), PUPR kelas 8 Rp6,35 jt (Perpres 35/2024). Gaji tahun pertama agent dalam rupiah 2027: DJP 11–12 jt, PUPR 11,3 jt, pranata komputer 9,6 jt, analis 7,9 jt, dokter puskesmas 10,7–12,3 jt, guru PPPK 5,2–7,2 jt. Semuanya dalam rentang wajar; PUPR ±10% di atas perkiraan. Angka "Rp12,7 jt" yang dulu terlihat tinggi adalah nominal setelah inflasi. **Tidak diubah.**

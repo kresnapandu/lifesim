@@ -81,9 +81,12 @@ GDP = {"normal": (0.050, 0.005), "tekanan": (0.045, 0.005), "resesi": (-0.03, 0.
 
 # imbal hasil tahunan aritmetik (mean, sd) per rezim, nominal IDR
 ASSET_RETURNS = {
-    "saham":  {"normal": (0.10, 0.22), "tekanan": (-0.25, 0.20), "resesi": (-0.22, 0.20), "krisis": (-0.55, 0.20)},
-    "emas":   {"normal": (0.08, 0.15), "tekanan": (0.18, 0.15), "resesi": (0.10, 0.15), "krisis": (0.50, 0.25)},
-    "rdpt":   {"normal": (0.065, 0.05), "tekanan": (-0.03, 0.05), "resesi": (0.03, 0.05), "krisis": (-0.10, 0.08)},
+    # Koreksi 18 Des 2026: angka per rezim dipilih supaya RATA-RATA JANGKA PANJANG (bobot frekuensi rezim
+    # ~72/21/6/1%) sama dengan tabel RULES §6.3: saham ~10%, emas ~8%, RDPT ~6%. Versi lama memakai angka
+    # tabel sebagai rezim normal saja -> saham rata-rata -3,4%/thn (CAGR median), emas ~10,7%, RDPT ~4%.
+    "saham":  {"normal": (0.16, 0.22), "tekanan": (-0.02, 0.18), "resesi": (-0.12, 0.22), "krisis": (-0.45, 0.20)},
+    "emas":   {"normal": (0.045, 0.15), "tekanan": (0.18, 0.15), "resesi": (0.10, 0.15), "krisis": (0.50, 0.25)},
+    "rdpt":   {"normal": (0.085, 0.05), "tekanan": (-0.01, 0.05), "resesi": (0.03, 0.05), "krisis": (-0.10, 0.08)},
     "usd":    {"normal": (0.03, 0.09), "tekanan": (0.15, 0.08), "resesi": (0.08, 0.08), "krisis": (0.70, 0.30)},
     "rumah":  {"normal": (0.03, 0.03), "tekanan": (0.005, 0.025), "resesi": (-0.02, 0.03), "krisis": (-0.08, 0.05)},
     "apartemen": {"normal": (0.01, 0.03), "tekanan": (-0.015, 0.03), "resesi": (-0.04, 0.04), "krisis": (-0.12, 0.06)},

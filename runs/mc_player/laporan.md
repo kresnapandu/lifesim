@@ -10,14 +10,14 @@ Semua angka adalah kekayaan bersih riil di umur 40 (2049), dalam juta rupiah har
 
 | Orang | Run1 asli | Klon run1 | Run2 asli | Klon run2 |
 |---|---|---|---|---|
-| Andi | 1.507 | 1.964 | 3.080 | 2.271 |
-| Bunga | 1.171 | 665 | 888 | 2.538 |
-| Citra | 1.802 | 1.875 | 1.702 | 2.508 |
-| Dimas | 753 | 625 | 984 | 1.440 |
-| Eka | 5.392 | 1.202 | 3.084 | 2.369 |
-| Fajar | 777 | 1.660 | 840 | 1.816 |
-| Gita | 1.221 | 1.385 | 1.045 | 1.096 |
-| Hadi | 728 | 496 | 942 | 1.212 |
+| Andi | 1.507 | 2.432 | 3.080 | 3.493 |
+| Bunga | 1.171 | 783 | 888 | 2.949 |
+| Citra | 1.802 | 2.225 | 1.702 | 3.068 |
+| Dimas | 753 | 789 | 984 | 2.057 |
+| Eka | 5.392 | 1.445 | 3.084 | 3.106 |
+| Fajar | 777 | 1.922 | 840 | 2.332 |
+| Gita | 1.221 | 1.646 | 1.045 | 1.392 |
+| Hadi | 728 | 613 | 942 | 1.471 |
 
 Selisih besar artinya hasil agent lebih banyak ditentukan momen spesifik daripada gaya umumnya.
 
@@ -25,14 +25,14 @@ Selisih besar artinya hasil agent lebih banyak ditentukan momen spesifik daripad
 
 | Orang | p10 | p25 | Median | p75 | p90 | P(≥1 M) | Dunia asli ada di persentil | Rata-rata tahun nganggur |
 |---|---|---|---|---|---|---|---|---|
-| Fajar | 1.177 | 1.568 | **2.136** | 2.647 | 3.018 | 96% | p29 | 0.3 |
-| Eka | 956 | 1.417 | **1.930** | 2.736 | 3.390 | 89% | p17 | 0.3 |
-| Citra | 1.021 | 1.350 | **1.746** | 2.223 | 2.570 | 90% | p61 | 0.6 |
-| Andi | 1.075 | 1.382 | **1.742** | 2.126 | 2.723 | 92% | p66 | 0.4 |
-| Gita | 984 | 1.302 | **1.664** | 2.082 | 2.401 | 90% | p32 | 0.1 |
-| Dimas | 619 | 976 | **1.297** | 1.739 | 2.225 | 72% | p10 | 0.5 |
-| Bunga | 591 | 898 | **1.247** | 1.926 | 2.880 | 66% | p12 | 0.0 |
-| Hadi | 404 | 736 | **1.089** | 1.536 | 2.188 | 58% | p15 | 0.0 |
+| Eka | 1.190 | 1.738 | **2.428** | 3.341 | 4.341 | 93% | p16 | 0.3 |
+| Fajar | 1.323 | 1.771 | **2.396** | 3.131 | 3.706 | 98% | p30 | 0.3 |
+| Andi | 1.281 | 1.625 | **2.042** | 2.794 | 3.575 | 94% | p65 | 0.4 |
+| Citra | 1.200 | 1.549 | **2.021** | 2.621 | 3.180 | 94% | p57 | 0.6 |
+| Gita | 1.089 | 1.491 | **1.939** | 2.462 | 3.033 | 92% | p35 | 0.1 |
+| Dimas | 763 | 1.174 | **1.533** | 2.121 | 2.886 | 82% | p11 | 0.5 |
+| Bunga | 621 | 923 | **1.370** | 2.100 | 3.105 | 70% | p16 | 0.0 |
+| Hadi | 543 | 855 | **1.318** | 1.943 | 2.908 | 70% | p13 | 0.0 |
 
 Kolom "dunia asli" menunjukkan seberapa beruntung dunia run itu untuk strategi tersebut. Catatan: untuk run1, dunia asli memakai aturan lama run1, jadi perbandingannya sedikit kasar.
 
@@ -40,14 +40,14 @@ Kolom "dunia asli" menunjukkan seberapa beruntung dunia run itu untuk strategi t
 
 | Orang | p10 | p25 | Median | p75 | p90 | P(≥1 M) | Dunia asli ada di persentil | Rata-rata tahun nganggur |
 |---|---|---|---|---|---|---|---|---|
-| Eka | 1.313 | 1.873 | **2.415** | 3.193 | 3.799 | 96% | p46 | 0.2 |
-| Andi | 1.446 | 1.826 | **2.196** | 2.551 | 3.136 | 100% | p54 | 0.2 |
-| Citra | 904 | 1.370 | **1.917** | 2.458 | 3.088 | 88% | p76 | 0.7 |
-| Gita | 1.073 | 1.378 | **1.754** | 2.121 | 2.639 | 93% | p11 | 0.1 |
-| Bunga | 897 | 1.242 | **1.707** | 2.401 | 3.217 | 86% | p78 | 0.0 |
-| Fajar | 868 | 1.168 | **1.616** | 2.180 | 2.729 | 82% | p60 | 0.5 |
-| Dimas | 728 | 998 | **1.256** | 1.653 | 1.986 | 75% | p64 | 0.5 |
-| Hadi | 476 | 707 | **1.032** | 1.341 | 1.741 | 53% | p64 | 0.0 |
+| Eka | 1.484 | 2.128 | **2.851** | 3.539 | 4.503 | 98% | p60 | 0.2 |
+| Andi | 1.769 | 2.301 | **2.773** | 3.515 | 4.402 | 100% | p74 | 0.2 |
+| Citra | 997 | 1.508 | **2.179** | 2.883 | 3.568 | 90% | p81 | 0.7 |
+| Gita | 1.175 | 1.571 | **1.997** | 2.561 | 3.067 | 96% | p18 | 0.1 |
+| Bunga | 964 | 1.392 | **1.954** | 2.682 | 3.421 | 89% | p80 | 0.0 |
+| Fajar | 958 | 1.338 | **1.832** | 2.441 | 3.362 | 86% | p72 | 0.5 |
+| Dimas | 799 | 1.100 | **1.480** | 1.957 | 2.363 | 82% | p79 | 0.5 |
+| Hadi | 495 | 763 | **1.146** | 1.577 | 1.954 | 60% | p70 | 0.0 |
 
 Kolom "dunia asli" menunjukkan seberapa beruntung dunia run itu untuk strategi tersebut. Catatan: untuk run1, dunia asli memakai aturan lama run1, jadi perbandingannya sedikit kasar.
 
@@ -57,14 +57,14 @@ Selisih dihitung per dunia (klon − bot default sejurusan), jadi nasib ekonomin
 
 | Orang | Median selisih run1 | Klon run1 menang | Median selisih run2 | Klon run2 menang | Median bot default |
 |---|---|---|---|---|---|
-| Andi | -1.078 | 12% | -716 | 21% | 2.969 |
-| Bunga | -1.245 | 9% | -764 | 18% | 2.718 |
-| Citra | -580 | 25% | -384 | 34% | 2.423 |
-| Dimas | -726 | 15% | -690 | 10% | 2.056 |
-| Eka | -140 | 45% | +260 | 60% | 2.067 |
-| Fajar | -250 | 34% | -740 | 23% | 2.408 |
-| Gita | -294 | 27% | -181 | 37% | 1.962 |
-| Hadi | +281 | 66% | +99 | 58% | 871 |
+| Andi | -1.235 | 12% | -603 | 26% | 3.520 |
+| Bunga | -1.629 | 8% | -1.067 | 16% | 3.199 |
+| Citra | -734 | 24% | -588 | 28% | 2.881 |
+| Dimas | -872 | 16% | -984 | 8% | 2.549 |
+| Eka | +18 | 52% | +254 | 57% | 2.436 |
+| Fajar | -461 | 30% | -947 | 20% | 2.792 |
+| Gita | -376 | 23% | -297 | 32% | 2.343 |
+| Hadi | +352 | 66% | +85 | 56% | 985 |
 
 ## 4. Nasib vs keputusan
 
@@ -72,27 +72,27 @@ Lebar nasib = jarak p10–p90 klon yang sama di dunia berbeda. Efek keputusan = 
 
 | Jurusan (orang) | Lebar nasib run1 | Lebar nasib run2 | Efek keputusan run1 vs run2 |
 |---|---|---|---|
-| informatika (Andi) | 1.648 | 1.689 | 454 |
-| kedokteran (Bunga) | 2.289 | 2.320 | 461 |
-| akuntansi (Citra) | 1.549 | 2.184 | 171 |
-| sipil (Dimas) | 1.606 | 1.258 | 41 |
-| hukum (Eka) | 2.434 | 2.486 | 484 |
-| manajemen (Fajar) | 1.841 | 1.861 | 519 |
-| dkv (Gita) | 1.417 | 1.566 | 90 |
-| pendidikan (Hadi) | 1.784 | 1.266 | 58 |
+| informatika (Andi) | 2.294 | 2.633 | 731 |
+| kedokteran (Bunga) | 2.485 | 2.456 | 584 |
+| akuntansi (Citra) | 1.980 | 2.571 | 157 |
+| sipil (Dimas) | 2.123 | 1.564 | 53 |
+| hukum (Eka) | 3.151 | 3.019 | 423 |
+| manajemen (Fajar) | 2.383 | 2.404 | 564 |
+| dkv (Gita) | 1.943 | 1.892 | 58 |
+| pendidikan (Hadi) | 2.366 | 1.459 | 172 |
 
 ## 5. Seberapa sering tiap orang jadi yang terkaya
 
 | Orang | Klon run1 | Klon run2 |
 |---|---|---|
-| Andi | 12% | 14% |
-| Bunga | 10% | 17% |
-| Citra | 12% | 14% |
-| Dimas | 4% | 2% |
-| Eka | 27% | 39% |
-| Fajar | 26% | 8% |
-| Gita | 6% | 4% |
-| Hadi | 3% | 0% |
+| Andi | 12% | 30% |
+| Bunga | 8% | 12% |
+| Citra | 10% | 10% |
+| Dimas | 3% | 2% |
+| Eka | 32% | 36% |
+| Fajar | 22% | 8% |
+| Gita | 6% | 3% |
+| Hadi | 6% | 0% |
 
 ## 6. Setelan klon
 
