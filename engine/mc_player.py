@@ -3,7 +3,7 @@
 1. extract(run_dir): baca keputusan & riwayat agent → setelan bot (persona) yang paling mirip.
 2. fit rasio_hidup: grid di dunia asli supaya rasio pengeluaran/pendapatan klon ≈ agent.
 3. validate: klon di dunia asli (aturan run asli) vs hasil agent sungguhan.
-4. run: klon run1, klon run2 dan bot default di N dunia yang sama (berpasangan) → sebaran kekayaan per player.
+4. run: klon tiap run (RUNS) dan bot default di N dunia yang sama (berpasangan) → sebaran kekayaan per player.
 
 Pakai:  python -m engine.mc_player --worlds 200 --out runs/mc_player
 """
@@ -26,7 +26,7 @@ from .persona import DEFAULT
 WORK = ("kerja", "menganggur", "usaha")
 ASSETS = ("deposito", "sbn", "saham", "emas", "bitcoin")
 LABEL2TRACK = {t.label: tid for tid, t in TRACK.items()}
-RUNS = {"run1": "runs/run1", "run2": "runs/run2"}
+RUNS = {"run1": "runs/run1", "run2": "runs/run2", "run3": "runs/run3"}
 
 
 def _track_of(pekerjaan):
@@ -189,14 +189,17 @@ def fit_rasio(clones, world, rules, ex):
     for r in grid:
         ps = {pid: {**q, "rasio_hidup": r} for pid, q in clones.items()}
         tasks.append((world, ps, rules, f"grid{r}"))
-    best = {}
+    errs = {}
     for r, rows in zip(grid, ex.map(simulate, tasks)):
         for row in rows:
-            err = abs(row["spend_ratio"] - clones[row["pid"]]["_target_spend"])
-            if row["pid"] not in best or err < best[row["pid"]][0]:
-                best[row["pid"]] = (err, r)
-    for pid, (_, r) in best.items():
-        clones[pid]["rasio_hidup"] = r
+            errs.setdefault(row["pid"], []).append((abs(row["spend_ratio"] - clones[row["pid"]]["_target_spend"]), r))
+    for pid, es in errs.items():
+        # Kalau batas biaya hidup tidak mengikat di dunia asli, banyak nilai seri. Dulu yang pertama (0,30) dipilih,
+        # sehingga klon jadi sangat hemat di dunia lain. Sekarang di antara yang seri (selisih ≤0,01 dari terbaik),
+        # dipilih yang paling dekat dengan rasio pengeluaran asli agent.
+        lo = min(e for e, _ in es)
+        tied = [r for e, r in es if e <= lo + 0.01]
+        clones[pid]["rasio_hidup"] = min(tied, key=lambda r: abs(r - clones[pid]["_target_spend"]))
     return clones
 
 
@@ -220,7 +223,7 @@ def main():
         val = list(ex.map(simulate, [(meta[r]["seed"], clones[r], meta[r]["rules"], f"valid-{r}") for r in RUNS]))
         worlds = [1000 + i for i in range(a.worlds)]
         tasks = [(w, ps, None, tag) for w in worlds
-                 for tag, ps in (("run1", clones["run1"]), ("run2", clones["run2"]), ("default", None))]
+                 for tag, ps in [(r, clones[r]) for r in RUNS] + [("default", None)]]
         path = os.path.join(a.out, "results.csv")
         with open(path, "w", newline="", encoding="utf-8") as fh:
             wr = None

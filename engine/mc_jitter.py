@@ -83,9 +83,9 @@ def run(out, n_var, n_worlds, jobs):
     os.makedirs(out, exist_ok=True)
     clones = json.load(open("runs/mc_player/klon.json", encoding="utf-8"))
     worlds = [1000 + i for i in range(n_worlds)]
-    var = {r: variants(clones, r, n_var) for r in ("run1", "run2")}
+    var = {r: variants(clones, r, n_var) for r in clones}
     json.dump(var, open(os.path.join(out, "variasi.json"), "w", encoding="utf-8"), ensure_ascii=False)
-    tasks = [(w, var[r][v], None, f"{r}:{v}") for r in ("run1", "run2") for v in range(n_var) for w in worlds]
+    tasks = [(w, var[r][v], None, f"{r}:{v}") for r in var for v in range(n_var) for w in worlds]
     path = os.path.join(out, "results.csv")
     done = set()
     if os.path.exists(path):           # lanjutkan kalau sempat terputus
@@ -124,15 +124,16 @@ def report(out):
     var = json.load(open(os.path.join(out, "variasi.json"), encoding="utf-8"))
     base = defaultdict(list)            # klon tanpa variasi, dari runs/mc_player
     for r in csv.DictReader(open("runs/mc_player/results.csv", encoding="utf-8")):
-        if r["tag"] in ("run1", "run2", "default"):
+        if ":" not in r["tag"] and not r["tag"].startswith(("valid", "grid")):
             base[(r["tag"], r["pid"])].append(float(r["kekayaan_riil"]))
     W = defaultdict(lambda: defaultdict(dict))      # (run,pid) -> v -> world -> wealth
     for r in csv.DictReader(open(os.path.join(out, "results.csv"), encoding="utf-8")):
         run_, v = r["tag"].split(":")
         W[(run_, r["pid"])][int(v)][int(r["world"])] = float(r["kekayaan_riil"])
     pids = [pid for pid, _, _ in P.PEOPLE]
-    n_var = len(var["run1"])
-    n_world = len(next(iter(W[("run1", pids[0])].values())))
+    runs = list(var)
+    n_var = len(var[runs[0]])
+    n_world = len(next(iter(W[(runs[0], pids[0])].values())))
     L = [f"# Monte Carlo per player: {n_var} variasi keputusan × {n_world} dunia", "",
          "Setiap klon agent (lihat `runs/mc_player/laporan.md`) dibuat "
          f"{n_var} variasi. Keputusannya digeser sedikit: porsi saham ±10 poin, emas ±5, batas biaya hidup ±10%, "
@@ -146,7 +147,7 @@ def report(out):
          "dalam juta rupiah 2027.", ""]
     # 1. peringkat
     stats = {}
-    for run_ in ("run1", "run2"):
+    for run_ in runs:
         for pid in pids:
             vs = W[(run_, pid)]
             allx = [x for d in vs.values() for x in d.values()]
@@ -165,22 +166,22 @@ def report(out):
         dflt = statistics.median(base[("default", pid)]) if base[("default", pid)] else 0
         L.append(f"| {i} | {NAMES[pid]} ({run_}) | **{fmt(s['median'])}** | {fmt(s['p10'])} | {fmt(s['p90'])} | "
                  f"{100 * s['p1m']:.0f}% | {fmt(s['v10'])} – {fmt(s['v90'])} | {fmt(s['exact'])} | {fmt(dflt)} |")
-    L += ["", "\\* Rata-rata kekayaan (di 200 dunia) variasi p10 vs p90: seberapa jauh geseran kecil keputusan bisa "
+    L += ["", f"\\* Rata-rata kekayaan (di {n_world} dunia) variasi p10 vs p90: seberapa jauh geseran kecil keputusan bisa "
           "mengubah hasil. Rentang sempit = strategi stabil.", ""]
     # 2. pengaruh tiap geseran per player (regresi rata-rata variasi pada tombol)
     keys = list(KNOBS) + list(EXTRA)
     label = {**KNOB_LABEL, **EXTRA}
     L += ["## 2. Geseran keputusan yang paling menaikkan/menurunkan kekayaan tiap player", "",
-          "Regresi rata-rata kekayaan tiap variasi (di semua dunia) pada tombol keputusannya, run1 dan run2 digabung "
-          f"({2 * n_var} variasi per orang). Angka = perubahan kekayaan kalau tombol digeser sebesar variasi "
+          f"Regresi rata-rata kekayaan tiap variasi (di semua dunia) pada tombol keputusannya, {', '.join(runs)} digabung "
+          f"({len(runs) * n_var} variasi per orang, dengan penanda run). Angka = perubahan kekayaan kalau tombol digeser sebesar variasi "
           "yang dicoba (1 simpangan baku). Hanya 3 pengaruh terbesar yang ditampilkan, dan hanya yang cukup "
           "jelas (|t| ≥ 2).", "", "| Player | Menaikkan | Menurunkan | R² |", "|---|---|---|---|"]
     for pid in pids:
         X, y = [], []
-        for run_ in ("run1", "run2"):
+        for run_ in runs:
             for v, d in W[(run_, pid)].items():
                 kv = knob_values(var[run_][v][pid])
-                X.append([kv[k] for k in keys] + [1.0 if run_ == "run2" else 0.0])
+                X.append([kv[k] for k in keys] + [1.0 if run_ == r else 0.0 for r in runs[1:]])
                 y.append(statistics.mean(d.values()))
         X, y = np.array(X), np.array(y)
         sd = X.std(axis=0)
