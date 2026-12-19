@@ -46,7 +46,7 @@
   },
   "bunga": {
    "nama": "klon-run1-bunga",
-   "rasio_hidup": 0.9,
+   "rasio_hidup": 0.85,
    "alokasi": {
     "deposito": 25,
     "sbn": 32,
@@ -178,7 +178,7 @@
   },
   "eka": {
    "nama": "klon-run1-eka",
-   "rasio_hidup": 0.3,
+   "rasio_hidup": 0.45,
    "alokasi": {
     "deposito": 18,
     "sbn": 32,
@@ -310,7 +310,7 @@
   },
   "hadi": {
    "nama": "klon-run1-hadi",
-   "rasio_hidup": 0.3,
+   "rasio_hidup": 0.8,
    "alokasi": {
     "deposito": 15,
     "sbn": 36,
@@ -401,7 +401,7 @@
   },
   "bunga": {
    "nama": "klon-run2-bunga",
-   "rasio_hidup": 0.7,
+   "rasio_hidup": 0.75,
    "alokasi": {
     "deposito": 28,
     "sbn": 33,
@@ -575,7 +575,7 @@
   },
   "fajar": {
    "nama": "klon-run2-fajar",
-   "rasio_hidup": 0.85,
+   "rasio_hidup": 0.8,
    "alokasi": {
     "deposito": 34,
     "sbn": 28,
@@ -619,7 +619,7 @@
   },
   "gita": {
    "nama": "klon-run2-gita",
-   "rasio_hidup": 0.9,
+   "rasio_hidup": 0.75,
    "alokasi": {
     "deposito": 38,
     "sbn": 29,
@@ -704,6 +704,364 @@
    ],
    "_target_spend": 0.701,
    "_actual_wealth": 941.8
+  }
+ },
+ "run3": {
+  "andi": {
+   "nama": "klon-run3-andi",
+   "rasio_hidup": 0.8,
+   "alokasi": {
+    "deposito": 25,
+    "sbn": 35,
+    "saham": 25,
+    "emas": 15,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 2,
+   "mobilitas": "lokal",
+   "waktu": {
+    "kerja_utama": 41,
+    "belajar_skill": 14,
+    "bahasa_inggris": 5,
+    "sampingan": 14,
+    "jaringan": 7,
+    "istirahat_keluarga": 19
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 25,
+   "target_anak": 2,
+   "umur_anak": 26,
+   "bantu_ortu_maks": 0.07,
+   "bayar_ortu_kali": 5.0,
+   "beli_rumah": true,
+   "umur_rumah": 25,
+   "tipe_rumah": "rumah_kecil",
+   "dp_persen": 30,
+   "dana_darurat": 6,
+   "sedekah": 1.0,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "it_korporat",
+    "it_pns",
+    "it_startup",
+    "mj_korporat"
+   ],
+   "_target_spend": 0.726,
+   "_actual_wealth": 1345.6
+  },
+  "bunga": {
+   "nama": "klon-run3-bunga",
+   "rasio_hidup": 0.8,
+   "alokasi": {
+    "deposito": 36,
+    "sbn": 34,
+    "saham": 20,
+    "emas": 11,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 0,
+   "mobilitas": "lokal",
+   "waktu": {
+    "kerja_utama": 59,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 3,
+    "jaringan": 4,
+    "istirahat_keluarga": 18
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 26,
+   "target_anak": 2,
+   "umur_anak": 28,
+   "bantu_ortu_maks": 0.23,
+   "bayar_ortu_kali": 5.0,
+   "beli_rumah": true,
+   "umur_rumah": 26,
+   "tipe_rumah": "rumah_subsidi",
+   "dp_persen": 1,
+   "dana_darurat": 6,
+   "sedekah": 1.0,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "dr_pns",
+    "dr_umum"
+   ],
+   "_target_spend": 0.807,
+   "_actual_wealth": 805.9
+  },
+  "citra": {
+   "nama": "klon-run3-citra",
+   "rasio_hidup": 0.75,
+   "alokasi": {
+    "deposito": 31,
+    "sbn": 40,
+    "saham": 19,
+    "emas": 11,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 1,
+   "mobilitas": "bebas",
+   "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 17,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 14,
+    "istirahat_keluarga": 21
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 35,
+   "target_anak": 1,
+   "umur_anak": 35,
+   "bantu_ortu_maks": 0.11,
+   "bayar_ortu_kali": 1.0,
+   "beli_rumah": true,
+   "umur_rumah": 27,
+   "tipe_rumah": "rumah_subsidi",
+   "dp_persen": 1,
+   "dana_darurat": 6,
+   "sedekah": 1.0,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "ak_big4",
+    "ak_industri",
+    "ak_pns"
+   ],
+   "_target_spend": 0.732,
+   "_actual_wealth": 842.8
+  },
+  "dimas": {
+   "nama": "klon-run3-dimas",
+   "rasio_hidup": 0.85,
+   "alokasi": {
+    "deposito": 33,
+    "sbn": 32,
+    "saham": 16,
+    "emas": 19,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 0,
+   "mobilitas": "lokal",
+   "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 11,
+    "bahasa_inggris": 4,
+    "sampingan": 1,
+    "jaringan": 8,
+    "istirahat_keluarga": 21
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 28,
+   "target_anak": 2,
+   "umur_anak": 29,
+   "bantu_ortu_maks": 0.12,
+   "bayar_ortu_kali": 5.0,
+   "beli_rumah": true,
+   "umur_rumah": 23,
+   "tipe_rumah": "rumah_subsidi",
+   "dp_persen": 1,
+   "dana_darurat": 6,
+   "sedekah": 1.75,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "sp_konsultan",
+    "sp_pns"
+   ],
+   "_target_spend": 0.762,
+   "_actual_wealth": 1082.1
+  },
+  "eka": {
+   "nama": "klon-run3-eka",
+   "rasio_hidup": 0.85,
+   "alokasi": {
+    "deposito": 42,
+    "sbn": 33,
+    "saham": 14,
+    "emas": 11,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 1,
+   "mobilitas": "lokal",
+   "waktu": {
+    "kerja_utama": 43,
+    "belajar_skill": 12,
+    "bahasa_inggris": 7,
+    "sampingan": 2,
+    "jaringan": 11,
+    "istirahat_keluarga": 25
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 29,
+   "target_anak": 2,
+   "umur_anak": 30,
+   "bantu_ortu_maks": 0.09,
+   "bayar_ortu_kali": 5.0,
+   "beli_rumah": true,
+   "umur_rumah": 26,
+   "tipe_rumah": "rumah_subsidi",
+   "dp_persen": 1,
+   "dana_darurat": 6,
+   "sedekah": 1.0,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "hk_firma_kecil",
+    "hk_jaksa"
+   ],
+   "_target_spend": 0.731,
+   "_actual_wealth": 891.6
+  },
+  "fajar": {
+   "nama": "klon-run3-fajar",
+   "rasio_hidup": 0.9,
+   "alokasi": {
+    "deposito": 32,
+    "sbn": 30,
+    "saham": 30,
+    "emas": 8,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 1,
+   "mobilitas": "lokal",
+   "waktu": {
+    "kerja_utama": 44,
+    "belajar_skill": 11,
+    "bahasa_inggris": 5,
+    "sampingan": 6,
+    "jaringan": 10,
+    "istirahat_keluarga": 24
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 24,
+   "target_anak": 2,
+   "umur_anak": 28,
+   "bantu_ortu_maks": 0.28,
+   "bayar_ortu_kali": 5.0,
+   "beli_rumah": true,
+   "umur_rumah": 24,
+   "tipe_rumah": "rumah_subsidi",
+   "dp_persen": 1,
+   "dana_darurat": 6,
+   "sedekah": 1.5,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "it_korporat",
+    "mj_korporat",
+    "pns_umum"
+   ],
+   "_target_spend": 0.733,
+   "_actual_wealth": 958.7
+  },
+  "gita": {
+   "nama": "klon-run3-gita",
+   "rasio_hidup": 0.65,
+   "alokasi": {
+    "deposito": 40,
+    "sbn": 30,
+    "saham": 22,
+    "emas": 9,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 2,
+   "mobilitas": "bebas",
+   "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 13,
+    "bahasa_inggris": 5,
+    "sampingan": 13,
+    "jaringan": 11,
+    "istirahat_keluarga": 18
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 28,
+   "target_anak": 2,
+   "umur_anak": 31,
+   "bantu_ortu_maks": 0.12,
+   "bayar_ortu_kali": 5.0,
+   "beli_rumah": true,
+   "umur_rumah": 28,
+   "tipe_rumah": "rumah_kecil",
+   "dp_persen": 25,
+   "dana_darurat": 6,
+   "sedekah": 1.0,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "dkv_agency",
+    "dkv_uiux"
+   ],
+   "_target_spend": 0.646,
+   "_actual_wealth": 1529.6
+  },
+  "hadi": {
+   "nama": "klon-run3-hadi",
+   "rasio_hidup": 0.8,
+   "alokasi": {
+    "deposito": 29,
+    "sbn": 32,
+    "saham": 27,
+    "emas": 11,
+    "bitcoin": 0
+   },
+   "jual_panik": 0.0,
+   "ambang_pindah_kerja": 0.2,
+   "jumlah_lamaran": 0,
+   "mobilitas": "lokal",
+   "waktu": {
+    "kerja_utama": 54,
+    "belajar_skill": 11,
+    "bahasa_inggris": 5,
+    "sampingan": 4,
+    "jaringan": 6,
+    "istirahat_keluarga": 20
+   },
+   "lembur": 0,
+   "mau_menikah": true,
+   "umur_menikah": 24,
+   "target_anak": 2,
+   "umur_anak": 26,
+   "bantu_ortu_maks": 0.08,
+   "bayar_ortu_kali": 5.0,
+   "beli_rumah": true,
+   "umur_rumah": 24,
+   "tipe_rumah": "rumah_subsidi",
+   "dp_persen": 1,
+   "dana_darurat": 6,
+   "sedekah": 2.0,
+   "mudik": true,
+   "kejar_spesialis": false,
+   "track_favorit": [
+    "gr_pns",
+    "gr_swasta"
+   ],
+   "_target_spend": 0.792,
+   "_actual_wealth": 563.2
   }
  }
 }
