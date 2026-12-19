@@ -87,7 +87,9 @@ ASSET_RETURNS = {
     "saham":  {"normal": (0.16, 0.22), "tekanan": (-0.02, 0.18), "resesi": (-0.12, 0.22), "krisis": (-0.45, 0.20)},
     "emas":   {"normal": (0.045, 0.15), "tekanan": (0.18, 0.15), "resesi": (0.10, 0.15), "krisis": (0.50, 0.25)},
     "rdpt":   {"normal": (0.085, 0.05), "tekanan": (-0.01, 0.05), "resesi": (0.03, 0.05), "krisis": (-0.10, 0.08)},
-    "usd":    {"normal": (0.03, 0.09), "tekanan": (0.15, 0.08), "resesi": (0.08, 0.08), "krisis": (0.70, 0.30)},
+    # Koreksi 19 Des 2026: pelemahan rupiah dikalibrasi ke sejarah 2000-2025 (+-2-3%/thn); versi lama normal +3%,
+    # tekanan +15%, resesi +8% -> rata-rata 6,5%/thn (median CAGR 5,6%). Sekarang rata-rata 3,2%, median CAGR 2,4%.
+    "usd":    {"normal": (0.0, 0.07), "tekanan": (0.10, 0.08), "resesi": (0.06, 0.08), "krisis": (0.70, 0.30)},
     # Koreksi 19 Des 2026: rumah/apartemen juga dikalibrasi ke rata-rata tabel (rumah 3%, apt 1%); versi lama
     # normal 3%/1%, tekanan 0,5%/−1,5% -> rata-rata 2,0% / 0,0% per tahun.
     "rumah":  {"normal": (0.04, 0.03), "tekanan": (0.015, 0.025), "resesi": (-0.02, 0.03), "krisis": (-0.08, 0.05)},
