@@ -8,22 +8,22 @@ Dengan begitu hoki dunia (ekonomi, PHK, jodoh, sakit) **dan** detail kecil keput
 
 | # | Player | Median | p10 | p90 | P(≥1 M) | Rentang strategi* | Klon persis (median) | Bot default jurusan |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Andi (run2) | **2.870** | 1.731 | 4.854 | 99% | 2.732 – 3.820 | 2.773 | 3.520 |
-| 2 | Eka (run2) | **2.793** | 1.514 | 4.672 | 98% | 2.664 – 3.285 | 2.851 | 2.436 |
-| 3 | Eka (run1) | **2.479** | 1.185 | 4.590 | 94% | 2.335 – 3.019 | 2.428 | 2.436 |
-| 4 | Fajar (run1) | **2.375** | 1.318 | 3.813 | 97% | 2.263 – 2.780 | 2.396 | 2.792 |
-| 5 | Andi (run1) | **2.334** | 1.309 | 3.991 | 96% | 2.175 – 2.907 | 2.042 | 3.520 |
-| 6 | Citra (run2) | **2.200** | 1.115 | 3.593 | 93% | 2.114 – 2.524 | 2.179 | 2.881 |
-| 7 | Citra (run1) | **2.066** | 1.102 | 3.439 | 93% | 1.925 – 2.527 | 2.021 | 2.881 |
-| 8 | Bunga (run2) | **2.045** | 1.016 | 3.954 | 91% | 1.941 – 2.937 | 1.954 | 3.199 |
-| 9 | Gita (run2) | **2.007** | 1.185 | 3.078 | 95% | 1.867 – 2.257 | 1.997 | 2.343 |
-| 10 | Fajar (run2) | **1.857** | 958 | 3.200 | 89% | 1.769 – 2.253 | 1.832 | 2.792 |
-| 11 | Gita (run1) | **1.816** | 991 | 2.985 | 90% | 1.665 – 2.210 | 1.939 | 2.343 |
-| 12 | Dimas (run1) | **1.662** | 776 | 2.997 | 83% | 1.631 – 2.004 | 1.533 | 2.549 |
-| 13 | Dimas (run2) | **1.556** | 830 | 2.653 | 83% | 1.470 – 1.868 | 1.480 | 2.549 |
-| 14 | Bunga (run1) | **1.502** | 732 | 3.362 | 77% | 1.438 – 2.129 | 1.370 | 3.199 |
-| 15 | Hadi (run1) | **1.283** | 469 | 2.695 | 65% | 1.308 – 1.679 | 1.318 | 985 |
-| 16 | Hadi (run2) | **1.137** | 507 | 1.991 | 59% | 1.057 – 1.371 | 1.146 | 985 |
+| 1 | Andi (run2) | **3.265** | 2.038 | 5.441 | 100% | 3.120 – 4.221 | 3.163 | 3.565 |
+| 2 | Eka (run2) | **2.811** | 1.523 | 4.660 | 98% | 2.651 – 3.286 | 2.898 | 2.443 |
+| 3 | Eka (run1) | **2.485** | 1.190 | 4.601 | 94% | 2.312 – 3.019 | 2.442 | 2.443 |
+| 4 | Fajar (run1) | **2.394** | 1.328 | 3.824 | 97% | 2.271 – 2.797 | 2.439 | 2.802 |
+| 5 | Andi (run1) | **2.347** | 1.315 | 4.003 | 96% | 2.188 – 2.916 | 2.065 | 3.565 |
+| 6 | Citra (run2) | **2.214** | 1.122 | 3.614 | 93% | 2.124 – 2.537 | 2.201 | 2.892 |
+| 7 | Citra (run1) | **2.078** | 1.113 | 3.453 | 93% | 1.941 – 2.540 | 2.031 | 2.892 |
+| 8 | Bunga (run2) | **2.055** | 1.016 | 4.009 | 90% | 1.959 – 2.954 | 2.000 | 3.126 |
+| 9 | Gita (run2) | **2.014** | 1.180 | 3.083 | 95% | 1.874 – 2.267 | 2.031 | 2.356 |
+| 10 | Fajar (run2) | **1.874** | 970 | 3.222 | 89% | 1.784 – 2.267 | 1.856 | 2.802 |
+| 11 | Gita (run1) | **1.850** | 1.014 | 3.001 | 90% | 1.693 – 2.240 | 1.933 | 2.356 |
+| 12 | Dimas (run1) | **1.679** | 788 | 3.010 | 83% | 1.650 – 2.025 | 1.582 | 2.564 |
+| 13 | Dimas (run2) | **1.573** | 837 | 2.666 | 83% | 1.487 – 1.882 | 1.494 | 2.564 |
+| 14 | Bunga (run1) | **1.530** | 740 | 3.387 | 78% | 1.449 – 2.186 | 1.512 | 3.126 |
+| 15 | Hadi (run1) | **1.291** | 481 | 2.704 | 65% | 1.323 – 1.694 | 1.322 | 995 |
+| 16 | Hadi (run2) | **1.152** | 514 | 2.004 | 60% | 1.066 – 1.384 | 1.158 | 995 |
 
 \* Rata-rata kekayaan (di 200 dunia) variasi p10 vs p90: seberapa jauh geseran kecil keputusan bisa mengubah hasil. Rentang sempit = strategi stabil.
 
@@ -33,14 +33,14 @@ Regresi rata-rata kekayaan tiap variasi (di semua dunia) pada tombol keputusanny
 
 | Player | Menaikkan | Menurunkan | R² |
 |---|---|---|---|
-| Andi | Mau kerja di kota lain +214; Waktu kerja sampingan +180; Porsi saham di investasi +48 | Tetap di jalur karier agent −221; Batas biaya hidup (× penghasilan) −64; Dana darurat (bulan) −42 | 0.88 |
-| Bunga | Kejar spesialis (dokter) +230; Mau kerja di kota lain +200; Bantuan ke ortu (maks × gaji) +156 | Batas biaya hidup (× penghasilan) −229; Target jumlah anak −37; DP rumah (%) −28 | 0.92 |
-| Citra | Porsi saham di investasi +61; Waktu kerja sampingan +50; Mau kerja di kota lain +38 | Batas biaya hidup (× penghasilan) −169; Target jumlah anak −62; Dana darurat (bulan) −60 | 0.81 |
-| Dimas | Waktu kerja sampingan +63; Mau kerja di kota lain +31; Porsi saham di investasi +24 | Batas biaya hidup (× penghasilan) −169; Dana darurat (bulan) −38; Waktu istirahat/keluarga −25 | 0.84 |
-| Eka | Mau kerja di kota lain +223; Porsi saham di investasi +113 | Waktu istirahat/keluarga −72; Tetap di jalur karier agent −60 | 0.57 |
-| Fajar | Waktu kerja sampingan +97; Mau kerja di kota lain +91; Porsi saham di investasi +55 | Batas biaya hidup (× penghasilan) −132; Beli rumah −79; Target jumlah anak −54 | 0.90 |
-| Gita | Waktu kerja sampingan +144; Porsi saham di investasi +44; Mau kerja di kota lain +41 | Batas biaya hidup (× penghasilan) −77; Dana darurat (bulan) −48; Target jumlah anak −48 | 0.73 |
-| Hadi | Waktu kerja sampingan +85; Porsi saham di investasi +39 | Batas biaya hidup (× penghasilan) −261; Target jumlah anak −75 | 0.88 |
+| Andi | Mau kerja di kota lain +214; Waktu kerja sampingan +177; Porsi saham di investasi +49 | Tetap di jalur karier agent −220; Batas biaya hidup (× penghasilan) −152; DP rumah (%) −45 | 0.92 |
+| Bunga | Kejar spesialis (dokter) +232; Mau kerja di kota lain +208; Bantuan ke ortu (maks × gaji) +159 | Batas biaya hidup (× penghasilan) −223; Target jumlah anak −41; DP rumah (%) −26 | 0.92 |
+| Citra | Porsi saham di investasi +60; Waktu kerja sampingan +50; Mau kerja di kota lain +39 | Batas biaya hidup (× penghasilan) −169; Target jumlah anak −62; Dana darurat (bulan) −60 | 0.81 |
+| Dimas | Waktu kerja sampingan +63; Mau kerja di kota lain +31; Porsi saham di investasi +22 | Batas biaya hidup (× penghasilan) −172; Dana darurat (bulan) −38; Waktu istirahat/keluarga −26 | 0.84 |
+| Eka | Mau kerja di kota lain +225; Porsi saham di investasi +110 | Waktu istirahat/keluarga −72; Tetap di jalur karier agent −59 | 0.57 |
+| Fajar | Waktu kerja sampingan +94; Mau kerja di kota lain +92; Porsi saham di investasi +54 | Batas biaya hidup (× penghasilan) −133; Beli rumah −75; Target jumlah anak −54 | 0.90 |
+| Gita | Waktu kerja sampingan +145; Mau kerja di kota lain +45; Porsi saham di investasi +43 | Batas biaya hidup (× penghasilan) −79; Target jumlah anak −48; Dana darurat (bulan) −47 | 0.72 |
+| Hadi | Waktu kerja sampingan +84; Porsi saham di investasi +38 | Batas biaya hidup (× penghasilan) −256; Target jumlah anak −74 | 0.88 |
 
 Arah tanda: "+" artinya menaikkan nilai tombol itu (misalnya porsi saham lebih besar, atau ya untuk pilihan ya/tidak) menaikkan kekayaan.
 

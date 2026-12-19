@@ -23,7 +23,22 @@ Setiap run = 8 subagent Claude yang sama briefnya, di dunia (seed) yang berbeda.
 | Fajar | Manajemen Bisnis | 777 jt | 840 jt | 959 jt | **859 jt** | #6, #8, #4 |
 | Hadi | Pendidikan (Guru) | 728 jt | 942 jt | 563 jt | **744 jt** | #8, #6, #8 |
 
-## 3. Jalan hidup
+## 3. Hasil nyata vs nilai strategi tanpa hoki
+
+Nilai strategi = median kekayaan klon agent di run itu, 50 variasi keputusan × 200 dunia (`runs/mc_jitter`, parameter terbaru). Selisih positif = agent lebih beruntung (atau lebih jeli) di dunianya daripada nilai rata-rata gayanya. Hasil nyata memakai parameter saat run dijalankan, jadi selisihnya kasar.
+
+| Nama | run1 nyata / strategi | run2 nyata / strategi | run3 nyata / strategi |
+|---|---|---|---|
+| Andi | 1,51 M / 2,35 M (-36%) | 3,08 M / 3,26 M (-6%) | 1,35 M / – |
+| Bunga | 1,17 M / 1,53 M (-23%) | 888 jt / 2,05 M (-57%) | 806 jt / – |
+| Citra | 1,80 M / 2,08 M (-13%) | 1,70 M / 2,21 M (-23%) | 843 jt / – |
+| Dimas | 753 jt / 1,68 M (-55%) | 984 jt / 1,57 M (-37%) | 1,08 M / – |
+| Eka | 5,39 M / 2,48 M (+117%) | 3,08 M / 2,81 M (+10%) | 892 jt / – |
+| Fajar | 777 jt / 2,39 M (-68%) | 840 jt / 1,87 M (-55%) | 959 jt / – |
+| Gita | 1,22 M / 1,85 M (-34%) | 1,04 M / 2,01 M (-48%) | 1,53 M / – |
+| Hadi | 728 jt / 1,29 M (-44%) | 942 jt / 1,15 M (-18%) | 563 jt / – |
+
+## 4. Jalan hidup
 
 **Andi** (Teknik Informatika)
 
