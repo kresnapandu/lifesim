@@ -57,14 +57,14 @@ Selisih dihitung per dunia (klon − bot default sejurusan), jadi nasib ekonomin
 
 | Orang | Median selisih run1 | Klon run1 menang | Median selisih run2 | Klon run2 menang | Median bot default |
 |---|---|---|---|---|---|
-| Andi | -1.245 | 12% | -260 | 38% | 3.565 |
-| Bunga | -1.476 | 8% | -1.072 | 18% | 3.126 |
-| Citra | -774 | 24% | -632 | 28% | 2.892 |
-| Dimas | -864 | 14% | -1.008 | 9% | 2.564 |
-| Eka | -55 | 48% | +238 | 57% | 2.443 |
-| Fajar | -454 | 32% | -938 | 21% | 2.802 |
-| Gita | -365 | 23% | -325 | 33% | 2.356 |
-| Hadi | +336 | 67% | +80 | 55% | 995 |
+| Andi | -935 | 15% | -142 | 46% | 3.287 |
+| Bunga | -1.492 | 8% | -1.102 | 17% | 3.177 |
+| Citra | -732 | 24% | -612 | 28% | 2.886 |
+| Dimas | -862 | 13% | -1.000 | 10% | 2.482 |
+| Eka | -150 | 46% | +180 | 56% | 2.471 |
+| Fajar | -444 | 31% | -910 | 22% | 2.795 |
+| Gita | -361 | 23% | -285 | 34% | 2.359 |
+| Hadi | +329 | 67% | +80 | 55% | 1.013 |
 
 ## 4. Nasib vs keputusan
 
