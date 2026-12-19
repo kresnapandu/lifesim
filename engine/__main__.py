@@ -190,7 +190,8 @@ def main():
     s = sub.add_parser("mc2"); s.add_argument("--worlds", type=int, default=60)
     s.add_argument("--personas", type=int, default=30); s.add_argument("--jobs", type=int, default=None)
     s.add_argument("--out", default="runs/mc2"); s.add_argument("--rules-from", default="runs/run1")
-    s.add_argument("--compare-run", default="runs/run1"); s.add_argument("--report-only", action="store_true")
+    s.add_argument("--compare-run", default="runs/run1,runs/run2",
+                   help="run agent yang dibandingkan, dipisah koma"); s.add_argument("--report-only", action="store_true")
     s = sub.add_parser("compare"); s.add_argument("run_dir"); s.add_argument("--seeds", type=int, default=60)
     a = ap.parse_args()
     {"new": cmd_new, "step": cmd_step, "bot": cmd_bot, "montecarlo": cmd_mc,

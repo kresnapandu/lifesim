@@ -137,25 +137,48 @@ def write(out_dir, compare_run=None):
     L += ["", f"Tombol-tombol ini menjelaskan {r2w * 100:.0f}% variasi kekayaan dan {r2h * 100:.0f}% variasi "
           f"kebahagiaan di dalam pasangan jurusan × dunia yang sama. Sisanya hoki pribadi dan interaksi.", ""]
 
-    # ---- 4. agent run1
-    if compare_run and os.path.exists(os.path.join(compare_run, "state.json")):
-        with open(os.path.join(compare_run, "state.json"), encoding="utf-8") as fh:
+    # ---- 4. agent LLM dibanding kepribadian acak di dunia yang sama
+    if isinstance(compare_run, str):
+        compare_run = [c for c in compare_run.split(",") if c]
+    sec = 4
+    for run_dir in compare_run or []:
+        sp = os.path.join(run_dir, "state.json")
+        if not os.path.exists(sp):
+            continue
+        with open(sp, encoding="utf-8") as fh:
             st = json.load(fh)
-        if st["seed"] == worlds[0] and st["turn"] >= P.N_TURNS:
-            L += [f"## 4. Agent run1 dibanding {K} kepribadian acak di dunia yang sama (seed {worlds[0]})", "",
-                  "Persentil = berapa persen kepribadian acak sejurusan yang kalah dari agent.", "",
-                  "| Nama | Jurusan | Agent | Median acak (dunia sama) | Persentil kekayaan | Bahagia agent | "
-                  "Persentil bahagia |", "|---|---|---|---|---|---|---|"]
-            res = []
-            for pid, p in st["people"].items():
-                h = p["history"][-1]
-                a, hb = h["kekayaan_riil_2027"] / 1e6, h["atribut"]["kebahagiaan"]
-                same = [r for r in acak if r["pid"] == pid and r["world"] == worlds[0]]
-                xs = [r["kekayaan_riil"] for r in same]
-                res.append((a, f"| {p['name']} | {P.MAJOR_LABEL[p['major']]} | **{fmt(a)}** | "
-                               f"{fmt(statistics.median(xs))} | p{_pct(xs, a):.0f} | {hb:.0f} | "
-                               f"p{_pct([r['bahagia'] for r in same], hb):.0f} |"))
-            L += [r for _, r in sorted(res, key=lambda t: -t[0])] + [""]
+        name = os.path.basename(os.path.normpath(run_dir))
+        seed = st["seed"]
+        if st["turn"] < P.N_TURNS:
+            L += [f"## {sec}. Agent {name}: belum selesai (giliran {st['turn']}/{P.N_TURNS}), dilewati.", ""]
+            sec += 1
+            continue
+        if seed not in widx:
+            L += [f"## {sec}. Agent {name}: seed {seed} tidak termasuk dunia Monte Carlo ini, dilewati.", "",
+                  f"Jalankan ulang `mc2` dengan `--worlds` lebih besar atau seed {seed} di daftar dunia.", ""]
+            sec += 1
+            continue
+        same_rules = (st.get("rules") or {}) == (cfg.get("rules") or {})
+        L += [f"## {sec}. Agent {name} dibanding {K} kepribadian acak di dunia yang sama (seed {seed})", "",
+              "Persentil = berapa persen kepribadian acak sejurusan yang kalah dari agent. Kekayaan agent diambil "
+              "dari run aslinya; kalau return aset sudah dikalibrasi ulang sesudah run itu (lihat RULES.md, koreksi "
+              "kesepuluh), angka agent memakai return lama dan cenderung lebih rendah."]
+        if not same_rules:
+            L += ["", f"Catatan: aturan (`rules`) {name} berbeda dengan aturan Monte Carlo ini "
+                  f"({st.get('rules')} vs {cfg.get('rules')}), jadi perbandingannya sedikit tidak setara."]
+        L += ["", "| Nama | Jurusan | Agent | Median acak (dunia sama) | Persentil kekayaan | Bahagia agent | "
+              "Persentil bahagia |", "|---|---|---|---|---|---|---|"]
+        res = []
+        for pid, p in st["people"].items():
+            h = p["history"][-1]
+            a, hb = h["kekayaan_riil_2027"] / 1e6, h["atribut"]["kebahagiaan"]
+            same = [r for r in acak if r["pid"] == pid and r["world"] == seed]
+            xs = [r["kekayaan_riil"] for r in same]
+            res.append((a, f"| {p['name']} | {P.MAJOR_LABEL[p['major']]} | **{fmt(a)}** | "
+                           f"{fmt(statistics.median(xs))} | p{_pct(xs, a):.0f} | {hb:.0f} | "
+                           f"p{_pct([r['bahagia'] for r in same], hb):.0f} |"))
+        L += [r for _, r in sorted(res, key=lambda t: -t[0])] + [""]
+        sec += 1
     with open(os.path.join(out_dir, "laporan.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L))
     return os.path.join(out_dir, "laporan.md")

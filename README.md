@@ -13,6 +13,11 @@ Simulasi hidup delapan orang dengan kecerdasan sama dari keluarga yang sama, tap
   - `report.py`: laporan untuk agent.
   - `bot.py`: agent heuristik untuk pengujian.
   - `summary.py`: ringkasan dan grafik.
+  - `persona.py`: tombol kepribadian bot (porsi saham, biaya hidup, menikah, dst.).
+  - `mc2.py`, `mc2_report.py`: Monte Carlo dunia × kepribadian acak.
+  - `mc_player.py`, `mc_player_report.py`: klon kepribadian tiap agent, diuji di banyak dunia.
+  - `mc_jitter.py`: klon agent dengan keputusan digeser sedikit (variasi) × banyak dunia.
+- `tools/`: `replay.py` (putar ulang run dengan keputusan tercatat), `turn.sh`, `make_memory.py`, `fix_partners.py`.
 
 ## Perintah
 
@@ -25,6 +30,11 @@ python -m engine bot runs/bot1 --seed 42      # 22 tahun penuh dengan bot (cek e
 python -m engine montecarlo --seeds 60        # sebaran kekayaan umur 40 per jurusan, kebijakan bot
 python -m engine compare runs/run1 --seeds 60  # pembanding bot (seed sama + 60 seed) di kekayaan_harian.html
 python -m engine mc2 --worlds 60 --personas 30  # Monte Carlo dua lapis: dunia × kepribadian acak → runs/mc2/laporan.md
+python -m engine mc2 --report-only --compare-run runs/run1,runs/run2  # tulis ulang laporan; bagian 4+ = agent tiap run
+python -m engine.mc_player --worlds 200         # klon agent run1/run2 di 200 dunia → runs/mc_player/laporan.md
+python -m engine.mc_jitter --variants 50 --worlds 200  # 50 variasi keputusan per klon × 200 dunia (±2,5 jam, bisa dilanjutkan)
+python tools/replay.py runs/run1 runs/replay_run1  # putar ulang run1 dengan aturan/parameter sekarang, keputusan sama
+python tools/compare_runs.py                    # laporan perbandingan semua run agent → runs/banding_run.md
 bash tools/turn.sh runs/run1                    # jalankan satu tahun kalau 8 keputusan sudah lengkap
 ```
 
@@ -37,4 +47,4 @@ bash tools/turn.sh runs/run1                    # jalankan satu tahun kalau 8 ke
 5. Ulangi sampai 22 tahun. Setiap ±8 tahun, kalau konteks subagent terlalu panjang, subagent baru dibuat dan diberi brief + jurnal pribadinya (`state.json → people.<id>.journal`) sebagai "ingatan".
 6. `summary.md` dan `kekayaan_harian.html` dibuat otomatis setelah tahun terakhir.
 
-Perkiraan biaya: 8 × 22 = 176 giliran subagent per run. Satu run menghasilkan satu *cerita*. Untuk memisahkan efek jurusan dari hoki, bandingkan dengan `montecarlo` atau ulangi dengan seed lain.
+Perkiraan biaya: 8 × 22 = 176 giliran subagent per run. Satu run menghasilkan satu *cerita*. Untuk memisahkan efek jurusan dan keputusan dari hoki, pakai `mc2`, `engine.mc_player`, dan `engine.mc_jitter`. Folder `runs/mc_*/` di-ignore git kecuali `laporan.md`, `config.json`, dan file setelan (di-add dengan `git add -f`).

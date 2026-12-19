@@ -230,7 +230,7 @@ def render(st, pid):
         L.append("")
         L.extend(_housing_section(p, eco, prices))
     L.append("Catatan `keuangan`: `jual` = jual aset sekarang, misalnya `{\"saham\": 25}` (≤100 berarti persen kepemilikan) "
-             "atau `{\"emas\": 100000000}` (>100 berarti nominal rupiah). `jual_rumah`/`refinance_kpr` memakai nomor properti/KPR "
+             "atau `{\"emas\": 100000000}` (>100 berarti nominal rupiah). Deposito dan SBN juga bisa dicairkan, misalnya `{\"deposito\": 100}` (semua deposito) atau `{\"deposito\": 50000000, \"sbn\": 100}`; hasilnya masuk kas lalu ikut dibagi lewat `alokasi_sisa`. `jual_rumah`/`refinance_kpr` memakai nomor properti/KPR "
              "seperti di bagian Keuangan (Properti #1 → 1).")
     L.append("")
     L.append("## Format jawaban")

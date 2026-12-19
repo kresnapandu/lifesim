@@ -88,8 +88,10 @@ ASSET_RETURNS = {
     "emas":   {"normal": (0.045, 0.15), "tekanan": (0.18, 0.15), "resesi": (0.10, 0.15), "krisis": (0.50, 0.25)},
     "rdpt":   {"normal": (0.085, 0.05), "tekanan": (-0.01, 0.05), "resesi": (0.03, 0.05), "krisis": (-0.10, 0.08)},
     "usd":    {"normal": (0.03, 0.09), "tekanan": (0.15, 0.08), "resesi": (0.08, 0.08), "krisis": (0.70, 0.30)},
-    "rumah":  {"normal": (0.03, 0.03), "tekanan": (0.005, 0.025), "resesi": (-0.02, 0.03), "krisis": (-0.08, 0.05)},
-    "apartemen": {"normal": (0.01, 0.03), "tekanan": (-0.015, 0.03), "resesi": (-0.04, 0.04), "krisis": (-0.12, 0.06)},
+    # Koreksi 19 Des 2026: rumah/apartemen juga dikalibrasi ke rata-rata tabel (rumah 3%, apt 1%); versi lama
+    # normal 3%/1%, tekanan 0,5%/−1,5% -> rata-rata 2,0% / 0,0% per tahun.
+    "rumah":  {"normal": (0.04, 0.03), "tekanan": (0.015, 0.025), "resesi": (-0.02, 0.03), "krisis": (-0.08, 0.05)},
+    "apartemen": {"normal": (0.02, 0.03), "tekanan": (-0.005, 0.03), "resesi": (-0.04, 0.04), "krisis": (-0.12, 0.06)},
 }
 # Bitcoin tidak terkait rezim domestik: tahun crash 25% [DATA 3 dari 11 thn]
 BTC = {"p_crash": 0.25, "crash": (-0.60, 0.15), "normal": (0.40, 0.60)}
