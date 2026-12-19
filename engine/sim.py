@@ -159,6 +159,9 @@ class Year:
         self.eco = st["eco"]
         self.people = st["people"]
         self.yr = E.draw_year(self.eco, self.turn)
+        if self.turn < (st.get("rules") or {}).get("pinjol_kebijakan_from_turn", 0):
+            self.yr["pinjol"] = P.PINJOL_POLICY_START      # run lama: aturan pinjol tetap
+        F.PINJOL_NOW["policy"] = self.yr.get("pinjol", P.PINJOL_POLICY_START)
         self.decisions_raw = decisions
         self.nd = {}
         self.ctx = {pid: {"events": [], "event_stress": 0, "event_happy": 0, "sick_hit": 0, "months_worked": 0.0,
@@ -184,7 +187,7 @@ class Year:
 
     AGG = (("Menjual ", "Menjual aset untuk menutup kekurangan kas"),
            ("Memakai kartu kredit", "Memakai kartu kredit (bunga 21%/thn)"),
-           ("Terpaksa pinjol", "Terpaksa pinjol (bunga ~75%/thn)"))
+           ("Terpaksa pinjol", "Terpaksa pinjol (bunga sesuai aturan OJK tahun itu)"))
 
     def log(self, pid, msg):
         # pesan berulang (jual aset darurat, kartu kredit, pinjol) diringkas per tahun
@@ -648,6 +651,7 @@ class Year:
         elif d["menikah"] and not fam["partner"]:
             p["decision_errors"].append("Belum punya pasangan untuk menikah.")
         p["flags"]["coba_anak"] = d["coba_anak"] and fam["married"]
+        p["flags"]["pasangan_luar_kota"] = d.get("pasangan_luar_kota", "serumah")
         p["flags"]["cari_pasangan"] = d["cari_pasangan"]
         if d["city"] and not p["job"] and not is_student(p):
             if d["city"] != p["city"]:
@@ -683,6 +687,9 @@ class Year:
         if t.id != "it_remote":
             if old_city not in (o["city"], "yogyakarta"):
                 self.ctx[pid]["moved_city"] = True
+                pt = p["family"]["partner"]
+                if self._ldr_rule() and p["family"]["married"] and pt and pt["employed"] and not pt.get("away"):
+                    self._partner_apart(pid, p, f"Kamu pindah kerja ke {P.CITIES.get(o['city'], o['city'])}")
             p["city"] = o["city"]
             notes = []
             L.resolve_housing(p, notes)
@@ -774,7 +781,12 @@ class Year:
             if p["flags"].get("coba_anak") and r.random() < P.P_CHILD:
                 sch.append((r.randrange(n), "anak", None))
             r = self.srng(pid, "cerai")
-            if fam["married"] and r.random() < P.P_DIVORCE + (0.03 if p["attr"]["stres"] > 70 else 0):
+            away = bool(fam["married"] and fam["partner"] and fam["partner"].get("away"))
+            if away:
+                self.ctx[pid]["event_stress"] += P.PARTNER_AWAY["stres"]
+                self.ctx[pid]["event_happy"] += P.PARTNER_AWAY["bahagia"]
+            if fam["married"] and r.random() < P.P_DIVORCE + (0.03 if p["attr"]["stres"] > 70 else 0) \
+                    + (P.PARTNER_AWAY["cerai_tambah"] if away else 0):
                 sch.append((r.randrange(n), "cerai", None))
             r = self.srng(pid, "ortu")
             if age >= P.PARENTS["min_age"] and not fam["parents_need"] and r.random() < P.PARENTS["p_need"]:
@@ -857,6 +869,20 @@ class Year:
                 month_idx += 1
             prev_prices = prices
         self.end_prices = prev_prices
+
+    def _ldr_rule(self):
+        return self.turn >= (self.st.get("rules") or {}).get("pasangan_luar_kota_from_turn", 0)
+
+    def _partner_apart(self, pid, p, why):
+        """Pasangan bekerja dan keluarga akan terpisah kota: ikuti pilihan `pasangan_luar_kota`."""
+        pt = p["family"]["partner"]
+        if p["flags"].get("pasangan_luar_kota", "serumah") == "ldr":
+            pt["away"] = True
+            self.log(pid, f"{why}; kalian memilih LDR: {pt['name']} tetap bekerja di kota lain "
+                          f"(biaya bolak-balik & tempat tinggal kedua, stres naik).")
+        else:
+            pt["employed"], pt["income"], pt["away"] = False, 0.0, False
+            self.log(pid, f"{why}; supaya tetap serumah, {pt['name']} melepas pekerjaannya.")
 
     def _flpp_rule(self):
         return self.turn >= self.st.get("rules", {}).get("flpp_wajib_huni_from_turn", 0)
@@ -994,6 +1020,8 @@ class Year:
         pt = p["family"]["partner"]
         if p["family"]["married"] and pt and pt["employed"]:
             inc += pt["income"] * 0.9
+            if pt.get("away"):
+                inc -= P.PARTNER_AWAY["biaya_bulanan"] * cpi + P.PARTNER_AWAY["porsi_gaji"] * pt["income"]
         for h in f["rumah"]:
             if not h["dihuni"] and h.get("ready_turn", 0) <= self.turn and not self._flpp_bound(p, h):
                 ix = h.get("index", "rumah")
@@ -1199,6 +1227,17 @@ class Year:
             elif fam["partner"] and not fam["partner"]["employed"] and rng.random() < 0.3:
                 fam["partner"]["employed"] = True
                 fam["partner"]["income"] = P.PARTNER["income_median"] * eco["wage_index"] * math.exp(rng.gauss(0, 0.5))
+            pt = fam["partner"]
+            if pt and not pt["employed"]:
+                pt["away"] = False
+            if self._ldr_rule() and fam["married"] and pt and pt["employed"]:
+                r = self.srng(pid, "mutasi")
+                if pt.get("away"):
+                    if r.random() < P.PARTNER_AWAY["p_pulang"]:
+                        pt["away"] = False
+                        self.log(pid, f"{pt['name']} kembali bekerja di kotamu; LDR selesai.")
+                elif r.random() < P.PARTNER_AWAY["p_mutasi"]:
+                    self._partner_apart(pid, p, f"{pt['name']} dimutasi/mendapat kerja di kota lain")
             p["flags"]["burnout_until_day"] = -1
             p["flags"]["magang"] = False
             F.cover_shortfall(p["fin"], prices, max(job_monthly_gross(p, prices), 3e6), self.turn,

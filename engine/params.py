@@ -132,6 +132,17 @@ CAR_LOAN = {"rate": 0.10, "tenor": 5, "min_dp": 0.20}
 KTA = {"rate": 0.22, "limit_x_salary": 3}
 CC = {"rate": 0.21, "limit_x_salary": 3, "min_limit": 5 * JT}
 PINJOL = {"rate": 0.75, "limit_x_salary": 0.30, "min_limit": 3 * JT}
+# Kebijakan pinjol berubah-ubah (koreksi 20 Des 2026). Data: SEOJK 19/2023 menurunkan batas manfaat ekonomi
+# pinjol konsumtif bertahap (0,3%/hari 2024 -> 0,2% 2025 -> rencana 0,1% 2026); revisi OJK Des 2024 (SP-214):
+# 0,3%/hari tenor <6 bln, 0,2%/hari tenor >6 bln. Total biaya tetap maks 100% pokok. Rezim & peluang pindah [ASUMSI].
+PINJOL_POLICY = {
+    "ketat":   {"rate": 0.365, "limit_x_salary": 0.20, "label": "OJK memperketat pinjol: bunga maks ±0,1%/hari, plafon 20% gaji"},
+    "standar": {"rate": 0.75,  "limit_x_salary": 0.30, "label": "aturan pinjol standar: bunga ±0,2%/hari (±75%/thn), plafon 30% gaji"},
+    "longgar": {"rate": 1.10,  "limit_x_salary": 0.40, "label": "OJK melonggarkan pinjol: bunga maks ±0,3%/hari, plafon 40% gaji"},
+}
+PINJOL_POLICY_START = "standar"
+PINJOL_POLICY_MOVE = {"standar": {"ketat": 0.12, "longgar": 0.03}, "ketat": {"standar": 0.10}, "longgar": {"standar": 0.35}}
+PINJOL_LOOSEN_BAD_YEAR = 3.0     # peluang dilonggarkan ×3 saat resesi/krisis (stimulus kredit) [ASUMSI]
 FORCED_SALE_DISCOUNT = 0.15
 
 # ---------------------------------------------------------------- biaya hidup per bulan [DATA->param]
@@ -191,6 +202,12 @@ MKN = {"years": 2, "cost": 100 * JT, "magang_years": 2, "min_age": 27}
 CPNS_TEST_COST = 0
 
 PARTNER = {"p_meet": 0.25, "p_unemployed": 0.30, "income_median": 6 * JT, "income_sigma": 0.5}
+# Pasangan kerja di luar kota (20 Des 2026) [ASUMSI]: pasangan bekerja dimutasi/dapat kerja di kota lain 2,5%/thn;
+# agent pindah kota karena kerja juga memicu pilihan ini. "serumah" = pasangan melepas pekerjaannya, "ldr" = tetap
+# bekerja dengan biaya bolak-balik (Rp1,5 jt/bln harga 2026 + 15% gaji pasangan untuk tempat tinggal kedua),
+# stres +6, bahagia −4 per tahun, cerai +2 pp/thn. LDR berakhir 40%/thn (mutasi kembali / pindah kerja).
+PARTNER_AWAY = {"p_mutasi": 0.025, "p_pulang": 0.40, "biaya_bulanan": 1.5 * JT, "porsi_gaji": 0.15,
+                "stres": 6, "bahagia": -4, "cerai_tambah": 0.02}
 P_DIVORCE = 0.02
 P_CHILD = 0.70
 PARENTS = {"min_age": 30, "p_need": 0.08, "monthly": (1 * JT, 3 * JT), "sick": (20 * JT, 150 * JT)}

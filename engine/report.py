@@ -106,7 +106,8 @@ def render(st, pid):
     if fam["partner"]:
         pt = fam["partner"]
         fs = (f"{'menikah dengan' if fam['married'] else 'berpacaran dengan'} {pt['name']} "
-              f"({'bekerja, ' + jt(pt['income']) + '/bln' if pt['employed'] else 'tidak bekerja'})")
+              f"({'bekerja, ' + jt(pt['income']) + '/bln' if pt['employed'] else 'tidak bekerja'}"
+              f"{'; LDR, bekerja di kota lain' if pt.get('away') else ''})")
     if fam["children"]:
         fs += f"; anak: {', '.join(str(turn - b) + ' thn' for b in fam['children'])} (sekolah {fam['school']})"
     L.append(f"- Keluarga: {fs}")
@@ -117,6 +118,11 @@ def render(st, pid):
         L.append(f"- **Perlu keputusan:** tagihan pengobatan orang tua {jt(fam['pending_parent_bill'])} → isi `bayar_biaya_ortu`")
     if fam["partner"] and not fam["married"]:
         L.append("- **Perlu keputusan:** mau menikah tahun ini? isi `menikah` dengan sederhana/menengah/mewah (atau null)")
+    if fam["married"] and fam["partner"] and fam["partner"]["employed"]:
+        L.append("- `pasangan_luar_kota` (sekarang `" + p["flags"].get("pasangan_luar_kota", "serumah") + "`): berlaku kalau "
+                 "kamu pindah kerja ke kota lain atau pasanganmu dimutasi. `serumah` = pasangan melepas pekerjaannya; "
+                 "`ldr` = pasangan tetap bekerja, biaya bolak-balik ±Rp1,5 jt/bln (harga 2026) + 15% gajinya, "
+                 "stres naik, kebahagiaan turun, risiko cerai sedikit naik.")
     L.append(f"- Atribut (0–100): skill bidang {a['skill_inti']:.0f}, jaringan {a['jaringan']:.0f}, bahasa Inggris "
              f"{a['bahasa_inggris']:.0f}, portofolio {a['portofolio']:.0f}, kesehatan {a['kesehatan']:.0f}, "
              f"stres {a['stres']:.0f}, kebahagiaan {a['kebahagiaan']:.0f}")
@@ -319,6 +325,7 @@ def template(p):
                      "renovasi": None},
         "hidup": {"cari_pasangan": p["flags"].get("cari_pasangan", False), "menikah": None,
                   "coba_anak": p["flags"].get("coba_anak", False), "sekolah_anak": p["family"]["school"],
-                  "bantu_ortu_per_bulan": round(p["family"]["parents_support"]), "bayar_biaya_ortu": False},
+                  "bantu_ortu_per_bulan": round(p["family"]["parents_support"]), "bayar_biaya_ortu": False,
+                  "pasangan_luar_kota": p["flags"].get("pasangan_luar_kota", "serumah")},
         "jurnal": "",
     }

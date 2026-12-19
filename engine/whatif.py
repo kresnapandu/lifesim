@@ -1,7 +1,7 @@
 """Studi "bagaimana kalau": nilai tiap keputusan besar agent, satu per satu, di dunia yang sama.
 
 Untuk setiap orang dan setiap tahun, keputusan besar yang benar-benar diambil (melamar kerja, resign, studi lanjut,
-usaha, pindah kota, beli/jual properti, KTA, menikah, program anak, bayar biaya ortu) dibatalkan atau ditunda
+usaha, beli/jual properti, KTA, menikah, program anak, bayar biaya ortu) dibatalkan atau ditunda
 setahun. Run lalu diputar ulang dari awal tahun itu sampai 2048 dengan engine sekarang, seed dan aturan run asli,
 dan keputusan lain yang tercatat tidak diubah. Nilai keputusan = kekayaan riil umur 40 (putar ulang asli) dikurangi
 kekayaan kalau keputusan itu tidak diambil.

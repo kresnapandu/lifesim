@@ -153,7 +153,7 @@ Korelasi: saham–emas ≈ 0, saham–pelemahan rupiah ≈ −0,5, emas–pelema
 | Kredit kendaraan | 10% efektif | [ASUMSI] |
 | KTA | 22% | plafon 3× gaji bulanan |
 | Kartu kredit | 21% | dipakai otomatis kalau kas negatif |
-| Pinjol | 75% | darurat terakhir, plafon 30% gaji; total biaya maksimal 100% dari pokok (aturan OJK) |
+| Pinjol | 75% (standar; berubah ikut kebijakan OJK: ketat ±36%, longgar ±110%) | darurat terakhir, plafon 30% gaji (ketat 20%, longgar 40%); total biaya maksimal 100% dari pokok (aturan OJK) |
 
 Kalau kas kurang, engine otomatis menutupnya dengan urutan: deposito → RD → emas → saham → BTC → SBN → kartu kredit → pinjol → jual paksa kendaraan/rumah (diskon 15%) → **gagal bayar** (akses kredit tertutup 5 tahun, stres naik). Setiap kali ada uang lebih, kartu kredit dan pinjol dilunasi dulu secara otomatis.
 
@@ -475,7 +475,7 @@ Setiap laporan tahunan diakhiri template JSON yang sudah berisi nilai saat ini. 
 - `tempat_tinggal`: `kota` hanya berlaku saat tidak terikat kerja kantor (kalau bekerja, kota ikut kantor, kecuali remote). Pilihan kota: `jakarta`/`kota_menengah`/`daerah`. `hunian` dan `zona` lihat bagian 7.1.
 - `gaya_hidup`: preset `hemat`/`nyaman`/`mewah`/`sangat_mewah`. `pengeluaran` menimpa pos tertentu (bagian 7.1).
 - `keuangan.alokasi_sisa` (%): `tunai`, `deposito`, `sbn`, `rdpt`, `saham`, `emas`, `bitcoin`, `pelunasan_utang`. Uang di atas dana darurat diinvestasikan **setiap bulan** sesuai alokasi ini. `jual` (per aset: ≤100 = % kepemilikan, >100 = nominal rupiah), `beli` (rumah/apartemen/motor/mobil, lihat 7.2), `pinjam.kta`, `jual_rumah` (ID), `refinance_kpr` (ID), `renovasi`.
-- `hidup`: `cari_pasangan`, `menikah` (sederhana/menengah/mewah, hanya kalau sudah punya pasangan), `coba_anak`, `sekolah_anak` (negeri/swasta), `bantu_ortu_per_bulan` (rupiah), `bayar_biaya_ortu`.
+- `hidup`: `cari_pasangan`, `menikah` (sederhana/menengah/mewah, hanya kalau sudah punya pasangan), `coba_anak`, `sekolah_anak` (negeri/swasta), `bantu_ortu_per_bulan` (rupiah), `bayar_biaya_ortu`, `pasangan_luar_kota` (`serumah`/`ldr`, lihat catatan 20 Des 2026).
 - Pilihan yang tidak valid dianggap "tidak berubah". Kesalahannya dijelaskan di laporan tahun berikutnya.
 
 ---
@@ -575,7 +575,7 @@ python -m engine summary runs/run1              # ringkasan + grafik harian
 - Kerugian penipuan dibatasi Rp10–150 jt (harga 2026).
 - Hasil kalibrasi [ASUMSI]: PPDS diterima 12%/thn (universitas) dan 6%/thn (RS); remote luar negeri sulit (±1 dari 3 anak Informatika mendapatkannya sampai umur 40); peluang naik ke level puncak dibagi dua; kenaikan skill melambat saat skill makin tinggi.
 - Kerja serabutan saat menganggur Rp2 jt/bln (harga 2026).
-- Belum diimplementasikan: kebijakan pinjol yang berubah-ubah, pasangan yang ikut bekerja di luar kota, dan menikah sesama agent.
+- Belum diimplementasikan: menikah sesama agent (diputuskan tidak dibuat). Kebijakan pinjol yang berubah-ubah dan pasangan yang bekerja di luar kota ditambahkan 20 Des 2026 (lihat catatan di akhir).
 
 ## 17. Catatan perubahan v0.3 (biaya hidup per pos & properti)
 
@@ -661,3 +661,9 @@ python -m engine summary runs/run1              # ringkasan + grafik harian
 - **Koreksi ketiga belas (19 Des 2026), kurs USD:** pelemahan rupiah per rezim sekarang normal 0% (sd 7%), tekanan +10%, resesi +6%, krisis tetap +70%. Cek 100 dunia: rata-rata 3,2%/thn, median CAGR 2,4% (dulu 6,5% / 5,6%); 10% dunia terburuk dolar naik ≥3,6× dalam 22 tahun (dulu 7,5×). Kurs hanya memengaruhi gaji remote/freelance luar negeri dan teks kurs di laporan; emas dan Bitcoin punya drift sendiri. Hasil resmi run1–run3 tidak diubah; Monte Carlo diulang dengan angka baru.
 
 - **Catatan (19 Des 2026), klon run3 + perbaikan fit klon:** `mc_player`/`mc_jitter` sekarang memakai run1–run3. Fit batas biaya hidup klon dulu memilih 0,30 kalau semua nilai grid seri (batas tidak mengikat di dunia asli), sehingga klon Citra run3, Hadi run1/run3, dan Eka run1 jadi super hemat di dunia lain; sekarang yang seri dipilih paling dekat dengan rasio pengeluaran asli. Median mc_jitter (juta, 50 variasi × 200 dunia): Andi run2 3.210, Eka run2 2.813, Citra run3 2.794, Andi run3 2.454, Fajar run1 2.394, Eka run1 2.383, Gita run3 2.369, …, Eka run3 1.524, Dimas run3 1.495, Hadi 1.000–1.171. Dunia run3 berada di bawah nilai strategi semua agent (−28% s.d. −70%; Citra paling sial).
+
+- **Fitur (20 Des 2026), kebijakan pinjol berubah-ubah:** aturan OJK soal pinjol sekarang punya tiga rezim: *ketat* (bunga ±0,1%/hari ≈ 36%/thn, plafon 20% gaji), *standar* (±0,2%/hari ≈ 75%/thn, plafon 30%; sama dengan aturan lama), dan *longgar* (±0,3%/hari ≈ 110%/thn, plafon 40%). Total biaya tetap maksimal 100% pokok. Dasar data: SEOJK 19/2023 (0,3% → 0,2% → rencana 0,1%/hari) dan revisi OJK Des 2024 (0,3%/hari tenor <6 bln, 0,2% tenor >6 bln). Mulai *standar*; tiap tahun standar → ketat 12%, standar → longgar 3% (×3 saat resesi/krisis), ketat → standar 10%, longgar → standar 35% [ASUMSI]. Di 200 dunia: ±55% tahun standar, ±41% ketat, ±5% longgar, rata-rata 3 pergantian per 22 tahun. Pergantian diumumkan di berita tahunan. Undiannya memakai aliran acak sendiri, jadi ekonomi lain tidak berubah. Run1–run3 dikunci di aturan lama (`rules.pinjol_kebijakan_from_turn = 99`).
+- **Fitur (20 Des 2026), pasangan bekerja di luar kota:** pasangan yang bekerja bisa dimutasi atau mendapat kerja di kota lain (2,5%/thn), dan pindah kerja agent ke kota lain juga memicu pilihan yang sama. Keputusan baru `hidup.pasangan_luar_kota`: `serumah` (bawaan; pasangan melepas pekerjaannya, peluang kerja lagi 30%/thn seperti biasa) atau `ldr` (pasangan tetap bekerja; biaya Rp1,5 jt/bln harga 2026 + 15% gajinya untuk bolak-balik dan tempat tinggal kedua, stres +6 dan kebahagiaan −4 per tahun, peluang cerai +2 pp/thn; LDR berakhir 40%/thn) [ASUMSI]. Bot dan kepribadian acak memakai `serumah`. Run1–run3 dikunci (`rules.pasangan_luar_kota_from_turn = 99`); putar ulang ketiganya tetap identik.
+- **Alat (20 Des 2026), studi bagaimana-kalau (`python -m engine.whatif`, `runs/whatif/laporan.md`):** setiap keputusan besar agent (630 keputusan di run1–run3) dibatalkan atau ditunda setahun, lalu run diputar ulang di dunia yang sama. Supaya hoki tidak ikut bergeser, putar ulang dasar merekam setiap undian per orang, per tahun, per jenis kejadian (`sim.TAPE`), dan skenario memakai ulang undian jenis yang sama. Tanpa ini, misalnya, membatalkan rumah Dimas run2 mengganti jodohnya, karena cek banjir rumah memakai satu undian yang menggeser undian jodoh. Temuan: pernikahan (median −411 jt kekayaan, +7 bahagia) dan program anak (−200 s.d. −250 jt) paling konsisten mengurangi kekayaan; membeli rumah rata-rata menguntungkan (+38 jt); keputusan karier paling menentukan tetapi arahnya bergantung momen (PKPA advokat Eka run1 +6,4 M).
+- **Perbaikan (20 Des 2026), fit klon mc_player:** lihat catatan klon run3 di atas.
+

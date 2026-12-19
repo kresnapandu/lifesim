@@ -107,7 +107,8 @@ def accrue_daily(f, yr, day_idx, n_days):
     u["kta"] += u["kta"] * P.KTA["rate"] * d
     u["cc"] += u["cc"] * P.CC["rate"] * d
     # OJK: total biaya pinjol maksimal 100% dari pokok -> saldo tidak bisa melebihi 2x pokok
-    u["pinjol"] = min(u["pinjol"] * (1 + P.PINJOL["rate"] * d), max(u.get("pinjol_max", 0.0), u["pinjol"]))
+    rate = P.PINJOL_POLICY[yr.get("pinjol", P.PINJOL_POLICY_START)]["rate"]
+    u["pinjol"] = min(u["pinjol"] * (1 + rate * d), max(u.get("pinjol_max", 0.0), u["pinjol"]))
 
 
 def pay_sbn_coupons_monthly(f, turn):
@@ -219,6 +220,10 @@ def prepay(f, amount):
         lst[:] = [k for k in lst if k["balance"] > 1]
 
 
+# kebijakan pinjol tahun berjalan; diisi Sim di awal setiap tahun (lihat economy.pinjol_policy)
+PINJOL_NOW = {"policy": P.PINJOL_POLICY_START}
+
+
 def cover_shortfall(f, prices, monthly_income_ref, turn, log):
     """Kas negatif -> jual aset likuid -> kartu kredit -> pinjol -> jual paksa -> gagal bayar."""
     if f["kas"] >= 0:
@@ -241,14 +246,15 @@ def cover_shortfall(f, prices, monthly_income_ref, turn, log):
             f["kas"] += take
             log(f"Memakai kartu kredit {_jt(take)} (bunga 21%/thn).")
         if f["kas"] < 0:
-            pl_limit = max(P.PINJOL["min_limit"], P.PINJOL["limit_x_salary"] * monthly_income_ref * 12 / 12)
+            pol = P.PINJOL_POLICY[PINJOL_NOW["policy"]]
+            pl_limit = max(P.PINJOL["min_limit"], pol["limit_x_salary"] * monthly_income_ref)
             room = max(0.0, pl_limit - u["pinjol"])
             take = min(room, -f["kas"])
             if take > 0:
                 u["pinjol"] += take
                 u["pinjol_max"] = u.get("pinjol_max", 0.0) + 2 * take
                 f["kas"] += take
-                log(f"Terpaksa pinjol {_jt(take)} (bunga ~75%/thn).")
+                log(f"Terpaksa pinjol {_jt(take)} (bunga ~{pol['rate'] * 100:.0f}%/thn).")
     if f["kas"] < 0:
         # jual paksa kendaraan, lalu rumah
         for k in list(f["kendaraan"]):

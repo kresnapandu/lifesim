@@ -58,6 +58,20 @@ def new_economy(seed):
     }
 
 
+def pinjol_policy(eco, turn, regime):
+    """Kebijakan OJK soal pinjol tahun ini. Aliran acak sendiri, jadi tidak menggeser variabel ekonomi lain."""
+    cur = eco.get("pinjol_policy", P.PINJOL_POLICY_START)
+    if turn == 0:
+        return cur
+    r = random.Random(f"{eco['seed']}-pinjol-{turn}").random()
+    acc = 0.0
+    for k, pr in P.PINJOL_POLICY_MOVE[cur].items():
+        acc += pr * (P.PINJOL_LOOSEN_BAD_YEAR if k == "longgar" and regime in ("resesi", "krisis") else 1.0)
+        if r < acc:
+            return k
+    return cur
+
+
 def draw_year(eco, turn):
     """Tentukan rezim & variabel makro tahun ini, lalu buat jalur harian. Deterministik per (seed, turn)."""
     rng = random.Random(f"{eco['seed']}-market-{turn}")
@@ -114,6 +128,7 @@ def draw_year(eco, turn):
         "gdp": gdp, "btc_crash": btc_crash, "ai_wave": ai_wave, "pu_budget_cut": pu_cut,
         "days": days, "path": path, "cpi_path": cpi_path,
         "start_prices": dict(eco["prices"]),
+        "pinjol": pinjol_policy(eco, turn, regime),
     }
     if turn == 0:
         eco["ptkp_mult"] = 1.0 + rng.uniform(*P.PTKP_2027_BUMP)
@@ -138,6 +153,9 @@ def close_year(eco, yr):
     eco["wage_index"] *= (1 + yr["inflation"] + P.WAGE_REAL_GROWTH * (1 if yr["gdp"] > 0 else -1))
     eco["ai_wave"] = yr["ai_wave"]
     eco["pu_budget_cut"] = yr["pu_budget_cut"]
+    if "pinjol" in yr:
+        eco["pinjol_changed"] = yr["pinjol"] != eco.get("pinjol_policy", P.PINJOL_POLICY_START)
+        eco["pinjol_policy"] = yr["pinjol"]
 
 
 def news_text(eco):
@@ -160,6 +178,8 @@ def news_text(eco):
         f"Pasar: IHSG {pct(r['saham'], 0)}, emas {pct(r['emas'], 0)}, Bitcoin {pct(r['btc'], 0)}, "
         f"harga rumah {pct(r['rumah'], 0)}; rupiah sekarang ±Rp{rp}/USD.",
     ]
+    if eco.get("pinjol_changed"):
+        lines.append(f"Kebijakan baru: {P.PINJOL_POLICY[eco['pinjol_policy']]['label']}.")
     if h["regime"] in ("resesi", "krisis"):
         lines.append("Gelombang PHK besar terjadi di banyak sektor; lowongan kerja jauh berkurang.")
     elif h["regime"] == "tekanan":

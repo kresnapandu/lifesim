@@ -237,6 +237,8 @@ def normalize_decision(p, d, visible_ids, errors):
     m = h.get("menikah")
     out["menikah"] = m if m in P.BIG_COSTS["nikah"] else None
     out["coba_anak"] = bool(h.get("coba_anak", False))
+    plk = h.get("pasangan_luar_kota")
+    out["pasangan_luar_kota"] = plk if plk in ("serumah", "ldr") else p["flags"].get("pasangan_luar_kota", "serumah")
     sk = h.get("sekolah_anak")
     if sk in ("negeri", "swasta"):
         p["family"]["school"] = sk
