@@ -1,0 +1,609 @@
+run,pid,tahun,jenis,label,kekayaan_dasar,kekayaan_tanpa,nilai,bahagia_dasar,bahagia_tanpa
+run1,andi,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2032,lamar,2032: melamar kerja (5 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2034,lamar,2034: melamar kerja (1 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2034,beli,2034: beli (rumah_subsidi) | batal,1767.3,1683.7,83.7,97.4,97.4
+run1,andi,2034,beli,2034: beli (rumah_subsidi) | tunda,1767.3,1745.4,21.9,97.4,97.4
+run1,andi,2035,lamar,2035: melamar kerja (1 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2036,lamar,2036: melamar kerja (3 lamaran) | batal,1767.3,1767.3,0.0,97.4,98.0
+run1,andi,2036,menikah,2036: menikah (resepsi sederhana) | batal,1767.3,2987.3,-1219.9,97.4,86.4
+run1,andi,2036,menikah,2036: menikah (resepsi sederhana) | tunda,1767.3,1838.4,-71.1,97.4,97.4
+run1,andi,2037,lamar,2037: melamar kerja (3 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2038,lamar,2038: melamar kerja (2 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2038,anak,2038: mulai program anak | tunda,1767.3,2108.7,-341.3,97.4,94.1
+run1,andi,2038,anak,2038: mulai program anak | batal (tidak menambah anak lagi),1767.3,2232.1,-464.8,97.4,90.4
+run1,andi,2039,lamar,2039: melamar kerja (3 lamaran) | batal,1767.3,968.0,799.3,97.4,74.0
+run1,andi,2041,lamar,2041: melamar kerja (2 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2041,beli,2041: beli (rumah_kecil) | batal,1767.3,1703.0,64.3,97.4,97.7
+run1,andi,2041,beli,2041: beli (rumah_kecil) | tunda,1767.3,1692.5,74.9,97.4,97.4
+run1,andi,2041,jual,2041: jual investasi (deposito) | batal,1767.3,1759.0,8.3,97.4,97.6
+run1,andi,2041,jual_rumah,2041: jual rumah | batal,1767.3,1780.1,-12.8,97.4,97.9
+run1,andi,2041,anak,2041: mulai program anak | tunda,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2041,anak,2041: mulai program anak | batal (tidak menambah anak lagi),1767.3,1893.7,-126.3,97.4,94.1
+run1,andi,2042,lamar,2042: melamar kerja (2 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2043,lamar,2043: melamar kerja (2 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2044,lamar,2044: melamar kerja (5 lamaran) | batal,1767.3,1148.1,619.2,97.4,96.0
+run1,andi,2044,jual,"2044: jual investasi (deposito, sbn) | batal",1767.3,1772.4,-5.1,97.4,97.4
+run1,andi,2045,lamar,2045: melamar kerja (1 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2045,anak,2045: mulai program anak | tunda,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2045,anak,2045: mulai program anak | batal (tidak menambah anak lagi),1767.3,1893.7,-126.3,97.4,94.1
+run1,andi,2046,lamar,2046: melamar kerja (2 lamaran) | batal,1767.3,1640.6,126.7,97.4,97.4
+run1,andi,2047,lamar,2047: melamar kerja (2 lamaran) | batal,1767.3,1629.9,137.4,97.4,97.7
+run1,andi,2047,beli,2047: beli (rumah_menengah) | batal,1767.3,1815.8,-48.5,97.4,94.4
+run1,andi,2047,beli,2047: beli (rumah_menengah) | tunda,1767.3,1738.9,28.5,97.4,96.4
+run1,andi,2047,jual_rumah,2047: jual rumah | batal,1767.3,1793.2,-25.9,97.4,97.4
+run1,andi,2048,lamar,2048: melamar kerja (1 lamaran) | batal,1767.3,1767.3,0.0,97.4,97.4
+run1,andi,2048,jual,2048: jual investasi (deposito) | batal,1767.3,1760.2,7.1,97.4,97.4
+run1,bunga,2034,lamar,2034: melamar kerja (5 lamaran) | batal,1276.0,1243.4,32.6,96.3,96.3
+run1,bunga,2035,lamar,2035: melamar kerja (1 lamaran) | batal,1276.0,1276.0,0.0,96.3,96.3
+run1,bunga,2035,beli,2035: beli (rumah_kecil) | batal,1276.0,1264.7,11.3,96.3,96.0
+run1,bunga,2035,beli,2035: beli (rumah_kecil) | tunda,1276.0,1263.1,12.9,96.3,96.1
+run1,bunga,2035,menikah,2035: menikah (resepsi sederhana) | batal,1276.0,1146.2,129.9,96.3,82.7
+run1,bunga,2035,menikah,2035: menikah (resepsi sederhana) | tunda,1276.0,1269.3,6.8,96.3,96.3
+run1,bunga,2036,lamar,2036: melamar kerja (1 lamaran) | batal,1276.0,583.3,692.7,96.3,90.1
+run1,bunga,2037,anak,2037: mulai program anak | tunda,1276.0,1571.5,-295.4,96.3,94.2
+run1,bunga,2037,anak,2037: mulai program anak | batal (tidak menambah anak lagi),1276.0,1716.3,-440.2,96.3,89.7
+run1,bunga,2039,studi,2039: studi lanjut (ppds_rs) | batal,1276.0,1276.0,0.0,96.3,96.3
+run1,bunga,2039,studi,2039: studi lanjut (ppds_rs) | tunda,1276.0,1276.0,0.0,96.3,96.3
+run1,bunga,2040,studi,2040: studi lanjut (ppds_rs) | batal,1276.0,1276.0,0.0,96.3,96.3
+run1,bunga,2040,studi,2040: studi lanjut (ppds_rs) | tunda,1276.0,1276.0,0.0,96.3,96.3
+run1,bunga,2041,studi,2041: studi lanjut (ppds_universitas) | batal,1276.0,1276.0,0.0,96.3,96.3
+run1,bunga,2041,studi,2041: studi lanjut (ppds_universitas) | tunda,1276.0,-202.3,1478.3,96.3,37.6
+run1,bunga,2042,anak,2042: mulai program anak | tunda,1276.0,1422.3,-146.3,96.3,94.2
+run1,bunga,2042,anak,2042: mulai program anak | batal (tidak menambah anak lagi),1276.0,1422.3,-146.3,96.3,94.2
+run1,bunga,2043,beli,2043: beli (rumah_menengah) | batal,1276.0,1375.2,-99.1,96.3,94.4
+run1,bunga,2043,beli,2043: beli (rumah_menengah) | tunda,1276.0,1316.7,-40.7,96.3,95.8
+run1,bunga,2043,jual,"2043: jual investasi (sbn, saham) | batal",1276.0,1288.7,-12.7,96.3,96.1
+run1,bunga,2043,jual_rumah,2043: jual rumah | batal,1276.0,1303.1,-27.1,96.3,96.2
+run1,citra,2031,lamar,2031: melamar kerja (5 lamaran) | batal,2118.8,2937.3,-818.5,94.5,94.5
+run1,citra,2032,beli,2032: beli (rumah_subsidi) | batal,2118.8,2027.7,91.1,94.5,94.5
+run1,citra,2032,beli,2032: beli (rumah_subsidi) | tunda,2118.8,2085.3,33.4,94.5,94.5
+run1,citra,2033,studi,2033: studi lanjut (cpa) | batal,2118.8,2142.5,-23.7,94.5,94.5
+run1,citra,2033,studi,2033: studi lanjut (cpa) | tunda,2118.8,2142.5,-23.7,94.5,94.5
+run1,citra,2033,menikah,2033: menikah (resepsi sederhana) | batal,2118.8,2555.2,-436.5,94.5,81.7
+run1,citra,2033,menikah,2033: menikah (resepsi sederhana) | tunda,2118.8,2068.4,50.3,94.5,94.5
+run1,citra,2034,studi,2034: studi lanjut (cpa) | batal,2118.8,2144.1,-25.3,94.5,94.5
+run1,citra,2034,studi,2034: studi lanjut (cpa) | tunda,2118.8,2122.3,-3.6,94.5,94.5
+run1,citra,2035,lamar,2035: melamar kerja (2 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2035,anak,2035: mulai program anak | tunda,2118.8,2595.3,-476.6,94.5,90.5
+run1,citra,2035,anak,2035: mulai program anak | batal (tidak menambah anak lagi),2118.8,2969.0,-850.2,94.5,86.3
+run1,citra,2036,lamar,2036: melamar kerja (3 lamaran) | batal,2118.8,1092.2,1026.5,94.5,95.4
+run1,citra,2037,anak,2037: mulai program anak | tunda,2118.8,2500.0,-381.3,94.5,90.5
+run1,citra,2037,anak,2037: mulai program anak | batal (tidak menambah anak lagi),2118.8,2500.0,-381.3,94.5,90.5
+run1,citra,2038,lamar,2038: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2038,beli,2038: beli (rumah_kecil) | batal,2118.8,2092.4,26.4,94.5,94.5
+run1,citra,2038,beli,2038: beli (rumah_kecil) | tunda,2118.8,2119.3,-0.6,94.5,94.5
+run1,citra,2039,lamar,2039: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2040,lamar,2040: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2040,jual,2040: jual investasi (saham) | batal,2118.8,2121.1,-2.3,94.5,94.5
+run1,citra,2041,lamar,2041: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2042,lamar,2042: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.6
+run1,citra,2043,lamar,2043: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2043,jual,"2043: jual investasi (deposito, saham) | batal",2118.8,2119.0,-0.3,94.5,94.5
+run1,citra,2043,ortu,2043: menanggung biaya ortu | batal,2118.8,2261.3,-142.6,94.5,94.3
+run1,citra,2044,lamar,2044: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2045,lamar,2045: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2045,jual,2045: jual investasi (saham) | batal,2118.8,2108.1,10.7,94.5,94.5
+run1,citra,2047,lamar,2047: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,citra,2048,lamar,2048: melamar kerja (1 lamaran) | batal,2118.8,2118.8,0.0,94.5,94.5
+run1,dimas,2031,lamar,2031: melamar kerja (5 lamaran) | batal,886.9,886.9,0.0,79.0,78.5
+run1,dimas,2032,lamar,2032: melamar kerja (5 lamaran) | batal,886.9,886.9,0.0,79.0,79.0
+run1,dimas,2033,lamar,2033: melamar kerja (5 lamaran) | batal,886.9,132.2,754.7,79.0,29.5
+run1,dimas,2035,beli,2035: beli (rumah_kecil) | batal,886.9,792.8,94.1,79.0,75.1
+run1,dimas,2035,beli,2035: beli (rumah_kecil) | tunda,886.9,896.8,-9.9,79.0,79.1
+run1,dimas,2035,menikah,2035: menikah (resepsi menengah) | batal,886.9,1072.9,-186.0,79.0,66.5
+run1,dimas,2035,menikah,2035: menikah (resepsi menengah) | tunda,886.9,911.8,-25.0,79.0,79.1
+run1,dimas,2037,anak,2037: mulai program anak | tunda,886.9,1112.1,-225.3,79.0,75.0
+run1,dimas,2037,anak,2037: mulai program anak | batal (tidak menambah anak lagi),886.9,1263.4,-376.5,79.0,71.0
+run1,dimas,2038,lamar,2038: melamar kerja (1 lamaran) | batal,886.9,886.9,0.0,79.0,79.0
+run1,dimas,2040,anak,2040: mulai program anak | tunda,886.9,1041.2,-154.3,79.0,75.0
+run1,dimas,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),886.9,1041.2,-154.3,79.0,75.0
+run1,dimas,2043,lamar,2043: melamar kerja (5 lamaran) | batal,886.9,687.4,199.5,79.0,82.7
+run1,dimas,2043,ortu,2043: menanggung biaya ortu | batal,886.9,980.1,-93.2,79.0,78.7
+run1,eka,2031,lamar,2031: melamar kerja (5 lamaran) | batal,6594.0,6458.6,135.3,99.7,99.6
+run1,eka,2031,studi,2031: studi lanjut (advokat) | batal,6594.0,242.3,6351.7,99.7,82.9
+run1,eka,2031,studi,2031: studi lanjut (advokat) | tunda,6594.0,6588.7,5.3,99.7,99.7
+run1,eka,2032,lamar,2032: melamar kerja (3 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2033,lamar,2033: melamar kerja (3 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2034,lamar,2034: melamar kerja (5 lamaran) | batal,6594.0,1492.2,5101.8,99.7,84.3
+run1,eka,2035,lamar,2035: melamar kerja (1 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2036,lamar,2036: melamar kerja (2 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2037,lamar,2037: melamar kerja (1 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2037,beli,2037: beli (apartemen_studio) | batal,6594.0,6614.7,-20.8,99.7,99.7
+run1,eka,2037,beli,2037: beli (apartemen_studio) | tunda,6594.0,6571.8,22.1,99.7,99.7
+run1,eka,2038,lamar,2038: melamar kerja (3 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2039,menikah,2039: menikah (resepsi menengah) | batal,6594.0,7148.7,-554.8,99.7,88.6
+run1,eka,2039,menikah,2039: menikah (resepsi menengah) | tunda,6594.0,6627.4,-33.4,99.7,99.7
+run1,eka,2040,beli,2040: beli (apartemen_2br) | batal,6594.0,6418.3,175.7,99.7,99.2
+run1,eka,2040,beli,2040: beli (apartemen_2br) | tunda,6594.0,6565.7,28.2,99.7,99.7
+run1,eka,2040,jual_rumah,2040: jual rumah | batal,6594.0,6675.5,-81.5,99.7,99.7
+run1,eka,2040,anak,2040: mulai program anak | tunda,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),6594.0,6963.8,-369.9,99.7,92.6
+run1,eka,2042,lamar,2042: melamar kerja (1 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2044,lamar,2044: melamar kerja (1 lamaran) | batal,6594.0,6594.0,0.0,99.7,99.7
+run1,eka,2045,anak,2045: mulai program anak | tunda,6594.0,6754.1,-160.1,99.7,99.3
+run1,eka,2045,anak,2045: mulai program anak | batal (tidak menambah anak lagi),6594.0,6754.1,-160.1,99.7,99.3
+run1,eka,2047,beli,2047: beli (rumah_kecil) | batal,6594.0,6591.7,2.3,99.7,99.7
+run1,eka,2047,beli,2047: beli (rumah_kecil) | tunda,6594.0,6550.2,43.8,99.7,99.7
+run1,fajar,2031,lamar,2031: melamar kerja (5 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2032,lamar,2032: melamar kerja (5 lamaran) | batal,873.1,-77.2,950.2,87.2,58.4
+run1,fajar,2032,usaha,2032: mulai usaha | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2033,beli,2033: beli (motor) | batal,873.1,767.1,105.9,87.2,87.2
+run1,fajar,2033,beli,2033: beli (motor) | tunda,873.1,767.1,105.9,87.2,87.2
+run1,fajar,2034,beli,2034: beli (rumah_subsidi) | batal,873.1,827.5,45.6,87.2,87.2
+run1,fajar,2034,beli,2034: beli (rumah_subsidi) | tunda,873.1,862.2,10.9,87.2,87.2
+run1,fajar,2034,menikah,2034: menikah (resepsi sederhana) | batal,873.1,1370.2,-497.2,87.2,82.8
+run1,fajar,2034,menikah,2034: menikah (resepsi sederhana) | tunda,873.1,870.8,2.3,87.2,87.2
+run1,fajar,2035,lamar,2035: melamar kerja (1 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2036,lamar,2036: melamar kerja (1 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2036,anak,2036: mulai program anak | tunda,873.1,1104.1,-231.0,87.2,80.3
+run1,fajar,2036,anak,2036: mulai program anak | batal (tidak menambah anak lagi),873.1,1104.1,-231.0,87.2,80.3
+run1,fajar,2037,lamar,2037: melamar kerja (3 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2038,lamar,2038: melamar kerja (5 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2039,lamar,2039: melamar kerja (5 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2039,usaha,2039: mulai usaha | batal,873.1,876.3,-3.3,87.2,87.8
+run1,fajar,2040,lamar,2040: melamar kerja (5 lamaran) | batal,873.1,159.8,713.3,87.2,65.7
+run1,fajar,2040,jual,2040: jual investasi (saham) | batal,873.1,872.9,0.1,87.2,87.2
+run1,fajar,2041,lamar,2041: melamar kerja (4 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2042,lamar,2042: melamar kerja (5 lamaran) | batal,873.1,852.8,20.2,87.2,87.2
+run1,fajar,2043,lamar,2043: melamar kerja (1 lamaran) | batal,873.1,274.5,598.6,87.2,84.3
+run1,fajar,2043,anak,2043: mulai program anak | tunda,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2043,anak,2043: mulai program anak | batal (tidak menambah anak lagi),873.1,873.1,0.0,87.2,87.2
+run1,fajar,2044,lamar,2044: melamar kerja (1 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2044,beli,2044: beli (rumah_kecil) | batal,873.1,884.3,-11.2,87.2,86.6
+run1,fajar,2044,beli,2044: beli (rumah_kecil) | tunda,873.1,852.5,20.6,87.2,87.1
+run1,fajar,2045,lamar,2045: melamar kerja (1 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2046,lamar,2046: melamar kerja (5 lamaran) | batal,873.1,1016.2,-143.1,87.2,88.4
+run1,fajar,2047,lamar,2047: melamar kerja (4 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,fajar,2048,lamar,2048: melamar kerja (3 lamaran) | batal,873.1,873.1,0.0,87.2,87.2
+run1,gita,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2032,lamar,2032: melamar kerja (2 lamaran) | batal,1438.4,1227.9,210.5,92.8,92.9
+run1,gita,2034,lamar,2034: melamar kerja (1 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2035,lamar,2035: melamar kerja (3 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2035,beli,2035: beli (apartemen_2br) | batal,1438.4,1288.2,150.2,92.8,88.8
+run1,gita,2035,beli,2035: beli (apartemen_2br) | tunda,1438.4,1440.9,-2.5,92.8,92.8
+run1,gita,2035,menikah,2035: menikah (resepsi sederhana) | batal,1438.4,2147.3,-708.9,92.8,80.7
+run1,gita,2035,menikah,2035: menikah (resepsi sederhana) | tunda,1438.4,1410.8,27.6,92.8,92.8
+run1,gita,2036,lamar,2036: melamar kerja (2 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2036,anak,2036: mulai program anak | tunda,1438.4,1746.8,-308.4,92.8,88.8
+run1,gita,2036,anak,2036: mulai program anak | batal (tidak menambah anak lagi),1438.4,1885.2,-446.8,92.8,84.8
+run1,gita,2038,lamar,2038: melamar kerja (2 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2039,lamar,2039: melamar kerja (1 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2040,lamar,2040: melamar kerja (1 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2040,jual,2040: jual investasi (emas) | batal,1438.4,1421.8,16.6,92.8,92.8
+run1,gita,2041,lamar,2041: melamar kerja (1 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2042,lamar,2042: melamar kerja (2 lamaran) | batal,1438.4,1024.3,414.1,92.8,92.6
+run1,gita,2043,anak,2043: mulai program anak | tunda,1438.4,1579.4,-141.1,92.8,88.8
+run1,gita,2043,anak,2043: mulai program anak | batal (tidak menambah anak lagi),1438.4,1579.4,-141.1,92.8,88.8
+run1,gita,2044,lamar,2044: melamar kerja (1 lamaran) | batal,1438.4,1438.4,0.0,92.8,92.8
+run1,gita,2045,lamar,2045: melamar kerja (1 lamaran) | batal,1438.4,1464.1,-25.7,92.8,93.3
+run1,hadi,2031,lamar,2031: melamar kerja (3 lamaran) | batal,897.3,897.3,0.0,98.4,98.4
+run1,hadi,2031,studi,2031: studi lanjut (ppg) | batal,897.3,266.8,630.5,98.4,84.1
+run1,hadi,2031,studi,2031: studi lanjut (ppg) | tunda,897.3,266.8,630.5,98.4,84.1
+run1,hadi,2032,lamar,2032: melamar kerja (5 lamaran) | batal,897.3,558.3,339.0,98.4,93.8
+run1,hadi,2032,studi,2032: studi lanjut (seleksi_pppk) | batal,897.3,524.3,373.0,98.4,93.9
+run1,hadi,2032,studi,2032: studi lanjut (seleksi_pppk) | tunda,897.3,635.7,261.6,98.4,98.1
+run1,hadi,2033,beli,2033: beli (rumah_subsidi) | batal,897.3,811.9,85.4,98.4,98.4
+run1,hadi,2033,beli,2033: beli (rumah_subsidi) | tunda,897.3,894.5,2.8,98.4,98.4
+run1,hadi,2033,menikah,2033: menikah (resepsi sederhana) | batal,897.3,969.9,-72.6,98.4,81.6
+run1,hadi,2033,menikah,2033: menikah (resepsi sederhana) | tunda,897.3,864.7,32.6,98.4,98.4
+run1,hadi,2035,lamar,2035: melamar kerja (1 lamaran) | batal,897.3,897.3,0.0,98.4,98.4
+run1,hadi,2035,anak,2035: mulai program anak | tunda,897.3,897.3,0.0,98.4,98.4
+run1,hadi,2035,anak,2035: mulai program anak | batal (tidak menambah anak lagi),897.3,1415.8,-518.5,98.4,87.1
+run1,hadi,2036,lamar,2036: melamar kerja (2 lamaran) | batal,897.3,188.1,709.2,98.4,83.8
+run1,hadi,2038,anak,2038: mulai program anak | tunda,897.3,897.3,0.0,98.4,98.4
+run1,hadi,2038,anak,2038: mulai program anak | batal (tidak menambah anak lagi),897.3,1124.6,-227.3,98.4,94.5
+run1,hadi,2039,beli,2039: beli (rumah_kecil) | batal,897.3,886.7,10.6,98.4,98.3
+run1,hadi,2039,beli,2039: beli (rumah_kecil) | tunda,897.3,880.8,16.5,98.4,98.4
+run2,andi,2031,lamar,2031: melamar kerja (5 lamaran) | batal,4112.8,4153.3,-40.6,83.5,83.5
+run2,andi,2032,lamar,2032: melamar kerja (4 lamaran) | batal,4112.8,3825.7,287.0,83.5,83.5
+run2,andi,2033,lamar,2033: melamar kerja (4 lamaran) | batal,4112.8,3892.6,220.2,83.5,83.5
+run2,andi,2034,beli,2034: beli (rumah_subsidi) | batal,4112.8,4356.7,-244.0,83.5,79.8
+run2,andi,2034,beli,2034: beli (rumah_subsidi) | tunda,4112.8,4140.7,-28.0,83.5,83.5
+run2,andi,2035,lamar,2035: melamar kerja (1 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2036,lamar,2036: melamar kerja (2 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2037,lamar,2037: melamar kerja (3 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2037,jual,2037: jual investasi (saham) | batal,4112.8,4126.7,-14.0,83.5,83.5
+run2,andi,2038,lamar,2038: melamar kerja (3 lamaran) | batal,4112.8,3587.3,525.5,83.5,83.5
+run2,andi,2039,lamar,2039: melamar kerja (1 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2040,lamar,2040: melamar kerja (2 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2040,jual,2040: jual investasi (saham) | batal,4112.8,4146.2,-33.5,83.5,83.5
+run2,andi,2041,lamar,2041: melamar kerja (3 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2041,jual,2041: jual investasi (saham) | batal,4112.8,4125.1,-12.3,83.5,83.5
+run2,andi,2042,lamar,2042: melamar kerja (2 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2043,lamar,2043: melamar kerja (3 lamaran) | batal,4112.8,4112.8,0.0,83.5,83.5
+run2,andi,2044,lamar,2044: melamar kerja (3 lamaran) | batal,4112.8,3180.1,932.7,83.5,82.5
+run2,andi,2045,jual,2045: jual investasi (saham) | batal,4112.8,4063.8,48.9,83.5,83.5
+run2,andi,2046,jual,2046: jual investasi (emas) | batal,4112.8,4143.7,-31.0,83.5,83.5
+run2,andi,2048,jual,2048: jual investasi (emas) | batal,4112.8,4119.3,-6.5,83.5,83.5
+run2,bunga,2034,lamar,2034: melamar kerja (4 lamaran) | batal,1017.4,1308.5,-291.1,89.7,89.9
+run2,bunga,2035,studi,2035: studi lanjut (ppds_rs) | batal,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2035,studi,2035: studi lanjut (ppds_rs) | tunda,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2036,studi,2036: studi lanjut (ppds_rs) | batal,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2036,studi,2036: studi lanjut (ppds_rs) | tunda,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2037,lamar,2037: melamar kerja (1 lamaran) | batal,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2037,studi,2037: studi lanjut (ppds_rs) | batal,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2037,studi,2037: studi lanjut (ppds_rs) | tunda,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2038,lamar,2038: melamar kerja (2 lamaran) | batal,1017.4,836.9,180.6,89.7,88.3
+run2,bunga,2038,beli,2038: beli (rumah_kecil) | batal,1017.4,1193.1,-175.7,89.7,88.2
+run2,bunga,2038,beli,2038: beli (rumah_kecil) | tunda,1017.4,1052.1,-34.7,89.7,89.6
+run2,bunga,2038,jual,2038: jual investasi (deposito) | batal,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2039,menikah,2039: menikah (resepsi sederhana) | batal,1017.4,1096.1,-78.7,89.7,81.4
+run2,bunga,2039,menikah,2039: menikah (resepsi sederhana) | tunda,1017.4,976.4,41.0,89.7,89.7
+run2,bunga,2040,anak,2040: mulai program anak | tunda,1017.4,1232.9,-215.5,89.7,88.2
+run2,bunga,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),1017.4,1355.4,-338.0,89.7,85.1
+run2,bunga,2041,jual,2041: jual investasi (saham) | batal,1017.4,1019.5,-2.0,89.7,89.7
+run2,bunga,2042,jual,2042: jual investasi (emas) | batal,1017.4,1020.7,-3.3,89.7,89.7
+run2,bunga,2042,anak,2042: mulai program anak | tunda,1017.4,1017.4,0.0,89.7,89.7
+run2,bunga,2042,anak,2042: mulai program anak | batal (tidak menambah anak lagi),1017.4,1141.4,-124.0,89.7,88.2
+run2,bunga,2045,jual,"2045: jual investasi (saham, emas) | batal",1017.4,1018.3,-0.9,89.7,89.7
+run2,bunga,2046,jual,2046: jual investasi (emas) | batal,1017.4,1022.2,-4.8,89.7,89.7
+run2,bunga,2047,jual,2047: jual investasi (emas) | batal,1017.4,1021.6,-4.2,89.7,89.7
+run2,bunga,2048,jual,2048: jual investasi (emas) | batal,1017.4,1018.6,-1.1,89.7,89.7
+run2,citra,2031,lamar,2031: melamar kerja (5 lamaran) | batal,2054.6,-1076.8,3131.4,86.7,3.6
+run2,citra,2032,beli,2032: beli (rumah_subsidi) | batal,2054.6,1970.2,84.4,86.7,86.7
+run2,citra,2032,beli,2032: beli (rumah_subsidi) | tunda,2054.6,2119.9,-65.3,86.7,86.7
+run2,citra,2033,studi,2033: studi lanjut (cpa) | batal,2054.6,2067.9,-13.3,86.7,86.7
+run2,citra,2033,studi,2033: studi lanjut (cpa) | tunda,2054.6,2067.9,-13.3,86.7,86.7
+run2,citra,2033,menikah,2033: menikah (resepsi sederhana) | batal,2054.6,2088.1,-33.5,86.7,78.1
+run2,citra,2033,menikah,2033: menikah (resepsi sederhana) | tunda,2054.6,2179.2,-124.6,86.7,86.7
+run2,citra,2034,lamar,2034: melamar kerja (2 lamaran) | batal,2054.6,2054.6,0.0,86.7,86.9
+run2,citra,2034,studi,2034: studi lanjut (cpa) | batal,2054.6,2072.8,-18.2,86.7,86.7
+run2,citra,2034,studi,2034: studi lanjut (cpa) | tunda,2054.6,2072.8,-18.2,86.7,86.7
+run2,citra,2035,studi,2035: studi lanjut (cpa) | batal,2054.6,2086.6,-32.0,86.7,86.7
+run2,citra,2035,studi,2035: studi lanjut (cpa) | tunda,2054.6,2053.4,1.2,86.7,86.7
+run2,citra,2035,anak,2035: mulai program anak | tunda,2054.6,2453.7,-399.1,86.7,84.8
+run2,citra,2035,anak,2035: mulai program anak | batal (tidak menambah anak lagi),2054.6,2753.1,-698.6,86.7,81.5
+run2,citra,2036,lamar,2036: melamar kerja (2 lamaran) | batal,2054.6,2054.6,0.0,86.7,86.7
+run2,citra,2037,lamar,2037: melamar kerja (2 lamaran) | batal,2054.6,2054.6,0.0,86.7,86.7
+run2,citra,2037,anak,2037: mulai program anak | tunda,2054.6,2361.2,-306.7,86.7,84.8
+run2,citra,2037,anak,2037: mulai program anak | batal (tidak menambah anak lagi),2054.6,2361.2,-306.7,86.7,84.8
+run2,citra,2039,beli,2039: beli (apartemen_2br) | batal,2054.6,2232.4,-177.9,86.7,84.8
+run2,citra,2039,beli,2039: beli (apartemen_2br) | tunda,2054.6,2098.8,-44.3,86.7,86.7
+run2,citra,2039,jual_rumah,2039: jual rumah | batal,2054.6,2154.3,-99.8,86.7,86.6
+run2,citra,2041,jual,2041: jual investasi (saham) | batal,2054.6,2061.2,-6.6,86.7,86.7
+run2,citra,2045,jual,2045: jual investasi (saham) | batal,2054.6,2040.1,14.5,86.7,86.7
+run2,citra,2046,jual,"2046: jual investasi (emas, saham) | batal",2054.6,2061.6,-7.1,86.7,86.7
+run2,citra,2047,jual,2047: jual investasi (emas) | batal,2054.6,2071.0,-16.4,86.7,86.7
+run2,citra,2048,jual,2048: jual investasi (emas) | batal,2054.6,2059.8,-5.2,86.7,86.7
+run2,dimas,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1285.7,-229.4,1515.1,89.0,42.8
+run2,dimas,2032,beli,2032: beli (motor) | batal,1285.7,974.0,311.6,89.0,88.8
+run2,dimas,2032,beli,2032: beli (motor) | tunda,1285.7,974.0,311.6,89.0,88.8
+run2,dimas,2033,beli,2033: beli (rumah_subsidi) | batal,1285.7,1380.4,-94.7,89.0,89.0
+run2,dimas,2033,beli,2033: beli (rumah_subsidi) | tunda,1285.7,1400.2,-114.5,89.0,89.0
+run2,dimas,2035,menikah,2035: menikah (resepsi sederhana) | batal,1285.7,2762.9,-1477.2,89.0,83.1
+run2,dimas,2035,menikah,2035: menikah (resepsi sederhana) | tunda,1285.7,1401.3,-115.6,89.0,89.0
+run2,dimas,2036,anak,2036: mulai program anak | tunda,1285.7,1749.3,-463.6,89.0,87.5
+run2,dimas,2036,anak,2036: mulai program anak | batal (tidak menambah anak lagi),1285.7,2037.8,-752.1,89.0,85.7
+run2,dimas,2037,jual,2037: jual investasi (saham) | batal,1285.7,1319.0,-33.3,89.0,89.0
+run2,dimas,2038,lamar,2038: melamar kerja (1 lamaran) | batal,1285.7,1285.7,0.0,89.0,89.0
+run2,dimas,2040,lamar,2040: melamar kerja (1 lamaran) | batal,1285.7,1285.7,0.0,89.0,89.0
+run2,dimas,2040,anak,2040: mulai program anak | tunda,1285.7,1577.2,-291.5,89.0,87.5
+run2,dimas,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),1285.7,1577.2,-291.5,89.0,87.5
+run2,dimas,2041,jual,2041: jual investasi (saham) | batal,1285.7,1292.5,-6.8,89.0,89.0
+run2,dimas,2043,ortu,2043: menanggung biaya ortu | batal,1285.7,1285.7,0.0,89.0,89.0
+run2,dimas,2044,beli,2044: beli (rumah_kecil) | batal,1285.7,1362.0,-76.3,89.0,87.5
+run2,dimas,2044,beli,2044: beli (rumah_kecil) | tunda,1285.7,1334.2,-48.5,89.0,89.0
+run2,dimas,2044,jual,2044: jual investasi (saham) | batal,1285.7,1297.2,-11.5,89.0,89.0
+run2,dimas,2044,jual_rumah,2044: jual rumah | batal,1285.7,1241.2,44.4,89.0,89.0
+run2,dimas,2045,jual,2045: jual investasi (saham) | batal,1285.7,1268.1,17.6,89.0,89.0
+run2,dimas,2048,jual,2048: jual investasi (emas) | batal,1285.7,1289.5,-3.8,89.0,89.0
+run2,eka,2030,studi,2030: studi lanjut (advokat) | batal,3652.8,3672.2,-19.4,89.9,89.9
+run2,eka,2030,studi,2030: studi lanjut (advokat) | tunda,3652.8,3648.9,3.8,89.9,89.9
+run2,eka,2031,lamar,2031: melamar kerja (5 lamaran) | batal,3652.8,3496.6,156.1,89.9,89.9
+run2,eka,2032,lamar,2032: melamar kerja (3 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2033,lamar,2033: melamar kerja (5 lamaran) | batal,3652.8,3495.0,157.8,89.9,89.9
+run2,eka,2034,lamar,2034: melamar kerja (4 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2035,lamar,2035: melamar kerja (5 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2036,lamar,2036: melamar kerja (5 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2037,lamar,2037: melamar kerja (5 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2037,jual,2037: jual investasi (saham) | batal,3652.8,3668.3,-15.5,89.9,89.9
+run2,eka,2038,lamar,2038: melamar kerja (5 lamaran) | batal,3652.8,3821.2,-168.4,89.9,89.9
+run2,eka,2039,lamar,2039: melamar kerja (4 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2040,lamar,2040: melamar kerja (2 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2040,beli,2040: beli (apartemen_2br) | batal,3652.8,3901.0,-248.2,89.9,89.6
+run2,eka,2040,beli,2040: beli (apartemen_2br) | tunda,3652.8,3654.7,-2.0,89.9,89.9
+run2,eka,2040,jual,2040: jual investasi (sbn) | batal,3652.8,3660.4,-7.6,89.9,89.9
+run2,eka,2041,lamar,2041: melamar kerja (5 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2041,jual,2041: jual investasi (saham) | batal,3652.8,3677.4,-24.6,89.9,89.9
+run2,eka,2042,lamar,2042: melamar kerja (4 lamaran) | batal,3652.8,3580.2,72.6,89.9,89.9
+run2,eka,2043,lamar,2043: melamar kerja (3 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2044,lamar,2044: melamar kerja (1 lamaran) | batal,3652.8,2256.6,1396.2,89.9,88.7
+run2,eka,2044,menikah,2044: menikah (resepsi menengah) | batal,3652.8,3927.2,-274.4,89.9,83.4
+run2,eka,2044,menikah,2044: menikah (resepsi menengah) | tunda,3652.8,3782.6,-129.8,89.9,88.5
+run2,eka,2044,anak,2044: mulai program anak | tunda,3652.8,3782.2,-129.4,89.9,88.5
+run2,eka,2044,anak,2044: mulai program anak | batal (tidak menambah anak lagi),3652.8,3905.3,-252.6,89.9,85.5
+run2,eka,2045,jual,2045: jual investasi (saham) | batal,3652.8,3625.2,27.6,89.9,89.9
+run2,eka,2046,lamar,2046: melamar kerja (1 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2046,beli,2046: beli (rumah_kecil) | batal,3652.8,3782.2,-129.4,89.9,89.5
+run2,eka,2046,beli,2046: beli (rumah_kecil) | tunda,3652.8,3575.0,77.7,89.9,89.8
+run2,eka,2046,jual,"2046: jual investasi (saham, sbn, deposito, emas) | batal",3652.8,3510.9,141.8,89.9,89.9
+run2,eka,2047,lamar,2047: melamar kerja (1 lamaran) | batal,3652.8,3652.8,0.0,89.9,89.9
+run2,eka,2048,jual,2048: jual investasi (emas) | batal,3652.8,3658.3,-5.6,89.9,89.9
+run2,fajar,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1024.1,1024.1,0.0,86.6,86.6
+run2,fajar,2032,lamar,2032: melamar kerja (1 lamaran) | batal,1024.1,1024.1,0.0,86.6,86.6
+run2,fajar,2033,beli,2033: beli (rumah_subsidi) | batal,1024.1,953.0,71.2,86.6,86.6
+run2,fajar,2033,beli,2033: beli (rumah_subsidi) | tunda,1024.1,998.6,25.5,86.6,86.6
+run2,fajar,2033,menikah,2033: menikah (resepsi sederhana) | batal,1024.1,1953.9,-929.8,86.6,83.3
+run2,fajar,2033,menikah,2033: menikah (resepsi sederhana) | tunda,1024.1,963.5,60.7,86.6,86.6
+run2,fajar,2034,lamar,2034: melamar kerja (1 lamaran) | batal,1024.1,1024.1,0.0,86.6,86.6
+run2,fajar,2034,anak,2034: mulai program anak | tunda,1024.1,1349.2,-325.1,86.6,84.7
+run2,fajar,2034,anak,2034: mulai program anak | batal (tidak menambah anak lagi),1024.1,1589.6,-565.4,86.6,82.6
+run2,fajar,2035,beli,2035: beli (motor) | batal,1024.1,844.0,180.2,86.6,86.6
+run2,fajar,2035,beli,2035: beli (motor) | tunda,1024.1,1006.8,17.3,86.6,86.6
+run2,fajar,2036,lamar,2036: melamar kerja (4 lamaran) | batal,1024.1,990.8,33.4,86.6,86.6
+run2,fajar,2037,lamar,2037: melamar kerja (2 lamaran) | batal,1024.1,1769.1,-744.9,86.6,76.7
+run2,fajar,2037,anak,2037: mulai program anak | tunda,1024.1,1256.6,-232.4,86.6,84.7
+run2,fajar,2037,anak,2037: mulai program anak | batal (tidak menambah anak lagi),1024.1,1256.6,-232.4,86.6,84.7
+run2,fajar,2040,beli,2040: beli (rumah_kecil) | batal,1024.1,1030.9,-6.8,86.6,84.7
+run2,fajar,2040,beli,2040: beli (rumah_kecil) | tunda,1024.1,1067.9,-43.7,86.6,86.6
+run2,fajar,2040,jual,2040: jual investasi (saham) | batal,1024.1,1029.9,-5.7,86.6,86.6
+run2,fajar,2040,jual_rumah,2040: jual rumah | batal,1024.1,964.5,59.6,86.6,86.6
+run2,fajar,2041,jual,2041: jual investasi (saham) | batal,1024.1,1029.5,-5.3,86.6,86.6
+run2,fajar,2045,jual,2045: jual investasi (saham) | batal,1024.1,1012.9,11.3,86.6,86.6
+run2,fajar,2046,menikah,2046: menikah (resepsi sederhana) | batal,1024.1,1078.2,-54.1,86.6,84.3
+run2,fajar,2046,menikah,2046: menikah (resepsi sederhana) | tunda,1024.1,1031.4,-7.2,86.6,86.7
+run2,fajar,2048,jual,2048: jual investasi (emas) | batal,1024.1,1025.3,-1.2,86.6,86.6
+run2,gita,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1310.0,856.3,453.8,81.3,78.8
+run2,gita,2032,lamar,2032: melamar kerja (2 lamaran) | batal,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2033,lamar,2033: melamar kerja (5 lamaran) | batal,1310.0,1281.6,28.4,81.3,81.3
+run2,gita,2034,lamar,2034: melamar kerja (2 lamaran) | batal,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2034,menikah,2034: menikah (resepsi sederhana) | batal,1310.0,2192.3,-882.3,81.3,73.9
+run2,gita,2034,menikah,2034: menikah (resepsi sederhana) | tunda,1310.0,1210.1,99.9,81.3,81.3
+run2,gita,2035,lamar,2035: melamar kerja (4 lamaran) | batal,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2035,anak,2035: mulai program anak | tunda,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2035,anak,2035: mulai program anak | batal (tidak menambah anak lagi),1310.0,1596.4,-286.4,81.3,73.5
+run2,gita,2036,lamar,2036: melamar kerja (2 lamaran) | batal,1310.0,1324.7,-14.6,81.3,81.3
+run2,gita,2037,lamar,2037: melamar kerja (4 lamaran) | batal,1310.0,810.6,499.4,81.3,78.7
+run2,gita,2037,jual,2037: jual investasi (saham) | batal,1310.0,1325.2,-15.1,81.3,81.3
+run2,gita,2038,lamar,2038: melamar kerja (3 lamaran) | batal,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2039,lamar,2039: melamar kerja (2 lamaran) | batal,1310.0,1244.9,65.1,81.3,81.3
+run2,gita,2040,lamar,2040: melamar kerja (1 lamaran) | batal,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2040,anak,2040: mulai program anak | tunda,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),1310.0,1407.8,-97.8,81.3,78.8
+run2,gita,2040,ortu,2040: menanggung biaya ortu | batal,1310.0,1357.4,-47.3,81.3,81.3
+run2,gita,2041,lamar,2041: melamar kerja (4 lamaran) | batal,1310.0,1287.1,22.9,81.3,81.3
+run2,gita,2041,jual,2041: jual investasi (saham) | batal,1310.0,1316.0,-6.0,81.3,81.3
+run2,gita,2042,lamar,2042: melamar kerja (2 lamaran) | batal,1310.0,905.7,404.3,81.3,78.8
+run2,gita,2042,anak,2042: mulai program anak | tunda,1310.0,1407.8,-97.8,81.3,78.8
+run2,gita,2042,anak,2042: mulai program anak | batal (tidak menambah anak lagi),1310.0,1407.8,-97.8,81.3,78.8
+run2,gita,2043,beli,2043: beli (rumah_kecil) | batal,1310.0,1312.1,-2.1,81.3,78.8
+run2,gita,2043,beli,2043: beli (rumah_kecil) | tunda,1310.0,1307.4,2.6,81.3,81.3
+run2,gita,2043,jual,2043: jual investasi (deposito) | batal,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2044,lamar,2044: melamar kerja (1 lamaran) | batal,1310.0,1310.0,0.0,81.3,81.3
+run2,gita,2045,jual,2045: jual investasi (saham) | batal,1310.0,1292.5,17.5,81.3,81.3
+run2,gita,2048,jual,2048: jual investasi (emas) | batal,1310.0,1313.1,-3.0,81.3,81.3
+run2,hadi,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1198.1,1198.1,0.0,87.2,87.2
+run2,hadi,2031,studi,2031: studi lanjut (ppg) | batal,1198.1,274.7,923.4,87.2,79.4
+run2,hadi,2031,studi,2031: studi lanjut (ppg) | tunda,1198.1,274.7,923.4,87.2,79.4
+run2,hadi,2032,lamar,2032: melamar kerja (5 lamaran) | batal,1198.1,694.1,504.1,87.2,85.6
+run2,hadi,2032,studi,2032: studi lanjut (seleksi_pppk) | batal,1198.1,773.3,424.9,87.2,87.1
+run2,hadi,2032,studi,2032: studi lanjut (seleksi_pppk) | tunda,1198.1,773.3,424.9,87.2,87.1
+run2,hadi,2032,jual,2032: jual investasi (deposito) | batal,1198.1,1188.7,9.4,87.2,87.2
+run2,hadi,2034,lamar,2034: melamar kerja (1 lamaran) | batal,1198.1,1198.1,0.0,87.2,87.2
+run2,hadi,2035,lamar,2035: melamar kerja (1 lamaran) | batal,1198.1,1198.1,0.0,87.2,87.2
+run2,hadi,2036,beli,2036: beli (rumah_subsidi) | batal,1198.1,1122.7,75.4,87.2,87.2
+run2,hadi,2036,beli,2036: beli (rumah_subsidi) | tunda,1198.1,1175.3,22.8,87.2,87.2
+run2,hadi,2036,menikah,2036: menikah (resepsi sederhana) | batal,1198.1,1712.1,-514.0,87.2,79.9
+run2,hadi,2036,menikah,2036: menikah (resepsi sederhana) | tunda,1198.1,1244.4,-46.2,87.2,87.2
+run2,hadi,2037,lamar,2037: melamar kerja (1 lamaran) | batal,1198.1,1198.1,0.0,87.2,87.2
+run2,hadi,2037,anak,2037: mulai program anak | tunda,1198.1,1459.6,-261.4,87.2,85.4
+run2,hadi,2037,anak,2037: mulai program anak | batal (tidak menambah anak lagi),1198.1,1646.2,-448.1,87.2,83.3
+run2,hadi,2039,lamar,2039: melamar kerja (1 lamaran) | batal,1198.1,921.2,277.0,87.2,85.7
+run2,hadi,2040,anak,2040: mulai program anak | tunda,1198.1,1388.0,-189.8,87.2,85.4
+run2,hadi,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),1198.1,1388.0,-189.8,87.2,85.4
+run2,hadi,2041,jual,2041: jual investasi (saham) | batal,1198.1,1224.0,-25.8,87.2,87.2
+run2,hadi,2042,renovasi,2042: renovasi | batal,1198.1,1213.7,-15.5,87.2,87.2
+run2,hadi,2045,jual,2045: jual investasi (saham) | batal,1198.1,1181.7,16.5,87.2,87.2
+run2,hadi,2046,beli,2046: beli (rumah_kecil) | batal,1198.1,1234.5,-36.4,87.2,85.6
+run2,hadi,2046,beli,2046: beli (rumah_kecil) | tunda,1198.1,1175.9,22.2,87.2,85.3
+run2,hadi,2046,jual,"2046: jual investasi (deposito, saham, emas) | batal",1198.1,1129.1,69.1,87.2,87.2
+run2,hadi,2046,jual_rumah,2046: jual rumah | batal,1198.1,1146.7,51.5,87.2,87.2
+run2,hadi,2048,jual,2048: jual investasi (emas) | batal,1198.1,1199.9,-1.8,87.2,87.2
+run3,andi,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2032,lamar,2032: melamar kerja (5 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2033,lamar,2033: melamar kerja (5 lamaran) | batal,1291.4,1217.9,73.5,83.8,83.7
+run3,andi,2034,lamar,2034: melamar kerja (3 lamaran) | batal,1291.4,1194.2,97.2,83.8,83.8
+run3,andi,2034,menikah,2034: menikah (resepsi sederhana) | batal,1291.4,2435.6,-1144.2,83.8,81.6
+run3,andi,2034,menikah,2034: menikah (resepsi sederhana) | tunda,1291.4,1222.5,68.8,83.8,83.8
+run3,andi,2035,lamar,2035: melamar kerja (3 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2035,beli,2035: beli (rumah_kecil) | batal,1291.4,1250.6,40.8,83.8,81.1
+run3,andi,2035,beli,2035: beli (rumah_kecil) | tunda,1291.4,1335.0,-43.6,83.8,83.8
+run3,andi,2035,jual,"2035: jual investasi (deposito, sbn) | batal",1291.4,1295.5,-4.1,83.8,83.8
+run3,andi,2035,anak,2035: mulai program anak | tunda,1291.4,1622.1,-330.7,83.8,81.5
+run3,andi,2035,anak,2035: mulai program anak | batal (tidak menambah anak lagi),1291.4,1887.7,-596.3,83.8,78.9
+run3,andi,2036,lamar,2036: melamar kerja (5 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2037,lamar,2037: melamar kerja (2 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2037,jual,2037: jual investasi (saham) | batal,1291.4,1296.2,-4.8,83.8,83.8
+run3,andi,2038,lamar,2038: melamar kerja (2 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2038,anak,2038: mulai program anak | tunda,1291.4,1531.9,-240.5,83.8,81.5
+run3,andi,2038,anak,2038: mulai program anak | batal (tidak menambah anak lagi),1291.4,1531.9,-240.5,83.8,81.5
+run3,andi,2039,lamar,2039: melamar kerja (3 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2040,lamar,2040: melamar kerja (3 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2040,jual,2040: jual investasi (saham) | batal,1291.4,1293.4,-2.0,83.8,83.8
+run3,andi,2041,lamar,2041: melamar kerja (2 lamaran) | batal,1291.4,986.4,305.0,83.8,83.7
+run3,andi,2041,jual,2041: jual investasi (deposito) | batal,1291.4,1291.6,-0.2,83.8,83.8
+run3,andi,2042,lamar,2042: melamar kerja (2 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2042,jual,2042: jual investasi (saham) | batal,1291.4,1289.4,2.0,83.8,83.8
+run3,andi,2043,lamar,2043: melamar kerja (2 lamaran) | batal,1291.4,1116.0,175.3,83.8,83.7
+run3,andi,2044,lamar,2044: melamar kerja (2 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2044,jual,2044: jual investasi (saham) | batal,1291.4,1290.9,0.4,83.8,83.8
+run3,andi,2045,lamar,2045: melamar kerja (2 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2045,jual,2045: jual investasi (saham) | batal,1291.4,1267.3,24.1,83.8,83.8
+run3,andi,2046,lamar,2046: melamar kerja (1 lamaran) | batal,1291.4,1291.4,0.0,83.8,83.8
+run3,andi,2047,lamar,2047: melamar kerja (2 lamaran) | batal,1291.4,1232.3,59.1,83.8,81.9
+run3,andi,2048,lamar,2048: melamar kerja (1 lamaran) | batal,1291.4,1378.4,-87.0,83.8,83.8
+run3,bunga,2034,lamar,2034: melamar kerja (4 lamaran) | batal,805.9,1314.4,-508.5,89.0,89.9
+run3,bunga,2035,lamar,2035: melamar kerja (1 lamaran) | batal,805.9,805.9,0.0,89.0,89.0
+run3,bunga,2035,beli,2035: beli (motor) | batal,805.9,654.9,150.9,89.0,88.9
+run3,bunga,2035,beli,2035: beli (motor) | tunda,805.9,654.9,150.9,89.0,88.9
+run3,bunga,2035,menikah,2035: menikah (resepsi sederhana) | batal,805.9,1108.5,-302.6,89.0,80.3
+run3,bunga,2035,menikah,2035: menikah (resepsi sederhana) | tunda,805.9,792.1,13.8,89.0,89.0
+run3,bunga,2036,lamar,2036: melamar kerja (1 lamaran) | batal,805.9,118.0,687.9,89.0,77.6
+run3,bunga,2036,beli,2036: beli (rumah_subsidi) | batal,805.9,756.2,49.7,89.0,88.8
+run3,bunga,2036,beli,2036: beli (rumah_subsidi) | tunda,805.9,788.9,17.0,89.0,89.0
+run3,bunga,2037,anak,2037: mulai program anak | tunda,805.9,1088.9,-283.0,89.0,87.5
+run3,bunga,2037,anak,2037: mulai program anak | batal (tidak menambah anak lagi),805.9,1313.5,-507.6,89.0,84.0
+run3,bunga,2039,anak,2039: mulai program anak | tunda,805.9,1040.6,-234.7,89.0,87.5
+run3,bunga,2039,anak,2039: mulai program anak | batal (tidak menambah anak lagi),805.9,1040.6,-234.7,89.0,87.5
+run3,bunga,2042,beli,2042: beli (rumah_kecil) | batal,805.9,706.8,99.1,89.0,87.5
+run3,bunga,2042,beli,2042: beli (rumah_kecil) | tunda,805.9,766.2,39.6,89.0,88.9
+run3,bunga,2042,jual,"2042: jual investasi (deposito, sbn, saham) | batal",805.9,805.6,0.3,89.0,89.0
+run3,bunga,2042,jual_rumah,2042: jual rumah | batal,805.9,796.8,9.1,89.0,88.9
+run3,bunga,2045,jual,2045: jual investasi (saham) | batal,805.9,788.3,17.6,89.0,89.0
+run3,bunga,2046,jual,2046: jual investasi (emas) | batal,805.9,799.5,6.4,89.0,89.0
+run3,citra,2031,lamar,2031: melamar kerja (5 lamaran) | batal,842.8,842.8,0.0,89.6,89.6
+run3,citra,2032,lamar,2032: melamar kerja (5 lamaran) | batal,842.8,842.8,0.0,89.6,89.6
+run3,citra,2033,lamar,2033: melamar kerja (3 lamaran) | batal,842.8,842.8,0.0,89.6,89.6
+run3,citra,2034,lamar,2034: melamar kerja (5 lamaran) | batal,842.8,842.8,0.0,89.6,89.6
+run3,citra,2035,lamar,2035: melamar kerja (5 lamaran) | batal,842.8,810.2,32.7,89.6,89.6
+run3,citra,2035,studi,2035: studi lanjut (cpa) | batal,842.8,867.9,-25.1,89.6,89.6
+run3,citra,2035,studi,2035: studi lanjut (cpa) | tunda,842.8,846.9,-4.1,89.6,89.6
+run3,citra,2036,lamar,2036: melamar kerja (4 lamaran) | batal,842.8,1450.8,-608.0,89.6,86.9
+run3,citra,2037,beli,2037: beli (rumah_subsidi) | batal,842.8,777.5,65.3,89.6,88.1
+run3,citra,2037,beli,2037: beli (rumah_subsidi) | tunda,842.8,841.0,1.8,89.6,89.6
+run3,citra,2039,lamar,2039: melamar kerja (2 lamaran) | batal,842.8,842.8,0.0,89.6,89.6
+run3,citra,2042,lamar,2042: melamar kerja (1 lamaran) | batal,842.8,842.8,0.0,89.6,89.6
+run3,citra,2042,jual,2042: jual investasi (saham) | batal,842.8,837.7,5.1,89.6,89.6
+run3,citra,2043,lamar,2043: melamar kerja (1 lamaran) | batal,842.8,842.8,0.0,89.6,89.6
+run3,citra,2043,ortu,2043: menanggung biaya ortu | batal,842.8,905.9,-63.1,89.6,89.4
+run3,citra,2044,jual,2044: jual investasi (saham) | batal,842.8,842.6,0.2,89.6,89.6
+run3,citra,2044,menikah,2044: menikah (resepsi sederhana) | batal,842.8,1223.4,-380.6,89.6,85.5
+run3,citra,2044,menikah,2044: menikah (resepsi sederhana) | tunda,842.8,1079.1,-236.3,89.6,88.2
+run3,citra,2044,anak,2044: mulai program anak | tunda,842.8,1011.8,-169.0,89.6,88.2
+run3,citra,2044,anak,2044: mulai program anak | batal (tidak menambah anak lagi),842.8,1011.8,-169.0,89.6,88.2
+run3,citra,2045,jual,2045: jual investasi (saham) | batal,842.8,814.3,28.5,89.6,89.6
+run3,citra,2046,jual,2046: jual investasi (deposito) | batal,842.8,848.3,-5.5,89.6,89.6
+run3,citra,2047,jual,2047: jual investasi (deposito) | batal,842.8,845.4,-2.6,89.6,89.6
+run3,dimas,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1082.1,1073.0,9.1,87.9,87.9
+run3,dimas,2032,lamar,2032: melamar kerja (5 lamaran) | batal,1082.1,-163.2,1245.4,87.9,56.0
+run3,dimas,2033,beli,2033: beli (rumah_subsidi) | batal,1082.1,1088.3,-6.2,87.9,87.9
+run3,dimas,2033,beli,2033: beli (rumah_subsidi) | tunda,1082.1,1084.7,-2.6,87.9,87.9
+run3,dimas,2037,menikah,2037: menikah (resepsi sederhana) | batal,1082.1,1749.0,-666.9,87.9,81.5
+run3,dimas,2037,menikah,2037: menikah (resepsi sederhana) | tunda,1082.1,1067.8,14.4,87.9,87.9
+run3,dimas,2038,anak,2038: mulai program anak | tunda,1082.1,1376.8,-294.7,87.9,86.2
+run3,dimas,2038,anak,2038: mulai program anak | batal (tidak menambah anak lagi),1082.1,1608.6,-526.5,87.9,84.0
+run3,dimas,2040,anak,2040: mulai program anak | tunda,1082.1,1319.3,-237.2,87.9,86.2
+run3,dimas,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),1082.1,1319.3,-237.2,87.9,86.2
+run3,dimas,2043,beli,2043: beli (rumah_kecil) | batal,1082.1,1056.3,25.8,87.9,87.5
+run3,dimas,2043,beli,2043: beli (rumah_kecil) | tunda,1082.1,1066.6,15.5,87.9,87.9
+run3,dimas,2043,jual,2043: jual investasi (deposito) | batal,1082.1,1085.6,-3.5,87.9,87.9
+run3,dimas,2043,jual_rumah,2043: jual rumah | batal,1082.1,1099.9,-17.8,87.9,89.1
+run3,dimas,2045,jual,2045: jual investasi (saham) | batal,1082.1,1024.8,57.3,87.9,87.9
+run3,eka,2031,lamar,2031: melamar kerja (5 lamaran) | batal,891.6,891.6,0.0,89.3,89.3
+run3,eka,2031,studi,2031: studi lanjut (advokat) | batal,891.6,900.0,-8.4,89.3,89.3
+run3,eka,2031,studi,2031: studi lanjut (advokat) | tunda,891.6,900.0,-8.4,89.3,89.3
+run3,eka,2032,lamar,2032: melamar kerja (5 lamaran) | batal,891.6,894.1,-2.5,89.3,89.3
+run3,eka,2032,studi,2032: studi lanjut (advokat) | batal,891.6,900.6,-9.0,89.3,89.3
+run3,eka,2032,studi,2032: studi lanjut (advokat) | tunda,891.6,890.0,1.7,89.3,89.3
+run3,eka,2033,lamar,2033: melamar kerja (5 lamaran) | batal,891.6,1624.4,-732.8,89.3,89.6
+run3,eka,2034,lamar,2034: melamar kerja (5 lamaran) | batal,891.6,872.1,19.5,89.3,89.3
+run3,eka,2035,lamar,2035: melamar kerja (5 lamaran) | batal,891.6,221.9,669.8,89.3,81.2
+run3,eka,2036,beli,2036: beli (rumah_subsidi) | batal,891.6,691.8,199.8,89.3,87.8
+run3,eka,2036,beli,2036: beli (rumah_subsidi) | tunda,891.6,888.4,3.2,89.3,89.3
+run3,eka,2038,menikah,2038: menikah (resepsi sederhana) | batal,891.6,1217.1,-325.5,89.3,82.6
+run3,eka,2038,menikah,2038: menikah (resepsi sederhana) | tunda,891.6,928.6,-37.0,89.3,89.3
+run3,eka,2039,anak,2039: mulai program anak | tunda,891.6,1092.2,-200.6,89.3,87.8
+run3,eka,2039,anak,2039: mulai program anak | batal (tidak menambah anak lagi),891.6,1256.1,-364.4,89.3,86.0
+run3,eka,2041,anak,2041: mulai program anak | tunda,891.6,1058.6,-167.0,89.3,87.8
+run3,eka,2041,anak,2041: mulai program anak | batal (tidak menambah anak lagi),891.6,1058.6,-167.0,89.3,87.8
+run3,eka,2043,renovasi,2043: renovasi | batal,891.6,909.0,-17.4,89.3,89.3
+run3,eka,2045,jual,2045: jual investasi (saham) | batal,891.6,878.2,13.5,89.3,89.3
+run3,fajar,2031,lamar,2031: melamar kerja (5 lamaran) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2032,lamar,2032: melamar kerja (5 lamaran) | batal,958.7,1046.7,-88.0,89.8,89.5
+run3,fajar,2033,lamar,2033: melamar kerja (2 lamaran) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2033,jual,2033: jual investasi (emas) | batal,958.7,956.0,2.8,89.8,89.8
+run3,fajar,2033,menikah,2033: menikah (resepsi sederhana) | batal,958.7,938.9,19.9,89.8,82.5
+run3,fajar,2033,menikah,2033: menikah (resepsi sederhana) | tunda,958.7,795.2,163.6,89.8,88.4
+run3,fajar,2034,lamar,2034: melamar kerja (5 lamaran) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2034,beli,2034: beli (rumah_subsidi) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2034,beli,2034: beli (rumah_subsidi) | tunda,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2035,lamar,2035: melamar kerja (2 lamaran) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2035,beli,2035: beli (rumah_subsidi) | batal,958.7,878.3,80.4,89.8,88.9
+run3,fajar,2035,beli,2035: beli (rumah_subsidi) | tunda,958.7,980.6,-21.9,89.8,89.8
+run3,fajar,2036,lamar,2036: melamar kerja (4 lamaran) | batal,958.7,1056.8,-98.1,89.8,86.9
+run3,fajar,2036,jual,2036: jual investasi (saham) | batal,958.7,974.3,-15.5,89.8,89.8
+run3,fajar,2036,anak,2036: mulai program anak | tunda,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2036,anak,2036: mulai program anak | batal (tidak menambah anak lagi),958.7,1410.1,-451.4,89.8,86.6
+run3,fajar,2037,jual,2037: jual investasi (saham) | batal,958.7,971.2,-12.5,89.8,89.8
+run3,fajar,2038,lamar,2038: melamar kerja (1 lamaran) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2040,jual,2040: jual investasi (saham) | batal,958.7,964.5,-5.7,89.8,89.8
+run3,fajar,2040,anak,2040: mulai program anak | tunda,958.7,1157.7,-198.9,89.8,88.3
+run3,fajar,2040,anak,2040: mulai program anak | batal (tidak menambah anak lagi),958.7,1157.7,-198.9,89.8,88.3
+run3,fajar,2041,jual,2041: jual investasi (saham) | batal,958.7,964.0,-5.2,89.8,89.8
+run3,fajar,2042,lamar,2042: melamar kerja (1 lamaran) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2042,jual,"2042: jual investasi (saham, deposito) | batal",958.7,950.2,8.6,89.8,89.8
+run3,fajar,2043,lamar,2043: melamar kerja (1 lamaran) | batal,958.7,958.7,0.0,89.8,89.8
+run3,fajar,2043,jual,2043: jual investasi (deposito) | batal,958.7,955.7,3.0,89.8,89.8
+run3,fajar,2044,jual,2044: jual investasi (saham) | batal,958.7,956.6,2.1,89.8,89.8
+run3,fajar,2045,beli,2045: beli (rumah_kecil) | batal,958.7,920.7,38.0,89.8,88.4
+run3,fajar,2045,beli,2045: beli (rumah_kecil) | tunda,958.7,959.8,-1.1,89.8,88.9
+run3,fajar,2045,jual,"2045: jual investasi (saham, deposito) | batal",958.7,917.7,41.0,89.8,88.6
+run3,fajar,2045,jual_rumah,2045: jual rumah | batal,958.7,950.6,8.2,89.8,88.6
+run3,fajar,2046,jual,2046: jual investasi (emas) | batal,958.7,952.9,5.9,89.8,89.8
+run3,gita,2031,lamar,2031: melamar kerja (5 lamaran) | batal,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2032,lamar,2032: melamar kerja (2 lamaran) | batal,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2033,lamar,2033: melamar kerja (4 lamaran) | batal,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2034,lamar,2034: melamar kerja (4 lamaran) | batal,1529.6,1525.0,4.6,88.0,88.0
+run3,gita,2035,lamar,2035: melamar kerja (5 lamaran) | batal,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2036,lamar,2036: melamar kerja (5 lamaran) | batal,1529.6,1544.5,-14.9,88.0,88.0
+run3,gita,2037,lamar,2037: melamar kerja (4 lamaran) | batal,1529.6,1398.9,130.7,88.0,88.0
+run3,gita,2037,jual,2037: jual investasi (saham) | batal,1529.6,1543.5,-13.9,88.0,88.0
+run3,gita,2037,menikah,2037: menikah (resepsi sederhana) | batal,1529.6,1940.5,-410.9,88.0,81.9
+run3,gita,2037,menikah,2037: menikah (resepsi sederhana) | tunda,1529.6,1551.0,-21.4,88.0,88.0
+run3,gita,2038,lamar,2038: melamar kerja (2 lamaran) | batal,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2038,beli,2038: beli (rumah_kecil) | batal,1529.6,1530.7,-1.2,88.0,86.3
+run3,gita,2038,beli,2038: beli (rumah_kecil) | tunda,1529.6,1530.7,-1.2,88.0,86.3
+run3,gita,2038,jual,2038: jual investasi (deposito) | batal,1529.6,1525.8,3.8,88.0,88.0
+run3,gita,2038,anak,2038: mulai program anak | tunda,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2038,anak,2038: mulai program anak | batal (tidak menambah anak lagi),1529.6,1826.5,-297.0,88.0,84.3
+run3,gita,2039,lamar,2039: melamar kerja (3 lamaran) | batal,1529.6,1476.1,53.5,88.0,87.9
+run3,gita,2040,lamar,2040: melamar kerja (4 lamaran) | batal,1529.6,1504.5,25.1,88.0,88.0
+run3,gita,2040,jual,2040: jual investasi (saham) | batal,1529.6,1535.5,-6.0,88.0,88.0
+run3,gita,2041,lamar,2041: melamar kerja (1 lamaran) | batal,1529.6,1454.9,74.7,88.0,87.9
+run3,gita,2042,lamar,2042: melamar kerja (3 lamaran) | batal,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2042,jual,2042: jual investasi (saham) | batal,1529.6,1524.6,5.0,88.0,88.0
+run3,gita,2042,anak,2042: mulai program anak | tunda,1529.6,1665.0,-135.4,88.0,86.3
+run3,gita,2042,anak,2042: mulai program anak | batal (tidak menambah anak lagi),1529.6,1665.0,-135.4,88.0,86.3
+run3,gita,2043,lamar,2043: melamar kerja (3 lamaran) | batal,1529.6,1466.9,62.7,88.0,88.0
+run3,gita,2044,lamar,2044: melamar kerja (1 lamaran) | batal,1529.6,1529.6,0.0,88.0,88.0
+run3,gita,2044,jual,2044: jual investasi (saham) | batal,1529.6,1527.6,2.0,88.0,88.0
+run3,gita,2045,lamar,2045: melamar kerja (2 lamaran) | batal,1529.6,1145.4,384.2,88.0,86.9
+run3,gita,2045,jual,"2045: jual investasi (saham, deposito) | batal",1529.6,1491.3,38.3,88.0,88.0
+run3,hadi,2031,studi,2031: studi lanjut (ppg) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2031,studi,2031: studi lanjut (ppg) | tunda,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2032,lamar,2032: melamar kerja (1 lamaran) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2032,studi,2032: studi lanjut (ppg) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2032,studi,2032: studi lanjut (ppg) | tunda,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2033,lamar,2033: melamar kerja (2 lamaran) | batal,563.2,557.8,5.4,85.4,85.4
+run3,hadi,2033,studi,2033: studi lanjut (ppg) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2033,studi,2033: studi lanjut (ppg) | tunda,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2033,menikah,2033: menikah (resepsi sederhana) | batal,563.2,1174.9,-611.7,85.4,81.8
+run3,hadi,2033,menikah,2033: menikah (resepsi sederhana) | tunda,563.2,539.1,24.1,85.4,85.4
+run3,hadi,2034,lamar,2034: melamar kerja (1 lamaran) | batal,563.2,-327.7,891.0,85.4,46.1
+run3,hadi,2034,studi,2034: studi lanjut (seleksi_pppk) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2034,studi,2034: studi lanjut (seleksi_pppk) | tunda,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2034,beli,2034: beli (rumah_subsidi) | batal,563.2,381.4,181.8,85.4,83.3
+run3,hadi,2034,beli,2034: beli (rumah_subsidi) | tunda,563.2,543.8,19.4,85.4,85.4
+run3,hadi,2035,studi,2035: studi lanjut (ppg) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2035,studi,2035: studi lanjut (ppg) | tunda,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2035,anak,2035: mulai program anak | tunda,563.2,846.7,-283.5,85.4,83.9
+run3,hadi,2035,anak,2035: mulai program anak | batal (tidak menambah anak lagi),563.2,1090.1,-526.9,85.4,81.6
+run3,hadi,2036,studi,2036: studi lanjut (ppg) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2036,studi,2036: studi lanjut (ppg) | tunda,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2037,studi,2037: studi lanjut (ppg) | batal,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2037,studi,2037: studi lanjut (ppg) | tunda,563.2,563.2,0.0,85.4,85.4
+run3,hadi,2037,jual,2037: jual investasi (saham) | batal,563.2,567.8,-4.6,85.4,85.4
+run3,hadi,2038,studi,2038: studi lanjut (ppg) | batal,563.2,95.8,467.4,85.4,74.7
+run3,hadi,2038,studi,2038: studi lanjut (ppg) | tunda,563.2,529.7,33.5,85.4,85.4
+run3,hadi,2038,anak,2038: mulai program anak | tunda,563.2,790.7,-227.5,85.4,83.9
+run3,hadi,2038,anak,2038: mulai program anak | batal (tidak menambah anak lagi),563.2,790.7,-227.5,85.4,83.9
+run3,hadi,2042,jual,2042: jual investasi (saham) | batal,563.2,563.4,-0.2,85.4,85.4
+run3,hadi,2043,jual,2043: jual investasi (deposito) | batal,563.2,560.9,2.3,85.4,85.4
+run3,hadi,2044,jual,2044: jual investasi (saham) | batal,563.2,566.0,-2.8,85.4,85.4
+run3,hadi,2044,menikah,2044: menikah (resepsi sederhana) | batal,563.2,525.5,37.7,85.4,82.4
+run3,hadi,2044,menikah,2044: menikah (resepsi sederhana) | tunda,563.2,554.7,8.5,85.4,85.5
+run3,hadi,2045,beli,2045: beli (rumah_kecil) | batal,563.2,570.4,-7.2,85.4,84.0
+run3,hadi,2045,beli,2045: beli (rumah_kecil) | tunda,563.2,585.5,-22.3,85.4,84.8
+run3,hadi,2045,jual,"2045: jual investasi (deposito, saham, emas) | batal",563.2,536.6,26.6,85.4,85.4
+run3,hadi,2045,jual_rumah,2045: jual rumah | batal,563.2,564.3,-1.1,85.4,85.3

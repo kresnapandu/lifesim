@@ -19,6 +19,47 @@ DAILY_FIELDS = ["date", "pid", "net_worth", "net_worth_real", "kas_deposito", "i
 
 
 # ======================================================================= state
+# Rekaman undian untuk studi bagaimana-kalau (lihat Sim.srng). None = mode normal.
+TAPE = None
+_METHODS = ("random", "randrange", "randint", "uniform", "gauss", "choice")
+
+
+class _Rec:
+    """Meneruskan undian ke aliran asli sambil mencatat (metode, argumen, hasil)."""
+    def __init__(self, rng, log):
+        self._rng, self._log = rng, log
+
+    def __getattr__(self, name):
+        if name not in _METHODS:
+            raise AttributeError(name)
+        fn = getattr(self._rng, name)
+
+        def call(*a):
+            v = fn(*a)
+            self._log.append((name, a, v))
+            return v
+        return call
+
+
+class _Play:
+    """Memakai ulang undian rekaman selama metode & argumennya sama; selain itu memakai aliran cadangan."""
+    def __init__(self, log, fallback):
+        self._log, self._i, self._fb = log, 0, fallback
+
+    def __getattr__(self, name):
+        if name not in _METHODS:
+            raise AttributeError(name)
+
+        def call(*a):
+            if self._i < len(self._log):
+                m, args, v = self._log[self._i]
+                if m == name and args == a:
+                    self._i += 1
+                    return v
+            return getattr(self._fb, name)(*a)
+        return call
+
+
 def new_state(seed):
     st = {"seed": seed, "turn": 0, "eco": E.new_economy(seed),
           "people": {pid: new_person(pid, name, major) for pid, name, major in P.PEOPLE}}
@@ -124,6 +165,22 @@ class Year:
                           "unemployed_months": 0.0, "was_student": is_student(p), "moved_city": False,
                           "schedule": [], "apply_notes": []} for pid, p in self.people.items()}
         self.rng = {pid: random.Random(f"{st['seed']}-life-{pid}-{self.turn}") for pid in self.people}
+        self._seed = st["seed"]
+        self._srng = {}
+
+    def srng(self, pid, kind):
+        """Aliran angka acak untuk satu jenis kejadian/bagian. Normalnya ini aliran bersama per orang per tahun.
+        Studi bagaimana-kalau (engine/whatif.py) memasang TAPE: putar ulang dasar merekam setiap undian per jenis,
+        lalu skenario memakai ulang undian jenis yang sama, sehingga mengubah satu keputusan tidak menggeser hoki lain."""
+        if TAPE is None:
+            return self.rng[pid]
+        key = (pid, self.turn, kind)
+        if TAPE["mode"] == "record":
+            return _Rec(self.rng[pid], TAPE["data"].setdefault(key, []))
+        if (pid, kind) not in self._srng:
+            self._srng[(pid, kind)] = _Play(TAPE["data"].get(key, []),
+                                            random.Random(f"{self._seed}-tape-{pid}-{self.turn}-{kind}"))
+        return self._srng[(pid, kind)]
 
     AGG = (("Menjual ", "Menjual aset untuk menutup kekurangan kas"),
            ("Memakai kartu kredit", "Memakai kartu kredit (bunga 21%/thn)"),
@@ -323,7 +380,7 @@ class Year:
             hid = p["next_house_id"]
             p["next_house_id"] += 1
             ready = self.turn
-            rng = self.rng[pid]
+            rng = self.srng(pid, "beli")
             mangkrak = False
             if kondisi == "inden":
                 ready = self.turn + rng.choice(P.INDEN["years"])
@@ -379,7 +436,7 @@ class Year:
         p["job"] = None
 
     def _apply_career(self, pid, p, d):
-        rng = self.rng[pid]
+        rng = self.srng(pid, "karier")
         f = p["fin"]
         cpi = self.eco["cpi"]
         if d.get("pindah_jurusan"):
@@ -608,7 +665,7 @@ class Year:
 
     # ------------------------------------------------------------------ 2. pasar kerja
     def _start_job(self, pid, p, o, day_idx=0):
-        rng = self.rng[pid]
+        rng = self.srng(pid, "mulai_kerja")
         t = TRACK[o["track"]]
         sal = M.offer_salary(o, p, rng)
         old_city = p["city"]
@@ -673,7 +730,7 @@ class Year:
         n = len(self.yr["days"])
         regime = self.yr["regime"]
         for pid, p in self.people.items():
-            rng = self.rng[pid]
+            rng = self.srng(pid, "usaha")
             sch = self.ctx[pid]["schedule"]
             j = p["job"]
             if j and j["track"] in TRACK and not TRACK[j["track"]].pns:
@@ -689,41 +746,52 @@ class Year:
                     pr *= 1.3
                 if j.get("start_turn") == self.turn:
                     pr *= 0.5
-                if rng.random() < pr:
-                    sch.append((rng.randrange(30, n), "phk", None))
+                r = self.srng(pid, "phk")
+                if r.random() < pr:
+                    sch.append((r.randrange(30, n), "phk", None))
             age = p["age"]
             ps = P.SICK["p_30"] if age >= 30 else P.SICK["p_lt30"]
             if p["attr"]["kesehatan"] < 50:
                 ps *= 3
-            if rng.random() < ps:
-                sch.append((rng.randrange(n), "sakit", None))
+            r = self.srng(pid, "sakit")
+            if r.random() < ps:
+                sch.append((r.randrange(n), "sakit", None))
+            r = self.srng(pid, "banjir")
             for h in p["fin"]["rumah"]:
-                if h.get("index", "rumah") == "rumah" and rng.random() < P.FLOOD[h["kota"]][h.get("zona", "pinggiran")] \
-                        * h.setdefault("flood_risk", rng.choice((0.3, 1.0, 1.0, 2.5))):
-                    sch.append((rng.randrange(n), "banjir", h["id"]))
-            if p["flags"]["stress_high_years"] >= 2 and rng.random() < 0.5:
-                sch.append((rng.randrange(n), "burnout", None))
+                if h.get("index", "rumah") == "rumah" and r.random() < P.FLOOD[h["kota"]][h.get("zona", "pinggiran")] \
+                        * h.setdefault("flood_risk", r.choice((0.3, 1.0, 1.0, 2.5))):
+                    sch.append((r.randrange(n), "banjir", h["id"]))
+            r = self.srng(pid, "burnout")
+            if p["flags"]["stress_high_years"] >= 2 and r.random() < 0.5:
+                sch.append((r.randrange(n), "burnout", None))
             fam = p["family"]
             if p["flags"].get("cari_pasangan") and not fam["partner"] and \
                     p["time"]["istirahat_keluarga"] + p["time"]["jaringan"] >= 10 and age >= 20:
-                if rng.random() < P.PARTNER["p_meet"]:
-                    sch.append((rng.randrange(n), "pasangan", None))
-            if p["flags"].get("coba_anak") and rng.random() < P.P_CHILD:
-                sch.append((rng.randrange(n), "anak", None))
-            if fam["married"] and rng.random() < P.P_DIVORCE + (0.03 if p["attr"]["stres"] > 70 else 0):
-                sch.append((rng.randrange(n), "cerai", None))
-            if age >= P.PARENTS["min_age"] and not fam["parents_need"] and rng.random() < P.PARENTS["p_need"]:
-                sch.append((rng.randrange(n), "ortu", None))
-            if age >= P.INHERIT["min_age"] and rng.random() < P.INHERIT["p"]:
-                sch.append((rng.randrange(n), "warisan", None))
+                r = self.srng(pid, "pasangan")
+                if r.random() < P.PARTNER["p_meet"]:
+                    sch.append((r.randrange(n), "pasangan", None))
+            r = self.srng(pid, "anak")
+            if p["flags"].get("coba_anak") and r.random() < P.P_CHILD:
+                sch.append((r.randrange(n), "anak", None))
+            r = self.srng(pid, "cerai")
+            if fam["married"] and r.random() < P.P_DIVORCE + (0.03 if p["attr"]["stres"] > 70 else 0):
+                sch.append((r.randrange(n), "cerai", None))
+            r = self.srng(pid, "ortu")
+            if age >= P.PARENTS["min_age"] and not fam["parents_need"] and r.random() < P.PARENTS["p_need"]:
+                sch.append((r.randrange(n), "ortu", None))
+            r = self.srng(pid, "warisan")
+            if age >= P.INHERIT["min_age"] and r.random() < P.INHERIT["p"]:
+                sch.append((r.randrange(n), "warisan", None))
             risky = p["alloc"].get("bitcoin", 0) + p["alloc"].get("saham", 0)
-            if rng.random() < P.SCAM["p"] * (1.5 if risky >= 50 else 1.0) and not is_student(p):
-                sch.append((rng.randrange(n), "tipu", None))
-            if rng.random() < P.LOTTERY["p"]:
-                sch.append((rng.randrange(n), "undian", None))
+            r = self.srng(pid, "tipu")
+            if r.random() < P.SCAM["p"] * (1.5 if risky >= 50 else 1.0) and not is_student(p):
+                sch.append((r.randrange(n), "tipu", None))
+            r = self.srng(pid, "undian")
+            if r.random() < P.LOTTERY["p"]:
+                sch.append((r.randrange(n), "undian", None))
             if p["practice"] and PRACTICE[p["practice"]["kind"]].get("p_lose") and \
-                    rng.random() < PRACTICE[p["practice"]["kind"]]["p_lose"]:
-                sch.append((rng.randrange(n), "klien_hilang", None))
+                    self.srng(pid, "klien_hilang").random() < PRACTICE[p["practice"]["kind"]]["p_lose"]:
+                sch.append((self.srng(pid, "klien_hilang").randrange(n), "klien_hilang", None))
             # usaha: tentukan bertahan/gagal tahun ini & laba
             b = p["business"]
             if b:
@@ -856,7 +924,7 @@ class Year:
     def _monthly_income(self, pid, p, prices, cpi, month_idx):
         f = p["fin"]
         wi = self.eco["wage_index"]
-        rng = self.rng[pid]
+        rng = self.srng(pid, "gaji")
         inc = 0.0
         st = p["status"]
         burnout = p["flags"]["burnout_until_day"] >= 0
@@ -969,7 +1037,7 @@ class Year:
 
     # ------------------------------------------------------------------ kejadian
     def _event(self, pid, p, kind, prices, cpi, di, n, data=None):
-        rng = self.rng[pid]
+        rng = self.srng(pid, kind)
         f = p["fin"]
         c = self.ctx[pid]
         fam = p["family"]
@@ -1099,7 +1167,7 @@ class Year:
         eco = self.eco
         infl = self.yr["inflation"]
         for pid, p in self.people.items():
-            rng = self.rng[pid]
+            rng = self.srng(pid, "tahunan")
             c = self.ctx[pid]
             # pengalaman
             if p["job"] or p["status"] in ("internsip", "usaha"):
