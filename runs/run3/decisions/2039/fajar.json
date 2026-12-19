@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 8,
+    "istirahat_keluarga": 28,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini kekayaan kami tembus Rp1 miliar, sesuatu yang dulu, waktu aku menganggur di rumah orang tua, rasanya mustahil. IHSG naik 24% dan emas naik lagi. Tapi ada kabar berat: Nadia kehilangan pekerjaan. Sekarang gajiku Rp15,4 juta satu-satunya penghasilan rutin kami, padahal pengeluaran sekitar Rp17 juta sebulan, apalagi dengan susu dan popok si kecil. Aku tidak panik. Tabungan dan hasil investasi lebih dari cukup menutup selisihnya, tapi aku juga tidak mau boros. Liburan tahun ini kami lewatkan dulu, dan waktu sampingan sedikit kutambah. Lamaran ke DJP tahun lalu gagal telak, peringkat 23 dari 28. Ada lowongan manajer sales bergaji besar, tapi aku sudah dua kali kena PHK di swasta, dan status PNS ini terlalu berharga untuk kupertaruhkan, apalagi sekarang aku satu-satunya yang bekerja. Jadi tahun ini aku tidak melamar ke mana pun. BI-Rate naik ke 7%, jadi uang baru lebih banyak kuarahkan ke SBN untuk mengunci imbal hasil. KPR 5% tetap tidak kupercepat. Anak kedua kami tunda dulu sampai keuangan dengan satu penghasilan terasa mantap."
+}

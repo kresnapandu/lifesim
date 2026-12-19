@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 35,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 15,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1017", "L2032-1020", "L2032-1019", "L2032-1054", "L2032-1021"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 250000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun menganggur rasanya berat. Kebahagiaanku turun dan aku mulai minder melihat Dimas, Gita, dan Hadi sudah bekerja. Tapi hasil seleksi memberiku pelajaran: di posisi sales aku hampir selalu di peringkat terbawah, sedangkan di lowongan akuntansi BUMN aku peringkat 6 dari 53. Artinya kekuatanku memang di akuntansi, jadi aku harus fokus ke sana. Tahun ini banyak lowongan akuntansi dengan saingan sedikit. Aku melamar Big 4 di kota menengah sebagai prioritas karena paling baik untuk karier dan jalan ke CPA, lalu staff accountant di kotaku sendiri, di Jakarta, PNS analis, dan di daerah. Sambil menunggu, kerja sampingan pembukuan kutambah supaya portofolio dan pengalamanku bertambah. Aku tinggal gratis di rumah orang tua, dan rasanya tidak enak kalau tidak ikut membantu, jadi aku menyumbang Rp250 ribu per bulan untuk dapur. Tabunganku Rp46 juta, aman. Investasi tidak kuubah."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1062", "L2032-1055"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku bekerja. Semua lamaran awal tahun gagal, tapi di bulan kelima aku diterima sebagai Junior Designer di sebuah kabupaten, bahkan peringkat satu dari 30 pelamar. Gajinya baru Rp5,1 juta, tapi pengalaman kantor itu yang paling kubutuhkan. Ditambah freelance, uang masukku Rp75 juta setahun dan kekayaanku sudah lewat Rp100 juta. Aku bangga, apalagi banyak teman seangkatan yang masih menganggur. Sekarang aku mau naik kelas. Ada lowongan UI/UX di Jakarta dengan satu kursi tapi hanya sekitar tujuh pesaing, dan gajinya jauh lebih tinggi. Aku melamar ke sana dan ke Junior Designer Jakarta sebagai cadangan. Biaya hidup Jakarta lebih mahal, tapi kenaikan gaji dan jenjang kariernya sepadan. Di kantor sekarang aku bekerja lebih serius, dan freelance sedikit kukurangi supaya tidak kelelahan. Aku tetap hidup hemat dan membantu orang tua Rp500 ribu sebulan. Selagi bunganya tinggi, porsi SBN untuk uang baru kutambah."
+}

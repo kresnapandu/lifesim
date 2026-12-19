@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 13,
+    "bahasa_inggris": 10,
+    "sampingan": 3,
+    "jaringan": 12,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Magang tiga bulan kemarin membuka mataku soal ritme kerja di proyek, dan kekayaanku sudah Rp32 juta. Untuk anak kos, rasanya aman. Tapi ada yang mengganggu: IPK-ku turun tiga tahun berturut-turut, sekarang 3,21. Ini tahun keempat, dan aku harus lulus tepat waktu dengan skripsi yang layak. Menurutku perusahaan masih melihat IPK sebagai saringan awal, apalagi saat pasar kerja sipil sedang ketat. Jadi porsi kuliah kunaikkan lagi dan sampingan hampir kuhentikan. Aku ambil magang sekali lagi, karena portofolioku masih nyaris nol. Jaringan juga kunaikkan: aku mau rajin menghubungi senior dan orang-orang dari tempat magang, sebab dari merekalah biasanya lowongan pertama datang. Rupiah masih melemah dan inflasi 7%, tapi bunga 9% cukup melindungi deposito dan SBN, dan emas tetap jadi lindung nilai. Pacaran nanti dulu. Aku mau lulus dan dapat kerja dulu."
+}

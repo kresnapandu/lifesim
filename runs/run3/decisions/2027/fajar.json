@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 12,
+    "bahasa_inggris": 12,
+    "sampingan": 8,
+    "jaringan": 8,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Manajemen Bisnis di Jogja. Senang, tapi berita ekonomi bikin deg-degan: IHSG anjlok 40%, rupiah terlemah, PHK di mana-mana. Ayah kerja swasta, jadi aku tidak mau membebani lebih dari yang sudah mereka janjikan. Uang saku Rp2,5 juta sebulan sedikit di bawah biaya hidup hematku, jadi aku tetap di kos murah pinggiran, makan hemat, naik transport umum, dan mencari sampingan kecil untuk menutup selisih. Fokus utamaku kuliah dan IPK, plus serius belajar bahasa Inggris dan skill seperti Excel dan analisis data, karena itu modal kerja nanti. Tabungan Rp10 juta kusimpan sebagai dana darurat tiga bulan; sisanya kubagi ke deposito, emas, dan sedikit saham. Saham lagi murah setelah jatuh dalam, dan aku punya horizon panjang, jadi aku berani masuk sedikit sambil belajar praktik investasi yang selama ini cuma kubaca. Pacaran nanti dulu; tahun pertama ini untuk adaptasi dan membangun fondasi."
+}

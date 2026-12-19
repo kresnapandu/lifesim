@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 65,
+    "belajar_skill": 5,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 20,
+      "deposito": 50,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Kedokteran di Jogja. Senang sekali, tapi juga deg-degan: beritanya suram, IHSG anjlok, rupiah melemah, PHK di mana-mana. Ayah kerja swasta, jadi aku tidak mau menambah beban. Uang saku Rp2,5 juta, sedangkan biaya hidup hematku sekitar Rp2,6 juta, jadi tiap bulan sedikit minus dan harus ditutup tabungan. Karena itu aku tetap di kos murah di pinggiran, makan hemat, naik transport umum, dan tidak liburan, tapi tetap mudik karena rindu rumah. Tahun pertama kedokteran berat, jadi sebagian besar waktuku untuk kuliah. Aku juga menyisihkan waktu untuk bahasa Inggris karena jurnal medis semuanya berbahasa Inggris, dan cukup istirahat supaya tidak burnout. Tabungan kujaga sebagai dana darurat. Sisanya kecil, jadi sebagian kutaruh di saham yang sedang murah, tapi kebanyakan tetap di deposito yang aman."
+}

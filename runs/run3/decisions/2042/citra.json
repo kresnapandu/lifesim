@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 20,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1034"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 45,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 25},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaanku sekarang hampir Rp1,3 miliar, terutama karena IHSG naik 41%. Sahamku kini Rp447 juta, lebih dari sepertiga asetku, dan itu terlalu berisiko untukku. Jadi aku menjual seperempatnya dan memindahkan uangnya ke SBN dan deposito. Porsi saham untuk uang baru juga kuturunkan ke 15%. Aku tidak mau serakah, karena pasar yang naik setinggi ini bisa turun sama cepatnya. Pekerjaanku di DJP tetap stabil dan stresku rendah. Dengan pengalaman hampir sepuluh tahun, CPA, dan jaringan yang sekarang luas, aku mencoba sekali lagi melamar Finance Manager di Jakarta. Ini tembakan jauh, dan kalau gagal aku tetap tenang di DJP. Big 4 tidak kulamar karena tidak sepadan dengan melepas status PNS. Umurku 33 dan semua temanku sudah berkeluarga. Aku masih ingin punya teman hidup, tapi tidak mau memaksakan diri. Waktu istirahat sedikit kutambah supaya hidupku lebih seimbang. Ayah dan Ibu makin tua, jadi kirimanku kunaikkan ke Rp3 juta."
+}

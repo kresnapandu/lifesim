@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1038", "L2032-1027", "L2032-1029", "L2032-1028", "L2032-1035"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Alhamdulillah, di tengah resesi aku diterima sebagai engineer konsultan di daerah. Gajinya kecil, Rp5 juta, tapi pengalaman setahun ini sangat berharga, dan kekayaanku sudah Rp90 juta. Banyak teman seangkatan masih menganggur, jadi aku bersyukur. Tapi gajiku tertinggal jauh dari inflasi dan rupiah yang terus jatuh. Lowongan sipil tahun ini lebih banyak. Prioritas utamaku CPNS Kementerian PU untuk jalan dan jembatan: gajinya Rp13–17 juta, stabil, dan sesuai bidangku. Persaingannya ketat, tapi layak dicoba. Berikutnya aku melamar site engineer di kontraktor (Jakarta, daerah, kota menengah) yang pelamarnya sedikit dan gajinya jauh lebih tinggi, ditambah satu posisi konsultan di kota menengah supaya lebih dekat ke orang tua. Sampingan les kuhentikan supaya fokus kerja dan belajar software. Makan kunaikkan sedikit demi kesehatan. Kiriman ke orang tua kunaikkan jadi Rp500 ribu. Aku juga mulai membuka diri untuk mencari pasangan."
+}

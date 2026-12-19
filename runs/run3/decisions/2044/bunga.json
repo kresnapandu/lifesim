@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 4,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 35
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 35 sekarang, dan tahun ini terasa seperti puncak ketenangan. Si sulung sudah kelas satu SD di sekolah negeri dekat rumah, adiknya lima tahun, dan rumah di pusat kota tidak pernah kebanjiran. Gajiku naik ke Rp30,3 juta, Yoga Rp13,2 juta, dan kekayaan kami Rp1,18 miliar setelah IHSG pulih 40%. Kesehatanku 100, stres 12, kebahagiaan 89. Aku bersyukur dulu tidak panik menjual saham saat pasar turun. Karena hidup kami sudah pas, aku tidak mengubah apa-apa yang penting: tetap di puskesmas, ART tetap ada, dan kiriman Rp5 juta untuk Ayah dan Ibu tetap jalan. Yang kuubah hanya satu hal. BI-Rate turun ke 4,25%, jadi bunga deposito dan SBN makin kecil, sementara margin KPR-ku tetap 9%. Karena itu porsi pelunasan KPR kunaikkan dari 25% menjadi 35% sisa uang, dengan mengurangi deposito dan SBN. Aku ingin rumah ini lunas sebelum anak-anak masuk SMP."
+}

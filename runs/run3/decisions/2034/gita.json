@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 17,
+    "jaringan": 10,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1066", "L2034-1065", "L2034-1068", "L2034-1063"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Semua lamaranku tahun lalu gagal, dan peringkatnya bahkan lebih buruk dari sebelumnya. Rasanya menampar, tapi pesannya jelas: portofolioku yang cuma 26 tidak cukup untuk bersaing. Di sisi lain kekayaanku naik ke Rp220 juta dan gajiku Rp6,1 juta. Banyak teman malah kehilangan pekerjaan, jadi aku bersyukur masih punya kerja. Rupiah sekarang hampir Rp60 ribu per dolar, jadi klien luar negeri sangat berharga. Waktu sampingan dan bahasa Inggris kutambah supaya aku mengerjakan proyek dengan klien global yang bisa menjadi isi portofolio sekaligus pemasukan dolar. Aku tetap melamar dengan fokus ke kota yang realistis: Graphic Designer (+AI) di daerahku sebagai prioritas, lalu kota menengah, UI/UX kota menengah, dan Junior Designer Jakarta. Yoga masih belum bekerja, jadi aku belum mau menikah. Aku sayang dia, tapi pernikahan butuh fondasi yang stabil dari kami berdua. Keuangan tetap hemat dan disiplin, dengan SBN sebagai andalan selagi BI-Rate hampir 10%."
+}

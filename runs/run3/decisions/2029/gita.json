@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 36,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 17,
+    "jaringan": 12,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini rasanya seperti krisis. Rupiah jatuh ke Rp27 ribuan per dolar, inflasi hampir 7%, IHSG anjlok lagi. Untungnya aku tidak punya Bitcoin. Proyek sampingan mulai menghasilkan, jadi kekayaanku naik ke Rp26,7 juta. Yang membuatku waswas, portofolio dan jaringanku masih tipis, sementara IPK turun sedikit ke 2,99. Sekarang aku sudah tahun ketiga, jadi aku mau magang untuk mendapat pengalaman nyata dan nama perusahaan di CV. Rupiah yang lemah juga peluang. Kalau bahasa Inggrisku cukup, aku bisa mengambil klien desain dari luar negeri yang membayar dalam dolar. Karena itu waktu untuk proyek sampingan, jaringan, dan bahasa Inggris kujaga tinggi. Gaya hidup tetap hemat; aku ingat Ayah bekerja di swasta di tengah gelombang efisiensi. Dana daruratku kunaikkan jadi 4 bulan. Selagi BI-Rate 8,5%, sebagian uang kukunci di SBN. Saham tetap kucicil sedikit-sedikit untuk jangka panjang."
+}

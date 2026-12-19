@@ -1,0 +1,71 @@
+{
+  "waktu": {
+    "kerja_utama": 65,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 7,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1020"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [
+      {"jenis": "motor", "kredit": false}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini hidupku berbalik. Awal tahun aku diterima sebagai dokter umum di RS swasta di kota menengah, peringkat pertama di semua lamaranku. Gajiku sekarang Rp14,3 juta, dan karena aku tetap hidup hemat, kekayaanku melonjak dari Rp27 juta menjadi Rp226 juta. Aku hampir tidak percaya. Janjiku pada diri sendiri dan pada Yoga jelas: begitu punya STR dan pekerjaan tetap, kami menikah. Sekarang dua-duanya sudah ada, jadi tahun ini kami menikah dengan pesta sederhana. Bagiku yang penting rumah tangganya, bukan pestanya. Kami akan pindah ke kontrakan kecil, dan aku membeli motor tunai supaya lebih mudah ke RS saat jaga. Makan kunaikkan sedikit ke nyaman dan sesekali liburan domestik, karena aku sudah bekerja keras bertahun-tahun. Les privat kuhentikan. Aku juga mulai mengirim Rp1 juta per bulan untuk orang tua sebagai balas budi. Dana darurat kunaikkan ke 6 bulan karena sebentar lagi berkeluarga. Aku mencoba melamar PNS dokter puskesmas di kota ini demi stabilitas jangka panjang. Soal rumah dan PPDS, kupikirkan tahun depan setelah kami menikah."
+}

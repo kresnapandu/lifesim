@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 12,
+    "bahasa_inggris": 12,
+    "sampingan": 3,
+    "jaringan": 13,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IPK-ku naik ke 3,05. Lega rasanya, kerja keras tahun lalu terbayar. Tapi dunia di luar kampus makin menakutkan: IHSG anjlok 36%, rupiah tembus Rp27 ribu per dolar, inflasi hampir 7%, dan perusahaan menahan rekrutmen. Aku sadar IPK saja tidak cukup. Lulusan baru butuh pengalaman dan kenalan. Karena sekarang sudah tahun ketiga, aku mau magang supaya punya pengalaman kerja nyata di bidang akuntansi atau audit. Waktu untuk jaringan juga kutambah, sedangkan sampingan kukurangi. Saham yang sedikit itu ikut turun, tapi jumlahnya kecil, jadi aku tidak panik dan tidak menjualnya. Dengan BI-Rate 8,5%, deposito dan SBN sekarang memberi bunga yang menarik, jadi sebagian uang baru kumasukkan ke SBN. Emas tetap kupegang sebagai pelindung dari rupiah yang terus melemah. Gaya hidup tetap hemat. Aku merasa aman, meskipun agak cemas soal masa depan."
+}

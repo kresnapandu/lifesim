@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 25,
+    "belajar_skill": 25,
+    "bahasa_inggris": 10,
+    "sampingan": 20,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1005", "L2032-1009", "L2032-1007", "L2032-1001", "L2032-1062"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun menganggur itu berat. Semua lamaranku gagal, dan peringkatku sering di tengah ke bawah. Melihat Dimas, Gita, dan Hadi sudah bekerja bikin aku minder. Tapi ada kabar baik: aku bertemu Sari. Dia sudah bekerja dengan gaji bagus, dan bersamanya aku merasa lebih tenang. Soal menikah, belum sekarang. Aku belum punya pekerjaan, dan aku tidak mau memulai rumah tangga dengan bergantung pada Sari. Kalau dia serius, kami bisa menunggu satu atau dua tahun lagi. Keuanganku justru bagus karena tinggal bersama ortu dan ada penghasilan sampingan, jadi kekayaanku Rp91 juta dan emas naik 40%. Tahun ini akhirnya muncul lowongan software. Aku melamar startup Jakarta, PNS pranata komputer, IT BUMN, engineer bank di daerah yang pesaingnya sedikit, dan UI/UX. Waktu belajar skill kunaikkan supaya peringkatku membaik. Kalau diterima di Jakarta, aku siap pindah."
+}

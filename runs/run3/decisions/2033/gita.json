@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 16,
+    "bahasa_inggris": 8,
+    "sampingan": 14,
+    "jaringan": 12,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1063", "L2033-1062", "L2033-1060", "L2033-1058"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lamaran ke Jakarta tahun lalu gagal lagi, peringkat tiga dari sembilan. Kesal, tapi aku sadar kelemahanku jelas: portofolio dan jaringanku masih tipis. Kabar baiknya, gajiku naik ke Rp5,6 juta dan kekayaanku sudah Rp162 juta. Aku juga sekarang berpacaran dengan Yoga. Aku sayang dia, tapi kami baru kenal setahun dan dia belum bekerja, jadi menikah belum waktunya. Tahun ini ada lowongan Graphic Designer (+AI) di daerahku sendiri dengan gaji hampir dua kali lipat. Itu prioritas utamaku karena aku tidak perlu pindah dan biaya hidup tetap murah. Aku juga melamar posisi serupa di kota menengah, Junior Designer di Jakarta, dan Associate startup sebagai cadangan. Waktu belajar skill kufokuskan ke desain berbasis AI, sedangkan proyek sampingan kupakai untuk mengisi portofolio dengan karya yang kuat. Jaringan juga harus kuperluas. Emas sudah naik 47%, jadi aku tidak mau mengejarnya. Uang baru lebih banyak kutaruh di SBN selagi BI-Rate 9,5%, dan saham kucicil karena sedang murah."
+}

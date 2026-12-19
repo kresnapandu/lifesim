@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1003", "L2035-1008", "L2035-1007"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"deposito": 100, "sbn": 20000000},
+    "beli": [
+      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 30, "tenor": 15, "dihuni": true, "syariah": true}
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini terasa seperti hidupku akhirnya berjalan. Aku menikah dengan Sari secara sederhana, lalu diterima sebagai junior engineer di Jakarta dengan peringkat satu. Akhirnya aku kerja di bidangku sendiri. Kebahagiaanku naik ke 74, stres rendah. Kekayaan kami Rp420 juta. Sekarang aku ingin fondasi rumah tangga yang kokoh. Kami membeli rumah kecil di pinggiran Jakarta dengan DP 30% dan KPR syariah 15 tahun. Marginnya tetap 9%, jadi aku tidak perlu takut bunga mengambang 14% yang dulu membuatku menunda. Cicilannya sekitar Rp5 juta, jauh di bawah batas aman untuk penghasilan berdua, dan sewa Rp3,2 juta tidak perlu dibayar lagi. Untuk DP, deposito kucairkan dan sebagian SBN kujual. Emas yang baru turun 32% tidak kusentuh. Kami juga mulai mencoba punya anak. Di karier aku melamar posisi mid engineer di bank dan startup, karena dua tahun pengalaman dan peringkat satu membuatku cukup percaya diri. Waktu untuk keluarga sedikit kutambah."
+}

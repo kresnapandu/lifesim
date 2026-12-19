@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 1,
+    "jaringan": 6,
+    "istirahat_keluarga": 22,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 5
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setelah delapan tahun gagal, akhirnya aku lolos PPG Dalam Jabatan dan lulus dengan sertifikat pendidik. Tunjangan profesi membuat gajiku jadi Rp20,2 juta, hampir dua kali lipat. Anak kedua kami juga lahir dengan sehat. Rasanya tahun ini Tuhan membayar semua kesabaran. Sekarang kami punya dua anak, dan Nadia serta aku sepakat itu sudah cukup, jadi kami berhenti mencoba punya anak lagi. Kenaikan gaji tidak boleh membuat gaya hidup kami ikut melonjak. Kami tetap hemat, dengan liburan domestik sesekali. Karena ada dua anak yang bergantung pada kami, aku menambah asuransi swasta sebagai perlindungan. Rumah subsidi masih cukup untuk anak-anak yang masih kecil, dan aku tidak mau mengambil KPR besar berbunga mengambang. Soal pindah rumah akan kupikirkan lagi saat anak-anak lebih besar dan tabungan untuk DP sudah kuat. Les privat kuhentikan hampir seluruhnya supaya ada waktu untuk keluarga. Porsi deposito kugeser ke SBN, dan tetap hanya investasi resmi. Kiriman untuk orang tua kunaikkan jadi Rp750 ribu dan sedekah jadi 2,5% sebagai rasa syukur."
+}

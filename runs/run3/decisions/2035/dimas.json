@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 13,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun yang tenang dan baik. Gajiku naik ke Rp17,8 juta, kekayaanku Rp460 juta, stres rendah, dan aku lebih bahagia sejak mulai sedikit menikmati hidup. Ekonomi juga pulih: IHSG naik 32% dan rupiah menguat. Emas memang turun 32%, tapi itu konsekuensi lindung nilai. Aku tidak akan panik menjual, malah alokasi baru tetap masuk ke emas di harga yang lebih murah. Teman-teman sekarang sudah bekerja semua, dan beberapa sudah menikah serta punya rumah. Aku jadi sadar, yang belum kupunya adalah pasangan. Waktu untuk bersosialisasi kutambah lagi. Karierku tetap di PNS PU, karena posisi ini stabil, sesuai bidang, dan rumahku di sini. Lowongan tambang dan kontraktor menggoda dari sisi gaji, tapi risikonya lebih besar dan aku harus meninggalkan rumah FLPP. Kiriman ke orang tua kunaikkan jadi Rp1 juta, karena mereka makin tua dan penghasilanku cukup. Investasi kubiarkan seimbang, KPR 5% tidak dipercepat."
+}

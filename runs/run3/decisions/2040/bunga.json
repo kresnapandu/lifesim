@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 4,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini penuh berkah. Anak kedua kami lahir sehat, aku naik jabatan menjadi Dokter Ahli Muda dengan gaji Rp25,4 juta, dan kekayaan kami sekarang Rp741 juta. Kebahagiaanku 86, tertinggi selama ini. Tapi ada kabar yang membuatku termenung: Ayah dan Ibu sudah pensiun dan butuh bantuan sekitar Rp5 juta per bulan. Bagiku ini tidak perlu ditawar. Mereka membiayai kuliahku bertahun-tahun, dan sekarang giliranku. Kiriman kunaikkan dari Rp1 juta menjadi Rp5 juta. Dengan kenaikan gajiku dan penghasilan Yoga, arus kas kami masih positif, dan tabungan cukup sebagai bantalan. Dua anak sudah cukup bagi kami, jadi kami berhenti program kehamilan. Tawaran dokter senior di RS swasta memang bergaji lebih tinggi, tapi aku memilih stabilitas PNS dan waktu untuk keluarga. PPDS kutunda lagi karena anak-anak masih kecil dan orang tua kini bergantung padaku. Waktu keluarga sedikit kutambah. Investasi tetap seperti tahun lalu."
+}

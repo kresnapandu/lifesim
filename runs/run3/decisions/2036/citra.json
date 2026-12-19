@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 17,
+    "istirahat_keluarga": 13,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1030", "L2036-1025", "L2036-1029", "L2036-1036"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 35,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya dua mimpi terwujud sekaligus: aku diterima sebagai Associate di KAP Big 4 di kotaku sendiri, dan aku lulus CPA. Gajiku sekarang Rp12,1 juta dan kekayaanku sudah Rp323 juta. Rasanya bangga, apalagi kalau ingat setahun menganggur dulu. Tapi aku tidak mau berpuas diri. Dengan CPA dan pengalaman 3,7 tahun, aku melamar Senior Accountant di kotaku sebagai prioritas karena gajinya bisa lebih tinggi dan aku tetap dekat Ayah dan Ibu. Senior Associate Big 4 Jakarta dan Senior Accountant Jakarta kucoba juga karena pelamarnya sedikit, lalu Pemeriksa DJP Jakarta yang kursinya lima. Kalau tidak dapat, aku tetap senang bertahan di Big 4 dan menunggu promosi. IHSG naik 46%, tapi aku tidak mau mengejar harga, jadi alokasiku tetap seimbang. Karena gajiku naik, kiriman untuk orang tua kunaikkan ke Rp750 ribu. Waktu untuk jaringan sedikit kutambah, dan aku masih berharap bertemu seseorang yang tepat."
+}

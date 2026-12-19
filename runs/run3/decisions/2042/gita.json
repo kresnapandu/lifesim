@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 10,
+    "bahasa_inggris": 3,
+    "sampingan": 11,
+    "jaringan": 10,
+    "istirahat_keluarga": 26,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1091", "L2042-1096", "L2042-1097"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 25,
+      "rdpt": 15,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku diterima sebagai Graphic Designer (+AI) di Jakarta, peringkat satu dari 16, dan gajiku sekarang Rp24,9 juta. Kekayaan kami tembus Rp1,3 miliar, sebagian besar karena IHSG naik 41%. Uang masuk jauh di atas pengeluaran, jadi ikat pinggang yang kukencangkan tahun lalu bisa sedikit kulonggarkan: hiburan sedikit lebih nyaman dan sekali liburan domestik bersama Yoga dan si kecil. Saham sekarang hampir 40% kekayaan, terlalu berat, jadi aku mengambil untung 15% dan uang baru lebih banyak kutaruh di SBN, deposito, dan sebagian untuk mempercepat pelunasan KPR. Soal karier, sudah hampir sepuluh tahun bekerja, aku mau naik ke level senior: Senior/Art Director Jakarta sebagai prioritas karena pesaingnya paling sedikit, Mid Product Designer sebagai jalur produk, dan Senior Product Designer sebagai tembakan jauh. Portofolio masih kelemahanku, jadi sampingan sedikit kutambah. Anak kami sudah dua tahun dan keuangan kuat; kami siap mencoba anak kedua."
+}

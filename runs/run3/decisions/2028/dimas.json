@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 8,
+    "jaringan": 5,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 50,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama lewat dengan IPK 3,41. Lumayan, walau aku yakin bisa lebih baik. Skill teknisku naik, tapi portofolioku masih nol. Uangku hampir tidak bergerak karena pengeluaran sedikit lebih besar dari uang saku. Inflasi 4,6% bikin biaya hidup ikut naik. Ekonomi juga makin lesu, perusahaan menahan rekrutmen, dan AI mulai memangkas posisi junior. Aku harus punya nilai lebih saat lulus nanti. Tahun ini aku mau ambil sampingan kecil, misalnya les privat matematika atau fisika untuk anak SMA, atau bantu proyek gambar/hitungan dosen. Tujuannya menutup defisit bulanan sekaligus mulai membangun portofolio. Porsi kuliah sedikit kukurangi, tapi tetap prioritas. Belajar software teknik dan bahasa Inggris jalan terus. Gaya hidup tetap hemat. Emas naik 55%, tapi aku tidak mau mengejar harga. Alokasi investasi kubiarkan seimbang seperti sebelumnya."
+}

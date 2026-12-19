@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 40,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Teknik Informatika di Jogja. Rasanya campur aduk: bangga, tapi juga cemas. Berita ekonomi suram: IHSG jatuh sekitar 40%, rupiah terlemah, PHK di mana-mana, dan pasar kerja teknologi sedang lesu. Justru karena itu aku harus serius. Empat tahun lagi aku harus lulus dengan skill dan portofolio yang jauh di atas rata-rata. Separuh waktuku untuk kuliah, sisanya belajar coding mandiri, bahasa Inggris, dan sedikit kenalan dengan kakak tingkat dan komunitas. Aku tetap ngekos murah dan hidup hemat. Uang saku Rp2,5 juta hampir pas dengan biaya hidup, jadi tabungan Rp10 juta harus kujaga. Tiga bulan biaya hidup kusimpan sebagai dana darurat. Sisanya kebanyakan di deposito dan SBN. Karena saham sedang anjlok dan aku masih punya waktu panjang, sebagian kecil kumasukkan ke saham, ditambah emas untuk jaga-jaga kalau rupiah melemah lagi. Aku juga tetap mudik, karena kangen rumah itu nyata."
+}

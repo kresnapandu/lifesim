@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 13,
+    "bahasa_inggris": 4,
+    "sampingan": 13,
+    "jaringan": 5,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1005", "L2037-1006"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 15
+    },
+    "jual": {"saham": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang dan hangat. Anak kami sudah dua tahun, kebahagiaanku 85, dan kekayaan kami naik ke Rp725 juta, terutama karena IHSG melonjak 56%. Tapi semua lamaran gagal lagi. Untuk posisi mid aku cuma peringkat 7, dan untuk senior hampir paling bawah. Aku harus jujur pada diriku sendiri: masalahnya portofolio yang masih 29, bukan skill. Jadi tahun ini waktu sampingan kunaikkan jauh untuk membangun proyek nyata, sementara jaringan dan bahasa Inggris sedikit kukurangi. Aku hanya melamar dua posisi yang paling realistis dan bergaji lebih baik: junior startup dengan pesaing sedikit dan mid startup. Aku tidak mau menghamburkan tenaga untuk posisi senior. Saham sudah naik tinggi dua tahun berturut-turut, jadi 20% kujual untuk menyeimbangkan portofolio. Porsi pelunasan KPR kunaikkan karena margin 9% itu imbal hasil pasti. Dana darurat kas sudah cukup. Anak kedua masih nanti dulu."
+}

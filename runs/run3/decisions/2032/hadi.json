@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 7,
+    "sampingan": 15,
+    "jaringan": 5,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1068"],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun yang penuh kejutan. Aku gagal PPG, dan itu cukup menyakitkan. Tapi bulan kelima aku diterima jadi guru di sekolah yayasan di Jakarta, sementara banyak teman masih menganggur. Lalu aku bertemu Nadia. Dia baik, pekerja keras, dan membuatku lebih bahagia. Tapi jujur, gajiku Rp4,4 juta, sementara hidup hemat di Jakarta saja Rp5,3 juta sebulan. Aku belum pantas mengajak menikah sekarang. Aku mau punya pijakan dulu, jadi pernikahan kutunda dulu sambil hubungan kami tumbuh. Tahun ini aku mencoba PPG lagi, karena sertifikat pendidik adalah kunci tunjangan profesi. Aku juga melamar posisi guru yayasan lain yang rentang gajinya lebih tinggi, dan menambah jam les privat karena les di Jakarta dibayar lumayan. Investasi tetap tidak kusentuh, dan kiriman kecil untuk orang tua tetap jalan."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 12,
+    "bahasa_inggris": 12,
+    "sampingan": 3,
+    "jaringan": 15,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 35,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IPK-ku turun ke 3,23. Itu jadi pelajaran: waktu kuliah yang kukurangi tahun lalu ternyata ada harganya. Tahun ini porsi kuliah kukembalikan ke 50%. Ekonomi makin kacau: rupiah sudah Rp27 ribuan per dolar, inflasi hampir 7%, BI-Rate 8,5%, dan IHSG jatuh lagi. Aku bersyukur hidupku hemat dan tidak punya utang, jadi kekayaanku masih naik ke Rp20 juta. Bunga yang tinggi justru kesempatan, jadi sebagian sisa uang kupindahkan ke SBN supaya imbal hasilnya terkunci. Saham tetap kubeli sedikit-sedikit selagi murah. Aku tidak mau menyentuh kripto. Sekarang aku sudah tahun ketiga, jadi aku mendaftar magang. Pengalaman di LBH atau firma hukum akan sangat berarti saat lulus nanti, apalagi perusahaan sedang menahan rekrutmen. Waktu jaringan juga kutambah. Aku agak khawatir dengan pekerjaan Ayah di tengah gelombang efisiensi ini. Semoga keluarga di rumah baik-baik saja."
+}

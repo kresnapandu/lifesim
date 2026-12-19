@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 8,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lamaran magangku ditolak. Jujur itu menampar. Aku kira skill dan jaringan sudah cukup, ternyata portofolio 8 dan tanpa pengalaman belum meyakinkan siapa pun. IPK-ku juga turun ke 3,2 karena porsi kuliah kukurangi. Pelajarannya, aku terlalu menyebar fokus. Tahun keempat ini penentu: aku harus lulus tepat waktu dan keluar dengan bukti kerja nyata. Porsi kuliah kunaikkan lagi untuk skripsi dan menjaga IPK. Waktu sampingan kunaikkan supaya ada proyek nyata yang bisa ditunjukkan, misalnya aplikasi untuk UMKM atau kontribusi open source. Aku melamar magang lagi. Secara keuangan aku cukup tenang. Kekayaan Rp32 juta, dan bunga deposito serta SBN tinggi di tengah inflasi 7%. Emas naik lagi dan tetap jadi pelindung dari rupiah yang terus melemah. Alokasi tidak kuubah. Aku tetap hidup hemat dan mudik. Stres rendah, jadi aku masih kuat."
+}

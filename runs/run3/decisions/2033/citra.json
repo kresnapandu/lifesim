@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1024", "L2033-1018", "L2033-1059"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku bekerja! Bulan kelima tahun lalu aku diterima sebagai Staff Accountant di kotaku sendiri, dan sekarang gajiku Rp7,4 juta. Rasanya lega sekali setelah setahun menganggur dan minder. Kekayaanku sudah Rp116 juta, sebagian besar karena emas naik 47% dan aku masih tinggal hemat bersama orang tua. Karena sekarang aku punya penghasilan, kiriman untuk Ayah dan Ibu kunaikkan ke Rp500 ribu per bulan. Ini juga tanda terima kasihku. Tapi aku tidak mau berhenti di sini. Aku melamar Pemeriksa DJP/BPK di kotaku sebagai prioritas karena gajinya jauh lebih tinggi, stabil, dan aku tetap dekat keluarga. Big 4 di Jakarta kutaruh di urutan kedua karena pelamarnya sedikit dan jalurnya bagus untuk CPA, lalu analis PNS sebagai cadangan. Sampingan kukurangi supaya aku fokus bekerja dan belajar skill. Hiburan sedikit kunaikkan karena aku juga butuh bahagia. Emas sudah naik tinggi, jadi aku tidak mau mengejarnya. Uang baru lebih banyak kutaruh di SBN yang bunganya tinggi, dan saham sedikit kutambah karena harganya sedang turun."
+}

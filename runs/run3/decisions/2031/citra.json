@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 10,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1017", "L2031-1040", "L2031-1035", "L2031-1036", "L2031-1037"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 40,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku sudah lulus S1 dengan IPK 3,03. Tapi aku lulus tepat saat resesi, PHK di mana-mana, dan hampir semua teman seangkatanku juga menganggur. Magang dua kali ditolak, jadi aku pulang ke rumah orang tua. Rasanya campur aduk: malu, tapi juga bersyukur, karena biaya hidupku jadi cuma sekitar Rp1,7 juta. Tabunganku Rp30 juta cukup untuk bertahan lebih dari setahun. Aku melamar lima lowongan. Yang paling cocok dengan jurusanku kutaruh di depan: staf keuangan BUMN, analis PNS, dan management trainee BUMN. Saingannya memang banyak, jadi aku juga melamar dua posisi sales sebagai cadangan, karena pelamarnya sedikit dan pengalaman kerja apa pun lebih baik daripada nol. Sambil menunggu, aku belajar skill praktis seperti pajak dan software akuntansi, dan mencoba mencari kerja sampingan menjadi pembukuan UMKM supaya punya pengalaman dan portofolio. Dana darurat kunaikkan menjadi 6 bulan karena aku belum punya penghasilan."
+}

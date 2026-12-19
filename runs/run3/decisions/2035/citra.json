@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 25,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 15,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1031", "L2035-1024", "L2035-1025", "L2035-1081", "L2035-1032"],
+    "resign": false,
+    "studi_lanjut": "cpa",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 35,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lagi-lagi semua lamaranku gagal. Senior Associate Big 4 jelas terlalu jauh, aku peringkat terakhir, tapi di Big 4 Jakarta aku naik ke peringkat 8 dari 22. Pelan-pelan aku membaik. Teman-temanku sekarang hampir semua sudah bekerja, ada yang menikah dan punya rumah. Kadang aku merasa tertinggal, tapi kekayaanku sudah Rp234 juta dan hidupku tenang bersama orang tua. Pengalamanku sekarang 2,7 tahun, jadi akhirnya aku bisa ikut ujian CPA. Menurutku ini kunci untuk membedakan diriku dari pelamar lain, jadi waktu belajar kutambah dan sampingan kuhentikan. Lamaran kali ini kuprioritaskan ke Senior Accountant di kotaku karena pelamarnya cuma enam, lalu Associate Big 4 Jakarta dan kota menengah, analis PNS yang kursinya dua dengan pelamar sedikit, dan Senior Accountant di daerah. Emas turun 32%, tapi aku tidak panik dan alokasiku tetap seimbang. Aku juga masih membuka hati untuk bertemu seseorang."
+}

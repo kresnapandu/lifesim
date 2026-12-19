@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 0,
+    "belajar_skill": 30,
+    "bahasa_inggris": 15,
+    "sampingan": 20,
+    "jaringan": 20,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1045", "L2034-1048", "L2034-1052", "L2034-1046", "L2034-1056"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": false,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 35,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Baru sembilan bulan bekerja, aku kena PHK karena law firm-ku melakukan efisiensi. Semua lamaran awal tahun juga gagal. Rasanya seperti mengulang mimpi buruk 2032. Untungnya aku dapat pesangon dan JHT, jadi kekayaanku malah naik ke Rp59,8 juta. Tapi tinggal di Jakarta tanpa gaji menghabiskan sekitar Rp5,3 juta sebulan, jadi aku pulang dulu ke rumah Ayah dan Ibu supaya tabungan tidak terkuras. Kalau diterima di Jakarta, aku tinggal berangkat lagi. Kali ini aku memilih lowongan yang saingannya sedikit. Law firm kecil di Jakarta hanya punya sekitar 4 pelamar untuk 1 kursi, dan dulu aku pernah peringkat 1 di jalur seperti ini. Setelah itu legal in-house Jakarta dengan 3 kursi, jaksa di kotaku (tahun lalu aku peringkat 15, lumayan), law firm daerah, dan sales sebagai cadangan. Aku butuh setahun lagi pengalaman hukum supaya bisa jadi advokat, jadi kerja di bidang hukum tetap prioritasku. Sambil menunggu, aku memberi les privat, belajar, dan memperluas jaringan. Kiriman Rp500 ribu ke rumah tetap kujaga sebagai uang makan."
+}

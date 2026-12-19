@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 11,
+    "bahasa_inggris": 4,
+    "sampingan": 15,
+    "jaringan": 5,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2043-1007", "L2043-1011"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini datar saja, dan aku bersyukur untuk itu. Kedua lamaran senior gagal, peringkat 6 dan 18. Jelas portofolio 45 belum cukup untuk naik ke level senior. Kekayaan kami tetap sekitar Rp2,1 miliar walau IHSG jatuh 28%. Untung tahun lalu sebagian saham sudah kujual waktu harganya tinggi. Sari masih di rumah bersama anak-anak, dan kami baik-baik saja dengan satu penghasilan. Ada lowongan remote bergaji sangat besar, tapi posisinya di kota menengah dan peluangku dulu hampir nol, jadi aku tidak mau mengorbankan rumah dan sekolah anak demi itu. Aku melamar senior engineer bank Jakarta dan mid engineer startup yang gajinya bisa lebih tinggi. Waktu sampingan kutambah supaya portofolioku naik. Karena saham sedang turun, porsi saham di alokasi kunaikkan untuk membeli di harga murah, sementara porsi emas kukurangi. Gaya hidup tetap sama. Hidup sudah cukup."
+}

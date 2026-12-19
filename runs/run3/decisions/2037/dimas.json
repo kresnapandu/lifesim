@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 13,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 16,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini hidupku berubah. Aku bertemu Rani, dan kebahagiaanku naik ke titik tertinggi selama ini. Dia bekerja, mandiri, dan bersamanya hidup terasa lebih utuh. Umurku 28, kekayaanku Rp849 juta, aku punya rumah sendiri dan pekerjaan stabil. Aku tidak melihat alasan untuk menunda lagi, jadi tahun ini aku memutuskan menikahi Rani dengan pesta sederhana. Uangnya lebih baik dipakai untuk membangun rumah tangga daripada untuk satu hari yang mewah. Anak nanti dulu, biar kami menata hidup berdua lebih dulu. Waktu untuk keluarga kutambah, jaringan sedikit kukurangi. Lowongan remote engineer luar negeri gajinya luar biasa, tapi pelamarnya 30, portofolioku nol, dan aku harus pindah kota. Jadi aku tetap di PNS PU. Rumah FLPP tetap kami huni. Investasi tetap seimbang. IHSG naik 56% dan Bitcoin dua kali lipat, tapi aku tidak mau mengejar harga. Kiriman ke orang tua tetap Rp1,2 juta."
+}

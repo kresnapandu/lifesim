@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 15,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 35,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun tinggal di rumah sendiri rasanya menenangkan. Kecil, tapi milikku, dan cicilannya cuma Rp1,3 juta dengan bunga tetap 5%. Aku juga bertemu Rizky. Aku bahagia bersamanya, dan kebahagiaanku naik ke 71. Tapi kami baru setahun bersama dan Rizky belum bekerja. Menikah keputusan besar, jadi aku memilih menunggu dulu. Aku ingin mengenalnya lebih dalam, dan berharap dia juga menemukan pekerjaan supaya kami bisa membangun rumah tangga dengan pijakan yang kuat. Yang mengagetkan, pengeluaranku melonjak ke Rp146 juta, hampir sama dengan pemasukanku. Biaya rumah, gawai, dan hiburan ternyata cepat sekali membengkak. Jadi hiburan kukembalikan ke hemat, dan liburan domestik tetap ada sesekali. Aku tetap jadi jaksa dan tidak melamar ke mana-mana, karena stabilitas PNS lebih berharga bagiku daripada gaji in-house yang lebih tinggi. IHSG naik 56% dan Bitcoin melonjak dua kali lipat, tapi aku tidak mau mengejarnya. Alokasiku tetap disiplin seperti biasa. Kiriman Rp1 juta untuk Ayah dan Ibu tetap jalan."
+}

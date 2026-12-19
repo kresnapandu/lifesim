@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 10,
+    "bahasa_inggris": 3,
+    "sampingan": 10,
+    "jaringan": 9,
+    "istirahat_keluarga": 26,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2044-1098"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 10,
+      "sbn": 20,
+      "rdpt": 15,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 20
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku kembali jadi Mid Product Designer, peringkat satu dari 15. Gajiku sekarang Rp33,4 juta, level yang dulu hilang saat PHK 2039. Rasanya seperti pulang. Setelah setahun berhemat, uang masuk Rp508 juta dan pengeluaran hanya Rp304 juta. Kekayaan kami Rp1,7 miliar karena IHSG naik 40% lagi. Pelajaran dua tahun terakhir jelas: saham naik-turun tajam, jadi aku mengambil untung 15% dan menurunkan porsi saham untuk uang baru. BI-Rate tinggal 4,25% sementara margin KPR-ku tetap 9%, jadi porsi pelunasan KPR kunaikkan ke 20%. Itu imbal hasil pasti tanpa risiko. Hiburan tetap hemat karena tahun 'nyaman' kemarin ternyata boros sekali, tapi kami akan liburan domestik sekali; anak-anak sudah cukup besar untuk menikmatinya. Orang tuaku makin tua, jadi kirimanku naik ke Rp1,5 juta. Soal karier, aku hanya melamar Senior Product Designer di Jakarta. Tahun lalu aku peringkat tiga, dan kalau gagal pun posisiku sekarang sudah bagus. Waktu kerja utama sedikit kutambah supaya kuat di posisi baru."
+}

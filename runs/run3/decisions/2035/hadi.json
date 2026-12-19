@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 14,
+    "bahasa_inggris": 4,
+    "sampingan": 6,
+    "jaringan": 7,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku akhirnya jadi guru PNS di Jakarta, peringkat 3 dari 82 pelamar. Setelah bertahun-tahun gagal PPG, ditolak, dan pindah-pindah, rasanya seperti bisa bernapas lega. Rumah subsidi kami juga terasa tepat: cicilannya cuma Rp1,3 juta, nilainya malah naik, dan kekayaan kami lewat Rp200 juta. PPPK gagal, tapi sekarang tidak terlalu penting lagi. Penghasilan kami berdua hampir Rp20 juta, sementara biaya hidup hemat sekitar Rp10 juta. Karena pijakan sudah ada, Nadia dan aku sepakat mulai mencoba punya anak. BPJS kunaikkan ke kelas 2 untuk persiapan kehamilan dan persalinan. Sekali-sekali kami mau liburan domestik, karena hidup bukan cuma menabung. Kiriman untuk orang tua kunaikkan jadi Rp500 ribu, dan sedekah sedikit kutambah. Waktu les privat kukurangi supaya ada waktu untuk keluarga. Aku tetap mencoba PPG, karena sebagai PNS sertifikat pendidik berarti tunjangan profesi yang besar. Investasi kuseimbangkan lagi, porsi SBN dan saham sedikit lebih besar, tanpa mengejar harga."
+}

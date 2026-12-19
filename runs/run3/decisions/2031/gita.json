@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 35,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 20,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1047", "L2031-1046", "L2031-1041", "L2031-1040", "L2031-1042"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus dengan IPK 2,95, lalu pulang ke rumah orang tua, tepat saat ekonomi masuk resesi. Hampir semua teman seangkatanku juga menganggur, kecuali Bunga yang koas. Sedih dan agak malu, tapi aku bersyukur tabunganku sudah Rp63 juta dan biaya hidup di rumah hanya Rp1,7 juta sebulan. Strategiku dua jalur. Pertama, melamar ke lima lowongan, dengan UI/UX di kota sendiri sebagai prioritas karena pesaingnya sedikit, lalu UI/UX Jakarta, desainer junior, dan CPNS sebagai cadangan yang stabil. Kedua, proyek freelance tetap kujalankan dengan waktu lebih banyak, terutama klien luar negeri, karena rupiah Rp33 ribu per dolar membuat bayaran dolar sangat berharga. Aku belum mau menjadikan freelance pekerjaan penuh waktu sebelum mencoba dapat pengalaman kantor. Dana darurat kunaikkan ke 6 bulan karena masa sulit. Karena aku tinggal di rumah dan Ayah bekerja di swasta saat banyak PHK, aku ikut membantu Rp500 ribu per bulan."
+}

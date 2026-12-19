@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 5,
+    "belajar_skill": 30,
+    "bahasa_inggris": 10,
+    "sampingan": 25,
+    "jaringan": 15,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1001", "L2033-1010", "L2033-1052", "L2033-1058", "L2033-1051"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Dua tahun menganggur. Itu fakta yang pahit, tapi peringkatku mulai membaik: sekali peringkat 2 dari 9, beberapa kali peringkat 4 sampai 5. Aku sudah dekat, tinggal sedikit lagi. Kekayaanku malah naik jadi Rp123 juta berkat emas dan bunga tinggi, jadi aku tidak panik soal uang. Yang menggangguku adalah portofolio yang masih 17. Lamaran tahun ini kuprioritaskan yang kursinya banyak dan pesaingnya sedikit: junior engineer di kota sendiri (3 kursi, 16 pelamar), lalu PNS pranata komputer, sales di kota sendiri, associate startup dan sales di Jakarta. Aku tidak boleh gengsi lagi. Pekerjaan pertama apa pun lebih baik daripada nol tahun pengalaman. Waktu belajar dan proyek sampingan tetap besar, dan jaringan kutambah karena jaringan 24 terlalu rendah. Soal Sari, aku sayang dia, tapi aku masih memegang janjiku: menikah setelah aku punya pekerjaan sendiri. Semoga dia sabar setahun lagi. Emas sudah naik tinggi, jadi alokasi emas sedikit kukurangi ke SBN yang bunganya sedang bagus."
+}

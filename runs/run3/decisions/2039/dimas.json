@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 23,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir tahun lalu, dan hidupku terasa penuh. Rani dan aku belajar jadi orang tua di sela kerja. Capek, tapi kebahagiaanku tetap tinggi dan stresku rendah. Gajiku naik ke Rp25,5 juta, kekayaan kami Rp1,17 miliar, dan BI-Rate 7% membuat deposito dan SBN kembali menarik. Lowongan Senior Engineer tambang dan Site Manager memang menggoda, tapi dengan bayi satu tahun aku tidak mau menukar kursi PNS yang stabil, dekat rumah, dan bebas lembur dengan proyek yang tidak pasti. Jadi aku tidak melamar ke mana pun. Waktu untuk keluarga kutambah, belajar dan jaringan sedikit kukurangi. Anak kedua kami tunda dulu supaya jaraknya sehat untuk Rani dan si kecil. Rumah FLPP masih cukup untuk bertiga, dan KPR 5% tidak perlu dipercepat. Alokasi investasi tetap seimbang, tanpa mengejar Bitcoin atau IHSG yang sedang naik. Orang tua makin tua dan inflasi jalan terus, jadi kiriman untuk mereka kunaikkan jadi Rp1,5 juta."
+}

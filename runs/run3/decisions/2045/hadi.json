@@ -1,0 +1,84 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 28,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 4,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 10,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "deposito": 100,
+      "saham": 40,
+      "emas": 50
+    },
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_kecil",
+        "kota": "jakarta",
+        "zona": "pinggiran",
+        "kondisi": "baru",
+        "dp_persen": 40,
+        "tenor": 15,
+        "dihuni": true,
+        "syariah": true
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama menikah dengan Sari berjalan hangat. Anak-anak, sekarang 10 dan 7 tahun, menerimanya dengan baik, dan rumah terasa utuh lagi. Kekayaanku menembus Rp1 miliar, terutama karena IHSG naik 57%. Tahun lalu aku berjanji soal rumah akan kuputuskan bersama Sari setelah melihat keuangan gabungan. Sekarang gambarannya jelas: penghasilan kami sekitar Rp42 juta sebulan, biaya hidup hemat sekitar Rp23 juta, dan rumah subsidi itu sudah terlalu sempit untuk berempat. Jadi kami membeli rumah kecil di pinggiran Jakarta dengan DP 40%. Sisanya kuambil lewat KPR syariah 15 tahun dengan margin tetap 9%. Cicilannya sekitar Rp5,4 juta, dan aku lebih memilih kepastian daripada bunga murah tiga tahun yang lalu mengambang. Uangnya dari deposito, kas, dan sebagian saham yang memang sudah terlalu besar porsinya, plus sebagian emas. Rumah subsidi lama kami jual. Nilainya memang turun, tapi rumah itu sudah menjalankan tugasnya dengan baik. SBN tetap kusimpan sebagai bantalan. Hidup tetap hemat, hanya investasi resmi, dan waktu untuk keluarga kutambah."
+}

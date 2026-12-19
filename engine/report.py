@@ -29,7 +29,8 @@ def _study_options(p):
         opts.append("`cpa` — ujian sertifikasi CPA (sambil kerja, butuh ≥2 thn pengalaman; syarat partner KAP)")
     if p["major"] == "pendidikan" or "ppg" in c:
         if "ppg" not in c:
-            opts.append("`ppg` — Pendidikan Profesi Guru 1 thn (gratis bila lolos seleksi) → tunjangan profesi")
+            opts.append("`ppg` — Pendidikan Profesi Guru 1 thn (gratis bila lolos seleksi) → tunjangan profesi; "
+                        "guru PNS/PPPK/swasta ikut PPG Dalam Jabatan tanpa berhenti kerja")
         if not (p["job"] and p["job"]["track"] in ("gr_pppk", "gr_pns")):
             opts.append("`seleksi_pppk` — ikut seleksi PPPK guru (hasil di akhir tahun)")
     if "dokter" in c and "spesialis" not in c:

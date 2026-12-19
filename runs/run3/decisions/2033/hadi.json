@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 52,
+    "belajar_skill": 14,
+    "bahasa_inggris": 6,
+    "sampingan": 13,
+    "jaringan": 6,
+    "istirahat_keluarga": 9,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1071", "L2033-1068"],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Gagal PPG lagi, dan lamaran ke yayasan lain juga kandas di peringkat lima. Jujur itu menampar egoku. Tapi gajiku naik jadi Rp4,9 juta, kekayaanku hampir Rp80 juta, dan Nadia tetap di sampingku. Tahun lalu aku bilang mau punya pijakan dulu sebelum menikah. Setelah kupikir ulang, pijakan itu tidak harus datang dari gajiku saja. Gabungan penghasilan kami sekitar Rp14 juta, cukup untuk hidup hemat berdua di kontrakan kecil, dan tabunganku cukup untuk pernikahan sederhana tanpa utang. Jadi tahun ini aku melamar Nadia dan kami menikah sederhana saja. Kontrakan kecil di pinggiran, makan dan transport tetap hemat. Soal karier, aku tidak menyerah: PPG kucoba sekali lagi dengan jam belajar lebih banyak, karena sertifikat pendidik tetap kunci tunjangan profesi. Aku juga melamar yayasan Jakarta yang gajinya bisa sampai Rp7,8 juta dan ikut seleksi guru PNS Jakarta. Lowongan di luar Jakarta tidak kulamar supaya tidak berpisah dari Nadia. Emas naik 47%, tapi aku tidak mengejarnya. Alokasi tetap seimbang, dan dana darurat 6 bulan kujaga."
+}

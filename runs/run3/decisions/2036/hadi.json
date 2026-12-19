@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 3,
+    "jaringan": 6,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir tahun ini, dan rasanya semua perjuangan bertahun-tahun terbayar. Melihat Nadia menggendongnya di rumah kecil kami sendiri adalah kebahagiaan yang tidak bisa dihitung. Kekayaan kami hampir Rp300 juta, saham naik 46%, dan gaji PNS-ku sekarang Rp9,9 juta. PPG gagal lagi, tapi aku tetap mencoba karena sebagai PNS tunjangan profesi itu besar; aku hanya tidak mau itu menyita waktu keluarga. Jadi jam les privat kukurangi lagi dan waktu untuk istirahat dan keluarga kunaikkan, karena anak kami masih bayi dan Nadia juga bekerja. Untuk sekarang kami tidak mencoba anak kedua dulu; satu anak dulu sampai dia lebih besar dan keuangan makin kuat. Gaya hidup tetap hemat dengan liburan domestik sesekali, kiriman untuk orang tua tetap jalan. KPR FLPP bunganya cuma 5% tetap, lebih rendah dari imbal hasil deposito dan SBN, jadi tidak kulunasi lebih cepat. Alokasi investasi kubiarkan seimbang tanpa mengejar kenaikan saham, dan dana darurat 6 bulan tetap kujaga."
+}

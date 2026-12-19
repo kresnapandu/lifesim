@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 28,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 5,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 20
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi lagi. PDB minus 4,2 persen, IHSG jatuh 34 persen, dan PHK besar terjadi di mana-mana. Tapi di rumah kami semuanya tenang. Gajiku naik ke Rp36 juta, Sari tetap bekerja, dan anak-anak sehat. Yang sulung sudah 13 tahun dan masuk SMP, adiknya 10. Kekayaan kami masih sekitar Rp1,17 miliar. Di saat seperti ini aku makin bersyukur memilih jalur PNS sejak awal: aman dan pasti untuk keluarga. Jadi aku tidak melamar ke mana pun. Saham sedang murah, jadi porsi alokasi saham kunaikkan sedikit ke 35 persen dan SBN kuturunkan ke 30 persen. Aku tetap membeli saat orang lain panik, seperti tahun 2043 dan 2047. Bitcoin jatuh lagi, dan aku tetap tidak menyentuhnya. Dana darurat 6 bulan tetap kujaga, karena kas kami sudah cukup. Pelunasan KPR tetap 20 persen supaya kami bebas utang sebelum anak-anak kuliah. Kiriman untuk orang tua tetap Rp1 juta, sedekah tetap 2,5 persen. Hidup tetap hemat, dan waktu untuk keluarga tetap yang utama."
+}

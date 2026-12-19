@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 6,
+    "sampingan": 3,
+    "jaringan": 12,
+    "istirahat_keluarga": 19,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1077", "L2036-1010", "L2036-1081", "L2036-1024"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Rumah FLPP akhirnya jadi milik kami, dan cicilannya cuma Rp1,2 juta sebulan, lebih ringan dari sewa mana pun. Dua tahun di bank ini berjalan stabil, gajiku naik sedikit, dan IHSG yang melonjak 46% membuat kekayaan kami tembus Rp450 juta. Aku bersyukur, tapi juga ingat dua kali PHK dulu. Karena itu sebagian keuntungan saham kuambil dan kupindah ke deposito dan SBN; porsi saham sudah terlalu besar setelah naik dua tahun berturut-turut. Dulu aku bilang ingin kerjaanku stabil setahun dan rumah beres dulu sebelum punya anak. Sekarang dua-duanya sudah terpenuhi, jadi aku dan Nadia sepakat mulai mencoba punya anak. BPJS kunaikkan ke kelas 2 untuk persiapan kehamilan, dan tahun ini kami mau liburan domestik sekali. Kami sudah terlalu lama hemat tanpa jeda. Aku tetap melamar ke posisi yang lebih baik di kota ini: key account manager, PNS pranata komputer, PNS analis, dan KAP. Kiriman ke orang tua kunaikkan jadi Rp750 ribu karena mereka makin tua."
+}

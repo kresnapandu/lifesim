@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 14,
+    "bahasa_inggris": 4,
+    "sampingan": 14,
+    "jaringan": 12,
+    "istirahat_keluarga": 16,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1097", "L2040-1095", "L2040-1091", "L2040-1099"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 15,
+      "sbn": 25,
+      "rdpt": 15,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Lega sekali. Di awal tahun aku diterima sebagai Junior Designer di Jakarta, peringkat satu dari sembilan. Memang turun level dari Mid Product Designer, tapi masa menganggurku singkat, dan aku tidak perlu menjual apa pun. Kekayaan kami malah naik ke Rp902 juta karena saham melonjak 34%. Pelajarannya: dana darurat dan KPR bunga tetap benar-benar menyelamatkanku. Sekarang aku mau naik lagi. Aku melamar Mid Product Designer di Jakarta sebagai prioritas, lalu UI/UX Designer yang pesaingnya sedikit, Graphic Designer (+AI), dan Senior Product Designer sebagai tembakan jauh. Semuanya di Jakarta supaya tetap dekat Yoga dan rumah kami. Waktu kerja utama kunaikkan lagi; freelance tetap jalan untuk portofolio, tapi lebih ringan. Karena saham sudah naik tinggi, aku mengambil untung 15% dan kembali ke alokasi yang seimbang. Dana darurat kembali ke 6 bulan. Hiburan dan liburan domestik kuhidupkan lagi secukupnya; setahun penuh berhemat membuatku sadar kebahagiaan kami juga perlu dijaga. Kami masih berharap punya anak."
+}

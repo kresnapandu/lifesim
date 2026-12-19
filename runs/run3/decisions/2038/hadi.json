@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 3,
+    "jaringan": 6,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 20,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 5
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 600000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku naik jabatan jadi Guru Ahli Muda, gajiku sekarang Rp12,5 juta. PPG lagi-lagi gagal, tapi aku sudah berdamai dengan itu dan tetap mencoba karena tidak ada ruginya. Kekayaan kami Rp450 juta, dan penghasilan berdua sekitar Rp24 juta sementara biaya hidup hemat kami sekitar Rp14 juta. Anak kami sudah 3 tahun dan sehat, jadi Nadia dan aku sepakat ini waktu yang pas untuk mencoba anak kedua. Rumah subsidi kami memang kecil, tapi masih cukup untuk dua anak kecil, dan aku tidak mau menambah utang besar sekarang. Bunga turun ke 5,75%, jadi deposito kurang menarik. Porsi deposito dan emas kukurangi sedikit, saham kunaikkan lagi ke 25% karena harganya sedang turun, dan sedikit kusisihkan untuk mencicil KPR lebih cepat. Aku tetap ingat penipuan tahun lalu: hanya investasi resmi. Kiriman untuk orang tua kunaikkan jadi Rp600 ribu karena mereka makin tua, dan sedekah kunaikkan sedikit sebagai rasa syukur."
+}

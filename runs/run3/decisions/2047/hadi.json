@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 28,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 5,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 20
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun yang tenang lagi. Tidak ada kejadian besar, gajiku naik ke Rp34,2 juta, dan kekayaan kami tumbuh ke sekitar Rp1,15 miliar meski IHSG turun 22%. Anak-anak sekarang 12 dan 9 tahun. Yang sulung sebentar lagi SMP, dan aku makin sadar biaya pendidikan mereka akan naik beberapa tahun lagi. Sari dan aku tetap kompak soal uang. Bitcoin jatuh 79%, dan sekali lagi aku bersyukur tidak pernah ikut. Karena saham sedang murah, porsi alokasi saham kunaikkan lagi ke 30%, sama seperti tahun 2043: aku membeli saat harga turun, bukan saat semua orang euforia. BI-Rate naik ke 7,5%, jadi SBN kembali menarik, dan porsinya kunaikkan. Tunai dan deposito kukurangi, karena kas kami sudah lebih dari cukup untuk dana darurat 6 bulan. Pelunasan KPR tetap 20%, karena margin 9% tetap mahal dan aku ingin bebas utang sebelum anak-anak kuliah. Karier tetap di PNS, hidup tetap hemat, dan waktu untuk keluarga tetap yang utama."
+}

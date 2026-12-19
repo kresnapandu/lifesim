@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 11,
+    "bahasa_inggris": 4,
+    "sampingan": 15,
+    "jaringan": 5,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2044-1005", "L2044-1009"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 45,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini menyenangkan. Aku diterima sebagai mid engineer di startup lain dengan peringkat 1 dari 19, dan gajiku sekarang Rp68,9 juta. Sari juga sudah bekerja lagi. Aku senang untuknya, karena aku tahu dia ingin punya kegiatan sendiri. Kekayaan kami Rp2,67 miliar, terutama karena IHSG naik 40% dan kemarin aku sempat membeli saat harga turun. Pelajarannya, disiplin menyeimbangkan portofolio itu berhasil. Sekarang saham sudah tinggi lagi, jadi 15% kujual dan porsi saham di alokasi kukembalikan ke 25%, dengan lebih banyak SBN. Di karier aku tetap mengejar posisi senior: senior engineer bank Jakarta yang pesaingnya cuma sembilan, dan senior startup Jakarta. Remote di kota menengah tetap kulewati karena keluarga kami sudah berakar di sini. Gaya hidup tidak kuubah. Anak-anak sehat dan bersekolah di sekolah negeri yang baik. Kiriman ke ortu kunaikkan jadi Rp2,5 juta karena mereka makin tua dan kami mampu."
+}

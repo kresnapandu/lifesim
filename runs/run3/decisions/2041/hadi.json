@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 1,
+    "jaringan": 6,
+    "istirahat_keluarga": 24,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 5
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun setelah perceraian, hidupku pelan-pelan tenang lagi. Tidak ada kejadian besar, gajiku naik ke Rp22,3 juta, dan kekayaanku pulih ke Rp454 juta. Stres turun dan kebahagiaan naik. Anak-anak sehat. Yang sulung sudah 6 tahun dan mulai sekolah, adiknya 3 tahun. Waktu bersama mereka adalah bagian terbaik dari hari-hariku, jadi waktu keluarga tetap besar. Bitcoin jatuh 62%, dan aku lega tidak pernah ikut. Rumah kecil kami tetap cukup, cicilannya ringan, jadi aku tidak mau menambah utang. Asuransi memang mahal, tapi selama anak-anak bergantung padaku seorang, itu harga ketenangan. Sedekah kukembalikan ke 2% karena arus kas sudah stabil. Investasi tetap seimbang dan hanya di instrumen resmi. Keputusan terbesarku tahun ini adalah membuka hati lagi. Aku tidak terburu-buru, tapi aku juga tidak mau menutup diri selamanya. Kalau bertemu seseorang yang baik, yang bisa menerima anak-anakku, aku mau mencoba pelan-pelan. Jaringan juga sedikit kutambah."
+}

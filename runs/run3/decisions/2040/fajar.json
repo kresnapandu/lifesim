@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 5,
+    "jaringan": 8,
+    "istirahat_keluarga": 28,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku naik jabatan jadi Analis Ahli Muda, dan gajiku sekarang Rp17,7 juta. Rasanya bersyukur, karena kesabaran bertahan di PNS terbayar. Tapi ada kabar yang lebih penting: Ayah dan Ibu sudah pensiun dan butuh bantuan sekitar Rp4,2 juta sebulan. Mereka yang membiayai kuliahku dan menampungku waktu aku menganggur dua tahun, jadi tidak ada keraguan: kiriman kunaikkan penuh ke Rp4,2 juta. Dengan Nadia belum bekerja, arus kas bulanan memang jadi sedikit minus, tapi kekayaan kami sudah Rp1,18 miliar, jadi hasil investasi cukup menutupnya. IHSG naik 34% dan porsi saham sudah lebih dari 40%, terlalu besar untuk keluarga dengan satu penghasilan. Seperti biasa, aku mengambil 15% keuntungannya dan memindahkannya ke SBN yang bunganya masih 7%. Aku tidak melamar ke mana pun karena stabilitas tetap prioritasku. Si kecil sudah tiga tahun, jaraknya sudah cukup, dan kerjaanku aman, jadi aku dan Nadia sepakat mulai mencoba anak kedua. Liburan masih kami tunda dulu."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 15,
+    "bahasa_inggris": 4,
+    "sampingan": 15,
+    "jaringan": 12,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2037-1094", "L2037-1095", "L2037-1091", "L2037-1093"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 15,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini banyak berubah. Aku pindah ke jalur UI/UX di Jakarta. Gajinya sedikit lebih rendah dari posisi lamaku, tapi jenjangnya lebih jelas menuju Product Designer. Kekayaanku naik ke Rp555 juta, sebagian besar karena saham melonjak. Kabar paling membahagiakan: Yoga akhirnya bekerja. Selama ini syaratku cuma satu, dia punya arah, dan sekarang dia membuktikannya. Kami sudah lima tahun bersama dan aku sudah 28. Jadi aku memutuskan menikah, dengan pesta sederhana karena aku tidak mau menghabiskan tabungan untuk satu hari. Kami akan mengontrak rumah kecil di pinggiran Jakarta dulu dan belum mau punya anak tahun ini. Beli rumah nanti saja, setelah keuangan berdua stabil. IHSG naik 56% dalam setahun, jadi aku mengambil untung 20% saham dan memindahkannya ke instrumen yang lebih aman. Soal karier, aku membidik Mid Product Designer dan mencoba posisi senior. Gelombang AI memangkas posisi junior, jadi aku harus terus naik level."
+}

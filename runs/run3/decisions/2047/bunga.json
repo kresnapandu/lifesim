@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 4,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 20
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 38. Sisa KPR kami tinggal Rp17,8 juta, dari Rp218 juta dua tahun lalu. Rasanya luar biasa: rumah di pusat kota ini hampir sepenuhnya milik kami. Menjual separuh emas tahun lalu juga tepat, karena sesudahnya emas hanya naik 2%, sementara IHSG anjlok 22%. Gajiku Rp36,6 juta, Yoga Rp15,1 juta, kekayaan kami Rp1,63 miliar, dan anak-anak sudah 10 dan 8 tahun. Stres 10, kebahagiaan 89. Karena utang hampir habis, tahun ini fokusku berpindah ke dana pendidikan anak. Si sulung tiga tahun lagi masuk SMP, lalu nanti kuliah. Porsi pelunasan kuturunkan ke 20%, cukup untuk melunasi sisa KPR tahun ini. BI-Rate 7,5% membuat SBN menarik dan aman, jadi porsinya kunaikkan ke 35% sebagai tabungan pendidikan. Saham yang sedang turun kutambah sedikit ke 20% untuk jangka panjang. Aku sudah berkali-kali melihat pasar jatuh lalu pulih, dan aku tidak akan panik. Pekerjaan, ART, dan kiriman Rp5 juta untuk Ayah Ibu tetap sama."
+}

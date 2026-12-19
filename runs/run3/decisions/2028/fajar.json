@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 14,
+    "bahasa_inggris": 12,
+    "sampingan": 8,
+    "jaringan": 8,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 45,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,09. Lumayan, tapi aku tahu bisa lebih baik. Kekayaanku naik dari Rp10 juta ke Rp18,6 juta, sebagian besar karena sampingan dan hidup hemat, ditambah emas yang ternyata melonjak 55%. Aku senang, tapi aku tidak mau mengejar emas yang sudah naik tinggi, jadi porsinya kuturunkan sedikit dan kupindah ke deposito. Saham tetap 30% karena horizonku masih panjang. Yang lebih membuatku waspada adalah berita AI generatif memangkas posisi administrasi junior. Lulusan manajemen yang cuma bisa pekerjaan rutin bakal tergusur. Karena itu aku menambah waktu belajar skill: analisis data, Excel lanjutan, dan memakai AI sebagai alat kerja, bukan saingan. Bahasa Inggris juga terus kulatih. Kos murah dan makan hemat tetap kujalani. Aku belum butuh kenyamanan lebih, dan setiap rupiah yang kusisihkan sekarang adalah kebebasan nanti."
+}

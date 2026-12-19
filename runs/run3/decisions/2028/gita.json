@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 55,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah berjalan lumayan. IPK-ku 3,02, belum istimewa tapi aman. Skill desainku naik, tapi portofolioku masih hampir kosong. Berita paling menakutkan tahun ini soal AI generatif: banyak perusahaan memangkas posisi desainer junior, padahal itu jalurku nanti. Aku tidak mau panik pindah jurusan, tapi aku juga tidak boleh santai. Kesimpulanku, desainer yang cuma bisa mengerjakan hal teknis akan tergeser. Yang masih dicari adalah yang paham konsep, bisa memakai AI sebagai alat, dan punya portofolio nyata. Jadi waktu belajar skill dan proyek sampingan kutambah. Aku mau mengerjakan proyek desain sungguhan untuk UMKM dan organisasi kampus supaya portofolio terisi. Waktu kuliah sedikit kukurangi, tapi IPK tetap kujaga. Keuanganku sehat, tabungan malah naik, jadi gaya hidup hemat kupertahankan. Emas sudah naik 55%, aku tidak mau ikut-ikutan mengejar, jadi porsi emas untuk uang baru kukurangi dan deposito kutambah."
+}

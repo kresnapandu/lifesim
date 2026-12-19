@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 10,
+    "jaringan": 5,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2048-1009"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 38,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 12,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku jadi Senior Engineer di bank Jakarta, peringkat satu dari lima belas, dengan gaji Rp101 juta. Setelah bertahun-tahun mengejar posisi ini, rasanya tenang, bukan euforia. Kekayaanku hampir Rp3 miliar walau resesi datang lagi, IHSG jatuh 34%, dan PHK di mana-mana. Pelajaran dari 2031 masih menempel: di masa resesi, pekerjaan yang stabil itu emas. Jadi aku tidak akan resign. Aku hanya mencoba satu lowongan remote berbasis Jakarta, karena gajinya luar biasa dan aku tidak perlu meninggalkan anak-anak. Kalau gagal pun tidak ada ruginya. Saham sekarang hanya sekitar seperlima kekayaan setelah jatuh, jadi seperti tahun 2043 dan 2047, porsi saham di alokasi kunaikkan sedikit untuk membeli di harga murah, sementara SBN dan emas sedikit kukurangi. Gaya hidup tidak kuubah. Waktu untuk anak-anak kutambah, yang sulung sudah tiga belas tahun dan sebentar lagi SMP akhir. Kiriman ke ortu kunaikkan jadi Rp3,5 juta karena mereka makin tua. Hatiku tetap terbuka untuk bertemu seseorang, tanpa terburu-buru."
+}

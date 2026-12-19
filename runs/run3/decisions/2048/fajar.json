@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 4,
+    "jaringan": 6,
+    "istirahat_keluarga": 33,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 40,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 20
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi datang lagi. PDB minus 4,2%, IHSG jatuh 34%, dan PHK besar di mana-mana. Ini mengingatkanku pada tahun aku lulus dan menganggur dua tahun. Bedanya, sekarang aku PNS Ahli Madya dengan gaji Rp31,3 juta, Nadia masih bekerja, dan kekayaan kami tetap Rp1,82 miliar. Tahun lalu kami surplus hampir Rp270 juta, dan sisa KPR tinggal Rp30,6 juta, jadi sebentar lagi rumah ini sepenuhnya milik kami. Porsi saham turun ke sekitar 23%. Sesuai prinsipku sejak 2027, saat saham jatuh aku membeli, bukan menjual, jadi porsi saham untuk uang baru kunaikkan ke 40%. Sisanya ke SBN yang bunganya masih 6%, dan 20% untuk menuntaskan KPR. Dana darurat enam bulan tetap kujaga, karena di resesi seperti ini pekerjaan Nadia bisa hilang lagi. Aku tidak melamar ke mana pun. Lowongan manajer sales itu menggiurkan, tapi ketenangan dan stres serendah ini jauh lebih berharga. Tahun depan aku berumur 40. Waktu untuk keluarga kutambah, kiriman untuk Ayah dan Ibu tetap, dan liburan domestik bersama anak-anak tetap jalan."
+}

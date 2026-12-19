@@ -475,6 +475,11 @@ class Year:
                 if rng.random() >= pr:
                     self.log(pid, "Tidak lolos seleksi PPG tahun ini.")
                     return
+                if p["job"] and TRACK[p["job"]["track"]].id in ("gr_pns", "gr_pppk", "gr_swasta"):
+                    # guru yang sudah mengajar ikut PPG Dalam Jabatan: tetap bekerja, sertifikat di akhir tahun
+                    p["flags"]["ppg_dalam_jabatan"] = True
+                    self.log(pid, "Lolos seleksi PPG Dalam Jabatan (biaya ditanggung negara), 1 tahun sambil tetap mengajar.")
+                    return
                 self._quit_job(pid, p, "ikut PPG penuh waktu") if p["job"] and TRACK[p["job"]["track"]].id != "gr_honorer" else None
                 p["status"] = "studi"
                 p["study"] = {"kind": "ppg", "years_left": 1, "total": 1}
@@ -1244,6 +1249,10 @@ class Year:
     def _study_progress(self, pid, p, rng):
         s = p["study"]
         c = self.ctx[pid]
+        if p["flags"].pop("ppg_dalam_jabatan", False):
+            if "ppg" not in p["certs"]:
+                p["certs"].append("ppg")
+            self.log(pid, "Selesai PPG Dalam Jabatan; memperoleh sertifikat 'ppg' (tunjangan profesi mulai berlaku).")
         if p["status"] in ("kuliah", "koas"):
             k = p["time"]["kerja_utama"]
             ipk_y = 2.3 + 0.018 * k - 0.006 * p["time"]["sampingan"] + rng.gauss(0, 0.15)

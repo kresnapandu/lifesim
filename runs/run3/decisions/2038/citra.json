@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 18,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 20,
+    "istirahat_keluarga": 17,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama di rumah sendiri terasa tenang. Rumahnya memang kecil dan jauh di pinggiran, tapi milikku sendiri, dan cicilannya cuma Rp1,4 juta dengan bunga tetap 5%. Kekayaanku sudah Rp577 juta, stresku rendah, dan aku lebih bahagia daripada beberapa tahun lalu. Pekerjaanku di DJP stabil, jadi aku belum mau pindah. Melepas rumah FLPP dan kembali ke kota asal sekarang rasanya tidak masuk akal. Karena BI-Rate turun ke 5,75%, deposito tidak lagi semenarik dulu. Porsi deposito untuk uang baru kukurangi, dan porsi saham kunaikkan karena IHSG sedang turun dan cakrawala investasiku masih panjang. Emas turun 24%, tapi porsinya tetap kujaga. Aku sudah 29 tahun, dan hampir semua temanku sudah menikah. Aku tidak mau terburu-buru, tapi aku mau lebih membuka diri, jadi waktu untuk jaringan dan bersosialisasi kutambah. Makan kunaikkan ke nyaman karena aku pantas sedikit lebih nyaman, dan kiriman untuk Ayah dan Ibu kunaikkan ke Rp1,5 juta."
+}

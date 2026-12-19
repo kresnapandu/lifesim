@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir dengan selamat di awal tahun, dan rumah kecil kami sekarang ramai sekali. Kebahagiaanku 87, stres cuma 9, dan kekayaan bersih kami menembus Rp601 juta, sebagian karena IHSG naik 41%. Gajiku sekarang Rp23,5 juta dan Rizky Rp12,7 juta. Dua anak sudah cukup bagi kami, jadi kami berhenti mencoba punya anak lagi. Aku ingin fokus membesarkan mereka dengan baik dan menyiapkan biaya sekolah. Lowongan Legal Counsel bergaji besar muncul lagi, tapi jawabanku tetap sama: kejaksaan memberi kepastian yang dibutuhkan keluarga dengan dua balita. Rumah subsidi memang mulai sempit. Tapi rumah kecil di Jakarta harganya Rp756 juta, dan cicilan FLPP Rp1,3 juta dengan bunga tetap 5% terlalu berharga untuk dilepas sekarang. Mungkin nanti, saat anak-anak lebih besar. Pengeluaran rutin Rp277 juta masih jauh di bawah pemasukan, jadi gaya hidup hemat kupertahankan. Alokasi investasi tetap disiplin, dan aku tidak mengejar saham yang sedang naik. Kiriman Rp1,5 juta untuk Ayah dan Ibu tetap jalan."
+}

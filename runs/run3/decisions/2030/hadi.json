@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 10,
+    "sampingan": 7,
+    "jaringan": 12,
+    "istirahat_keluarga": 6,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Magang tiga bulan kemarin membuka mata. Ternyata berdiri di depan kelas jauh lebih sulit daripada teori di kampus, tapi aku menikmatinya. Kekayaanku naik ke Rp45 juta, lebih dari yang kubayangkan untuk anak kos. Ini tahun terakhir kuliah normal, jadi targetku jelas: skripsi selesai tepat waktu dan IPK dijaga. Aku ambil magang lagi supaya punya pengalaman nyata waktu melamar nanti, dan waktu untuk jaringan kutambah, terutama dosen pembimbing, guru pamong, dan pengelola bimbel, karena lowongan guru sering lewat kenalan. Inflasi 7% dan rupiah terus melemah, tapi bunga deposito dan SBN tinggi. Jadi alokasiku tetap: aman di pendapatan tetap, emas sebagai pelindung, dan saham sedikit untuk jangka panjang. Aku masih hidup hemat, karena sebentar lagi uang saku dari orang tua berhenti."
+}

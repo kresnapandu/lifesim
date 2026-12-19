@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 10,
+    "bahasa_inggris": 12,
+    "sampingan": 5,
+    "jaringan": 8,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 55,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama selesai, dan IPK-ku cuma 2,82. Jujur aku kecewa pada diri sendiri. Untuk masuk KAP besar atau BUMN, IPK di bawah 3 bisa langsung tersaring, apalagi sekarang perusahaan sedang menahan rekrutmen dan AI mulai menggantikan pekerjaan administrasi junior. Jadi tahun ini aku menambah porsi waktu untuk kuliah. Bahasa Inggris sedikit kukurangi tapi tetap jalan, dan ikut organisasi sedikit kukurangi juga. Keuanganku ternyata lumayan: kekayaan naik ke Rp15 juta karena hidup hemat. Emasku naik 55%, tapi aku tidak mau ikut-ikutan mengejar harga yang sudah naik tinggi. Porsi emas untuk uang baru kuturunkan ke 20%, deposito kunaikkan, dan saham tetap sedikit. Aku tetap ngekos murah dan makan hemat. Rasanya cukup, dan aku bisa fokus belajar."
+}

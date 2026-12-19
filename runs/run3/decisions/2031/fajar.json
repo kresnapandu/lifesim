@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 15,
+    "jaringan": 12,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1036", "L2031-1040", "L2031-1035", "L2031-1037", "L2031-1017"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus dengan IPK 3,19, tapi lulus tepat di tengah resesi. PDB minus, PHK di mana-mana, dan hampir semua teman seangkatanku menganggur, kecuali Bunga yang koas. Magang keduaku juga gagal. Rasanya campur aduk: lega sudah sarjana, tapi malu pulang ke rumah tanpa pekerjaan. Untungnya aku punya tabungan hampir Rp50 juta dan biaya hidup di rumah orang tua cuma Rp1,7 juta sebulan, jadi aku tidak panik. Dana darurat kunaikkan ke enam bulan karena belum ada gaji. Aku melamar lima posisi: sales executive di Jakarta, yang peluangnya paling masuk akal dan penghasilannya bisa naik cepat, lalu PNS analis yang stabil, management trainee BUMN, sales di daerah, dan staf keuangan BUMN. Sambil menunggu, aku memperbanyak sampingan, mengasah skill dan bahasa Inggris, serta aktif membangun jaringan. Aku juga ingin ikut membantu orang tua Rp300 ribu sebulan karena aku tinggal bersama mereka."
+}

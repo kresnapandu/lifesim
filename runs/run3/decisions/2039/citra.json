@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 22,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2039-1027", "L2039-1019"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku sudah 30. Kekayaanku hampir Rp700 juta, gajiku Rp23 juta, stresku rendah, dan aku cukup bahagia. Tapi melihat grup alumni, semua temanku sudah menikah dan kebanyakan sudah punya anak. Aku tidak mau menikah hanya karena tertinggal, tapi aku juga ingin punya teman hidup, jadi waktu untuk bersosialisasi dan jaringan kutambah sedikit. Waktu istirahat juga kutambah karena hidup bukan cuma kerja. Di DJP aku sudah tiga tahun di level yang sama. Pekerjaan ini stabil dan aku tidak mau melepasnya untuk posisi yang belum tentu lebih baik. Jadi aku hanya melamar dua posisi di Jakarta yang jelas lebih tinggi: Finance Manager sebagai tembakan jauh, dan Senior Associate Big 4 yang dulu pernah kucoba. Keduanya di Jakarta, jadi rumahku tetap aman. Investasi tetap seimbang dan aku tidak mengejar IHSG yang naik 24% atau Bitcoin yang naik dua kali lipat. BPJS kunaikkan ke kelas 1 karena sekarang aku mampu, dan kiriman untuk Ayah dan Ibu kunaikkan ke Rp2 juta karena mereka makin tua."
+}

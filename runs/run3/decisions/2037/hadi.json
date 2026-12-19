@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 3,
+    "jaringan": 6,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": "ppg",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "saham": 20
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku tertipu investasi bodong dan rugi Rp46,6 juta. Rasanya malu dan marah pada diri sendiri, karena aku selalu bangga hidup hati-hati. Pelajarannya jelas: tidak ada imbal hasil tinggi yang pasti, dan aku hanya akan menaruh uang di bank, SBN, reksa dana, dan saham lewat sekuritas resmi. Aku juga sudah cerita ke Nadia supaya kami saling mengingatkan. Untungnya kekayaan kami tetap naik ke Rp375 juta, terutama karena IHSG naik 56%. Justru karena saham naik setinggi itu, porsinya sekarang terlalu besar, jadi kujual 20% dan kupindahkan ke SBN yang bunganya masih tinggi. Aku tidak mau ikut Bitcoin meski naik dua kali lipat. Karier tetap di jalur PNS karena aman dan pasti untuk keluarga, dan PPG kucoba lagi demi tunjangan profesi. Anak kami sekarang 2 tahun, jadi waktu keluarga tetap besar dan gaya hidup tetap hemat dengan liburan domestik sesekali."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi lagi: PDB minus 4,2%, IHSG jatuh 34%, dan PHK besar di mana-mana. Tapi kekayaan bersih kami tetap naik ke Rp1,87 miliar, kebahagiaanku 89, dan stres cuma 5. Gaji Jaksa Madya Rp42,2 juta dan Rizky naik ke Rp15,6 juta. Anak-anak sekarang 9 dan 7 tahun, sehat dan sekolah di negeri. Melihat berita PHK, aku makin bersyukur dulu memilih kejaksaan, jadi tahun ini pun aku tidak melamar ke mana-mana, termasuk law firm top-tier yang gajinya menggoda. Saham yang jatuh tidak kujual. Alokasi 25% saham tetap jalan supaya aku membeli pelan-pelan selagi murah, sisanya tetap di SBN dan deposito. Rumah tetap yang ini, cicilan FLPP 5% tinggal delapan tahun. Ayah dan Ibu makin sepuh, jadi kirimannya kunaikkan jadi Rp3 juta. Sedekah 2% dan gaya hidup hemat dengan makan nyaman tetap kupertahankan. Hampir umur 40, aku merasa hidupku cukup: aman, tenang, dan dikelilingi keluarga."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 8,
+    "sampingan": 5,
+    "jaringan": 15,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2033-1024", "L2033-1059"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"emas": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya, di bulan kesembilan, aku diterima sebagai sales executive di kotaku sendiri. Gajinya Rp8,6 juta. Rasanya seperti bisa bernapas lagi setelah hampir dua tahun ditolak terus. Nadia tetap di sampingku sepanjang masa paling memalukan dalam hidupku. Dulu aku berjanji tidak akan melamarnya sebelum punya penghasilan sendiri. Sekarang aku punya, jadi tahun ini aku melamarnya dan kami menikah sederhana. Aku tidak mau menghabiskan tabungan untuk satu hari pesta. Kami akan mengontrak rumah kecil di pinggiran dulu. Rumah subsidi FLPP dengan bunga tetap 5% sangat menarik, tapi aku tidak mau mengambil dua langkah besar sekaligus. Harga rumah juga stagnan, jadi tahun depan baru kami hitung bersama. Emas naik 47% lagi dan porsinya jadi terlalu besar, jadi sebagian kujual dan kupindah ke SBN yang bunganya tinggi. Saham yang turun tetap kucicil. Aku tetap melamar ke PNS pemeriksa dan analis untuk penghasilan yang lebih stabil. Kiriman untuk orang tua kunaikkan jadi Rp500 ribu sebagai tanda terima kasih."
+}

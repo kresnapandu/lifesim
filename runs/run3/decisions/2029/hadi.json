@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 8,
+    "bahasa_inggris": 12,
+    "sampingan": 8,
+    "jaringan": 10,
+    "istirahat_keluarga": 7,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IPK-ku naik jadi 3,29. Fokus ke kuliah tahun lalu terbayar, dan aku lega. Tapi ekonomi makin kacau: rupiah jatuh ke Rp27 ribuan per dolar, inflasi hampir 7%, IHSG anjlok lagi 36%, dan Bitcoin tinggal sepertiga. Untung aku tidak pernah ikut-ikutan kripto. Ini tahun ketiga, jadi aku ambil magang, mungkin asisten pengajar di sekolah atau lembaga bimbel. Pengalaman nyata akan sangat berguna saat lulus nanti di pasar kerja yang sedang seret. Waktu untuk membangun jaringan juga kutambah, karena dosen dan guru pamong bisa membuka pintu. Bunga sedang tinggi, jadi porsi SBN kunaikkan, dan emas kutambah sedikit sebagai pelindung dari pelemahan rupiah. Saham tetap 20% untuk jangka panjang selagi murah. Aku juga mulai membuka diri untuk kenalan dengan seseorang. Umurku 20, dan hidup bukan cuma soal angka."
+}

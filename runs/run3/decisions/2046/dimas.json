@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 54,
+    "belajar_skill": 8,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun hidup dengan satu penghasilan ternyata baik-baik saja. Gajiku naik ke Rp39,9 juta, kami masih surplus walau tipis, dan kekayaan kami Rp2,65 miliar. Berhenti memakai ART juga tidak terasa berat karena Rani di rumah dan anak-anak sudah sekolah. Penjualan seperempat saham tahun lalu ternyata tepat waktu: IHSG kemudian turun 10%, sementara emas naik 25%. Portofolio kami sekarang cukup seimbang, jadi aku tidak menjual apa pun. Uang baru sedikit kuarahkan ke saham yang sedang turun dan dikurangi untuk emas yang sudah naik, tanpa mengejar harga. Inflasi naik ke 4,5% dan orang tua sudah pensiun, jadi kiriman untuk mereka kunaikkan jadi Rp3 juta. Anggaran infrastruktur dipangkas lagi dan perusahaan menahan rekrutmen. Gaji Senior Engineer tambang memang tinggi, tapi aku tetap tidak melamar. Kursi PNS yang tenang, dekat rumah, dan bebas lembur adalah fondasi keluarga kami, apalagi sekarang aku satu-satunya pencari nafkah. Kesehatanku terus pulih, dan waktu bersama keluarga tetap kujaga."
+}

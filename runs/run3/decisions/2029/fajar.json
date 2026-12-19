@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 48,
+    "belajar_skill": 12,
+    "bahasa_inggris": 10,
+    "sampingan": 8,
+    "jaringan": 12,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": true,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 30,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini berat buat ekonomi: IHSG jatuh lagi 36%, rupiah tembus 27 ribu per dolar, inflasi hampir 7%, dan BI-Rate naik ke 8,5%. Sahamku ikut tergerus, tapi porsinya kecil, dan kekayaanku tetap naik ke Rp25,4 juta karena aku disiplin hemat dan rajin sampingan. Aku belajar bahwa diversifikasi itu bukan teori. Sekarang aku sudah tahun ketiga, jadi aku mengambil magang. Pasar kerja sedang ketat dan perusahaan menahan rekrutmen, jadi pengalaman nyata dan jaringan akan jadi pembeda saat lulus nanti. Waktu untuk jaringan kunaikkan. Bunga yang tinggi kumanfaatkan dengan mulai menaruh sebagian dana di SBN untuk mengunci imbal hasil. Saham tetap 30% karena harganya makin murah dan horizonku panjang. Emas kupertahankan sebagai pelindung dari rupiah yang melemah. Aku sedikit khawatir soal pekerjaan Ayah di tengah gelombang efisiensi, tapi sejauh ini belum ada kabar buruk."
+}

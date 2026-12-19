@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 12,
+    "jaringan": 8,
+    "istirahat_keluarga": 26,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2045-1086", "L2045-1079"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 15,
+      "rdpt": 15,
+      "saham": 10,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 40
+    },
+    "jual": {"saham": 20, "deposito": 50},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "IHSG naik 57% lagi, dan kekayaan kami sekarang Rp2,25 miliar. Angka yang dulu bahkan tak berani kubayangkan waktu pulang ke rumah saat resesi 2031. Tapi saham sekarang sudah 35% kekayaan, dan aku masih ingat IHSG bisa turun 28% dalam setahun. Jadi aku mengambil untung 20%. Lamaran Senior Product Designer tahun lalu gagal, hanya peringkat 9 dari 27. Portofolio tetap kelemahan terbesarku, jadi waktu sampingan sedikit kutambah untuk proyek yang layak dipajang. Aku mencoba lagi Senior Product Designer dan Art Director di Jakarta. Kalau gagal tidak apa-apa, posisiku sekarang sudah bagus. Margin KPR-ku 9% sementara deposito hanya sekitar 4%, jadi separuh deposito kucairkan dan porsi pelunasan KPR kunaikkan ke 40%. Itu keuntungan pasti tanpa risiko, dan rumah lunas lebih cepat membuatku tenang. Kas tetap cukup untuk dana darurat enam bulan. Gaya hidup tetap hemat dengan satu liburan domestik bersama Yoga dan anak-anak. Kiriman untuk orang tua tetap Rp1,5 juta."
+}

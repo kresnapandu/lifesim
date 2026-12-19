@@ -1,0 +1,84 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 4,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "deposito": 100,
+      "sbn": 100,
+      "saham": 15
+    },
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_kecil",
+        "kota": "kota_menengah",
+        "zona": "pusat",
+        "kondisi": "baru",
+        "dp_persen": 60,
+        "tenor": 15,
+        "dihuni": true,
+        "syariah": true
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang dan baik: gajiku naik ke Rp27,6 juta, Yoga Rp12,7 juta, dan kekayaan kami hampir Rp969 juta, terbantu IHSG yang naik 41%. Anak sulung kami sudah lima tahun dan sebentar lagi masuk SD. Tahun lalu aku berjanji menabung untuk rumah yang lebih layak setelah banjir itu, dan sekarang uangnya sudah cukup. Aku memutuskan pindah ke rumah kecil di pusat kota, seharga sekitar Rp706 juta. Pusat kota lebih aman dari banjir, lebih dekat sekolah dan puskesmas, dan tidak perlu komuter jauh. DP-nya kubuat besar, 60%, dari deposito, SBN, dan sebagian kecil saham yang sudah naik tinggi. Sisanya kuambil lewat KPR syariah dengan margin tetap 9%, karena aku tidak mau terkena bunga mengambang di atas 12%. Rumah subsidi kami jual, karena tidak boleh disewakan dan akan kosong. Saham dan emas tetap kupegang sebagai bantalan darurat. Kiriman Rp5 juta untuk Ayah dan Ibu tetap jalan, dan selebihnya hidup kami tidak berubah."
+}

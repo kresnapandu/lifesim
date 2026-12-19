@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 13,
+    "bahasa_inggris": 4,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun menikah dengan Rani, dan ini tahun paling bahagia dalam hidupku. Resepsi sederhana kemarin terasa pas: hangat dan tidak memberatkan. Pengeluaran rumah tangga memang naik hampir dua kali lipat, tapi penghasilan kami berdua cukup, dan kekayaan kami hampir Rp1 miliar. Teman-teman seangkatan sudah banyak yang punya anak. Aku dan Rani sepakat mulai mencoba punya anak tahun ini. Karena itu perlindungan kesehatan keluarga kutingkatkan: BPJS naik ke kelas 2 dan aku ambil asuransi swasta untuk persiapan persalinan dan risiko lain. Waktu untuk keluarga kutambah. Karierku tetap di PNS PU yang stabil dan dekat rumah. Remote engineer gajinya menggiurkan, tapi pelamarnya 53 dan portofolioku masih nol. BI-Rate turun ke 5,75%, jadi porsi deposito sedikit kukurangi dan saham kunaikkan, karena IHSG sedang turun. Emas yang anjlok 24% tidak kujual. KPR 5% tetap tidak dipercepat, dan rumah FLPP ini masih cukup untuk kami."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 12,
+    "istirahat_keluarga": 28,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 45,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": "sederhana",
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku naik jabatan menjadi Pemeriksa Ahli Madya, dan gajiku sekarang Rp42 juta. Lamaran Finance Manager gagal lagi, aku peringkat 10 dari 11. Aku menerima kenyataan bahwa jalurku memang di DJP, jadi tahun ini aku tidak melamar ke mana-mana. Keputusan terbesarku: aku akan menikah dengan Yoga. Kami sudah dua tahun bersama. Dia mendampingiku waktu Ayah dan Ibu sakit, dan aku bahagia bersamanya. Dia memang belum bekerja, dan itu sempat membuatku ragu. Tapi penghasilanku cukup untuk kami berdua, rumah kami sudah ada, dan yang kucari adalah teman hidup, bukan pencari nafkah. Pernikahannya sederhana saja, karena uang lebih berguna untuk masa depan kami daripada untuk pesta. Umurku 35, jadi kami juga ingin mulai mencoba punya anak. Waktu untuk keluarga kutambah. IHSG naik 40% lagi, jadi sebagian saham kujual supaya porsinya tetap seimbang. Kiriman untuk Ayah dan Ibu kunaikkan ke Rp3,5 juta karena mereka baru pulih dari sakit."
+}

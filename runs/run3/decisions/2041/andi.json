@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 13,
+    "jaringan": 4,
+    "istirahat_keluarga": 21,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2041-1006", "L2041-1009"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 5,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 50
+    },
+    "jual": {"deposito": 100},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Untuk kedua kalinya berturut-turut aku peringkat 2 untuk mid engineer bank Jakarta. Rasanya sedikit getir, tapi aku menerimanya. Gajiku naik sendiri ke Rp29,6 juta, kebahagiaanku tetap 89, dan kekayaan kami hampir Rp1,49 miliar. Anak sulung sudah enam tahun dan mulai sekolah. Tahun ini lowongan di Jakarta tidak banyak. Aku melamar mid engineer startup Jakarta yang gajinya bisa jauh lebih tinggi dengan tiga belas pesaing. Aku juga mencoba remote engineer berbasis Jakarta, karena kursinya satu dan pesaingnya hanya tiga puluh, jauh lebih sedikit daripada sebelumnya. Aku tidak mau pindah kota karena keluarga dan rumah kami di sini. Untuk keuangan, sisa KPR tinggal Rp211 juta dengan margin 9%, lebih mahal daripada bunga deposito. Kas sudah cukup untuk dana darurat enam bulan, jadi seluruh deposito kucairkan dan porsi pelunasan KPR kunaikkan ke 50%. Targetku, rumah lunas dalam satu atau dua tahun, supaya kami benar-benar bebas utang sebelum biaya sekolah anak membesar."
+}

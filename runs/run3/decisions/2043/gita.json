@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 10,
+    "bahasa_inggris": 3,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 25,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2043-1094", "L2043-1095", "L2043-1091"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 10,
+      "sbn": 20,
+      "rdpt": 15,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak kedua kami lahir, dan rumah terasa penuh dan hangat. Tapi tahun lalu juga jadi peringatan: pengeluaran Rp432 juta melebihi uang masuk Rp416 juta. Hiburan saja Rp50 juta, ditambah liburan, banjir di akhir tahun, dan kebutuhan dua anak kecil. IHSG turun 28%, jadi kekayaan kami sedikit turun ke Rp1,25 miliar. Untung tahun sebelumnya aku sempat mengambil untung saham. Jadi hiburan kukembalikan ke hemat dan liburan ditunda dulu, toh anak-anak masih kecil. Dua anak sudah cukup bagi kami, jadi kami berhenti mencoba punya anak. Karena saham sedang murah, porsi saham untuk uang baru kunaikkan, sementara deposito dan SBN sedikit kukurangi karena BI-Rate tinggal 5%. Pelunasan KPR tetap jalan karena marginnya 9%, lebih tinggi dari imbal hasil yang aman. Soal karier, aku nyaris diterima sebagai Mid Product Designer (peringkat 2 dari 15), jadi itu prioritas lagi, ditambah Senior Product Designer dan Art Director di Jakarta. Portofolio masih kelemahanku, jadi sampingan sedikit kutambah."
+}

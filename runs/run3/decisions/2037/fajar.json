@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 5,
+    "sampingan": 3,
+    "jaringan": 12,
+    "istirahat_keluarga": 23,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku jadi PNS. Aku diterima sebagai Analis Ahli Pertama di kotaku sendiri, peringkat 2 dari 54 pelamar, dengan gaji Rp14,4 juta. Setelah dua kali kena PHK, rasa aman ini sulit kugambarkan. Stresku turun dan aku lebih bahagia. Kekayaan kami naik ke Rp738 juta, terutama karena IHSG naik 56% lagi. Justru karena saham sudah naik tiga tahun berturut-turut, aku kembali mengambil 15% keuntungannya dan memindahkannya ke deposito dan SBN. Aku tidak mau rakus. Tahun ini aku tidak melamar ke mana pun, karena stabilitas inilah yang selama ini kukejar. Waktuku lebih banyak untuk Nadia dan keluarga. Kami masih mencoba punya anak dan belum berhasil, jadi kami tetap sabar. Makan kunaikkan sedikit ke level nyaman, terutama demi gizi kalau Nadia hamil, dan sedekah kunaikkan ke 1,5%. Rumah subsidi kami masih cukup. Kalau anak sudah lahir dan tumbuh, baru kami pikirkan rumah yang lebih besar."
+}

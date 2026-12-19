@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 10,
+    "jaringan": 10,
+    "istirahat_keluarga": 15,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2034-1001", "L2034-1067", "L2034-1009"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kontrak_kecil",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": "sederhana",
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku diterima kerja. Bukan di software, tapi sebagai sales/marketing di Jakarta, dan ternyata aku peringkat satu. Setahun ini aku hidup di kos murah, hemat, dan kekayaanku melonjak ke Rp282 juta. Stres turun, aku lebih bahagia. Melihat Bunga, Eka, dan Fajar sekarang menganggur, aku sadar betapa beruntungnya aku tidak gengsi. Aku pernah berjanji menikahi Sari setelah punya pekerjaan sendiri, dan sekarang janji itu bisa kutepati. Kami menikah sederhana tahun ini. Uangnya lebih baik untuk masa depan daripada pesta besar. Kami pindah ke kontrakan kecil di pinggiran Jakarta, dan makan serta hiburan sedikit kunaikkan karena hidup berdua harus layak, tapi tetap sederhana. Rumah belum dulu. KPR mengambang hampir 16% terlalu berisiko, jadi kami menabung untuk DP besar. Karier tetap kuarahkan kembali ke bidangku: aku melamar junior engineer di Jakarta yang pesaingnya sedikit, UI/UX, dan IT BUMN. Kiriman ke ortu kunaikkan jadi Rp750 ribu karena sekarang aku mampu."
+}

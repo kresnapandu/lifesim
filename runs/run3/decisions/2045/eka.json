@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaan bersih kami sekarang Rp1,39 miliar, sebagian besar karena IHSG naik 57%. Kebahagiaanku 89 dan stres cuma 6. Anak sulung sudah 6 tahun dan mulai sekolah, adiknya 4 tahun. Rizky juga makin mapan dengan gaji Rp13,5 juta. Saham sekarang porsinya jauh melebihi rencanaku, jadi aku mengambil sebagian untung dengan menjual 20% saham. Hasilnya kubagi lagi sesuai alokasi, dengan porsi SBN sedikit lebih besar dari deposito karena bunga deposito sudah rendah. Aku tidak mengejar pasar, aku cuma merapikan kembali. Lowongan Legal Counsel bergaji besar muncul lagi, dan jujur aku sempat menimbang. Tapi kejaksaan sudah memberiku sepuluh tahun yang tenang, dan aku tidak mau menukarnya dengan risiko PHK lagi. Rumah tetap yang ini. Renovasi kemarin sudah cukup, dan cicilan FLPP 5% masih terlalu berharga. Ayah dan Ibu makin sepuh, jadi kiriman untuk mereka kunaikkan jadi Rp2,5 juta. Sisanya tetap hemat dan disiplin."
+}

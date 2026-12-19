@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 50,
+    "belajar_skill": 10,
+    "bahasa_inggris": 15,
+    "sampingan": 5,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 20,
+      "deposito": 50,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku resmi jadi mahasiswa Hukum di Jogja. Senang sekali, tapi juga deg-degan. Berita ekonomi bikin cemas: IHSG anjlok, rupiah melemah, banyak PHK. Ayah kerja di swasta, jadi aku nggak mau jadi beban tambahan. Uang saku Rp2,5 juta sebulan sedikit di bawah biaya hidup hematku yang sekitar Rp2,6 juta, jadi aku tetap di kos murah pinggiran, naik transportasi umum, dan makan hemat. Kekurangannya kututup dari tabungan, ditambah sedikit penghasilan sampingan seperti les privat. Tahun pertama ini fokusku kuliah: IPK yang bagus itu fondasi kalau nanti mau magang di firma hukum. Aku juga serius belajar bahasa Inggris, karena hukum bisnis dan firma besar butuh itu. Aku mulai ikut organisasi kampus supaya punya jaringan. Tabungan sebagian besar kusimpan sebagai dana darurat. Sisanya kutaruh di deposito, sedikit emas, dan sedikit saham, karena harga saham sedang jatuh. Pelan-pelan saja, yang penting tidak boros."
+}

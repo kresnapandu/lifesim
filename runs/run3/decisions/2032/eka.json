@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 20,
+    "bahasa_inggris": 10,
+    "sampingan": 10,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2032-1047", "L2032-1043", "L2032-1039", "L2032-1054", "L2032-1051"],
+    "resign": false,
+    "studi_lanjut": "advokat",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun menganggur rasanya berat. Semua lamaranku gagal, aku tidak lulus ujian advokat, dan tabungan turun ke Rp37,5 juta. Melihat Dimas, Gita, dan Hadi sudah bekerja membuatku minder, dan aku merasa kurang bahagia. Tapi kalau kulihat lagi, peringkatku sebenarnya tidak buruk: nomor 3 dari 7 di law firm kecil, nomor 5 di sales. Aku hanya kurang beruntung dan salah memilih target. Tahun ini aku membidik lowongan yang pelamarnya sedikit dan kursinya lebih banyak. Calon hakim di kotaku kutaruh pertama walau saingannya banyak, karena itu karier impian yang dekat rumah. Setelah itu legal in-house di Jakarta, law firm kecil dengan 3 kursi, PNS analis, dan sales daerah sebagai cadangan. Aku ikut UPA lagi dan menambah waktu belajar supaya lulus. Kiriman ke rumah kukurangi sementara jadi Rp300 ribu sampai aku dapat gaji. Ibu bilang tidak apa-apa. Aku harus tetap tenang dan tidak panik."
+}

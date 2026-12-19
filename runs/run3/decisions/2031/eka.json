@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 10,
+    "jaringan": 10,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1030", "L2031-1028", "L2031-1040", "L2031-1036", "L2031-1037"],
+    "resign": false,
+    "studi_lanjut": "advokat",
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 35,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus S1 Hukum dengan IPK 3,21, tepat saat ekonomi masuk resesi. Hampir semua teman seangkatan menganggur, kecuali Bunga yang sedang koas. Sedih dan agak takut, tapi aku masih punya tabungan Rp41 juta dan bisa tinggal di rumah orang tua dengan biaya kecil. Aku melamar ke lima tempat. Pertama law firm top-tier di Jakarta, walau peluangnya tipis. Lalu law firm kecil di Jakarta yang pelamarnya sedikit, CPNS analis, dan dua posisi sales sebagai cadangan. Sambil menunggu, aku ikut PKPA dan ujian advokat. Sertifikat itu membuatku lebih layak dilirik, dan jalurku jadi advokat bisa mulai berjalan. Aku juga memberi les privat untuk pemasukan kecil. Dana darurat kunaikkan jadi 6 bulan karena belum ada gaji. Porsi SBN sedikit kutambah karena bunganya masih tinggi. Aku menyumbang Rp500 ribu sebulan untuk rumah. Rasanya tidak enak menumpang gratis, apalagi ekonomi sedang sulit untuk Ayah dan Ibu juga."
+}

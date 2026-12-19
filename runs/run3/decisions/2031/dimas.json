@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 12,
+    "jaringan": 10,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2031-1023", "L2031-1024", "L2031-1040", "L2031-1036", "L2031-1037"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "dengan_ortu",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 300000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Aku lulus S1 dengan IPK 3,23, tapi tepat saat ekonomi resesi. PDB minus, PHK besar-besaran, dan proyek infrastruktur dipotong. Hampir semua teman seangkatan juga menganggur. Tentu aku cemas, tapi aku tidak panik. Aku punya tabungan Rp43,8 juta, dan tinggal dengan orang tua membuat biaya hidupku cuma Rp1,7 juta sebulan. Prioritasku sekarang adalah dapat pengalaman kerja pertama di bidangku. Aku melamar dua posisi engineer konsultan. Yang di Jakarta peluangnya relatif bagus karena pelamarnya sedikit, dan yang di daerah juga cukup. CPNS analis kucoba sebagai cadangan stabil. Sales korporasi kujadikan jaring pengaman, karena orang teknik yang bisa jualan tetap dicari. Sambil menunggu, aku lanjut les privat untuk pemasukan dan terus belajar software teknik serta bahasa Inggris. Dana darurat kunaikkan ke 6 bulan karena masa depan tidak pasti. Aku juga memberi orang tua Rp300 ribu sebulan karena menumpang di rumah mereka dan mereka pun sedang tertekan."
+}

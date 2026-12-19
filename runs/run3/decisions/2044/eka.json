@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaan bersih kami menembus Rp1 miliar untuk pertama kalinya. Aku sampai membaca angkanya dua kali. Dulu tahun 2032 aku menganggur dengan tabungan Rp37 juta. Kebahagiaanku 88, stres cuma 6, dan renovasi tahun lalu membuat rumah kecil kami lebih lega untuk anak-anak yang sekarang 5 dan 3 tahun. IHSG naik 40%, dan aku senang tidak menjual waktu harganya jatuh. Pemasukan Rp531 juta jauh di atas pengeluaran Rp296 juta, jadi tahun ini aku sedikit melonggarkan diri dengan cara yang berarti. Makan keluarga kunaikkan ke nyaman, karena anak-anak sedang tumbuh dan gizi mereka penting. BPJS kunaikkan ke kelas 1 supaya perawatan lebih tenang. Selebihnya tetap hemat. Aku tetap di kejaksaan dan tidak melamar ke mana-mana. Rumah tetap yang ini, karena cicilan FLPP 5% masih terlalu menguntungkan. Alokasi investasi tetap disiplin, dan aku tidak tergoda Bitcoin. Kiriman Rp2 juta untuk Ayah dan Ibu tetap jalan."
+}

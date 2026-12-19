@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 56,
+    "belajar_skill": 14,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 13,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Alhamdulillah, tahun lalu aku naik jabatan jadi Ahli Muda dan gajiku sekarang Rp22,8 juta. Kekayaanku sudah Rp612 juta, stres rendah, kesehatan bagus, dan aku cukup bahagia. Ekonomi juga sehat: PDB tumbuh 5,2% dan IHSG naik 46%. Lowongan Senior Engineer tambang dengan gaji sampai Rp56 juta memang menggoda. Tapi pelamarnya banyak, posisinya tidak stabil, dan kalau rumah FLPP-ku kosong setahun, subsidi bunga 5% itu dicabut. Kursi PNS yang baru naik level ini terlalu berharga untuk dipertaruhkan, jadi aku tetap di sini dan tidak melamar ke mana pun. Portofolio dan sertifikatku masih kosong, jadi waktu belajar skill sedikit kutambah. Targetku tahun ini sertifikat keahlian. Porsi saham kunaikkan sedikit dan emas kukurangi sedikit supaya lebih seimbang, tanpa mengejar harga. KPR 5% tetap tidak dipercepat. Kiriman ke orang tua kunaikkan jadi Rp1,2 juta, sedekah jadi 1,5%. Teman-teman sudah banyak yang berkeluarga, jadi aku terus membuka hati dan menambah waktu bersosialisasi."
+}

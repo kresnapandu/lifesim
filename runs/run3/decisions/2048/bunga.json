@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 4,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 45,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 39. Rumah di pusat kota ini akhirnya lunas, tanpa utang sepeser pun, dan itu rasa aman yang dulu hanya bisa kubayangkan saat masih tinggal di kos murah. Tapi tahun lalu dunia kembali goyah: resesi, PHK besar di mana-mana, dan IHSG anjlok 34%, menggerus sahamku. Kekayaan kami tetap naik sedikit ke Rp1,69 miliar karena gajiku Rp37,8 juta dan Yoga Rp15,6 juta terus menabung. Aku sudah berkali-kali melihat pasar jatuh lalu pulih, jadi aku tidak menjual apa pun. Karena KPR sudah selesai, porsi pelunasan kualihkan: SBN kunaikkan ke 45% sebagai dana pendidikan si sulung yang sebentar lagi SMP, deposito 20%, dan saham sedikit kutambah ke 25% selagi murah, untuk jangka panjang. Dana darurat enam bulan tetap terjaga di kas. Di tengah gelombang PHK, aku makin bersyukur jadi dokter PNS, jadi lowongan lain tidak kulirik. ART, sekolah negeri, liburan domestik, dan kiriman Rp5 juta untuk Ayah Ibu tetap sama. Hidup kami sudah pas, dan menjaganya tetap pas adalah tujuanku."
+}

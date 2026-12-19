@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 11,
+    "bahasa_inggris": 4,
+    "sampingan": 16,
+    "jaringan": 5,
+    "istirahat_keluarga": 19,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2045-1006", "L2045-1009"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 45,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang dan hasilnya luar biasa. IHSG melonjak 57%, dan kekayaan kami sekarang Rp3,5 miliar. Gajiku naik sendiri ke Rp72 juta, Sari bekerja, anak-anak sehat, umurnya sepuluh dan tujuh tahun. Lamaran senior gagal lagi: peringkat 4 di bank dan 11 di startup. Portofolio 50 masih jadi batu sandunganku, jadi waktu sampingan sedikit kutambah. Tahun ini aku tetap mencoba dua posisi senior di Jakarta, bank dengan sembilan pesaing dan startup, karena gaji sekarang sudah tinggi dan yang lebih rendah tidak menarik. Kalau gagal pun aku tenang. Saham sekarang sekitar sepertiga kekayaan setelah naik besar, dan pelajaranku jelas: menyeimbangkan saat harga tinggi itu berhasil. Jadi 20% saham kujual dan hasilnya masuk ke SBN dan deposito sebagai dana pendidikan anak. Kami tidak pindah kota dan tidak menaikkan gaya hidup, karena hidup sudah cukup. Kiriman ke ortu kunaikkan jadi Rp3 juta karena mereka makin tua."
+}

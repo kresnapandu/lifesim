@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 32,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang. Kekayaan bersih kami naik ke Rp1,6 miliar, kebahagiaanku tetap 89, dan stres cuma 5. Anak-anak sekarang 7 dan 5 tahun, dua-duanya di sekolah negeri, dan biaya sekolah sudah mulai terasa di pengeluaran. Tahun lalu aku sempat mengambil untung saham sebelum IHSG turun 10%. Aku lega, tapi tidak mau sok pintar membaca pasar, jadi alokasi kukembalikan seperti biasa. Saham tetap kubeli pelan-pelan lewat porsi 20% selagi harganya turun. Emas naik 25% dan Bitcoin melonjak lagi, tapi aku tidak mengejarnya. Pasar sedang bergejolak dan perusahaan menahan rekrutmen. Ini makin meyakinkanku bahwa tetap di kejaksaan adalah keputusan yang benar, jadi aku tidak melamar ke mana-mana. Rumah tetap yang ini, karena cicilan FLPP 5% tinggal sepuluh tahun lagi. Karena rezeki kami cukup, sedekah kunaikkan jadi 2%. Kiriman Rp2,5 juta untuk Ayah dan Ibu tetap jalan."
+}

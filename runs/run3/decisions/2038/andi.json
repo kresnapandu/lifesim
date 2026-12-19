@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 13,
+    "bahasa_inggris": 6,
+    "sampingan": 11,
+    "jaringan": 5,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2038-1004", "L2038-1013"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 25
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku naik jabatan menjadi Mid Engineer di kantorku sendiri, dengan gaji Rp24 juta. Ternyata kesabaran dan kerja konsisten dihargai, walau lamaran ke luar gagal lagi. Peringkatku sudah membaik ke 3 dari 10. Kekayaan kami Rp872 juta, kebahagiaanku 86. Hidup terasa cukup. BI-Rate turun ke 5,75%, jadi bunga deposito pasti ikut turun. Karena itu porsi pelunasan KPR kunaikkan ke 25%, sebab margin 9% sekarang jauh lebih mahal daripada imbal hasil aman mana pun. Aku sempat menimbang refinance, tapi biayanya 4% dan setelah tiga tahun bunganya mengambang, jadi tidak sepadan. Saham yang turun 6% sedikit kutambah. Di karier aku melamar mid engineer bank Jakarta yang gajinya lebih tinggi, dan mencoba posisi remote untuk perusahaan luar negeri. Peluangnya kecil, tapi gajinya luar biasa. Bahasa Inggris kutambah untuk itu. Anak kami sudah tiga tahun dan keuangan kami kuat, jadi aku dan Sari sepakat mulai mencoba punya anak kedua."
+}

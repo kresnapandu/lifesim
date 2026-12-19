@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 15,
+    "bahasa_inggris": 10,
+    "sampingan": 0,
+    "jaringan": 8,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 50,
+      "sbn": 0,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya resmi jadi mahasiswa Teknik Sipil di Jogja. Senang, tapi juga deg-degan. Berita ekonomi suram: IHSG anjlok sekitar 40%, rupiah terlemah, PHK di mana-mana, dan BUMN Karya lagi lesu. Justru karena itu aku harus serius. Uang saku Rp2,5 juta sebulan hampir pas dengan biaya hidup hemat Rp2,6 juta, jadi aku tetap di kos murah dan makan hemat. Kekurangannya bisa ditutup dari tabungan. Tahun pertama ini aku mau fokus kuliah supaya IPK bagus. Aku juga mau rajin belajar skill teknis seperti AutoCAD dan dasar pemrograman, plus bahasa Inggris, karena pasar kerja nanti pasti ketat. Aku belum ambil kerja sampingan dulu, biar adaptasi kuliah lancar. Dana darurat tiga bulan tetap dijaga. Sisa tabungan sedikit kutaruh di saham yang lagi murah, untuk jangka panjang dan sekalian belajar, sisanya di deposito dan emas. Aku harus ingat bahwa orang tua juga sedang tertekan ekonominya."
+}

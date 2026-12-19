@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 65,
+    "belajar_skill": 5,
+    "bahasa_inggris": 8,
+    "sampingan": 7,
+    "jaringan": 5,
+    "istirahat_keluarga": 10,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 30,
+      "sbn": 25,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Les privat ternyata berhasil. Tahun lalu uang masukku Rp41 juta, pengeluaran Rp34 juta, jadi tabunganku naik jadi hampir Rp17 juta. IPK-ku juga naik ke 3,36, dan itu membuatku lega karena sampingan tidak mengganggu kuliah. Tapi berita ekonominya menakutkan: rupiah ambruk ke Rp27 ribuan per dolar, inflasi hampir 7%, dan IHSG anjlok lagi. Aku khawatir dengan pekerjaan Ayah dan sering menelepon rumah. Pola waktuku tetap sama karena terbukti seimbang. Biaya hidup naik ke Rp2,9 juta, jadi aku tetap hidup hemat. Untuk uang, BI-Rate 8,5% membuat SBN dan deposito menarik untuk melawan inflasi, jadi sebagian alokasi kupindah ke SBN. Saham sedang murah, tapi aku masih mahasiswa dan butuh likuiditas, jadi porsinya kecil saja. Emas sedikit kutambah sebagai pelindung dari pelemahan rupiah."
+}

@@ -1,0 +1,67 @@
+{
+  "waktu": {
+    "kerja_utama": 46,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 5,
+    "jaringan": 8,
+    "istirahat_keluarga": 29,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 8,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 30,
+      "rdpt": 15,
+      "saham": 35,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Resesi lagi. PDB minus 4,2%, IHSG anjlok 34%, dan gelombang PHK besar di mana-mana. Aku teringat 2031 dan 2039, dua kali hidupku goyah karena keadaan seperti ini. Tapi sekarang aku berdiri di tempat yang jauh lebih kokoh: rumah lunas tanpa utang, kekayaan Rp3,1 miliar, gaji Senior Product Designer Rp66,7 juta, dan Yoga tetap bekerja. Aku tidak melamar ke mana pun; berpindah kerja saat resesi justru mempertaruhkan posisi yang sudah aman. Waktu kerja utama sedikit kutambah supaya aku tetap jadi orang yang dipertahankan kalau kantor memangkas. Dana darurat kunaikkan ke 8 bulan, jaga-jaga kalau PHK datang lagi. Saham sekarang hanya sekitar 15% kekayaan setelah anjlok, jadi aku tidak panik menjual; uang baru justru lebih banyak kucicil ke saham selagi murah, dengan SBN tetap jadi bantalan. Gaya hidup tidak kuubah: anak-anak sudah delapan dan enam tahun, dan waktu bersama mereka adalah hal yang paling ingin kujaga menjelang umur empat puluh."
+}

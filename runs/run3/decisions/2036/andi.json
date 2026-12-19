@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 8,
+    "jaringan": 7,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2036-1002", "L2036-1008", "L2036-1007", "L2036-1009", "L2036-1091"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 10
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir tahun ini. Rasanya hidupku berubah total: lelah, tapi aku belum pernah sebahagia ini. Kebahagiaanku 82, stres 20, dan kekayaan kami Rp532 juta walau baru membayar DP rumah. Yang masih mengganjal adalah karier. Ketiga lamaran mid engineer gagal, dengan peringkat 4, 6, dan 13. Portofolioku cuma 27, dan itu kelemahan nyata. Jadi waktu sampingan kunaikkan untuk proyek yang bisa ditunjukkan, dan belajar skill tetap 15. Aku melamar lagi mid engineer di bank dan startup Jakarta, junior startup yang gajinya lebih tinggi dengan dua kursi, plus senior dan product designer sebagai percobaan. Aku tidak mau pindah kota karena keluarga dan rumah kami di sini. Sekarang ada anak dan KPR, jadi aku mulai ikut asuransi swasta untuk melindungi Sari dan si kecil. Sebagian sisa uang kualihkan untuk melunasi KPR yang marginnya 9%, dan porsi emas sedikit kukurangi. Anak kedua nanti dulu, biar kami fokus membesarkan yang pertama. Kiriman ke ortu kunaikkan jadi Rp1 juta karena mereka makin tua."
+}

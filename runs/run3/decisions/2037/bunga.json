@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 6,
+    "jaringan": 4,
+    "istirahat_keluarga": 14,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 30,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini doaku terjawab. Aku diterima sebagai dokter PNS puskesmas, peringkat pertama dari 36 pelamar, dan gajiku sekarang Rp19,4 juta. Kami juga sudah tinggal di rumah sendiri. Rumahnya kecil, tapi cicilannya cuma Rp1,2 juta per bulan dengan bunga tetap. Karena hidup hemat, kekayaanku naik ke hampir Rp446 juta. Yoga masih belum bekerja, dan itu kadang membuatku sedih, tapi dengan pekerjaan yang stabil aku merasa kami aman. Karena itu tahun ini aku berani memutuskan hal besar: kami mulai mencoba punya anak. Umurku 28, pekerjaanku tetap, rumah sudah ada, dan dana darurat cukup. Rasanya inilah waktu yang tepat. Makan kunaikkan lagi ke nyaman supaya sehat menjelang kehamilan, dan kami kembali liburan domestik sekali-sekali. Aku tidak melamar ke tempat lain karena stabilitas PNS lebih penting daripada gaji Jakarta. PPDS kutunda dulu sampai urusan anak lebih jelas. Investasi tetap konservatif, dengan porsi SBN sedikit kunaikkan."
+}

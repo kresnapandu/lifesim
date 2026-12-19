@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 10,
+    "bahasa_inggris": 4,
+    "sampingan": 13,
+    "jaringan": 5,
+    "istirahat_keluarga": 23,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2047-1006", "L2047-1010"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 32,
+      "emas": 13,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun setelah perceraian, hidupku mulai stabil lagi. Stresku turun ke 25, kebahagiaanku naik ke 83, dan anak-anak baik-baik saja. Yang sulung sudah dua belas tahun dan adiknya sembilan. Gajiku naik ke Rp82,8 juta dan kekayaanku pulih ke Rp2,5 miliar walau IHSG jatuh 22%. Lamaran senior startup kemarin cuma peringkat 7. Tahun ini aku melamar senior engineer bank Jakarta, tempat aku pernah peringkat 2, dan remote engineer berbasis Jakarta. Kursi remote ada tiga dan gajinya luar biasa, dan aku tidak perlu pindah dari anak-anak. Remote di kota menengah tetap kulewati. Saham sekarang hanya sekitar seperlima kekayaan setelah turun, jadi seperti tahun 2043, porsi saham di alokasi kunaikkan untuk membeli di harga murah, sementara SBN dan emas sedikit kukurangi. Aku juga mulai membuka hati lagi untuk bertemu seseorang, pelan-pelan dan tanpa terburu-buru. Waktu untuk anak-anak tetap jadi prioritasku."
+}

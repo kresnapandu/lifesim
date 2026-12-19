@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 13,
+    "jaringan": 5,
+    "istirahat_keluarga": 21,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2040-1006", "L2040-1003", "L2040-1010"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 35
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini tenang. Anak-anak sehat, yang besar lima tahun dan adiknya dua tahun. Kebahagiaanku tetap 89, stres rendah, dan kekayaan kami naik ke Rp1,31 miliar, terutama karena IHSG melonjak 34%. Lamaran ke luar gagal lagi, tapi untuk mid engineer bank Jakarta aku peringkat 2 dari 9. Nyaris sekali. Pengalamanku sekarang tujuh tahun, jadi tahun ini aku memprioritaskan senior engineer bank Jakarta yang pesaingnya cuma sebelas. Aku juga melamar lagi mid engineer bank Jakarta yang pesaingnya cuma enam, dengan gaji yang bisa lebih tinggi dari sekarang. Senior startup kucoba juga, peluangnya kecil tapi gajinya besar. Portofolio 37 masih titik lemahku, jadi sampingan sedikit kutambah dan jaringan kunaikkan. Saham sudah naik besar beberapa tahun, jadi 15% kujual untuk menyeimbangkan portofolio. Porsi pelunasan KPR kunaikkan ke 35% karena margin 9% itu imbal hasil pasti. Kami tidak pindah kota dan tidak menambah gaya hidup. Hidup sudah cukup."
+}

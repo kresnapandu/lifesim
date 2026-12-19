@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 54,
+    "belajar_skill": 8,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 3200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kabar terbaik tahun ini: Rani sudah bekerja lagi dengan gaji Rp10,1 juta, jadi rumah tangga kami kembali punya dua penghasilan. Gajiku juga naik ke Rp41,7 juta, kesehatanku pulih ke 90, dan stresku hanya 5. Kekayaan kami sedikit turun ke Rp2,58 miliar karena IHSG jatuh 22%. Tapi aku tidak panik: saham yang seperempatnya kujual dua tahun lalu sekarang tinggal sekitar seperlima kekayaan kami. Bitcoin anjlok 79%, dan lagi-lagi aku lega tidak pernah ikut. Karena harga saham sedang murah dan BI-Rate 7,5% membuat SBN menarik, uang baru kuarahkan lebih banyak ke saham dan tetap besar ke SBN, sementara deposito sedikit dikurangi. Biaya sekolah anak naik, tapi masih terjangkau. Inflasi 4,3%, jadi kiriman untuk orang tua kunaikkan jadi Rp3,2 juta. Lowongan Senior Engineer tambang bergaji tinggi, tapi aku tetap memilih kursi PNS yang tenang dan dekat keluarga. Hidup kami sudah cukup, dan itu yang ingin kujaga."
+}

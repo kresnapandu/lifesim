@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 60,
+    "belajar_skill": 8,
+    "bahasa_inggris": 12,
+    "sampingan": 8,
+    "jaringan": 5,
+    "istirahat_keluarga": 7,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": null,
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 3,
+    "alokasi_sisa": {
+      "tunai": 20,
+      "deposito": 40,
+      "sbn": 10,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 0,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama kuliah selesai. Kabar baiknya, les privat jalan, uang masuk lebih besar dari pengeluaran, dan kekayaanku naik jadi sekitar Rp20 juta. Kabar buruknya, IPK-ku cuma 2,98. Aku agak malu, karena itu jauh di bawah standarku sendiri. Untuk calon guru, IPK penting buat PPG, beasiswa, dan seleksi sekolah yang bagus, apalagi pasar kerja sedang lesu dan AI memangkas banyak posisi junior. Jadi tahun ini kuliah jadi prioritas nomor satu. Jam untuk kuliah kunaikkan, jam les sedikit kukurangi, dan bahasa Inggris tetap kujaga. Gaya hidup tetap hemat karena sudah terbukti cukup. Emas naik 55%, tapi aku tidak mau mengejar harga. Alokasiku tetap seimbang: sebagian besar di deposito dan SBN, dengan porsi kecil saham dan emas untuk jangka panjang."
+}

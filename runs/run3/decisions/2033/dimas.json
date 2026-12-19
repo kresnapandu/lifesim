@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 14,
+    "bahasa_inggris": 6,
+    "sampingan": 0,
+    "jaringan": 10,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [{"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "daerah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Setahun jadi PNS Kementerian PU di kabupaten, dan rasanya seperti mimpi yang terwujud. Gajiku Rp15,4 juta, kerjaku sesuai bidang, stresku rendah, dan kekayaanku sudah Rp232 juta. Banyak teman masih berjuang, Andi bahkan masih menganggur. Aku tidak mau melepas kursi ini demi lowongan tambang yang belum pasti, jadi tahun ini aku tidak melamar ke mana-mana. Keputusan besarku: membeli rumah subsidi FLPP di sini. Bunganya tetap 5% dan DP-nya cuma 1%, jauh di bawah bunga deposito 9%. Kesempatan ini hilang begitu gajiku melewati batas, padahal sebagai PNS daerah aku memang akan menetap di sini. Cicilannya sekitar Rp1,1 juta sebulan, tidak jauh beda dari kos, tapi jadi milik sendiri. Investasi tetap seimbang, dan emas jadi pelindung dari rupiah yang terus melemah. Waktu belajar skill kutambah, karena portofolio dan sertifikatku masih kosong. Kiriman ke orang tua kunaikkan jadi Rp750 ribu karena inflasi tinggi. Aku tetap membuka hati untuk mencari pasangan."
+}

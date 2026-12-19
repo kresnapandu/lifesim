@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 42,
+    "belajar_skill": 15,
+    "bahasa_inggris": 8,
+    "sampingan": 15,
+    "jaringan": 12,
+    "istirahat_keluarga": 8,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2035-1085", "L2035-1091", "L2035-1093", "L2035-1094", "L2035-1086"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "kos_murah",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 10,
+      "deposito": 25,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Akhirnya aku tembus Jakarta! Aku peringkat satu dari 18 pelamar untuk Junior Designer, dan gajiku sekarang Rp9,5 juta. Biaya hidup di sini memang dua kali lipat, tapi kekayaanku tetap naik ke Rp304 juta karena aku bertahan di kos murah dan hidup hemat. Rasanya lega, kerja keras beberapa tahun terakhir terbayar. Sekarang aku sudah hampir empat tahun bekerja, jadi aku mau naik dari level junior. Aku melamar Graphic Designer (+AI) dan UI/UX Designer di Jakarta supaya tidak perlu pindah lagi, Mid Product Designer sebagai target lebih tinggi, dan dua posisi di kota menengah sebagai cadangan. Di Jakarta jaringan lebih penting, jadi waktu untuk jaringan kutambah. Yoga masih belum bekerja setelah tiga tahun. Aku tetap sayang, tapi menikah belum bisa kuputuskan sebelum dia punya arah yang jelas. Emas turun 32% setelah naik tinggi, jadi porsinya sedikit kutambah lagi selagi murah. SBN tetap jadi andalan."
+}

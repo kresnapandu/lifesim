@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 5,
+    "jaringan": 7,
+    "istirahat_keluarga": 31,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2043-1039"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 1.5
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 45,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"deposito": 80000000},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini penuh kejutan. Di bulan pertama rumah kami kebanjiran, dan perbaikannya menghabiskan Rp52,5 juta. IHSG jatuh 28%, sehingga kekayaan kami turun ke Rp1,11 miliar. Untung aku sudah mengambil untung saham dua tahun berturut-turut, jadi pukulannya tidak terlalu dalam. Kabar baiknya, Nadia bekerja lagi dengan gaji Rp12,6 juta, jadi arus kas kami seharusnya tidak lagi minus. Sesuai prinsipku membeli saat murah, Rp80 juta deposito yang bunganya makin kecil karena BI-Rate tinggal 5% kucairkan, dan uang baru lebih banyak kuarahkan ke saham. Lamaranku ke DJP tahun lalu nyaris berhasil, peringkat 11 dari 98, jadi tahun ini aku mencoba lagi. Kursinya empat dan pelamarnya lebih sedikit. Remote engineer itu menggiurkan, tapi status PNS tetap jangkarku. Kami sudah bertahun-tahun tidak liburan. Sekarang ada dua penghasilan, jadi tahun ini aku ingin mengajak Nadia dan anak-anak liburan domestik sekali. Rumah kecil ini masih kami pertahankan karena cicilannya sangat murah."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 5,
+    "jaringan": 7,
+    "istirahat_keluarga": 31,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 20,
+      "rdpt": 0,
+      "saham": 35,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 30
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun lalu cukup berat. Dengan Nadia tidak bekerja, pengeluaran kami lebih besar sekitar Rp40 juta daripada pemasukan, dan IHSG jatuh 22%, jadi kekayaan kami turun ke Rp1,73 miliar. Tapi kabar baiknya, Nadia sekarang bekerja lagi dengan gaji Rp29,2 juta, hampir sama dengan gajiku. Dengan dua penghasilan, arus kas kami akan surplus besar lagi. Sisa KPR tinggal Rp140 juta. Separuh surplus tahun lalu sudah mempercepat pelunasannya, dan aku tetap menyisihkan 30% uang baru untuk melunasinya. Sesuai prinsipku sejak dulu, saat saham jatuh aku membeli, bukan menjual, jadi porsi saham untuk uang baru kunaikkan ke 35%. Porsi saham sekarang sekitar 29% dari kekayaan, masih wajar. Emas tidak kutambah. Dana darurat enam bulan tetap kujaga, karena pekerjaan Nadia sudah dua kali hilang. Aku tetap PNS dan tidak melamar ke mana pun. Hidupku sudah tenang dan stresku rendah, dan aku tidak mau mempertaruhkannya. Kiriman untuk orang tua tetap, dan liburan domestik bersama anak-anak tetap kami jalankan."
+}

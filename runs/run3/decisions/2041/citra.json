@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 15,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 22,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2500000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kekayaanku menembus Rp1 miliar. Rasanya tidak percaya, mengingat sepuluh tahun lalu aku menganggur dan minder di rumah orang tua. Gajiku Rp29,8 juta, stresku rendah, dan aku bahagia. Liburan ke Asia Tenggara tahun lalu menyenangkan, tapi biayanya Rp14 juta, jadi tahun ini cukup liburan domestik saja. Bitcoin anjlok 62%, dan aku lega tidak pernah ikut-ikutan membelinya. Kalau dipikir-pikir, tidak ada lowongan yang lebih baik daripada posisiku di DJP, jadi aku bertahan dan fokus menunggu promosi berikutnya. Karena umurku bertambah dan asetku makin besar, aku mulai ambil asuransi kesehatan swasta sebagai perlindungan. Ayah dan Ibu makin tua, jadi kirimanku kunaikkan ke Rp2,5 juta. Jaringanku sudah luas, tapi aku masih lajang. Aku tetap membuka hati dan tidak memaksakan diri. Alokasi investasi tidak kuubah karena sudah seimbang."
+}

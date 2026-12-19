@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 54,
+    "belajar_skill": 8,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 35,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kami sudah pindah ke rumah baru di pusat kabupaten. Rumahnya lebih lega, dekat kantor dan sekolah, dan tanpa utang sepeser pun. Rumah FLPP terjual dan KPR-nya lunas. Tapi tahun ini juga mengingatkanku bahwa hidup bisa berubah mendadak: aku sakit berat di bulan kesepuluh. Biayanya Rp239 juta, dan untungnya hampir semuanya ditanggung BPJS, jadi aku cuma membayar Rp10,8 juta. Kesehatanku turun dari 100 ke 82. Karena itu waktu istirahat dan keluarga kutambah, jaringan dan belajar sedikit kukurangi, dan BPJS kunaikkan ke kelas 1. Asuransi swasta tetap kupertahankan. Anak-anak masih kecil, dan aku harus sehat untuk mereka. Karierku tetap di PNS PU yang tenang dan tanpa lembur. Ini bukan saatnya mengejar gaji tambang. IHSG naik 40%, dan saham sekarang jadi porsi terbesar kekayaan kami. Aku tidak menjualnya, tapi uang baru lebih banyak kuarahkan ke SBN dan deposito supaya tetap seimbang. Kekayaan kami sudah Rp2 miliar, dan aku bersyukur."
+}

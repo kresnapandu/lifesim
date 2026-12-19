@@ -1,0 +1,70 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 5,
+    "jaringan": 7,
+    "istirahat_keluarga": 31,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 0,
+      "bitcoin": 0,
+      "pelunasan_utang": 50
+    },
+    "jual": {
+      "emas": 40
+    },
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Kami sudah pindah ke rumah kecil di zona pusat. Anak-anak senang punya kamar lebih lega, dan aku tidak lagi cemas tiap musim hujan. Tapi Nadia kehilangan pekerjaan lagi, jadi sekarang gajiku Rp29 juta satu-satunya penghasilan kami. Aku tidak panik. Kekayaan kami Rp1,86 miliar, dan gajiku masih cukup menutup biaya hidup sekitar Rp21 juta sebulan plus kiriman untuk orang tua. Utang yang tersisa adalah KPR syariah Rp198 juta dengan margin 9%. Melunasinya sama saja dengan mendapat imbal hasil pasti 9%, lebih tinggi dari SBN. Emas naik 25% tahun lalu, jadi 40% emas kujual dan separuh uang baru kuarahkan untuk melunasi KPR lebih cepat. Dana darurat enam bulan tetap kujaga karena kami sekarang bergantung pada satu penghasilan. IHSG turun 10%, jadi porsi saham untuk uang baru tetap kucicil sesuai prinsip membeli saat murah. Aku tetap PNS dan tidak melamar ke mana pun. Kiriman untuk orang tua tetap, dan liburan domestik sekali tetap kami jalankan karena anak-anak butuh momen bersama."
+}

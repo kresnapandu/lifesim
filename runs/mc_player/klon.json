@@ -356,7 +356,7 @@
  "run2": {
   "andi": {
    "nama": "klon-run2-andi",
-   "rasio_hidup": 0.85,
+   "rasio_hidup": 0.65,
    "alokasi": {
     "deposito": 7,
     "sbn": 45,

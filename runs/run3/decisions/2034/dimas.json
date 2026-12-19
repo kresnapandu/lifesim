@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 14,
+    "bahasa_inggris": 5,
+    "sampingan": 0,
+    "jaringan": 11,
+    "istirahat_keluarga": 12,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 25,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": true,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 750000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun pertama tinggal di rumah sendiri. Rumahnya kecil, tapi pulang kerja ke tempat milik sendiri itu rasanya lain. Cicilannya Rp1,1 juta dengan bunga tetap 5%, ringan sekali dibanding gajiku sekarang, Rp16,3 juta. Kekayaanku naik ke Rp359 juta, sebagian karena emas yang ikut melindungi dari rupiah yang sudah hampir Rp60 ribu per dolar. Grup alumni bikin aku merenung: Bunga, Eka, dan Fajar menganggur, padahal Fajar sudah menikah. Stabilitas PNS ternyata sangat berharga. Karena itu aku tidak melamar ke mana-mana, termasuk lowongan tambang yang gajinya lebih besar tapi tidak pasti. KPR tidak kupercepat, karena bunga 5% masih kalah dari deposito dan SBN. Tahun ini aku mau sedikit lebih menikmati hidup. Hiburan kunaikkan, sesekali liburan domestik, dan waktu bersosialisasi kutambah, supaya kebahagiaanku terjaga dan peluang bertemu pasangan lebih besar. Belajar skill jalan terus, karena sertifikat dan portofolioku masih kosong."
+}

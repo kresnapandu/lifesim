@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 5,
+    "jaringan": 7,
+    "istirahat_keluarga": 31,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 4200000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini aku naik jabatan jadi Analis Ahli Madya dengan gaji Rp27,1 juta. Lamaran ke DJP gagal lagi, tapi tidak apa-apa: posisi itu sekarang malah di bawah jabatanku, jadi aku berhenti mengejarnya. Nadia bekerja, arus kas kami akhirnya surplus lagi, dan liburan domestik kemarin membuat anak-anak sangat senang. IHSG naik 40%, membuktikan bahwa membeli saat jatuh tahun lalu memang benar. Sekarang saham sudah sekitar 41% dari kekayaan, jadi seperti biasa 15% kujual. Alokasi uang baru kukembalikan ke pola seimbang yang lebih berat ke SBN dan deposito. Rumah subsidi kami mulai terasa sempit untuk dua anak yang tumbuh, dan banjir dua tahun lalu masih kuingat. Tapi cicilannya Rp1,2 juta dengan bunga 5% tetap, terlalu murah untuk dilepas terburu-buru. Tahun ini aku dan Nadia akan menghitung dengan tenang pilihan rumah kecil di zona pusat, lalu memutuskannya tahun depan. Kiriman untuk orang tua tetap, dan sedekah kunaikkan ke 2% sebagai syukur."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 40,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 10,
+    "jaringan": 10,
+    "istirahat_keluarga": 24,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2041-1066"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "hemat",
+    "transport": "umum",
+    "hiburan": "hemat",
+    "liburan": "tidak",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 15,
+      "deposito": 15,
+      "sbn": 25,
+      "rdpt": 15,
+      "saham": 20,
+      "emas": 10,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak pertama kami lahir! Rasanya semua ketakutan tahun-tahun lalu terbayar ketika aku menggendongnya. Kariku juga pulih: aku diterima sebagai UI/UX Designer, peringkat satu dari sepuluh, dan gajiku sekarang Rp18,1 juta. Kekayaan kami Rp950 juta. Tapi tahun lalu uang masuk dan pengeluaran hampir impas, dan dengan bayi biaya hidup pasti naik. Jadi aku kembali mengencangkan ikat pinggang: hiburan hemat dan liburan ditunda dulu. Toh dengan bayi kecil kami juga belum bisa ke mana-mana. Waktu untuk keluarga kutambah banyak karena tahun pertama anak tidak akan terulang. Freelance dan jaringan kukurangi supaya aku tidak kelelahan. Tahun ini aku hanya melamar satu posisi, Graphic Designer (+AI) di Jakarta, karena gajinya lebih tinggi. Kalau gagal pun tidak apa-apa; posisiku sekarang jenjangnya jelas menuju Product Designer. Kami belum mau anak kedua dulu. Investasi tetap seimbang, dan SBN serta deposito tetap jadi bantalan."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 45,
+    "belajar_skill": 12,
+    "bahasa_inggris": 4,
+    "sampingan": 13,
+    "jaringan": 5,
+    "istirahat_keluarga": 21,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": ["L2042-1006", "L2042-1009"],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "jakarta",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 3,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 15,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 25,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 15},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini penuh kejutan. Akhirnya aku diterima sebagai Mid Engineer di startup Jakarta dengan peringkat satu, dan gajiku melonjak ke Rp51 juta. Rumah kami juga sudah lunas, jadi kami benar-benar bebas utang. Kekayaan kami menembus Rp2,1 miliar, terutama karena IHSG naik 41%. Di sisi lain Sari kehilangan pekerjaan. Dia agak sedih, tapi aku bilang tidak apa-apa. Penghasilanku cukup untuk kami berempat, dan dia bisa istirahat atau mencari yang cocok tanpa terburu-buru. Karena KPR sudah lunas, porsi pelunasan utang kualihkan ke SBN dan deposito, sebagai dana pendidikan anak yang aman. Saham sekarang hampir 30% kekayaan setelah naik besar, jadi 15% kujual untuk menyeimbangkan. Di karier, pengalamanku sudah sembilan tahun. Aku mencoba senior engineer bank Jakarta yang pesaingnya cuma sembilan, dan senior startup sebagai percobaan. Kalau gagal pun aku tetap tenang. Gaya hidup tidak kuubah, dan kiriman ke ortu kunaikkan jadi Rp2 juta karena mereka makin tua."
+}

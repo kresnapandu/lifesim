@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 12,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 4,
+    "istirahat_keluarga": 18,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pinggiran"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 20,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": true,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 1000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 30 sekarang. Anak kami sudah dua tahun, lucu dan sehat, dan kebahagiaanku naik lagi ke 83. Gajiku di puskesmas Rp21,8 juta, Yoga Rp11 juta, dan kekayaan kami Rp652 juta. Rasanya tenang sekali dibanding masa-masa aku harus menjual aset demi menutup kas. Berita soal AI yang memangkas pekerjaan dan perusahaan yang menahan rekrutmen membuatku makin bersyukur jadi dokter PNS. Kami sepakat jarak tiga tahun antar-anak itu ideal, jadi tahun ini kami mulai mencoba punya anak kedua. Pekerjaanku stabil, ART membantu, dan dana darurat cukup. Rumah kecil kami tetap kami pertahankan karena cicilannya ringan dengan bunga tetap 5%. PPDS belum kuambil, karena keluarga masih butuh aku di rumah, tapi waktu belajar klinis sedikit kutambah supaya kelak aku siap. Dengan BI-Rate naik ke 7%, porsi SBN kunaikkan, saham sedikit kutambah untuk jangka panjang, dan kas berlebih kukurangi."
+}

@@ -1,0 +1,68 @@
+{
+  "waktu": {
+    "kerja_utama": 54,
+    "belajar_skill": 8,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 5,
+    "istirahat_keluarga": 30,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": false,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 9,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 30,
+      "sbn": 40,
+      "rdpt": 0,
+      "saham": 10,
+      "emas": 15,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {"saham": 25},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2800000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Tahun ini dua kabar datang bersamaan: Rani kehilangan pekerjaan, dan ayah-ibu sudah pensiun sehingga butuh bantuan rutin sekitar Rp2,7 juta sebulan. Sekarang rumah tangga kami hanya bertumpu pada gajiku, Rp38,1 juta. Untungnya kami tidak punya utang dan kekayaan kami Rp2,56 miliar. Kiriman untuk orang tua kunaikkan jadi Rp2,8 juta, karena merekalah yang dulu membiayai kuliahku. Rani sekarang di rumah dan anak-anak sudah sekolah, jadi kami sepakat berhenti memakai ART untuk menghemat. Dana darurat kunaikkan ke 9 bulan karena penghasilan kami tinggal satu sumber. Anggaran infrastruktur dipangkas lagi dan kontraktor mengurangi pegawai, jadi kursi PNS-ku makin berharga, dan aku tidak melamar ke mana pun. IHSG naik 57% sehingga saham sudah hampir 40% kekayaan kami. Seperempatnya kujual untuk mengunci keuntungan dan memindahkannya ke SBN dan deposito, supaya portofolio kembali seimbang dan lebih tahan guncangan. Kesehatanku belum pulih penuh, jadi waktu istirahat dan keluarga tetap kujaga."
+}

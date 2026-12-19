@@ -1,0 +1,82 @@
+{
+  "waktu": {
+    "kerja_utama": 55,
+    "belajar_skill": 9,
+    "bahasa_inggris": 3,
+    "sampingan": 0,
+    "jaringan": 6,
+    "istirahat_keluarga": 27,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true
+  },
+  "tempat_tinggal": {
+    "kota": "daerah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "umum",
+    "hiburan": "nyaman",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": true,
+    "bpjs_kelas": 2,
+    "zakat": true,
+    "sedekah_persen": 2.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 25,
+      "sbn": 30,
+      "rdpt": 0,
+      "saham": 20,
+      "emas": 20,
+      "bitcoin": 0,
+      "pelunasan_utang": 0
+    },
+    "jual": {
+      "deposito": 300000000
+    },
+    "beli": [
+      {
+        "jenis": "rumah",
+        "tipe": "rumah_kecil",
+        "kota": "daerah",
+        "zona": "pusat",
+        "kondisi": "baru",
+        "dp_persen": 100,
+        "tenor": 0,
+        "dihuni": true,
+        "syariah": false
+      }
+    ],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [1],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 2000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Anak-anak sudah lima dan tiga tahun, dan rumah FLPP kami mulai terasa sesak. Tahun lalu aku sudah berniat mencari rumah yang lebih besar, dan tahun ini aku dan Rani memutuskan pindah. Kami membeli rumah kecil baru di zona pusat kabupaten secara tunai, dari kas dan sebagian deposito. Jadi kami tidak berutang, dekat ke kantor dan sekolah, dan tidak perlu KPR komersial yang nanti bunganya mengambang sampai 11%. Rumah FLPP kami jual, karena aturannya tidak boleh disewakan dan subsidinya akan dicabut kalau rumahnya kosong. Hasil penjualannya cukup untuk melunasi sisa KPR. Rumah pertama itu sudah berjasa besar bagi kami. Di sisi lain, IHSG turun 28%. Aku tidak panik, malah porsi saham untuk uang baru kunaikkan sedikit karena harganya sedang murah. Bitcoin naik tiga kali lipat, tapi aku tetap tidak ikut. Karierku tetap di PNS PU: stres 7, kesehatan 100, dan keluarga utuh. Lowongan remote dan tambang memang menggiurkan, tapi portofolioku nol dan aku tidak mau mempertaruhkan ketenangan ini."
+}

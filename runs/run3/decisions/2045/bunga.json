@@ -1,0 +1,69 @@
+{
+  "waktu": {
+    "kerja_utama": 58,
+    "belajar_skill": 10,
+    "bahasa_inggris": 6,
+    "sampingan": 2,
+    "jaringan": 4,
+    "istirahat_keluarga": 20,
+    "lembur": 0
+  },
+  "karier": {
+    "lamar": [],
+    "resign": false,
+    "studi_lanjut": null,
+    "magang": false,
+    "mulai_usaha": null,
+    "tutup_usaha": false,
+    "cari_kerja_otomatis": true,
+    "internsip_lokasi": "jawa"
+  },
+  "tempat_tinggal": {
+    "kota": "kota_menengah",
+    "hunian": "rumah_sendiri",
+    "zona": "pusat"
+  },
+  "gaya_hidup": "hemat",
+  "pengeluaran": {
+    "makan": "nyaman",
+    "transport": "motor",
+    "hiburan": "hemat",
+    "liburan": "domestik",
+    "mudik": true,
+    "art": true,
+    "asuransi_swasta": false,
+    "bpjs_kelas": 1,
+    "zakat": true,
+    "sedekah_persen": 1.0
+  },
+  "keuangan": {
+    "dana_darurat_bulan": 6,
+    "alokasi_sisa": {
+      "tunai": 5,
+      "deposito": 10,
+      "sbn": 15,
+      "rdpt": 0,
+      "saham": 15,
+      "emas": 5,
+      "bitcoin": 0,
+      "pelunasan_utang": 50
+    },
+    "jual": {"saham": 20},
+    "beli": [],
+    "pinjam": {
+      "kta": 0
+    },
+    "jual_rumah": [],
+    "refinance_kpr": [],
+    "renovasi": null
+  },
+  "hidup": {
+    "cari_pasangan": false,
+    "menikah": null,
+    "coba_anak": false,
+    "sekolah_anak": "negeri",
+    "bantu_ortu_per_bulan": 5000000,
+    "bayar_biaya_ortu": false
+  },
+  "jurnal": "Umurku 36. Hidup kami tetap tenang: gajiku naik ke Rp33,5 juta, Yoga Rp13,5 juta, anak-anak sehat di sekolah negeri, dan kekayaan kami sekarang Rp1,42 miliar, sebagian besar karena IHSG melonjak 57%. Stres 11, kebahagiaan 89. Aku bersyukur dulu tidak panik saat pasar jatuh. Tapi aku juga belajar bahwa kenaikan sebesar ini tidak selalu bertahan, dan sahamku sekarang Rp334 juta, porsi yang terlalu besar untuk orang yang mengutamakan rasa aman. Jadi aku mengambil sebagian untung: 20% saham kujual, dan porsi pelunasan KPR kunaikkan ke 50% sisa uang. Margin KPR-ku tetap 9%, jauh di atas bunga deposito dan SBN saat BI-Rate 4,25%, jadi melunasinya adalah 'imbal hasil' pasti. Sisa utang Rp218 juta, dan aku ingin rumah ini lunas dalam satu-dua tahun lagi, jauh sebelum si sulung masuk SMP. Lowongan Jakarta dan RS swasta tetap tidak kulirik; stabilitas, waktu untuk anak, dan dekat dengan Ayah Ibu lebih berharga. Kiriman Rp5 juta untuk mereka tetap jalan."
+}
