@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 17,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 17,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 35,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 35,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun menikah dengan Rani dan tinggal di rumah sendiri. Rasanya bahagia, tapi laporan keuangan membuatku tersentak. Pernikahan dan DP rumah menghabiskan hampir semua investasiku. Aku bahkan enam kali terpaksa menjual aset dan dua kali memakai kartu kredit berbunga 21%. Sekarang tinggal kas Rp34 juta, tanpa deposito, SBN, atau saham. Aku sampai ketinggalan kenaikan IHSG 51%. Pelajarannya jelas: pengeluaran rutin kami terlalu besar. Makan saja Rp9 juta sebulan. Tahun ini aku dan Rani sepakat berhemat. Makan dan hiburan kembali ke hemat, tapi liburan domestik dan mudik tetap jalan supaya kami tidak stres. Prioritas pertama membangun lagi dana darurat 6 bulan, baru setelah itu investasi yang lebih banyak di deposito dan SBN. Aku tidak mau mengejar saham yang sudah naik tinggi. Lowongan tambang dan supervisor Jakarta memang menggoda, tapi Rani bekerja di sini, rumah kami di sini, dan karier sales-ku sedang naik. Jadi aku tidak melamar ke mana pun. Soal anak, kami tunda setahun lagi sampai keuangan kembali kokoh. Kiriman untuk orang tua tetap Rp1,5 juta."
+  "journal": "A year married to Rani and living in our own house. I feel happy, but the financial report startled me. The wedding and the house down payment consumed almost all my investments. I was even forced to sell assets six times and used a 21% interest credit card twice. Now only Rp34 million in cash remains, with no time deposits, government bonds (SBN), or stocks. I even missed the 51% rise in the IHSG. The lesson is clear: our routine spending is too large. Food alone is Rp9 million a month. This year Rani and I agreed to economize. Food and entertainment go back to frugal, but domestic vacations and the homecoming trip (mudik) continue so we don't get stressed. First priority is rebuilding the 6-month emergency fund, and only then investing more in time deposits and government bonds. I don't want to chase stocks that have already risen so high. The mining and Jakarta supervisor openings are tempting, but Rani works here, our house is here, and my sales career is on the rise. So I'm not applying anywhere. On children, we're putting it off another year until our finances are solid again. The remittance to my parents stays at Rp1.5 million."
 }

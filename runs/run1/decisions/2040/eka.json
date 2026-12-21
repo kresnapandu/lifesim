@@ -1,69 +1,81 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 20
+      "debt_repayment": 20
     },
-    "jual": {},
-    "beli": [
-      {"jenis": "apartemen", "tipe": "apartemen_2br", "kota": "jakarta", "zona": "pusat", "kondisi": "baru", "dp_persen": 50, "tenor": 10, "dihuni": true, "syariah": true}
+    "sell": {},
+    "buy": [
+      {
+        "kind": "apartment",
+        "type": "apartment_2br",
+        "city": "jakarta",
+        "zone": "center",
+        "condition": "new",
+        "down_payment_percent": 50,
+        "tenor": 10,
+        "occupy": true,
+        "sharia": true
+      }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [1],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [
+      1
+    ],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku resmi menikah dengan Arif. Kebahagiaanku belum pernah setinggi ini. Pasar juga sangat baik: IHSG naik 41%, dan kekayaan bersih kami sekarang Rp2,37 miliar. Biaya resepsi cukup besar, tapi aku tidak menyesal. Studio kami terasa sempit untuk berdua, apalagi kami sepakat ingin mulai punya anak tahun ini. Karena itu kami membeli apartemen 2BR di pusat Jakarta seharga Rp904 juta, dekat kantor supaya aku tetap punya waktu untuk keluarga meski jam kerja law firm panjang. Aku sengaja memilih apartemen di pusat, bukan rumah di pinggiran yang rawan banjir dan macet. DP-nya 50% dengan KPR syariah tetap 10 tahun supaya cicilannya ringan dan pasti. Studio lama kujual. Hasil sewanya cuma sekitar 3,5%, sedangkan margin KPR-ku 9%, jadi lebih masuk akal dipakai untuk menutup utang. Karierku tidak kuubah karena posisi Senior Associate sudah lebih baik dari semua lowongan. Kiriman untuk Ayah dan Ibu tetap Rp4 juta."
+  "journal": "I officially married Arif. My happiness has never been this high. The market is also very good: the IHSG rose 41%, and our net worth is now Rp2.37 billion. The reception cost quite a lot, but I don't regret it. Our studio feels cramped for two, especially since we agreed we want to start having children this year. So we bought a 2-bedroom apartment in central Jakarta for Rp904 million, close to the office so I still have time for family even with a law firm's long hours. I deliberately chose an apartment in the center rather than a house on the outskirts that's prone to flooding and traffic. The down payment is 50% with a fixed 10-year sharia mortgage (KPR) so the installment is light and certain. I sold the old studio. Its rental yield was only about 3.5%, while my mortgage margin is 9%, so it made more sense to use the money to pay down debt. I'm not changing my career because the Senior Associate position is already better than any opening. The remittance to Ayah and Ibu stays at Rp4 million."
 }

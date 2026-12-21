@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 10,
-    "sampingan": 7,
-    "jaringan": 12,
-    "istirahat_keluarga": 6,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 10,
+    "side_work": 7,
+    "networking": 12,
+    "rest_family": 6,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Magang tiga bulan kemarin membuka mata. Ternyata berdiri di depan kelas jauh lebih sulit daripada teori di kampus, tapi aku menikmatinya. Kekayaanku naik ke Rp45 juta, lebih dari yang kubayangkan untuk anak kos. Ini tahun terakhir kuliah normal, jadi targetku jelas: skripsi selesai tepat waktu dan IPK dijaga. Aku ambil magang lagi supaya punya pengalaman nyata waktu melamar nanti, dan waktu untuk jaringan kutambah, terutama dosen pembimbing, guru pamong, dan pengelola bimbel, karena lowongan guru sering lewat kenalan. Inflasi 7% dan rupiah terus melemah, tapi bunga deposito dan SBN tinggi. Jadi alokasiku tetap: aman di pendapatan tetap, emas sebagai pelindung, dan saham sedikit untuk jangka panjang. Aku masih hidup hemat, karena sebentar lagi uang saku dari orang tua berhenti."
+  "journal": "The three-month internship the other day opened my eyes. Standing in front of a class turned out to be far harder than the theory on campus, but I enjoyed it. My wealth rose to Rp45 million, more than I imagined for a boarding-room (kos) kid. This is the last year of regular college, so my target is clear: finish the thesis on time and protect my GPA. I'm taking another internship so I have real experience when I apply, and I'm adding networking time, especially with my thesis supervisor, mentor teachers, and tutoring-center managers, because teaching openings often come through acquaintances. Inflation is 7% and the rupiah keeps weakening, but time deposit and government bond (SBN) rates are high. So my allocation stays: safe in fixed income, gold as a hedge, and a little in stocks for the long term. I'm still living frugally, because soon my parents' allowance stops."
 }

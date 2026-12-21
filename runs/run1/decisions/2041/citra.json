@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2041-1035"],
+  "career": {
+    "apply": [
+      "L2041-1035"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 15
+      "debt_repayment": 15
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku naik jabatan jadi Supervisor di Big 4, gajiku sekarang Rp69,7 juta. Kekayaan kami Rp2,44 miliar, anak-anak sehat, dan kebahagiaanku tetap 96. Lamaran Finance Manager gagal lagi, tapi peringkatku naik dari 12 ke 10. Jadi aku melamar sekali lagi, cukup posisi itu saja. Kalau gagal pun, jabatan baruku sudah sangat baik. Ekonomi tenang: inflasi cuma 0,7% dan BI-Rate 3,75%. Artinya bunga tetap 5% KPR rumah FLPP sekarang lebih mahal dari imbal hasil deposito, padahal dulu justru murah sekali. Karena itu sebagian tabungan baru kuarahkan untuk mencicil pelunasan KPR itu, dan porsi deposito kukurangi. Emas turun 14%, tapi aku tidak mengubah apa pun karena emas tetap penyeimbang. Saham tetap 20% dari tabungan baru, tidak kutambah, karena porsinya sudah hampir separuh aset keuangan. Gaya hidup tidak kuubah. Kami sudah nyaman, dan aku tidak mau gaya hidup naik hanya karena gaji naik. Aku tetap memberi waktu untuk keluarga, karena anak-anak cepat sekali besar."
+  "journal": "I was promoted to Supervisor at a Big 4 firm, and my salary is now Rp69.7 million. Our wealth is Rp2.44 billion, the children are healthy, and my happiness is still 96. The Finance Manager application failed again, but my ranking rose from 12th to 10th. So I'm applying one more time, just that position. Even if it fails, my new title is already very good. The economy is calm: inflation is only 0.7% and the BI rate is 3.75%. That means the fixed 5% interest on the FLPP house mortgage (KPR) is now more expensive than time deposit yields, even though it used to be very cheap. So I'm directing part of my new savings toward paying that mortgage down, and reducing my time deposit share. Gold fell 14%, but I'm not changing anything because gold remains a counterweight. Stocks stay at 20% of new savings, not increased, because their share is already nearly half of financial assets. I'm not changing my lifestyle. We're comfortable, and I don't want my lifestyle to rise just because my salary rose. I'm still giving time to family, because the kids grow up so fast."
 }

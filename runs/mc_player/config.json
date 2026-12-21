@@ -206,24 +206,24 @@
    "seed": 2027,
    "rules": {
     "auto_search_rooted_from_turn": 14,
-    "flpp_wajib_huni_from_turn": 99,
-    "bahagia_plafon_lunak_from_turn": 99,
-    "pasangan_luar_kota_from_turn": 99,
-    "pinjol_kebijakan_from_turn": 99
+    "flpp_must_occupy_from_turn": 99,
+    "happiness_soft_cap_from_turn": 99,
+    "partner_away_from_turn": 99,
+    "online_loan_policy_from_turn": 99
    }
   },
   "run2": {
    "seed": 1030,
    "rules": {
-    "pasangan_luar_kota_from_turn": 99,
-    "pinjol_kebijakan_from_turn": 99
+    "partner_away_from_turn": 99,
+    "online_loan_policy_from_turn": 99
    }
   },
   "run3": {
    "seed": 1045,
    "rules": {
-    "pasangan_luar_kota_from_turn": 99,
-    "pinjol_kebijakan_from_turn": 99
+    "partner_away_from_turn": 99,
+    "online_loan_policy_from_turn": 99
    }
   }
  }

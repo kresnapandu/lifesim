@@ -1,67 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 14,
-    "jaringan": 10,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 14,
+    "networking": 10,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2041-1007", "L2041-1014", "L2041-1012"],
+  "career": {
+    "apply": [
+      "L2041-1007",
+      "L2041-1014",
+      "L2041-1012"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 60,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 60,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 25},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 25
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 32 dan kekayaanku hampir Rp2 miliar. IHSG naik 78% dalam setahun, dan jujur saja itu membuatku lebih waspada daripada gembira. Saham sekarang lebih dari separuh hartaku, padahal aku masih ingat bagaimana IHSG jatuh berkali-kali waktu aku kuliah. Jadi tahun ini aku ambil untung lebih besar: jual seperempat saham dan uang baru kuarahkan lebih banyak ke SBN. Lamaran Remote Engineer kemarin berakhir di peringkat 37 dari 38, tamparan yang jelas bahwa portofolioku yang cuma 40 belum cukup untuk pasar global. Tahun ini prioritasku realistis: Senior Engineer bank Jakarta yang pesaingnya sedikit dan gajinya bisa lebih tinggi, lalu remote dan startup sebagai percobaan. Waktu sampingan kutambah untuk proyek nyata. Kiriman ke ibu kunaikkan jadi Rp2 jt; ayah-ibu makin tua dan aku mampu. Gita masih menganggur, semoga dia cepat bangkit. Semua temanku sudah berkeluarga, dan aku masih berharap bertemu seseorang."
+  "journal": "I'm 32 and my wealth is almost Rp2 billion. The IHSG (Jakarta Composite Index) rose 78% in a year, and honestly that makes me more wary than glad. Stocks are now more than half my assets, though I still remember how the IHSG fell many times when I was in college. So this year I took bigger profits: sold a quarter of my stocks and directed new money more into government bonds (SBN). Last year's Remote Engineer application ended at rank 37 of 38, a clear slap that my portfolio of only 40 isn't enough for the global market. This year my priorities are realistic: Senior Engineer at a Jakarta bank with few competitors and potentially higher pay, then remote and startup as trials. I added side-work time for real projects. I raised my remittance to my mother to Rp2 mn; Dad and Mom are getting older and I can afford it. Gita is still unemployed, I hope she bounces back soon. All my friends have families, and I still hope to meet someone."
 }

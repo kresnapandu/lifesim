@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 8,
-    "sampingan": 5,
-    "jaringan": 7,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 8,
+    "side_work": 5,
+    "networking": 7,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 5,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 5,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku diterima sebagai Junior Engineer di perusahaan korporat/bank di Jakarta, gajinya sekarang Rp17,9 juta. Rasanya lega sekali setelah lebih dari setahun ditolak di mana-mana. Tapi hidup di Jakarta mahal. Pengeluaranku naik jadi Rp100 juta setahun, stres naik, dan kebahagiaanku turun. Kos murah tanpa AC dengan kamar mandi luar bikin aku susah istirahat setelah kerja, jadi aku pindah ke kos AC. Itu biaya yang pantas untuk kesehatan dan produktivitas. Tahun ini fokus utamaku bekerja dengan baik dan mengumpulkan pengalaman, karena pengalaman kerjalah yang dulu membuatku kalah. Sampingan kukurangi dan belajar skill tetap jalan. Aku belum melamar ke tempat lain dulu. Kiriman ke orang tua kunaikkan jadi Rp1 juta. Rumah belum: KPR mengambang 21% terlalu berisiko. Dana darurat cukup lima bulan karena sekarang penghasilanku tetap. Sisanya ke SBN dan saham yang sedang murah."
+  "journal": "I was finally accepted as a Junior Engineer at a corporation/bank in Jakarta, with a salary now of Rp17.9 million. I feel so relieved after more than a year of being rejected everywhere. But life in Jakarta is expensive. My spending rose to Rp100 million a year, stress is up, and my happiness has dropped. A cheap boarding room (kos) without AC and with a shared bathroom made it hard to rest after work, so I moved to an air-conditioned kos. That's a worthwhile cost for health and productivity. My main focus this year is doing my job well and gathering experience, because lack of work experience is what made me lose out before. I'm cutting back on side work, while skill learning continues. I'm not applying elsewhere yet. I raised my remittance to my parents to Rp1 million. No house yet: a floating-rate mortgage (KPR) at 21% is too risky. My emergency fund covers five months since my income is now steady. The rest goes into government bonds (SBN) and stocks that are cheap right now."
 }

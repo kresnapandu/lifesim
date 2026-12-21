@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 17,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 0,
+    "networking": 17,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1030", "L2036-1025", "L2036-1029", "L2036-1036"],
+  "career": {
+    "apply": [
+      "L2036-1030",
+      "L2036-1025",
+      "L2036-1029",
+      "L2036-1036"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 35,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 35,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya dua mimpi terwujud sekaligus: aku diterima sebagai Associate di KAP Big 4 di kotaku sendiri, dan aku lulus CPA. Gajiku sekarang Rp12,1 juta dan kekayaanku sudah Rp323 juta. Rasanya bangga, apalagi kalau ingat setahun menganggur dulu. Tapi aku tidak mau berpuas diri. Dengan CPA dan pengalaman 3,7 tahun, aku melamar Senior Accountant di kotaku sebagai prioritas karena gajinya bisa lebih tinggi dan aku tetap dekat Ayah dan Ibu. Senior Associate Big 4 Jakarta dan Senior Accountant Jakarta kucoba juga karena pelamarnya sedikit, lalu Pemeriksa DJP Jakarta yang kursinya lima. Kalau tidak dapat, aku tetap senang bertahan di Big 4 dan menunggu promosi. IHSG naik 46%, tapi aku tidak mau mengejar harga, jadi alokasiku tetap seimbang. Karena gajiku naik, kiriman untuk orang tua kunaikkan ke Rp750 ribu. Waktu untuk jaringan sedikit kutambah, dan aku masih berharap bertemu seseorang yang tepat."
+  "journal": "Finally two dreams came true at once: I was accepted as an Associate at a Big 4 accounting firm (KAP) in my own city, and I passed the CPA. My salary is now Rp12.1 million and my wealth is already Rp323 million. I feel proud, especially remembering the year of unemployment. But I don't want to be complacent. With the CPA and 3.7 years of experience, I'm applying for Senior Accountant in my city as the priority because the salary can be higher and I stay close to Ayah and Ibu. I'm also trying Senior Associate at Big 4 in Jakarta and Senior Accountant in Jakarta because they have few applicants, then Examiner at the DJP in Jakarta with five seats. If I don't get in, I'm happy to stay at Big 4 and wait for a promotion. The IHSG (Jakarta Composite Index) rose 46%, but I don't want to chase prices, so my allocation stays balanced. Because my salary rose, I raised the remittance to my parents to Rp750 thousand. I added a little networking time, and I'm still hoping to meet the right someone."
 }

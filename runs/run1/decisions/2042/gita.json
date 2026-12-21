@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 46,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 13,
-    "jaringan": 12,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 46,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 13,
+    "networking": 12,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1096", "L2042-1090"],
+  "career": {
+    "apply": [
+      "L2042-1096",
+      "L2042-1090"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 20,
-      "rdpt": 10,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 20,
+      "fixed_income": 10,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku merasakan sendiri apa yang dulu menimpa Arif dan Fajar. Di bulan kedua aku kena PHK dari posisi Senior Product Designer. Rasanya seperti jatuh, apalagi aku satu-satunya pencari nafkah. Untung dana darurat 9 bulan yang kujaga selama ini benar-benar menyelamatkan kami. Pesangon dan JHT cukup untuk melunasi KPR, jadi apartemen kami sekarang bebas utang. Di bulan kesembilan aku diterima sebagai Graphic Designer di agensi Jakarta dengan gaji Rp31,6 juta, tidak jauh dari gaji lamaku. Aku lega, tapi stresku naik. Jadi waktu untuk keluarga dan istirahat kutambah. Aku tetap ingin kembali ke jalur produk digital, jadi aku melamar Senior Product Designer dan Senior/Art Director di Jakarta, tidak mau pindah kota. Karena KPR sudah lunas, alokasi pelunasan utang kualihkan ke investasi. IHSG jatuh 47%, jadi saham sedang murah dan porsinya kutambah untuk jangka panjang, tapi dana darurat tetap 9 bulan."
+  "journal": "This year I experienced firsthand what once happened to Arif and Fajar. In the second month I was laid off (PHK) from my Senior Product Designer position. It felt like falling, especially since I'm the sole breadwinner. Luckily the 9-month emergency fund I'd kept all along truly saved us. The severance and JHT old-age savings were enough to pay off the mortgage (KPR), so our apartment is now debt-free. In the ninth month I was accepted as a Graphic Designer at an agency in Jakarta with a salary of Rp31.6 million, not far from my old salary. I'm relieved, but my stress went up. So I added time for family and rest. I still want to return to the digital product track, so I'm applying for Senior Product Designer and Senior/Art Director in Jakarta, not wanting to move cities. Since the mortgage is paid off, I redirected the debt-repayment allocation into investments. The IHSG fell 47%, so stocks are cheap and I increased their share for the long term, but the emergency fund stays at 9 months."
 }

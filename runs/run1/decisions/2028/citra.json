@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 15,
-    "sampingan": 5,
-    "jaringan": 8,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 15,
+    "side_work": 5,
+    "networking": 8,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,35. Lumayan, tapi aku tahu aku bisa lebih baik. Untuk masuk KAP besar atau dapat beasiswa, aku butuh di atas 3,5. Ekonomi masih lesu: PDB melambat, perusahaan menahan rekrutmen, dan rupiah terus melemah. Itu membuatku makin yakin nilai dan skill harus kuat sebelum lulus. Kabar baiknya, hidup hemat ternyata berhasil. Uang masuk lebih besar dari pengeluaran dan kekayaanku naik jadi Rp15 juta. Emas naik 32%. Aku tergoda menambah porsi emas, tapi mengejar aset yang sudah naik tinggi bukan langkah rasional, jadi alokasiku tetap seimbang. Saham turun sedikit, dan aku tetap sabar karena horizonku panjang. Tahun ini kutambah waktu untuk kuliah, sedikit kukurangi waktu nongkrong dan santai, dan bahasa Inggris tetap kulatih. Stresku masih rendah, jadi aku merasa sanggup."
+  "journal": "My first year of college is done with a GPA of 3.35. Not bad, but I know I can do better. To get into a big accounting firm or win a scholarship, I need above 3.5. The economy is still sluggish: GDP is slowing, companies are holding back on hiring, and the rupiah keeps weakening. That makes me even more convinced that my grades and skills need to be strong before I graduate. The good news is that living frugally actually worked. My income is larger than my spending and my wealth has grown to Rp15 million. Gold rose 32%. I'm tempted to increase my gold share, but chasing an asset that has already risen a lot isn't a rational move, so my allocation stays balanced. Stocks fell a little, and I'm staying patient because my horizon is long. This year I'm adding time for studying, cutting back a little on hanging out and relaxing, and I'm still practicing my English. My stress is still low, so I feel capable."
 }

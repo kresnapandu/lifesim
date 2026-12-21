@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 10,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1048", "L2031-1037", "L2031-1050", "L2031-1044", "L2031-1038"],
+  "career": {
+    "apply": [
+      "L2031-1048",
+      "L2031-1037",
+      "L2031-1050",
+      "L2031-1044",
+      "L2031-1038"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 45,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 45,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku sudah lulus S1 Teknik Sipil dengan IPK 3,18, tepat empat tahun. Tapi tahun ini berat. Aku sakit parah di bulan ketujuh, dan Ayah-Ibu harus menanggung hampir Rp60 juta. Aku merasa bersalah sekali. Magang lagi-lagi ditolak, jadi aku lulus tanpa pengalaman kerja. Hampir semua teman seangkatan juga masih menganggur. Sekarang aku pulang dan tinggal bersama orang tua untuk berhemat. Tahun ini aku melamar lima posisi. Engineer tambang paling atas karena gajinya tinggi. Site engineer di Jakarta pesaingnya sedikit, lalu PNS PU, konsultan di Jakarta, dan site engineer di kota sendiri sebagai cadangan. Aku siap merantau demi pengalaman pertama. Sambil menunggu, aku buka les privat, belajar software dan bahasa Inggris, dan lebih banyak istirahat untuk memulihkan kesehatan. Walau belum bergaji, aku mau menyumbang Rp500 ribu per bulan untuk rumah sebagai tanda terima kasih. Dana darurat kunaikkan jadi empat bulan."
+  "journal": "I've graduated with a bachelor's in Civil Engineering with a GPA of 3.18, exactly four years. But this year was hard. I got seriously ill in the seventh month, and Dad and Mom had to cover almost Rp60 million. I feel so guilty. My internship applications were rejected again, so I graduated with no work experience. Almost all my batchmates are still unemployed too. Now I've come home and am living with my parents to save money. This year I'm applying for five positions. Mining engineer is at the top because the pay is high. Then site engineer in Jakarta because there are few competitors, then civil servant (PNS) at the Public Works office, a consultant in Jakarta, and a site engineer in my own city as a backup. I'm ready to move away for my first experience. While waiting, I'm starting private tutoring, studying software and English, and resting more to recover my health. Even though I don't have a salary yet, I want to contribute Rp500 thousand per month to the household as a thank-you. I raised my emergency fund to four months."
 }

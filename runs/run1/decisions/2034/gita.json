@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 13,
-    "bahasa_inggris": 8,
-    "sampingan": 6,
-    "jaringan": 9,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 13,
+    "english": 8,
+    "side_work": 6,
+    "networking": 9,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1097"],
+  "career": {
+    "apply": [
+      "L2034-1097"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun yang manis. Aku naik jabatan menjadi Mid Product Designer dengan gaji Rp20,6 juta, dan kekayaanku hampir Rp289 juta. Yang paling tak terduga, aku bertemu Arif. Kami pacaran, dan aku bahagia. Laporan menanyakan apakah aku mau menikah tahun ini. Aku sayang Arif, tapi kami baru kenal sekitar setahun. Aku juga masih bingung soal pekerjaannya: catatan menyebut dia tidak bekerja, tapi info lain bilang dia bergaji Rp13 juta. Menikah adalah keputusan seumur hidup, jadi aku ingin mengenalnya lebih dalam dulu, termasuk cara dia mengatur uang dan rencana hidupnya. Mungkin tahun depan. Waktu untuk istirahat dan orang terdekat kutambah, dan aku mengizinkan diriku liburan domestik untuk pertama kalinya. Di karier, aku melamar posisi Mid Product Designer lain yang rentang gajinya lebih tinggi. Beli rumah kutunda sampai jelas apakah aku akan menikah dan tinggal di mana. Setelah emas naik terus, porsinya sedikit kuturunkan supaya portofolio tetap seimbang."
+  "journal": "A sweet year. I was promoted to Mid Product Designer with a salary of Rp20.6 million, and my wealth is almost Rp289 million. Most unexpectedly, I met Arif. We're dating, and I'm happy. The report asks whether I want to marry this year. I love Arif, but we've only known each other for about a year. I'm also still confused about his work: the notes say he isn't working, but other info says he earns Rp13 million. Marriage is a lifelong decision, so I want to know him better first, including how he handles money and his plans for life. Maybe next year. I'm adding time for rest and for those closest to me, and I'm allowing myself a domestic vacation for the first time. In my career, I'm applying for another Mid Product Designer position with a higher salary range. I'm postponing buying a house until it's clear whether I'll marry and where we'd live. Since gold keeps rising, I'm trimming its share slightly so the portfolio stays balanced."
 }

@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 6,
-    "jaringan": 5,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 6,
+    "networking": 5,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": {"rumah_id": 1, "biaya": 50000000}
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": {
+      "house_id": 1,
+      "cost": 50000000
+    }
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang dan aku bersyukur. Si sulung sudah lima tahun dan sebentar lagi masuk SD, adiknya dua tahun dan sedang lucu-lucunya. Gajiku naik jadi Rp15,4 juta, Lestari Rp9,2 juta, dan kekayaan kami hampir Rp1 miliar. Rasanya sulit dipercaya untuk keluarga guru yang dulu numpang di rumah orang tua. Menjual sebagian saham tahun lalu ternyata tepat: IHSG hanya naik 9%, sementara emas naik 26%. Alokasi tetap kubiarkan karena sudah seimbang. Satu hal yang mendesak adalah rumah FLPP kami mulai sesak untuk empat orang. Pindah ke rumah kecil berarti kehilangan bunga tetap 5% dan menanggung KPR mahal, jadi aku memilih merenovasi rumah sendiri sekitar Rp50 juta untuk menambah satu kamar anak. Uangnya ada di tabungan, tanpa utang baru. Aku tidak melamar ke mana-mana karena sudah PNS di kotaku. Waktu keluarga tetap banyak, dan kiriman Rp1 juta ke Ibu tetap jalan."
+  "journal": "This year is calm and I'm grateful. The eldest is five and will soon start elementary school, the younger is two and at the cutest age. My salary rose to Rp15.4 million, Lestari's is Rp9.2 million, and our wealth is almost Rp1 billion. It's hard to believe for a teacher family that once lived at their parents' house. Selling some stocks last year turned out right: the IHSG (Jakarta Composite Index) rose only 9%, while gold rose 26%. I'm leaving the allocation alone because it's balanced. One urgent thing is that our FLPP house is getting cramped for four people. Moving to a small house would mean losing the fixed 5% interest and taking an expensive mortgage (KPR), so I chose to renovate our own house for about Rp50 million to add a children's bedroom. The money is in savings, with no new debt. I'm not applying anywhere because I'm already a civil servant (PNS) in my city. Family time stays plentiful, and the Rp1 million remittance to Mom continues."
 }

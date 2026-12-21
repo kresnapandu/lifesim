@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 3,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 10,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 10,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya kami bebas utang. Apartemen sudah lunas, dan kekayaan bersih kami menembus Rp2 miliar. Waktu masih menganggur di rumah orang tua dulu, aku tidak pernah membayangkan angka ini. Setelah makan kembali hemat, pengeluaran turun ke Rp341 juta dan surplus kami sekitar Rp230 juta. Karena tidak ada lagi utang, porsi pelunasan kualihkan ke investasi. SBN dan reksa dana pendapatan tetap kuberi porsi besar supaya imbalnya pasti, saham kunaikkan ke 25% karena horizonku masih panjang untuk pendidikan anak dan pensiun, dan emas tetap jadi penyeimbang. IHSG turun 5% tahun lalu, tapi itu wajar dan tidak membuatku panik. Satu hadiah kecil untuk keluarga: tahun ini kami liburan ke Asia Tenggara bersama anak-anak yang sudah cukup besar untuk menikmatinya. Selebihnya tetap hemat. Ada lowongan Finance Manager, tapi aku tetap di DJP, karena stres yang rendah dan waktu bersama keluarga lebih berharga bagiku."
+  "journal": "We're finally debt-free. The apartment is paid off, and our net worth has broken Rp2 billion. When I was unemployed at my parents' house, I never imagined this number. After food went back to frugal, spending fell to Rp341 million and our surplus is about Rp230 million. Since there's no more debt, I redirected the prepayment share into investments. I gave government bonds (SBN) and fixed-income mutual funds a large share so returns are certain, raised stocks to 25% because my horizon is still long for the kids' education and retirement, and gold stays as a counterweight. The IHSG (Jakarta Composite Index) fell 5% last year, but that's normal and didn't make me panic. One small gift for the family: this year we're vacationing in Southeast Asia with the kids, who are now old enough to enjoy it. Otherwise we stay frugal. There's a Finance Manager opening, but I'm staying at DJP, because low stress and time with family are worth more to me."
 }

@@ -1,126 +1,126 @@
-# Laporan Tahunan — Dimas — Agustus 2029 (umur 20) — giliran 3/22
+# Annual Report — Dimas — August 2029 (age 20) — turn 3/22
 
-## Berita ekonomi
-Tahun lalu (2028/2029): ekonomi melambat (PDB +4,5%), inflasi 6,8%, BI-Rate 8,50%. Pasar: IHSG -36%, emas +5%, Bitcoin -70%, harga rumah -1%; rupiah sekarang ±Rp27.424/USD. Pasar keuangan bergejolak; perusahaan menahan rekrutmen dan sebagian melakukan efisiensi. Anggaran infrastruktur pemerintah dipangkas; kontraktor mengurangi proyek dan pegawai.
+## Economic news
+Last year (2028/2029): economy slowing (GDP +4.5%), inflation 6.8%, BI rate 8.50%. Markets: IHSG (Jakarta Composite Index) -36%, gold +5%, Bitcoin -70%, house prices -1%; rupiah now ±Rp27,424/USD. Financial markets were turbulent; companies held back on hiring and some cut costs. Government infrastructure budgets were cut; contractors reduced projects and staff.
 
-## Keadaanmu
-- Status: **Mahasiswa Teknik Sipil tahun ke-3**
-- Jurusan: Teknik Sipil; IPK: 3.32; pengalaman kerja: 0.0 thn; sertifikat: -
-- Tinggal di: Yogyakarta (kota kuliah), kos murah (non-AC, KM luar) (zona pinggiran); gaya hidup dasar: hemat
-- Pola pengeluaran: makan hemat, transport umum, hiburan hemat, liburan tidak, mudik ya, ART tidak, asuransi swasta tidak, BPJS mandiri kelas 3, zakat/sedekah 1.0% penghasilan
-- Keluarga: lajang
-- Atribut (0–100): skill bidang 41, jaringan 13, bahasa Inggris 48, portofolio 1, kesehatan 90, stres 18, kebahagiaan 61
+## Your situation
+- Status: **Civil Engineering student, year 3**
+- Major: Civil Engineering; GPA: 3.32; work experience: 0.0 yrs; certificates: -
+- Living in: Yogyakarta (university city), budget boarding room (kos) (no AC, outside bathroom) (outskirts zone); base lifestyle: frugal
+- Spending pattern: food frugal, transport public transit, entertainment frugal, vacation none, homecoming trip (mudik) yes, housekeeper (ART) no, private insurance no, self-paid BPJS class 3, zakat/charity 1.0% of income
+- Family: single
+- Attributes (0–100): field skill 41, network 13, English 48, portfolio 1, health 90, stress 18, happiness 61
 
-## Keuangan
-- **Kekayaan bersih: Rp17,7 jt** (≈ Rp15,8 jt dalam rupiah 2027)
-- Kas Rp8,3 jt · deposito/RD pasar uang Rp5,6 jt · SBN Rp0,0 jt · RD pendapatan tetap Rp0,0 jt · saham Rp2,0 jt · emas Rp1,8 jt · Bitcoin Rp0,0 jt
-- Saldo JHT (BPJS, terkunci): Rp0,0 jt
-- Tahun lalu: uang masuk Rp42,1 jt, pengeluaran rutin Rp34,0 jt
-- Pengaturan sekarang: dana darurat 3 bulan pengeluaran; alokasi sisa uang: tunai 10%, deposito 50%, saham 25%, emas 15%
+## Finances
+- **Net worth: Rp17.7 mn** (≈ Rp15.8 mn in 2027 rupiah)
+- Cash Rp8.3 mn · time deposit/money-market fund Rp5.6 mn · government bonds (SBN) Rp0.0 mn · fixed-income fund Rp0.0 mn · stocks Rp2.0 mn · gold Rp1.8 mn · Bitcoin Rp0.0 mn
+- JHT old-age savings balance (BPJS, locked): Rp0.0 mn
+- Last year: money in Rp42.1 mn, regular spending Rp34.0 mn
+- Current settings: emergency fund 3 months of expenses; allocation of remaining money: cash 10%, time deposit 50%, stocks 25%, gold 15%
 
-### Rincian pengeluaran tahun lalu
-| Pos | Setahun | Per bulan |
+### Breakdown of last year's spending
+| Item | Per year | Per month |
 |---|---|---|
-| makan | Rp12,5 jt | Rp1,0 jt |
-| sewa tempat tinggal | Rp7,4 jt | Rp0,6 jt |
-| kebutuhan pribadi & gawai | Rp5,1 jt | Rp0,4 jt |
-| transportasi (+pajak/servis kendaraan) | Rp3,4 jt | Rp0,3 jt |
-| hiburan & nongkrong | Rp1,7 jt | Rp0,1 jt |
-| mudik Lebaran | Rp1,7 jt | Rp0,1 jt |
-| kondangan, arisan, sumbangan | Rp0,9 jt | Rp0,1 jt |
-| listrik, air, gas, internet, pulsa | Rp0,8 jt | Rp0,1 jt |
-| zakat & sedekah | Rp0,4 jt | Rp0,0 jt |
+| food | Rp12.5 mn | Rp1.0 mn |
+| housing rent | Rp7.4 mn | Rp0.6 mn |
+| personal needs & gadgets | Rp5.1 mn | Rp0.4 mn |
+| transportation (+vehicle tax/service) | Rp3.4 mn | Rp0.3 mn |
+| entertainment & hanging out | Rp1.7 mn | Rp0.1 mn |
+| Lebaran homecoming trip (mudik) | Rp1.7 mn | Rp0.1 mn |
+| wedding gifts (kondangan), arisan (rotating savings group), donations | Rp0.9 mn | Rp0.1 mn |
+| electricity, water, gas, internet, mobile credit | Rp0.8 mn | Rp0.1 mn |
+| zakat & charity | Rp0.4 mn | Rp0.0 mn |
 
-### Perkiraan biaya hidup per bulan tahun ini (kota, hunian & keluarga sekarang; termasuk rata-rata mudik/liburan)
-- preset `hemat` (kos murah (non-AC, KM luar), makan hemat, transport umum, liburan tidak): Rp2,9 jt
-- preset `nyaman` (kos AC + KM dalam, makan nyaman, transport ojol, liburan domestik): Rp6,7 jt
-- preset `mewah` (sewa apartemen studio/1BR, makan mewah, transport ojol, liburan asia_tenggara): Rp15,9 jt
-- preset `sangat_mewah` (sewa apartemen studio/1BR, makan sangat_mewah, transport ojol, liburan jauh): Rp26,3 jt
-- **pilihanmu sekarang: Rp2,9 jt**
+### Estimated monthly cost of living this year (current city, housing & family; includes average homecoming trip (mudik)/vacation)
+- preset `frugal` (budget boarding room (kos) (no AC, outside bathroom), food frugal, transport public transit, vacation none): Rp2.9 mn
+- preset `comfortable` (AC boarding room (kos) with private bathroom, food comfortable, transport ride-hailing, vacation domestic): Rp6.7 mn
+- preset `luxury` (rented studio/1BR apartment, food luxury, transport ride-hailing, vacation Southeast Asia): Rp15.9 mn
+- preset `very_luxury` (rented studio/1BR apartment, food very luxurious, transport ride-hailing, vacation long-distance): Rp26.3 mn
+- **your current choice: Rp2.9 mn**
 
-## Kabar teman seangkatan (obrolan grup alumni)
-- Andi (Teknik Informatika): Mahasiswa Teknik Informatika tahun ke-3
-- Bunga (Kedokteran): Mahasiswa Kedokteran tahun ke-3
-- Citra (Akuntansi): Mahasiswa Akuntansi tahun ke-3
-- Eka (Hukum): Mahasiswa Hukum tahun ke-3
-- Fajar (Manajemen Bisnis): Mahasiswa Manajemen Bisnis tahun ke-3
-- Gita (Desain Komunikasi Visual): Mahasiswa Desain Komunikasi Visual tahun ke-3
-- Hadi (Pendidikan (Guru)): Mahasiswa Pendidikan (Guru) tahun ke-3
+## News from your cohort (alumni group chat)
+- Andi (Computer Science): Computer Science student, year 3
+- Bunga (Medicine): Medicine student, year 3
+- Citra (Accounting): Accounting student, year 3
+- Eka (Law): Law student, year 3
+- Fajar (Business Management): Business Management student, year 3
+- Gita (Visual Communication Design (VCD)): Visual Communication Design (VCD) student, year 3
+- Hadi (Education (Teacher)): Education (Teacher) student, year 3
 
-## Lowongan yang bisa kamu lamar (maks. 5, urutkan sesuai prioritas)
-Kamu masih kuliah/studi. Fokus ke kuliah. Mahasiswa tahun ke-3+ bisa `magang: true`.
+## Jobs you can apply for (max 5, in priority order)
+You are still in college/studies. Focus on your studies. Students in year 3+ can use `internship: true`.
 
-Catatan `keuangan`: `jual` = jual aset sekarang, misalnya `{"saham": 25}` (≤100 berarti persen kepemilikan) atau `{"emas": 100000000}` (>100 berarti nominal rupiah). Deposito dan SBN juga bisa dicairkan, misalnya `{"deposito": 100}` (semua deposito) atau `{"deposito": 50000000, "sbn": 100}`; hasilnya masuk kas lalu ikut dibagi lewat `alokasi_sisa`. `jual_rumah`/`refinance_kpr` memakai nomor properti/KPR seperti di bagian Keuangan (Properti #1 → 1).
+Note on `finance`: `sell` = sell assets now, e.g. `{"stocks": 25}` (≤100 means percentage of holdings) or `{"gold": 100000000}` (>100 means nominal rupiah). Time deposits and SBN (government bonds) can also be cashed out, e.g. `{"deposit": 100}` (all time deposits) or `{"deposit": 50000000, "bonds": 100}`; proceeds go to cash and are then split via `surplus_allocation`. `sell_house`/`refinance_mortgage` use the property/mortgage (KPR) numbers shown in the Finances section (Property #1 → 1).
 
-## Format jawaban
-Balas HANYA dengan satu blok JSON seperti ini (nilai sekarang sudah diisikan; ubah yang ingin kamu ubah):
+## Answer format
+Reply ONLY with a single JSON block like this (current values are filled in; change what you want to change):
 ```json
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 5,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 8,
+    "networking": 5,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 50,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 50,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "married": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": ""
+  "journal": ""
 }
 ```

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 7,
-    "istirahat_keluarga": 40,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 0,
+    "networking": 7,
+    "rest_family": 40,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 5,
-      "sbn": 50,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 5,
+      "bonds": 50,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 4500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi lagi. PDB turun 4,2%, IHSG anjlok 34%, dan PHK besar terjadi di mana-mana. Sahamku menyusut, tapi kekayaan kami masih naik tipis menjadi Rp1,81 miliar karena dulu aku rajin menjual saat harga tinggi. Aku bersyukur sekali menjadi PNS di DJP. Gajiku sekarang Rp51,8 juta dan pekerjaanku aman di tengah badai ini. Jadi aku tidak melamar ke mana-mana, apalagi swasta sedang memangkas pegawai. Anak kami sudah empat tahun dan mulai sekolah, jadi waktu untuk keluarga kutambah. Ayah dan Ibu sekarang sudah pensiun dan butuh bantuan rutin sekitar Rp4 juta. Kirimanku tetap Rp4,5 juta, karena mereka dulu tidak pernah hitung-hitungan untukku. Seperti biasa, aku tidak panik dan tidak menjual apa pun. Harga saham sedang murah, jadi porsi saham untuk uang baru kunaikkan ke 30% dan SBN kukurangi sedikit. Sedekah kunaikkan ke 1,5% karena banyak orang sedang kehilangan pekerjaan. Kami masih berharap punya anak kedua, tapi apa pun hasilnya, hidup kami sudah cukup."
+  "journal": "Recession again. GDP fell 4.2%, the IHSG (Jakarta Composite Index) plunged 34%, and big layoffs (PHK) are happening everywhere. My stocks shrank, but our wealth still rose slightly to Rp1.81 billion because I was diligent about selling when prices were high. I'm so grateful to be a civil servant (PNS) at the DJP. My salary is now Rp51.8 million and my job is safe in the middle of this storm. So I'm not applying anywhere, especially while the private sector is cutting staff. Our child is four and starting school, so I added family time. Ayah and Ibu have retired and need regular help of about Rp4 million. My remittance stays at Rp4.5 million, because they never counted the cost for me. As usual, I'm not panicking and not selling anything. Stock prices are cheap, so I raised the stock share of new money to 30% and slightly cut government bonds (SBN). I raised charity to 1.5% because many people are losing their jobs. We still hope for a second child, but whatever happens, our life is already enough."
 }

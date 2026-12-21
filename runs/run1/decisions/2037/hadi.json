@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 5,
-    "jaringan": 6,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 5,
+    "networking": 6,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini adalah tahun terbaik dalam hidupku. Aku lolos CPNS di peringkat 3 dan sekarang resmi menjadi guru PNS di kotaku sendiri. Anak pertama kami lahir dengan sehat, dan Sari sudah bekerja lagi. Kebahagiaanku sekarang 80. Tapi di luar, ekonomi sedang resesi: IHSG turun 31% dan PHK di mana-mana, sampai Fajar pun menganggur. Aku bersyukur statusku aman, tapi pekerjaan Sari di swasta bisa saja terancam. Karena itu dana darurat tetap enam bulan dan gaya hidup dasar tetap hemat. Ada dua hal yang kunaikkan dengan sadar. Makan jadi nyaman demi gizi anak dan ibunya, dan BPJS naik ke kelas 1 supaya keluarga kami lebih terlindungi. Les privat kukurangi banyak karena waktu bersama anak di tahun pertamanya tidak bisa diulang. Saham sedang murah, jadi porsinya kunaikkan sedikit, karena waktuku masih panjang dan aku tidak akan panik. Kiriman ke orang tua kunaikkan jadi Rp1 juta, karena mereka sudah menua dan sekarang kami mampu. Untuk sementara kami belum mau menambah anak. Satu dulu, kami nikmati, sambil memperkuat fondasi keluarga."
+  "journal": "This year is the best year of my life. I passed the civil-service hiring (CPNS) ranked 3rd and am now officially a civil servant (PNS) teacher in my own city. Our first child was born healthy, and Sari is working again. My happiness is now 80. But outside, the economy is in recession: the IHSG fell 31% and there are layoffs (PHK) everywhere, to the point that even Fajar is unemployed. I'm grateful my status is secure, but Sari's private-sector job could be under threat. So the emergency fund stays at six months and the basic lifestyle stays frugal. There are two things I consciously raised. Food became comfortable for the sake of the child's and mother's nutrition, and BPJS health insurance went up to class 1 so our family is better protected. I cut private tutoring a lot because time with my child in his first year can't be repeated. Stocks are cheap right now, so I raised their share slightly, because my time horizon is still long and I won't panic. I raised the remittance to my parents to Rp1 million, because they've grown old and we can afford it now. For now we don't want another child. One first, to enjoy, while strengthening the family's foundation."
 }

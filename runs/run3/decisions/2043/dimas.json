@@ -1,82 +1,84 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 27,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 27,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {
-      "deposito": 300000000
+    "sell": {
+      "deposit": 300000000
     },
-    "beli": [
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_kecil",
-        "kota": "daerah",
-        "zona": "pusat",
-        "kondisi": "baru",
-        "dp_persen": 100,
+        "kind": "house",
+        "type": "house_small",
+        "city": "regional",
+        "zone": "center",
+        "condition": "new",
+        "down_payment_percent": 100,
         "tenor": 0,
-        "dihuni": true,
-        "syariah": false
+        "occupy": true,
+        "sharia": false
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [1],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [
+      1
+    ],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak-anak sudah lima dan tiga tahun, dan rumah FLPP kami mulai terasa sesak. Tahun lalu aku sudah berniat mencari rumah yang lebih besar, dan tahun ini aku dan Rani memutuskan pindah. Kami membeli rumah kecil baru di zona pusat kabupaten secara tunai, dari kas dan sebagian deposito. Jadi kami tidak berutang, dekat ke kantor dan sekolah, dan tidak perlu KPR komersial yang nanti bunganya mengambang sampai 11%. Rumah FLPP kami jual, karena aturannya tidak boleh disewakan dan subsidinya akan dicabut kalau rumahnya kosong. Hasil penjualannya cukup untuk melunasi sisa KPR. Rumah pertama itu sudah berjasa besar bagi kami. Di sisi lain, IHSG turun 28%. Aku tidak panik, malah porsi saham untuk uang baru kunaikkan sedikit karena harganya sedang murah. Bitcoin naik tiga kali lipat, tapi aku tetap tidak ikut. Karierku tetap di PNS PU: stres 7, kesehatan 100, dan keluarga utuh. Lowongan remote dan tambang memang menggiurkan, tapi portofolioku nol dan aku tidak mau mempertaruhkan ketenangan ini."
+  "journal": "The children are five and three, and our FLPP house is starting to feel tight. Last year I'd already intended to look for a bigger house, and this year Rani and I decided to move. We bought a new small house in the district-center zone with cash, from our cash and part of our time deposits. So we're not in debt, we're close to the office and school, and we don't need a commercial mortgage (KPR) whose interest would later float up to 11%. We sold our FLPP house, because the rules don't allow renting it out and the subsidy would be revoked if it sat empty. The sale proceeds were enough to pay off the remaining KPR. That first house served us very well. On the other hand, the IHSG (Jakarta Composite Index) fell 28%. I'm not panicking; I even slightly raised the stock share of new money because prices are cheap. Bitcoin tripled, but I'm still not joining in. My career stays at the Public Works civil servant (PNS) post: stress 7, health 100, and a whole family. Remote and mining openings are tempting, but my portfolio is zero and I don't want to gamble this calm."
 }

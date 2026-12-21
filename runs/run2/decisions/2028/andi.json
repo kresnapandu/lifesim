@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 20,
-    "bahasa_inggris": 8,
-    "sampingan": 10,
-    "jaringan": 9,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 20,
+    "english": 8,
+    "side_work": 10,
+    "networking": 9,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 50,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 50,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah lewat dengan IPK 3,23. Lumayan, tapi aku tahu masih bisa lebih baik. Skill coding naik cukup jauh dan tabunganku malah bertambah jadi sekitar Rp14 jt karena hidup hemat dan ada sedikit pemasukan sampingan. Yang bikin meringis: IHSG jatuh lagi 36%, jadi saham kecilku ikut merah. Tapi jumlahnya kecil dan horizonku lebih dari dua puluh tahun, jadi aku nggak panik jual; tetap rutin menyisihkan 30% sisa uang ke saham selagi harganya murah, sementara dana darurat aman di deposito. Pasar kerja masih dingin dan perusahaan menahan rekrutmen, jadi tahun ini aku mau mulai membangun portofolio nyata: sampingan kunaikkan jadi 10% waktu, misalnya proyek web kecil atau freelance, supaya punya bukti kerja sebelum magang di tahun ketiga. Kuliah tetap prioritas utama. Gaya hidup tetap hemat; aku cukup bahagia dan tidak stres."
+  "journal": "The first year of college is over with a GPA of 3.23. Decent, but I know I can do better. My coding skills rose quite a lot and my savings actually grew to about Rp14 million because I lived frugally and had a little side income. What made me wince: the IHSG (Jakarta Composite Index) fell another 36%, so my small stock holding is in the red too. But the amount is small and my horizon is more than twenty years, so I'm not panic-selling; I'm still regularly putting 30% of my leftover money into stocks while prices are cheap, while the emergency fund stays safe in a time deposit. The job market is still cold and companies are holding back on hiring, so this year I want to start building a real portfolio: I'm raising side work to 10% of my time, such as small web projects or freelance, so I have proof of work before an internship in my third year. Classes remain the top priority. The lifestyle stays frugal; I'm happy enough and not stressed."
 }

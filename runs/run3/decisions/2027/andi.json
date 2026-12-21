@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 8,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 5,
+    "networking": 8,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 40,
-      "sbn": 10,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 40,
+      "bonds": 10,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku resmi jadi mahasiswa Teknik Informatika di Jogja. Rasanya campur aduk: bangga, tapi juga cemas. Berita ekonomi suram: IHSG jatuh sekitar 40%, rupiah terlemah, PHK di mana-mana, dan pasar kerja teknologi sedang lesu. Justru karena itu aku harus serius. Empat tahun lagi aku harus lulus dengan skill dan portofolio yang jauh di atas rata-rata. Separuh waktuku untuk kuliah, sisanya belajar coding mandiri, bahasa Inggris, dan sedikit kenalan dengan kakak tingkat dan komunitas. Aku tetap ngekos murah dan hidup hemat. Uang saku Rp2,5 juta hampir pas dengan biaya hidup, jadi tabungan Rp10 juta harus kujaga. Tiga bulan biaya hidup kusimpan sebagai dana darurat. Sisanya kebanyakan di deposito dan SBN. Karena saham sedang anjlok dan aku masih punya waktu panjang, sebagian kecil kumasukkan ke saham, ditambah emas untuk jaga-jaga kalau rupiah melemah lagi. Aku juga tetap mudik, karena kangen rumah itu nyata."
+  "journal": "I'm finally an official Computer Science student in Jogja. It feels mixed: proud, but anxious too. The economic news is grim: the IHSG (Jakarta Composite Index) fell about 40%, the rupiah is at its weakest, there are layoffs (PHK) everywhere, and the tech job market is sluggish. Precisely because of that I have to be serious. In four years I must graduate with skills and a portfolio far above average. Half my time goes to classes, and the rest to self-taught coding, English, and getting to know seniors and communities a little. I'm still renting a cheap boarding room (kos) and living frugally. My Rp2.5 million allowance almost exactly covers my living costs, so I have to protect my Rp10 million savings. I'm keeping three months of living costs as an emergency fund. Most of the rest is in time deposits and government bonds (SBN). Because stocks are crashing and I still have a long time ahead, I'm putting a small part into stocks, plus gold in case the rupiah weakens again. I'm also still going on the homecoming trip (mudik), because missing home is real."
 }

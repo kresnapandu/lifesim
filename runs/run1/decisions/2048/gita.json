@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 48,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 8,
-    "jaringan": 10,
-    "istirahat_keluarga": 21,
-    "lembur": 0
+  "time": {
+    "main_work": 48,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 8,
+    "networking": 10,
+    "rest_family": 21,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 5,
-      "sbn": 30,
-      "rdpt": 10,
-      "saham": 55,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 5,
+      "bonds": 30,
+      "fixed_income": 10,
+      "stocks": 55,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 6000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 6000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Ayah dan Ibu sudah pensiun dan sekarang butuh bantuan rutin sekitar Rp6 juta per bulan. Bagiku ini bukan beban. Mereka membiayai kuliahku saat krisis dulu, jadi kiriman langsung kunaikkan menjadi Rp6 juta. Aku sempat kaget melihat biaya makan kami hampir dua kali lipat setelah naik ke nyaman. Tapi kebahagiaanku naik ke 92, anak-anak sedang tumbuh, dan sisa uang kami masih sekitar Rp300 juta setahun. Karena itu aku mempertahankannya, sementara pos lain tetap hemat. Pasar sedang bergejolak: IHSG jatuh 34% dan perusahaan menahan rekrutmen. Aku tidak melamar ke mana pun dan tetap menjaga posisiku sebagai Senior Product Designer. Dana darurat tetap 9 bulan. Seperti dulu, saat saham jatuh aku menambah porsinya untuk jangka panjang. Emas sudah naik dan porsinya besar, jadi sisa uang tidak lagi kuarahkan ke emas dan sebagian kualihkan ke SBN yang bunganya kini lebih tinggi. Melihat ke belakang, aku bersyukur atas hidup yang aman, keluarga yang hangat, dan orang tua yang bisa kubalas budinya."
+  "journal": "Ayah and Ibu have retired and now need regular help of about Rp6 million a month. To me this isn't a burden. They paid for my education during the crisis back then, so I immediately raised the remittance to Rp6 million. I was startled to see our food costs nearly double after moving up to comfortable. But my happiness rose to 92, the children are growing, and our leftover money is still about Rp300 million a year. So I'm keeping it, while other items stay frugal. The market is volatile: the IHSG (Jakarta Composite Index) fell 34% and companies are holding back on hiring. I'm not applying anywhere and I'm keeping my position as Senior Product Designer. The emergency fund stays at 9 months. As before, when stocks fall I add to their share for the long term. Gold has risen and its share is large, so I'm no longer directing leftover money to gold and have moved part of it into government bonds (SBN), whose interest is now higher. Looking back, I'm grateful for a secure life, a warm family, and parents whose kindness I can repay."
 }

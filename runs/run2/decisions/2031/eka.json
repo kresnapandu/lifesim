@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1064", "L2031-1041", "L2031-1040", "L2031-1066", "L2031-1059"],
+  "career": {
+    "apply": [
+      "L2031-1064",
+      "L2031-1041",
+      "L2031-1040",
+      "L2031-1066",
+      "L2031-1059"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku resmi Sarjana Hukum dengan IPK 3,33, dan sekaligus lulus Ujian Profesi Advokat. Rasanya lega, tapi sekarang aku pulang ke rumah orang tua dan menganggur, seperti hampir semua teman seangkatan selain Bunga. Untungnya tinggal di rumah membuat biaya hidupku cuma sekitar Rp1,5 juta sebulan, dan tabunganku Rp32 juta cukup untuk bertahan lama. Aku melamar lima lowongan. Pertama law firm top-tier di Jakarta. Peluangnya kecil, tapi kalau tembus, kariernya melesat. Lalu pemeriksa BPK/DJP, yang gajinya bagus dan stabil. Terakhir legal in-house dan law firm di kota asal sebagai jaring pengaman, supaya aku tetap bisa tinggal bersama orang tua dan mengumpulkan pengalaman hukum dua tahun untuk diangkat jadi advokat. Waktu luang kupakai untuk mengasah skill dan bahasa Inggris. Investasi tidak kuubah. Emas naik 20%, dan pembagian yang ada sudah cukup seimbang."
+  "journal": "I'm officially a Bachelor of Law with a GPA of 3.33, and I also passed the Advocate Profession Exam. It feels like relief, but now I've gone home to my parents' house and I'm unemployed, like almost all my batchmates except Bunga. Fortunately living at home keeps my living costs at only about Rp1.5 million a month, and my Rp32 million savings are enough to last a long time. I'm applying for five openings. First, a top-tier law firm in Jakarta. The chance is slim, but if I get in, the career takes off. Then BPK/DJP examiner (audit agency/tax office), which pays well and is stable. Last, in-house legal and a law firm in my hometown as a safety net, so I can keep living with my parents and gather two years of legal experience to be sworn in as an advocate. I'm using free time to sharpen my skills and English. I haven't changed my investments. Gold rose 20%, and the current split is already fairly balanced."
 }

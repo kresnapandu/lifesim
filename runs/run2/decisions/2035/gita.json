@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 12,
-    "bahasa_inggris": 5,
-    "sampingan": 16,
-    "jaringan": 8,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 12,
+    "english": 5,
+    "side_work": 16,
+    "networking": 8,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1089", "L2035-1084", "L2035-1087", "L2035-1081"],
+  "career": {
+    "apply": [
+      "L2035-1089",
+      "L2035-1084",
+      "L2035-1087",
+      "L2035-1081"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 28,
-      "emas": 12,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 28,
+      "gold": 12,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku sudah resmi menikah dengan Rizky. Resepsinya sederhana, tapi hangat. Aku bahagia, dan hidup berdua di kontrakan kecil di pinggiran Jakarta terasa pas. Kekayaanku sekarang Rp400 jt berkat dua gaji dan IHSG yang naik 33%. Lamaran naik level tahun lalu gagal, dua-duanya di peringkat tengah, jadi portofolioku jelas masih kurang. Tahun ini aku tetap mencoba posisi Senior dan Mid di Jakarta sambil terus mengerjakan proyek sampingan. Aku sempat menghitung untuk beli rumah kecil di Jakarta. Harganya Rp676 jt, sedangkan harga rumah cuma naik 3% setahun. Bunga KPR, biaya beli, dan perawatannya jauh lebih mahal daripada sewa Rp2,7 jt sebulan, jadi kami tetap mengontrak dan uangnya diinvestasikan. Keputusan terbesarku tahun ini: Rizky dan aku mulai mencoba punya anak. Umur kami pas, penghasilan berdua stabil, dan kontrakan 2 kamar cukup untuk bayi. Kami juga akan liburan domestik sekali, hadiah kecil untuk tahun pertama pernikahan. Kiriman ke orang tua tetap jalan."
+  "journal": "I'm officially married to Rizky. The reception was simple but warm. I'm happy, and living as a couple in a small rented house on the outskirts of Jakarta feels just right. My wealth is now Rp400 mn thanks to two salaries and the IHSG (Jakarta Composite Index) rising 33%. The level-up applications last year failed, both in the middle of the rankings, so my portfolio is clearly still lacking. This year I'm still trying Senior and Mid positions in Jakarta while keep working on side projects. I did calculate buying a small house in Jakarta. It costs Rp676 mn, while house prices only rise 3% a year. Mortgage (KPR) interest, purchase costs, and maintenance are far more expensive than rent of Rp2.7 mn a month, so we keep renting and invest the money. My biggest decision this year: Rizky and I are starting to try for a child. Our ages are right, our combined income is stable, and a 2-bedroom rental is enough for a baby. We'll also take one domestic vacation, a small gift for our first year of marriage. My remittance to my parents continues."
 }

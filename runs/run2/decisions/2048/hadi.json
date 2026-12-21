@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 5,
-    "jaringan": 4,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 5,
+    "networking": 4,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"emas": 20},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "gold": 20
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2800000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2800000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini umurku 39, tahun terakhir sebelum kepala empat. Resesi masih berlanjut dan IHSG jatuh 34%, tapi keluarga kami baik-baik saja. Gajiku naik ke Rp27,1 juta, dan yang paling membuatku lega, Lestari sudah bekerja lagi dengan gaji Rp8,3 juta. Ayah dan Ibu menerima Rp2,8 juta tiap bulan, cukup untuk kebutuhan mereka, dan janji itu tetap kujaga. Kekayaan kami sedikit turun ke Rp1,74 miliar karena saham, tapi aku tidak panik. Dulu waktu saham naik tinggi aku mengunci untung, jadi sekarang saat emas naik 29% dan saham murah, aku melakukan kebalikannya: menjual seperlima emas, lalu tabungan baru lebih banyak kuarahkan ke saham secara bertahap. Semua lewat aplikasi resmi dan sudah kubicarakan dengan Lestari. Karier tidak kuubah, aku tetap guru PNS di kotaku. Les sore sedikit kukurangi dan waktu keluarga kutambah, karena anak-anak cepat sekali besar dan itulah kebahagiaan yang paling ingin kujaga."
+  "journal": "This year I'm 39, the last year before my forties. The recession continues and the IHSG (Jakarta Composite Index) fell 34%, but our family is doing fine. My salary rose to Rp27.1 million, and what relieves me most is that Lestari is working again with a salary of Rp8.3 million. Dad and Mom receive Rp2.8 million every month, enough for their needs, and I'm keeping that promise. Our wealth dipped slightly to Rp1.74 billion because of stocks, but I'm not panicking. Back when stocks rose high I locked in profits, so now that gold has risen 29% and stocks are cheap, I'm doing the opposite: selling a fifth of the gold, then directing more new savings to stocks gradually. All through official apps and already discussed with Lestari. I'm not changing my career, I'm still a civil servant (PNS) teacher in my city. I cut evening tutoring a little and added family time, because the kids grow so fast and that's the happiness I most want to protect."
 }

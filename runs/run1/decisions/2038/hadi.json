@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 5,
-    "jaringan": 6,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 5,
+    "networking": 6,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang dan baik. Aku makin mantap sebagai guru PNS, Sari tetap bekerja, dan anak kami sudah dua tahun dan sehat. Kekayaan bersih kami naik ke Rp568 juta, dan setahun kami bisa menabung hampir Rp180 juta. Waktu umur 18 dulu, angka ini tidak pernah terbayang. Kebahagiaanku 84, dan stresku paling rendah selama ini. Karena fondasinya sudah kuat dan umurku 29, aku dan Sari sepakat mencoba punya anak kedua, supaya jarak usia anak-anak tidak terlalu jauh. Untuk pertama kalinya sejak kuliah, kami juga akan berlibur keluarga di dalam negeri. Hidup hemat itu alat, bukan tujuan, dan kenangan bersama anak juga penting. Aku sempat berpikir pindah ke rumah yang lebih besar, karena rumah subsidi kami kecil dan rawan banjir. Tapi KPR-nya berbunga 5% tetap dan sangat ringan, sedangkan KPR baru bunganya mengambang sampai 11%. Jadi aku menunggu dulu sampai jelas apakah anak kedua datang, baru menghitung ulang kebutuhan ruang. Investasi tetap disiplin dengan alokasi yang sama, dan dana darurat tetap enam bulan."
+  "journal": "This year is calm and good. I'm more settled as a civil-servant (PNS) teacher, Sari is still working, and our child is two years old and healthy. Our net worth rose to Rp568 million, and in a year we managed to save almost Rp180 million. At 18, I never imagined this number. My happiness is 84, and my stress is the lowest it's ever been. Because the foundation is strong and I'm 29, Sari and I agreed to try for a second child, so the age gap between the children isn't too wide. For the first time since college, we'll also take a family vacation within the country. Living frugally is a tool, not a goal, and memories with our child matter too. I considered moving to a bigger house, because our subsidized house is small and flood-prone. But its mortgage (KPR) has a fixed 5% rate and is very light, while new mortgages have floating rates up to 11%. So I'm waiting until it's clear whether the second child comes, then I'll recalculate our space needs. Investing stays disciplined with the same allocation, and the emergency fund stays at six months."
 }

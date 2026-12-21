@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 5,
-    "bahasa_inggris": 2,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 29,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 5,
+    "english": 2,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 29,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 55,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 55,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 8000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 8000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir dengan selamat. Sekarang rumah kami ramai oleh dua anak kecil, umur tiga dan satu tahun, dan aku belum pernah sebahagia ini. Keluarga kami sudah lengkap, jadi aku dan Arif berhenti mencoba punya anak lagi. Di luar, resesi datang lagi: IHSG jatuh 33%, PHK besar di mana-mana, dan Fajar kembali menganggur. Nilai sahamku turun hampir Rp700 juta, tapi kekayaan bersih kami tetap naik ke Rp9,4 miliar berkat gaji partner. Aku sudah belajar dari 2037 dan 2042: pasar yang jatuh adalah kesempatan, bukan alasan panik. Karena BI-Rate cuma 3% dan horizon kami masih panjang, porsi sisa uang ke saham kunaikkan jadi 55% dan SBN kuturunkan ke 30%. Dana darurat tetap 6 bulan karena situasi kerja sedang rawan. Aku tidak melamar ke mana pun; tidak ada posisi yang mendekati posisiku. Waktu untuk keluarga sedikit kutambah karena dua anak kecil butuh ayahnya. Apartemen 2BR masih cukup untuk sekarang; soal rumah yang lebih besar akan kami pikirkan ketika anak-anak mulai sekolah."
+  "journal": "Our second child was born safely. Now our home is busy with two little ones, three and one years old, and I've never been this happy. Our family is complete, so Arif and I have stopped trying for more children. Outside, recession has come again: the IHSG (Jakarta Composite Index) fell 33%, big layoffs everywhere, and Fajar is unemployed again. My stock value dropped almost Rp700 million, but our net worth still rose to Rp9.4 billion thanks to my partner's salary. I've learned from 2037 and 2042: a falling market is an opportunity, not a reason to panic. Because the BI rate is only 3% and our horizon is still long, I raised the share of leftover money going to stocks to 55% and lowered government bonds (SBN) to 30%. The emergency fund stays at 6 months because the work situation is shaky. I'm not applying anywhere; no position comes close to mine. I added a little family time because two small children need their father. The 2BR apartment is still enough for now; we'll think about a bigger house when the kids start school."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 3,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 3,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "advokat",
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "advocate",
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku dapat magang tiga bulan, pengalaman pertama di dunia hukum yang sungguhan. IPK juga naik lagi ke 3,34. Tapi berita tahun ini menakutkan: resesi, PHK besar, lowongan jauh berkurang, dan rupiah tembus Rp26 ribu. Aku jadi khawatir soal ayah yang kerja di swasta, dan juga soal nasibku sendiri setelah lulus tahun depan. Karena itu aku ambil PKPA dan ujian advokat sekarang. Biayanya sekitar Rp7,5 juta dan masih bisa kutanggung dari tabungan Rp29 juta. Sertifikat itu bisa jadi pembeda saat lowongan langka. Aku juga magang lagi supaya portofolioku tidak kosong, sambil tetap menjaga kuliah dan mulai menyiapkan skripsi. Dana darurat kunaikkan ke 4 bulan untuk berjaga-jaga. Saham tetap 20%: IHSG sudah jatuh bertahun-tahun, dan aku masih muda. Bitcoin naik 118%, tapi terlalu liar buatku, jadi tidak kuikuti."
+  "journal": "I finally got a three-month internship, my first real experience in the legal world. My GPA also rose again to 3.34. But this year's news is frightening: recession, big layoffs, far fewer openings, and the rupiah broke through Rp26 thousand. I worry about Dad, who works in the private sector, and about my own fate after graduating next year. That's why I'm taking the advocate professional education (PKPA) and the advocate exam now. It costs about Rp7.5 million and I can still cover it from my Rp29 million savings. That certificate could be the differentiator when openings are scarce. I'm also interning again so my portfolio isn't empty, while keeping up my classes and starting to prepare my thesis. I raised the emergency fund to 4 months as a precaution. Stocks stay at 20%: the IHSG (Jakarta Composite Index) has been falling for years, and I'm young. Bitcoin rose 118%, but it's too wild for me, so I'm not following."
 }

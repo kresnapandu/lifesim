@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 12,
-    "bahasa_inggris": 10,
-    "sampingan": 12,
-    "jaringan": 16,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 12,
+    "english": 10,
+    "side_work": 12,
+    "networking": 16,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini berat. Lamaran magangku ditolak, IPK turun ke 2,99, dan ekonomi masuk resesi dengan gelombang PHK besar. Jujur aku takut lulus tanpa pengalaman di pasar kerja sesepi ini. Aku juga memikirkan Ayah yang kerja di swasta. Tapi aku harus tenang dan berpikir jernih. Tabunganku naik ke Rp28,7 juta, jadi aku tidak dalam bahaya. Dana darurat kunaikkan jadi enam bulan, karena setelah lulus uang saku akan berhenti dan mencari kerja bisa lama. Tahun ini aku coba magang lagi, menambah waktu sampingan supaya punya portofolio nyata (proyek pemasaran atau keuangan untuk UMKM), dan memperbanyak jaringan lewat dosen dan alumni. Kuliah tetap kujaga agar IPK kembali di atas 3. Saham sudah jatuh bertahun-tahun; aku tetap mencicil kecil dan tidak menjual di harga murah."
+  "journal": "This year is hard. My internship application was rejected, my GPA dropped to 2.99, and the economy entered recession with a big wave of layoffs (PHK). Honestly, I'm afraid of graduating without experience into a job market this quiet. I'm also thinking about my father, who works in the private sector. But I have to stay calm and think clearly. My savings rose to Rp28.7 million, so I'm not in danger. I raised the emergency fund to six months, because after graduation the allowance will stop and finding work could take a long time. This year I'm trying for an internship again, adding side-work time so I have a real portfolio (marketing or finance projects for small businesses, UMKM), and expanding my network through lecturers and alumni. I'm keeping up my classes so my GPA goes back above 3. Stocks have been falling for years; I'm still buying small amounts in installments and not selling at cheap prices."
 }

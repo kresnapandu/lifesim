@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 26,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 26,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 10,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 10,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaan bersih kami sekarang Rp2,27 miliar, tanpa utang. Gajiku naik ke Rp31,5 juta dan Tomi Rp22,1 juta. Stresku cuma 12, kesehatan prima, dan anak-anak sudah 9 dan 7 tahun. Bitcoin anjlok 76% lagi, dan aku makin yakin dengan sikapku selama ini. Aku tidak melihat alasan untuk mengubah hal besar. Lowongan Finance Manager memang menggoda, tapi dulu aku pernah peringkat terakhir, dan yang lebih penting, ketenangan serta waktu bersama anak-anak jauh lebih berharga. Aku tetap di DJP. Satu penyesuaian kecil: BI-Rate cuma 3,75%, jadi deposito hampir tidak memberi imbal riil. Porsinya kuturunkan ke 10% dan saham kunaikkan ke 30% untuk dana pendidikan dan pensiun yang horizonnya masih panjang, sementara SBN dan emas tetap jadi penyangga. Apartemen 2 kamar masih cukup untuk kami, jadi aku tidak mau membeli rumah tapak yang rawan banjir. Orang tuaku makin tua, jadi kirimannya kunaikkan ke Rp2,5 juta, dan sedekah sedikit kutambah sebagai rasa syukur. Liburan keluarga ke Asia Tenggara tetap jalan."
+  "journal": "Our net worth is now Rp2.27 billion, with no debt. My salary rose to Rp31.5 million and Tomi's to Rp22.1 million. My stress is only 12, my health is excellent, and the kids are 9 and 7. Bitcoin plunged 76% again, and I'm more sure of my stance all along. I see no reason to change anything big. The Finance Manager opening is tempting, but I once ranked last, and more important, calm and time with the kids are far more valuable. I'm staying at DJP. One small adjustment: the BI rate is only 3.75%, so time deposits give almost no real return. I'm cutting their share to 10% and raising stocks to 30% for the education and retirement funds, whose horizons are still long, while government bonds (SBN) and gold stay as a cushion. The 2-bedroom apartment is still enough for us, so I don't want to buy a flood-prone landed house. My parents are getting older, so I raised their remittance to Rp2.5 million, and added a little charity out of gratitude. The family vacation to Southeast Asia continues."
 }

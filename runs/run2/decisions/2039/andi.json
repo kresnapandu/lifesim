@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 12,
-    "jaringan": 10,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 12,
+    "networking": 10,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1007"],
+  "career": {
+    "apply": [
+      "L2039-1007"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 45,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 45,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya tembus! Peringkat satu dari sepuluh, dan sekarang aku Mid Engineer di bank Jakarta dengan gaji Rp25,7 jt. Rasanya lega setelah bertahun-tahun mencoba. Aku meninggalkan status PNS yang aman, JHT-ku juga sudah dicairkan, tapi kekayaanku hampir Rp957 jt dan dana daruratku tebal, jadi aku berani. Umurku 30. Tahun ini aku ingin menetap dan membuktikan diri di tempat baru; aku hanya mengirim satu lamaran Senior Engineer startup sebagai tembakan jauh untuk menguji pasar. Waktu kerja utama kunaikkan sedikit karena masih tahun pertama. Karena penghasilanku naik jauh, aku boleh sedikit lebih baik pada diri sendiri: makan naik ke nyaman dan BPJS naik ke kelas 2. Kiriman ke ibu kunaikkan jadi Rp1,5 jt karena ayah-ibu makin tua dan aku mampu. Rumah FLPP tetap kutempati; bunga 5% tetap terlalu bagus untuk dilepas. Investasi tetap kucicil seimbang. Teman-teman sudah berkeluarga, dan aku masih berharap bertemu seseorang."
+  "journal": "Finally broke through! Ranked first out of ten, and now I'm a Mid Engineer at a Jakarta bank with a salary of Rp25.7 mn. It feels like relief after years of trying. I'm leaving my secure civil servant (PNS) status, my JHT old-age savings have also been withdrawn, but my wealth is almost Rp957 mn and my emergency fund is thick, so I dared. I'm 30. This year I want to settle in and prove myself at the new place; I'm sending only one startup Senior Engineer application as a long shot to test the market. I raised my main working time a little because it's still the first year. Because my income rose a lot, I can be a bit kinder to myself: food moves up to comfortable and BPJS health insurance to class 2. I raised the remittance to Mom to Rp1.5 mn because Dad and Mom are getting older and I can afford it. I'm keeping the FLPP house; a fixed 5% interest is too good to let go. I keep investing in balanced installments. My friends already have families, and I'm still hoping to meet someone."
 }

@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 3,
-    "bahasa_inggris": 2,
-    "sampingan": 5,
-    "jaringan": 4,
-    "istirahat_keluarga": 28,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 3,
+    "english": 2,
+    "side_work": 5,
+    "networking": 4,
+    "rest_family": 28,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 20
+      "debt_repayment": 20
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Sudah setahun Bayu belum bekerja lagi. Aku tidak menyalahkannya, karena resesi membuat lowongan sangat sedikit. Tapi angkanya jelas: tahun lalu uang masuk Rp464 juta dan pengeluaran Rp463 juta, impas. Kekayaan bersih kami bertahan di Rp2,1 miliar hanya karena aset, bukan karena tabungan. Kami tidak dalam bahaya, karena kas dan deposito masih sekitar Rp410 juta dan gajiku sebagai PNS aman. Tapi aku tidak mau terus menggerus cadangan. Jadi tahun ini liburan kami tiadakan dulu. Anak-anak bisa bermain di rumah dan di taman kota, dan makan tetap nyaman karena itu menyangkut kesehatan mereka. Aku juga mau memakai keahlianku untuk praktik sore sedikit sebagai sampingan, dengan mengurangi jam belajar. Bayu kini mengurus anak-anak di rumah, dan itu sangat membantu. IHSG turun lagi 8%, tapi alokasi sahamku tetap. Porsi pelunasan KPR kuturunkan ke 20% supaya dana likuid lebih tebal selama hanya ada satu gaji. Dua tahun lagi aku 40. Aku ingin sampai di sana dengan keluarga yang tenang."
+  "journal": "It's been a year and Bayu still isn't working. I don't blame him, because the recession has made openings very scarce. But the numbers are clear: last year money in was Rp464 million and spending was Rp463 million, break-even. Our net worth held at Rp2.1 billion only because of assets, not savings. We aren't in danger, because cash and time deposits are still about Rp410 million and my civil servant (PNS) salary is safe. But I don't want to keep eating into our reserves. So this year we're skipping vacations for now. The children can play at home and in the city park, and food stays comfortable because it affects their health. I also want to use my skills for a little evening practice as a side income, by reducing study hours. Bayu now looks after the children at home, and that helps a lot. The IHSG (Jakarta Composite Index) fell another 8%, but my stock allocation stays. I lowered the mortgage (KPR) prepayment share to 20% so liquid funds are thicker while there's only one salary. In two years I'll be 40. I want to get there with a calm family."
 }

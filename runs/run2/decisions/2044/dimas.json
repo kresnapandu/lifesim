@@ -1,70 +1,84 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 3,
-    "jaringan": 4,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 3,
+    "networking": 4,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 20},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 100, "tenor": 10, "dihuni": true, "syariah": false}
+    "sell": {
+      "stocks": 20
+    },
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_small",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 100,
+        "tenor": 10,
+        "occupy": true,
+        "sharia": false
+      }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [1],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [
+      1
+    ],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Si sulung sudah delapan tahun dan si bungsu empat. Rumah subsidi kami mulai terasa sesak, dan dua tahun lalu aku berjanji memikirkan rumah lebih besar kalau anak-anak sudah lebih besar. Sekarang waktunya. Kekayaan kami Rp1,4 miliar, surplus tahun lalu sekitar Rp85 juta, dan bunga deposito cuma sekitar 3,75%. Karena itu membeli rumah tunai lebih masuk akal daripada KPR komersial yang nanti mengambang hampir 10%. Keputusan terbesarku tahun ini: menjual rumah FLPP (aturannya melarang disewakan selama KPR berjalan), lalu membeli rumah kecil baru di pinggiran kota yang sama secara tunai. Dananya dari hasil jual rumah lama, kas, deposito, dan 20% saham. Dana darurat enam bulan tetap kujaga. Setelah itu kami tidak punya utang lagi. Karier tetap di PU dan aku tidak melamar ke mana pun. Kiriman Rp4 juta untuk orang tua tetap jalan, dan gaya hidup tetap hemat. Rumah ini untuk anak-anak, bukan untuk gengsi."
+  "journal": "The eldest is eight and the youngest four. Our subsidized house is starting to feel cramped, and two years ago I promised to think about a bigger house once the kids were older. Now is the time. Our wealth is Rp1.4 billion, last year's surplus was about Rp85 million, and time deposit interest is only about 3.75%. So buying a house in cash makes more sense than a commercial mortgage (KPR) that will later float at almost 10%. My biggest decision this year: selling the FLPP house (its rules forbid renting it out while the mortgage runs), then buying a new small house in the same suburb in cash. The funds come from the sale of the old house, cash, time deposits, and 20% of stocks. I'm keeping the six-month emergency fund. After that we have no debt anymore. Career stays at Public Works (PU) and I'm not applying anywhere. The Rp4 million remittance to my parents continues, and lifestyle stays frugal. This house is for the children, not for prestige."
 }

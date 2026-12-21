@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 3,
-    "jaringan": 4,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 3,
+    "networking": 4,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang dan aku bersyukur. Si sulung sudah enam tahun dan mulai masuk SD negeri, si bungsu dua tahun dan sedang lucu-lucunya. Gajiku naik ke Rp29,6 juta, Dewi tetap bekerja, dan kas kami surplus sekitar Rp70 juta. Kekayaanku sekarang Rp1,17 miliar. Emas naik 26% dan IHSG naik 9%, jadi keputusan mengamankan untung saham tahun lalu tidak merugikan, dan porsinya sekarang lebih seimbang. Aku sempat menimbang pindah ke rumah yang lebih besar untuk anak-anak. Tapi rumah FLPP kami masih cukup, cicilannya cuma Rp1,1 juta dengan bunga tetap 5%, sementara KPR biasa bunganya bisa sampai 11% setelah masa tetap. Jadi aku menunda dulu dan akan memikirkannya lagi kalau anak-anak sudah lebih besar. Lowongan tambang dan site manager tetap tidak kulirik, dan aku tidak melamar Remote Engineer lagi selama portofolioku masih kosong. Semua pengaturan tetap: waktu untuk keluarga, gaya hidup hemat, investasi rutin, dan kiriman Rp2 juta untuk orang tua."
+  "journal": "This year is calm and I'm grateful. The eldest is six and starting at a public elementary school, the youngest is two and at the cutest age. My salary rose to Rp29.6 million, Dewi is still working, and our cash surplus is about Rp70 million. My wealth is now Rp1.17 billion. Gold rose 26% and the IHSG (Jakarta Composite Index) rose 9%, so the decision to secure stock profits last year did no harm, and the share is now more balanced. I did consider moving to a bigger house for the kids. But our FLPP house is still enough, the installment is only Rp1.1 million at a fixed 5% interest, while a regular mortgage (KPR) can reach 11% after the fixed period. So I'm postponing and will think about it again when the kids are older. I still don't look at mining and site manager openings, and I'm not applying for Remote Engineer again while my portfolio is still empty. Everything stays the same: family time, frugal lifestyle, routine investing, and the Rp2 million remittance to my parents."
 }

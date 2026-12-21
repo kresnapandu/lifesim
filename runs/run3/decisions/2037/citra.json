@@ -1,70 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 20,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 18,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 20,
+    "english": 7,
+    "side_work": 0,
+    "networking": 18,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 35,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 35,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku tidak menyangka: dari semua lamaran, justru Pemeriksa DJP di Jakarta yang tembus, peringkat 3 dari 58. Sekarang aku PNS dengan gaji Rp20,7 juta dan kekayaanku Rp484 juta. Pindah ke Jakarta berarti berpisah dari Ayah dan Ibu dan tinggal di kos murah tanpa AC. Biaya hidupku naik banyak, tapi stresku tetap rendah. Pekerjaan ini stabil dan sesuai keahlianku, jadi tahun ini aku tidak melamar ke mana-mana dan fokus berkembang di DJP. Keputusan terbesarku adalah membeli rumah subsidi FLPP di pinggiran Jakarta. Gajiku masih di bawah batas, bunganya 5% tetap, dan cicilannya lebih murah daripada sewa kos AC. Kesempatan ini mungkin hilang begitu gajiku naik. Investasi tetap seimbang, dan aku tidak mau mengejar saham yang sudah naik tinggi. Kiriman ke orang tua kunaikkan ke Rp1 juta. Aku juga mau sesekali liburan domestik, dan tetap berharap bertemu seseorang."
+  "journal": "I didn't expect it: of all my applications, it was Examiner at the DJP in Jakarta that broke through, ranked 3rd of 58. Now I'm a civil servant (PNS) with a salary of Rp20.7 million and my wealth is Rp484 million. Moving to Jakarta means leaving Ayah and Ibu and living in a cheap boarding room (kos) without AC. My living costs rose a lot, but my stress stays low. This job is stable and fits my skills, so this year I'm not applying anywhere and I'm focusing on growing at the DJP. My biggest decision is buying a subsidized FLPP house on the outskirts of Jakarta. My salary is still under the limit, the interest is fixed at 5%, and the installment is cheaper than renting an air-conditioned kos. This chance may vanish once my salary rises. Investments stay balanced, and I don't want to chase stocks that have already risen high. I raised the remittance to my parents to Rp1 million. I also want the occasional domestic vacation, and I'm still hoping to meet someone."
 }

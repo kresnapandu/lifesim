@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 12,
-    "bahasa_inggris": 6,
-    "sampingan": 2,
-    "jaringan": 4,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 12,
+    "english": 6,
+    "side_work": 2,
+    "networking": 4,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 30 sekarang. Anak kami sudah dua tahun, lucu dan sehat, dan kebahagiaanku naik lagi ke 83. Gajiku di puskesmas Rp21,8 juta, Yoga Rp11 juta, dan kekayaan kami Rp652 juta. Rasanya tenang sekali dibanding masa-masa aku harus menjual aset demi menutup kas. Berita soal AI yang memangkas pekerjaan dan perusahaan yang menahan rekrutmen membuatku makin bersyukur jadi dokter PNS. Kami sepakat jarak tiga tahun antar-anak itu ideal, jadi tahun ini kami mulai mencoba punya anak kedua. Pekerjaanku stabil, ART membantu, dan dana darurat cukup. Rumah kecil kami tetap kami pertahankan karena cicilannya ringan dengan bunga tetap 5%. PPDS belum kuambil, karena keluarga masih butuh aku di rumah, tapi waktu belajar klinis sedikit kutambah supaya kelak aku siap. Dengan BI-Rate naik ke 7%, porsi SBN kunaikkan, saham sedikit kutambah untuk jangka panjang, dan kas berlebih kukurangi."
+  "journal": "I'm 30 now. Our child is two, cute and healthy, and my happiness rose again to 83. My salary at the community health center (puskesmas) is Rp21.8 million, Yoga's is Rp11 million, and our wealth is Rp652 million. It feels so calm compared to the times I had to sell assets to cover cash. News of AI cutting jobs and companies holding back on hiring makes me even more grateful to be a civil servant (PNS) doctor. We agreed a three-year gap between children is ideal, so this year we're starting to try for a second child. My job is stable, a housekeeper (ART) helps, and the emergency fund is enough. We're keeping our small house because the installment is light at a fixed 5% interest. I haven't taken the specialist residency (PPDS), because my family still needs me at home, but I slightly added clinical study time so I'm ready someday. With the BI rate rising to 7%, I raised the government bond (SBN) share, slightly added to stocks for the long term, and reduced excess cash."
 }

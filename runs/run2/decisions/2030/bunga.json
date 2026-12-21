@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 8,
-    "bahasa_inggris": 8,
-    "sampingan": 5,
-    "jaringan": 7,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 8,
+    "english": 8,
+    "side_work": 5,
+    "networking": 7,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini negara masuk resesi dan PHK terjadi di mana-mana. Setiap kali telepon ke rumah, aku diam-diam khawatir soal kantor ayah. Untungnya aku sendiri baik-baik saja: IPK naik lagi ke 3,36, les privat jalan terus, dan tabunganku tumbuh ke Rp19,5 jt. Ini tahun terakhir preklinik sebelum skripsi dan koas, jadi pola belajarku kupertahankan. Aku sedikit menambah waktu untuk jaringan, karena kenalan dengan kakak tingkat dan dosen akan penting saat koas dan internsip nanti. Karena ekonomi sedang rapuh, dana daruratku kunaikkan jadi enam bulan pengeluaran. Kalau keluarga tiba-tiba butuh, aku ingin bisa bertahan sendiri tanpa minta kiriman. Bitcoin naik dua kali lipat, tapi aku tidak tergoda mengejarnya. Itu terlalu spekulatif untuk tabungan mahasiswa. Saham tetap kucicil sedikit karena harganya sudah turun bertahun-tahun, dan sisanya tetap di deposito, SBN, dan emas."
+  "journal": "This year the country entered recession and layoffs are happening everywhere. Every time I call home, I quietly worry about Dad's office. Fortunately I'm doing fine myself: my GPA rose again to 3.36, private tutoring continues, and my savings grew to Rp19.5 mn. This is the last preclinical year before the thesis and clinical rotations (koas), so I'm keeping my study pattern. I'm adding a little time for networking, because knowing seniors and lecturers will matter during koas and the internship (internsip) later. Because the economy is fragile, I raised my emergency fund to six months of expenses. If my family suddenly needs something, I want to be able to hold out on my own without asking for money. Bitcoin doubled, but I'm not tempted to chase it. It's too speculative for a student's savings. I keep buying a little stock in installments because prices have been falling for years, and the rest stays in time deposits, government bonds (SBN), and gold."
 }

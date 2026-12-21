@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 10,
-    "jaringan": 15,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 10,
+    "networking": 15,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2043-1077"],
+  "career": {
+    "apply": [
+      "L2043-1077"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 7300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 7300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini jauh lebih baik. Aku diterima sebagai Sales/Marketing Executive di Jakarta, peringkat satu dari sepuluh pelamar, dan gajiku sekarang Rp30,4 juta. Kembali ke dunia sales yang memang bidangku terasa tepat. IHSG naik 42%, dan keputusan untuk tidak menjual saham saat anjlok terbayar: kekayaan kami tembus Rp1,1 miliar. Kebahagiaanku naik ke 76. Hal pertama yang kulakukan adalah mengembalikan kiriman ke orang tua menjadi penuh, Rp7,3 juta sebulan, karena mereka sudah pensiun dan dulu membiayaiku. Setelah bertahun-tahun tanpa liburan, kami akan liburan domestik sekali, karena anak kami sudah tujuh tahun dan kebersamaan itu penting. Aku dan Sari juga memutuskan mencoba punya anak kedua. Rencana itu sudah lama ditunda, dan sekarang kami berdua bekerja dengan tabungan yang kuat. Aku belum membeli rumah di Jakarta, karena harganya mahal, bunga KPR mengambang di atas 11%, dan pekerjaanku dua kali hilang. Soal karier, aku hanya melamar Key Account Manager di Jakarta. Sisanya, aku fokus menjaga kinerja di kantor."
+  "journal": "This year is much better. I was accepted as Sales/Marketing Executive in Jakarta, ranked first of ten applicants, and my salary is now Rp30.4 million. Going back to sales, which is really my field, feels right. The IHSG (Jakarta Composite Index) rose 42%, and the decision not to sell stocks when they crashed paid off: our wealth broke Rp1.1 billion. My happiness rose to 76. The first thing I did was restore my remittance to my parents to the full Rp7.3 million a month, because they've retired and once paid for me. After years without vacations, we'll take one domestic vacation, since our child is seven and being together matters. Sari and I also decided to try for a second child. That plan has been postponed for a long time, and now we both work with strong savings. I haven't bought a house in Jakarta, because prices are high, floating mortgage (KPR) rates are above 11%, and I've lost my job twice. For my career, I'm only applying for Key Account Manager in Jakarta. Otherwise, I'm focusing on keeping up my performance at the office."
 }

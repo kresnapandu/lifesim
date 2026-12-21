@@ -1,70 +1,84 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 13,
-    "bahasa_inggris": 8,
-    "sampingan": 8,
-    "jaringan": 9,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 13,
+    "english": 8,
+    "side_work": 8,
+    "networking": 9,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1097", "L2035-1090", "L2035-1095"],
-    "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
-  },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
-  },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
-    "zakat": true,
-    "sedekah_persen": 1.0
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 25,
-      "bitcoin": 0,
-      "pelunasan_utang": 0
-    },
-    "jual": {},
-    "beli": [
-      {"jenis": "apartemen", "tipe": "apartemen_2br", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 20, "tenor": 20, "dihuni": true, "syariah": true}
+  "career": {
+    "apply": [
+      "L2035-1097",
+      "L2035-1090",
+      "L2035-1095"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
+  },
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
+  },
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
+    "zakat": true,
+    "charity_percent": 1.0
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 25,
+      "bitcoin": 0,
+      "debt_repayment": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {},
+    "buy": [
+      {
+        "kind": "apartment",
+        "type": "apartment_2br",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 20,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": true
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua tahun bersama Arif, dan aku sudah yakin. Dia bekerja dengan gaji Rp13,8 juta, cara pikirnya soal uang sejalan denganku, dan aku bahagia bersamanya. Jadi tahun ini kami menikah, dengan resepsi sederhana. Aku tidak mau menghabiskan tabungan untuk satu hari pesta. Lebih baik uangnya dipakai untuk rumah. Kami membeli apartemen 2 kamar di pinggiran Jakarta dengan KPR syariah, karena marginnya tetap 9% sepanjang tenor. Aku tidak mau mengambil risiko bunga mengambang setelah melihat sendiri bagaimana BI-Rate bisa melonjak saat krisis. DP 20% masih terjangkau dari tabungan, dan cicilannya lebih murah daripada sewa rumah kontrakan. Satu kamar bisa jadi ruang kerja, atau kamar anak nanti. Di karier aku penasaran: lamaran Mid Designer tahun lalu gagal, tapi aku tetap mencoba posisi Senior dan Mid di Jakarta. Waktu untuk proyek sampingan sedikit kutambah supaya portofolioku, yang masih lemah, bisa berkembang. Anak belum dulu. Kami ingin menikmati setahun pertama pernikahan dan menata keuangan."
+  "journal": "Two years with Arif, and I'm sure. He works at a salary of Rp13.8 million, his way of thinking about money matches mine, and I'm happy with him. So this year we got married, with a simple reception. I don't want to spend my savings on one day of partying. The money is better used for a house. We bought a 2-bedroom apartment on the outskirts of Jakarta with an Islamic mortgage (KPR syariah), because the margin is fixed at 9% for the whole term. I don't want to risk floating interest after seeing for myself how the BI rate can spike in a crisis. The 20% down payment is still affordable from my savings, and the installments are cheaper than renting a house. One bedroom can become a workspace, or a child's room later. In my career I'm curious: my Mid Designer application last year failed, but I'm still trying for Senior and Mid positions in Jakarta. I increased my side-project time a little so my portfolio, which is still weak, can grow. No children yet. We want to enjoy the first year of marriage and sort out our finances."
 }

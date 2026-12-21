@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi lagi: PDB minus 4,2%, IHSG jatuh 34%, dan PHK besar di mana-mana. Tapi kekayaan bersih kami tetap naik ke Rp1,87 miliar, kebahagiaanku 89, dan stres cuma 5. Gaji Jaksa Madya Rp42,2 juta dan Rizky naik ke Rp15,6 juta. Anak-anak sekarang 9 dan 7 tahun, sehat dan sekolah di negeri. Melihat berita PHK, aku makin bersyukur dulu memilih kejaksaan, jadi tahun ini pun aku tidak melamar ke mana-mana, termasuk law firm top-tier yang gajinya menggoda. Saham yang jatuh tidak kujual. Alokasi 25% saham tetap jalan supaya aku membeli pelan-pelan selagi murah, sisanya tetap di SBN dan deposito. Rumah tetap yang ini, cicilan FLPP 5% tinggal delapan tahun. Ayah dan Ibu makin sepuh, jadi kirimannya kunaikkan jadi Rp3 juta. Sedekah 2% dan gaya hidup hemat dengan makan nyaman tetap kupertahankan. Hampir umur 40, aku merasa hidupku cukup: aman, tenang, dan dikelilingi keluarga."
+  "journal": "Recession again: GDP is down 4.2%, the IHSG (Jakarta Composite Index) fell 34%, and there are big layoffs everywhere. But our net worth still rose to Rp1.87 billion, my happiness is 89, and stress only 5. Associate Prosecutor (Jaksa Madya) salary is Rp42.2 million and Rizky's rose to Rp15.6 million. The kids are now 9 and 7, healthy and in public school. Seeing the layoff news, I'm even more grateful I chose the prosecutor's office, so this year too I'm not applying anywhere, including the top-tier law firm whose pay is tempting. I'm not selling the stocks that fell. The 25% stock allocation keeps going so I buy slowly while cheap, and the rest stays in government bonds (SBN) and time deposits. The house stays this one, the 5% FLPP installment has eight years left. Dad and Mom are getting very old, so I raised their remittance to Rp3 million. I'm keeping charity at 2% and a frugal lifestyle with comfortable food. Almost 40, I feel my life is enough: safe, calm, and surrounded by family."
 }

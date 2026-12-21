@@ -1,4 +1,4 @@
-"""Laporan Monte Carlo per player (hasil engine/mc_player.py).  Pakai: python -m engine.mc_player_report runs/mc_player"""
+"""Per-player Monte Carlo report (output of engine/mc_player.py).  Usage: python -m engine.mc_player_report runs/mc_player"""
 import csv
 import json
 import os
@@ -24,35 +24,36 @@ def rank_pct(xs, v):
 
 
 def fmt(x):
-    return f"{x:,.0f}".replace(",", ".")
+    return f"{x:,.0f}"
 
 
 def main(out):
     rows = list(csv.DictReader(open(os.path.join(out, "results.csv"), encoding="utf-8")))
-    clones = json.load(open(os.path.join(out, "klon.json"), encoding="utf-8"))
+    clones = json.load(open(os.path.join(out, "clones.json"), encoding="utf-8"))
     cfg = json.load(open(os.path.join(out, "config.json"), encoding="utf-8"))
     W = defaultdict(dict)       # (tag, pid) -> world -> wealth
     R = defaultdict(list)
     for r in rows:
-        W[(r["tag"], r["pid"])][int(r["world"])] = float(r["kekayaan_riil"])
+        W[(r["tag"], r["pid"])][int(r["world"])] = float(r["real_wealth_mn"])
         R[(r["tag"], r["pid"])].append(r)
     pids = [pid for pid, _, _ in P.PEOPLE]
     worlds = cfg["worlds"]
     runs = list(cfg["runs"])
-    L = [f"# Monte Carlo per player: klon kepribadian di {len(worlds)} dunia", "",
-         f"Setiap agent LLM dari {', '.join(runs)} diubah jadi bot yang meniru keputusannya: porsi investasi, pembagian "
-         "waktu, jalur karier yang dipilih, umur menikah dan punya anak, kapan dan rumah apa yang dibeli, bantuan ke "
-         "orang tua, dan sikap saat pasar jatuh. Batas biaya hidup klon di-fit supaya rasio pengeluaran terhadap "
-         "pendapatannya sama dengan agent aslinya. Klon lalu hidup di dunia ekonomi acak yang sama untuk semua "
-         "(dunia 1000–" + str(worlds[-1]) + "), bersama bot default sebagai pembanding berpasangan.", "",
-         "Semua angka adalah kekayaan bersih riil di umur 40 (2049), dalam juta rupiah harga 2027.", "",
-         "**Batasan:** klon hanya meniru garis besar. Momen spesifik, seperti tawaran kerja mana yang diambil atau "
-         "kapan resign, tidak ikut tertiru. Jadi angka klon adalah \"orang dengan gaya hidup dan pilihan seperti dia\", "
-         "bukan agent itu sendiri.", ""]
+    L = [f"# Per-player Monte Carlo: personality clones in {len(worlds)} worlds", "",
+         f"Each LLM agent from {', '.join(runs)} is turned into a bot that imitates its decisions: investment mix, time "
+         "split, the career tracks it chose, age at marriage and at having children, when and what home it bought, "
+         "support for its parents, and how it reacted when markets fell. The clone's living-cost cap is fitted so that "
+         "its spending-to-income ratio matches the original agent. The clones then live in the same random economic "
+         "worlds as everyone else (worlds 1000–" + str(worlds[-1]) + "), together with the default bot as a paired "
+         "comparison.", "",
+         "All figures are real net worth at age 40 (2049), in millions of 2027 rupiah.", "",
+         "**Limitation:** a clone only imitates the broad strokes. Specific moments, such as which job offer was "
+         "taken or when the agent resigned, are not copied. So a clone's figure means \"a person with that lifestyle "
+         "and those choices\", not the agent itself.", ""]
 
-    # 1. validasi
-    L += ["## 1. Seberapa mirip klon dengan aslinya (dunia asli, aturan asli)", "",
-          "| Orang | " + " | ".join(f"{r.capitalize()} asli | Klon {r}" for r in runs) + " |",
+    # 1. validation
+    L += ["## 1. How close the clone is to the original (original world, original rules)", "",
+          "| Person | " + " | ".join(f"{r.capitalize()} original | Clone {r}" for r in runs) + " |",
           "|---|" + "---|---|" * len(runs)]
     for pid in pids:
         cells = []
@@ -61,30 +62,32 @@ def main(out):
             v = W[(f"valid-{run}", pid)].get(seed)
             cells += [fmt(clones[run][pid]["_actual_wealth"]), fmt(v) if v is not None else "-"]
         L.append(f"| {NAMES[pid]} | " + " | ".join(cells) + " |")
-    L += ["", "Selisih besar artinya hasil agent lebih banyak ditentukan momen spesifik daripada gaya umumnya.", ""]
+    L += ["", "A large gap means the agent's result was driven more by specific moments than by its general style.", ""]
 
-    # 2. sebaran per player
+    # 2. spread per player
     for i, run in enumerate(runs):
-        L += [f"## 2{'abcdefgh'[i]}. Sebaran kekayaan klon {run}", "",
-              "| Orang | p10 | p25 | Median | p75 | p90 | P(≥1 M) | Dunia asli ada di persentil | Rata-rata tahun nganggur |",
+        L += [f"## 2{'abcdefgh'[i]}. Wealth spread of the {run} clones", "",
+              "| Person | p10 | p25 | Median | p75 | p90 | P(≥1 bn) | Original world is at percentile | "
+              "Mean years unemployed |",
               "|---|---|---|---|---|---|---|---|---|"]
         seed = cfg["runs"][run]["seed"]
         order = sorted(pids, key=lambda pid: -statistics.median(W[(run, pid)].values()))
         for pid in order:
             xs = list(W[(run, pid)].values())
             own = W[(f"valid-{run}", pid)].get(seed)
-            ung = statistics.mean(int(r["tahun_nganggur"]) for r in R[(run, pid)])
+            ung = statistics.mean(int(r["unemployed_years"]) for r in R[(run, pid)])
             L.append(f"| {NAMES[pid]} | {fmt(pct(xs, .1))} | {fmt(pct(xs, .25))} | **{fmt(pct(xs, .5))}** | "
                      f"{fmt(pct(xs, .75))} | {fmt(pct(xs, .9))} | {100 * sum(x >= 1000 for x in xs) / len(xs):.0f}% | "
                      f"p{rank_pct(xs, own):.0f} | {ung:.1f} |")
-        note = ("Catatan: dunia asli memakai aturan lama run itu, jadi perbandingannya sedikit kasar."
+        note = ("Note: the original world uses that run's old rules, so the comparison is somewhat rough."
                 if cfg["runs"][run].get("rules") else "")
-        L += ["", "Kolom \"dunia asli\" menunjukkan seberapa beruntung dunia run itu untuk strategi tersebut. " + note, ""]
+        L += ["", "The \"original world\" column shows how lucky that run's world was for this strategy. " + note, ""]
 
-    # 3. strategi vs bot default (berpasangan)
-    L += ["## 3. Strategi agent vs bot default di dunia yang sama", "",
-          "Selisih dihitung per dunia (klon − bot default sejurusan), jadi nasib ekonominya sama persis.", "",
-          "| Orang | " + " | ".join(f"Median selisih {r} | Klon {r} menang" for r in runs) + " | Median bot default |",
+    # 3. strategy vs default bot (paired)
+    L += ["## 3. Agent strategy vs default bot in the same world", "",
+          "The difference is computed per world (clone − default bot of the same major), so the economic fate is "
+          "exactly the same.", "",
+          "| Person | " + " | ".join(f"Median difference {r} | Clone {r} wins" for r in runs) + " | Default bot median |",
           "|---|" + "---|---|" * len(runs) + "---|"]
     for pid in pids:
         cells = []
@@ -95,22 +98,22 @@ def main(out):
         L.append(f"| {NAMES[pid]} | " + " | ".join(cells) + f" | {fmt(statistics.median(W[('default', pid)].values()))} |")
     L.append("")
 
-    # 4. nasib vs keputusan
-    L += ["## 4. Nasib vs keputusan", "",
-          "Lebar nasib = jarak p10–p90 klon yang sama di dunia berbeda. Efek keputusan = jarak median klon tertinggi "
-          "dan terendah antar-run (orang sejurusan, keputusan beda).", "",
-          "| Jurusan (orang) | " + " | ".join(f"Lebar nasib {r}" for r in runs) + " | Efek keputusan antar-run |",
+    # 4. fate vs decisions
+    L += ["## 4. Fate vs decisions", "",
+          "Width of fate = p10–p90 distance of the same clone across different worlds. Decision effect = distance "
+          "between the highest and lowest clone median across runs (same major, different decisions).", "",
+          "| Major (person) | " + " | ".join(f"Width of fate {r}" for r in runs) + " | Decision effect across runs |",
           "|---|" + "---|" * (len(runs) + 1)]
     for pid in pids:
         xs = [list(W[(r, pid)].values()) for r in runs]
         meds = [statistics.median(x) for x in xs]
-        L.append(f"| {MAJOR[pid]} ({NAMES[pid]}) | " + " | ".join(fmt(pct(x, .9) - pct(x, .1)) for x in xs) +
+        L.append(f"| {P.MAJOR_LABEL[MAJOR[pid]]} ({NAMES[pid]}) | " + " | ".join(fmt(pct(x, .9) - pct(x, .1)) for x in xs) +
                  f" | {fmt(max(meds) - min(meds))} |")
     L.append("")
 
-    # 5. siapa paling kaya
-    L += ["## 5. Seberapa sering tiap orang jadi yang terkaya", "",
-          "| Orang | " + " | ".join(f"Klon {r}" for r in runs) + " |", "|---|" + "---|" * len(runs)]
+    # 5. who is richest
+    L += ["## 5. How often each person ends up the richest", "",
+          "| Person | " + " | ".join(f"Clone {r}" for r in runs) + " |", "|---|" + "---|" * len(runs)]
     wins = {run: defaultdict(int) for run in runs}
     for run in runs:
         for w in worlds:
@@ -120,18 +123,20 @@ def main(out):
         L.append(f"| {NAMES[pid]} | " + " | ".join(f"{100 * wins[r][pid] / len(worlds):.0f}%" for r in runs) + " |")
     L.append("")
 
-    # 6. setelan klon
-    L += ["## 6. Setelan klon", "", "| Klon | Saham | Biaya hidup maks | Kerja+lembur | Sampingan | Lamaran/th | "
-          "Kota | Jalur karier | Nikah/anak | Rumah | Bantu ortu |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+    # 6. clone settings
+    L += ["## 6. Clone settings", "", "| Clone | Stocks | Max living cost | Work+overtime | Side work | Applications/yr | "
+          "Mobility | Career tracks | Marriage/children | Home | Parent support |",
+          "|---|---|---|---|---|---|---|---|---|---|---|"]
     for run in runs:
         for pid in pids:
             q = clones[run][pid]
-            nik = f"{q['umur_menikah']} th / {q['target_anak']} anak" if q["mau_menikah"] else "tidak"
-            rm = f"{q['tipe_rumah'].replace('rumah_', '')} umur {q['umur_rumah']}, DP {q['dp_persen']}%" if q["beli_rumah"] else "tidak"
-            L.append(f"| {NAMES[pid]} {run} | {q['alokasi']['saham']}% | {q['rasio_hidup']:.2f} | "
-                     f"{q['waktu']['kerja_utama'] + q['lembur']} | {q['waktu']['sampingan']} | {q['jumlah_lamaran']} | "
-                     f"{q['mobilitas']} | {', '.join(q['track_favorit'])} | {nik} | {rm} | {q['bantu_ortu_maks']:.2f} |")
-    path = os.path.join(out, "laporan.md")
+            mar = f"age {q['marriage_age']} / {q['target_children']} children" if q["wants_marriage"] else "no"
+            hm = (f"{q['house_type'].replace('house_', '')} at age {q['house_age']}, down payment "
+                  f"{q['down_payment_percent']}%") if q["buy_house"] else "no"
+            L.append(f"| {NAMES[pid]} {run} | {q['allocation']['stocks']}% | {q['living_ratio']:.2f} | "
+                     f"{q['time']['main_work'] + q['overtime']} | {q['time']['side_work']} | {q['applications_per_year']} | "
+                     f"{q['mobility']} | {', '.join(q['favorite_tracks'])} | {mar} | {hm} | {q['parent_support_max']:.2f} |")
+    path = os.path.join(out, "report.md")
     open(path, "w", encoding="utf-8").write("\n".join(L) + "\n")
     print(path)
 

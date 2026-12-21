@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 44,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 7,
-    "jaringan": 11,
-    "istirahat_keluarga": 23,
-    "lembur": 0
+  "time": {
+    "main_work": 44,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 7,
+    "networking": 11,
+    "rest_family": 23,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 60,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 60,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 38. Ekonomi resesi lagi, PDB minus 2,5% dan gelombang PHK besar melanda banyak sektor. Aku teringat 2030, ketika aku takut lulus ke pasar kerja yang membeku. Bedanya, sekarang aku Senior Engineer dengan gaji Rp74,9 jt dan kekayaan sekitar Rp5,8 miliar, jadi aku bisa menghadapi badai ini dengan tenang. Tahun ini aku tidak melamar ke mana pun; tidak ada lowongan yang lebih baik, dan di masa PHK, menjadi orang yang paling bisa diandalkan di kantor lebih penting daripada melompat. Waktu kerja utama sedikit kutambah. Dana darurat kunaikkan ke dua belas bulan untuk berjaga-jaga. IHSG turun 8% dan saham sekarang sekitar 44% hartaku, jadi uang baru untuk saham kunaikkan sedikit selagi murah, sementara emas yang naik 15% tidak kutambah. Liburan kuturunkan ke Asia Tenggara; tetap menikmati hidup, tapi tidak berlebihan di tahun sulit. Kiriman Rp3 jt ke ibu tetap jalan. Semua temanku sudah berkeluarga, dan aku masih berharap bertemu seseorang."
+  "journal": "I'm 38. The economy is in recession again, GDP is down 2.5% and a big wave of layoffs is hitting many sectors. I remember 2030, when I was afraid of graduating into a frozen job market. The difference is that now I'm a Senior Engineer with a salary of Rp74.9 mn and wealth of around Rp5.8 billion, so I can face this storm calmly. This year I'm not applying anywhere; there's no better opening, and in layoff times, being the most dependable person in the office matters more than jumping ship. I raised my main working time a little. I raised the emergency fund to twelve months just in case. The IHSG (Jakarta Composite Index) fell 8% and stocks are now about 44% of my wealth, so I raised the share of new money going to stocks a little while cheap, while not adding to gold, which rose 15%. I lowered vacations to Southeast Asia; still enjoying life, but not overdoing it in a hard year. The Rp3 mn remittance to Mom continues. All my friends already have families, and I'm still hoping to meet someone."
 }

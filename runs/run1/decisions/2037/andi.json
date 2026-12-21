@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 5,
-    "sampingan": 6,
-    "jaringan": 8,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 5,
+    "side_work": 6,
+    "networking": 8,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1004", "L2037-1005", "L2037-1008"],
+  "career": {
+    "apply": [
+      "L2037-1004",
+      "L2037-1005",
+      "L2037-1008"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku sudah menikah dengan Rani, dan aku bahagia. Tapi laporan tahun ini menamparku. Pengeluaran kami Rp382 juta, padahal uang masuk hanya Rp265 juta. Aku sampai delapan kali menjual aset untuk menutup kas, IHSG jatuh 31%, dan kekayaanku merosot dari Rp470 juta ke Rp278 juta. Aku lupa bahwa semua pos berlipat ketika hidup berdua. Ini salahku, bukan nasib. Sekarang resesi dan PHK di mana-mana, jadi aku harus kembali ke diriku yang dulu: makan hemat, hiburan hemat, dan tahun ini tanpa liburan. Mudik tetap, karena keluarga penting. Targetnya pengeluaran sekitar Rp15 juta sebulan supaya ada surplus lagi. Uang baru kuarahkan ke deposito dan tunai untuk membangun ulang dana darurat. Saham tidak kujual saat murah. Dengan rupiah Rp54 ribu per dolar, aku mulai freelance lagi. Aku melamar Mid Engineer korporat karena tahun lalu hampir dapat (peringkat 2), plus Senior dan remote sebagai percobaan. Anak kami tunda sampai keuangan pulih."
+  "journal": "I'm married to Rani, and I'm happy. But this year's report slapped me. Our spending was Rp382 million, while income was only Rp265 million. I sold assets eight times to cover cash, the IHSG (Jakarta Composite Index) fell 31%, and my wealth dropped from Rp470 million to Rp278 million. I forgot that every line item doubles when two people live together. This is my fault, not fate. Now there's a recession and layoffs everywhere, so I have to go back to my old self: frugal food, frugal entertainment, and no vacation this year. Mudik stays, because family matters. The target is spending of about Rp15 million a month so there's a surplus again. I'm directing new money into time deposits and cash to rebuild the emergency fund. I'm not selling stocks while they're cheap. With the rupiah at Rp54 thousand per dollar, I'm starting freelance work again. I'm applying for corporate Mid Engineer because I almost got it last year (ranked 2nd), plus Senior and remote as a trial. We're postponing a child until our finances recover."
 }

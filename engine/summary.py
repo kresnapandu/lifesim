@@ -1,9 +1,17 @@
-"""Ringkasan akhir run + grafik kekayaan HARIAN (HTML mandiri, tanpa CDN)."""
+"""Final run summary + DAILY wealth chart (self-contained HTML, no CDN)."""
 import csv
 import json
 import os
 
 from . import params as P
+
+TIMELINE_KEYWORDS = ("HIRED", "PROMOTED", "LAID OFF", "GRADUATED", "PASSED", "MARRIED", "born", "DEFAULT", "BURNOUT",
+                     "DIVORCED", "Serious illness", "ADVOCATE", "inheritance", "business", "PPDS", "PPPK", "CPA",
+                     "Scammed", "NOTARY")
+
+
+def _milestone(e):
+    return any(w in e for w in TIMELINE_KEYWORDS) or (e.startswith("Bought") and " house " in e)
 
 
 def write(run_dir):
@@ -11,48 +19,47 @@ def write(run_dir):
         st = json.load(fh)
     people = st["people"]
     # ---- markdown
-    L = [f"# Ringkasan LifeSim — seed {st['seed']}, sampai {P.START_YEAR + st['turn']}", ""]
-    L.append("## Ekonomi per tahun")
-    L.append("| Tahun | Rezim | Inflasi | BI-Rate | IHSG | Emas | BTC | Rumah |")
+    L = [f"# LifeSim summary — seed {st['seed']}, up to {P.START_YEAR + st['turn']}", ""]
+    L.append("## Economy by year")
+    L.append("| Year | Regime | Inflation | BI rate | IHSG | Gold | BTC | Houses |")
     L.append("|---|---|---|---|---|---|---|---|")
     for h in st["eco"]["history"]:
         r = h["returns"]
         L.append(f"| {h['year']} | {P.REGIME_LABEL[h['regime']]} | {h['inflation'] * 100:.1f}% | {h['bi_rate'] * 100:.2f}% | "
-                 f"{r['saham'] * 100:+.0f}% | {r['emas'] * 100:+.0f}% | {r['btc'] * 100:+.0f}% | {r['rumah'] * 100:+.0f}% |")
+                 f"{r['stocks'] * 100:+.0f}% | {r['gold'] * 100:+.0f}% | {r['btc'] * 100:+.0f}% | {r['house'] * 100:+.0f}% |")
     L.append("")
-    L.append("## Hasil akhir (rupiah harga 2027)")
-    L.append("| Nama | Jurusan | Kekayaan riil | Pekerjaan terakhir | Keluarga | Bahagia | Sehat | Thn menganggur | Biaya kuliah dari ortu |")
+    L.append("## Final results (2027 rupiah)")
+    L.append("| Name | Major | Real net worth | Last job | Family | Happiness | Health | Yrs unemployed | "
+             "Tuition paid by parents |")
     L.append("|---|---|---|---|---|---|---|---|---|")
-    rows = sorted(people.values(), key=lambda p: -(p["history"][-1]["kekayaan_riil_2027"] if p["history"] else 0))
+    rows = sorted(people.values(), key=lambda p: -(p["history"][-1]["real_wealth_2027"] if p["history"] else 0))
     for p in rows:
         if not p["history"]:
             continue
         h = p["history"][-1]
-        fam = "menikah" if h["keluarga"]["menikah"] else "lajang"
-        fam += f", {h['keluarga']['anak']} anak" if h["keluarga"]["anak"] else ""
-        L.append(f"| {p['name']} | {P.MAJOR_LABEL[p['major']]} | Rp{h['kekayaan_riil_2027'] / 1e6:,.0f} jt | {h['pekerjaan']} | "
-                 f"{fam} | {h['atribut']['kebahagiaan']:.0f} | {h['atribut']['kesehatan']:.0f} | {p['unemployed_years']} | "
-                 f"Rp{p['family_paid_education'] / 1e6:,.0f} jt |")
+        fam = "married" if h["family"]["married"] else "single"
+        n = h["family"]["children"]
+        fam += f", {n} {'child' if n == 1 else 'children'}" if n else ""
+        L.append(f"| {p['name']} | {P.MAJOR_LABEL[p['major']]} | Rp{h['real_wealth_2027'] / 1e6:,.0f} mn | {h['job']} | "
+                 f"{fam} | {h['attributes']['happiness']:.0f} | {h['attributes']['health']:.0f} | {p['unemployed_years']} | "
+                 f"Rp{p['family_paid_education'] / 1e6:,.0f} mn |")
     L.append("")
     for p in people.values():
         L.append(f"## {p['name']} — {P.MAJOR_LABEL[p['major']]}")
         for h in p["history"]:
-            ev = [e for e in h["peristiwa"] if any(w in e for w in ("DITERIMA", "NAIK", "PHK", "LULUS", "MENIKAH", "lahir",
-                                                                      "GAGAL", "Membeli rumah", "BURNOUT", "BERCERAI",
-                                                                      "Sakit", "ADVOKAT", "warisan", "usaha", "PPDS",
-                                                                      "PPPK", "CPA", "Tertipu", "NOTARIS"))]
-            L.append(f"- **{h['year']} (umur {h['age']})** Rp{h['kekayaan_riil_2027'] / 1e6:,.0f} jt riil — {h['pekerjaan']}"
+            ev = [e for e in h["events"] if _milestone(e)]
+            L.append(f"- **{h['year']} (age {h['age']})** Rp{h['real_wealth_2027'] / 1e6:,.0f} mn real — {h['job']}"
                      + (": " + " · ".join(ev) if ev else ""))
         if p["journal"]:
             L.append("")
-            L.append("Kutipan jurnal:")
+            L.append("Journal excerpts:")
             for j in p["journal"][-3:]:
                 L.append(f"> ({j['year']}) {j['text'][:400]}")
         L.append("")
-    L.append("> Satu run = satu cerita. Bandingkan dengan `python -m engine montecarlo` untuk memisahkan efek jurusan dari hoki.")
+    L.append("> One run = one story. Compare with `python -m engine montecarlo` to separate the effect of the major from luck.")
     with open(os.path.join(run_dir, "summary.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L))
-    # ---- grafik harian
+    # ---- daily chart
     path = os.path.join(run_dir, "daily_wealth.csv")
     if not os.path.exists(path):
         return
@@ -66,7 +73,7 @@ def write(run_dir):
             s["real"].append(round(int(r["net_worth_real"]) / 1e6, 2))
             s["nom"].append(round(int(r["net_worth"]) / 1e6, 2))
     meta = {pid: {"name": p["name"], "major": P.MAJOR_LABEL[p["major"]], "mkey": p["major"],
-                  "happy": p["history"][-1]["atribut"]["kebahagiaan"] if p["history"] else None}
+                  "happy": p["history"][-1]["attributes"]["happiness"] if p["history"] else None}
             for pid, p in people.items()}
     regimes = [{"year": h["year"], "regime": h["regime"]} for h in st["eco"]["history"]]
     cmp = None
@@ -77,12 +84,12 @@ def write(run_dir):
     data = {"dates": dates, "series": series, "meta": meta, "regimes": regimes, "cmp": cmp,
             "seed": st["seed"], "regime_label": P.REGIME_LABEL}
     html = HTML.replace("__DATA__", json.dumps(data, ensure_ascii=False))
-    with open(os.path.join(run_dir, "kekayaan_harian.html"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(run_dir, "daily_wealth.html"), "w", encoding="utf-8") as fh:
         fh.write(html)
 
 
 HTML = r"""<!DOCTYPE html>
-<html lang="id"><head><meta charset="utf-8"><title>LifeSim — kekayaan harian</title>
+<html lang="en"><head><meta charset="utf-8"><title>LifeSim — daily wealth</title>
 <style>
 :root{--fg:#1f2328;--mut:#57606a;--line:#d0d7de;--grid:#eaeef2;--bg:#fff;--card:#f6f8fa}
 @media (prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#8d96a0;--line:#30363d;--grid:#21262d;--bg:#0d1117;--card:#161b22}}
@@ -117,34 +124,34 @@ tr.click{cursor:pointer} tr.click:hover td{background:var(--card)} tr.sel td{bac
 @media (prefers-color-scheme:dark){.pos{color:#3fb950}.neg{color:#f85149}}
 .note{font-size:12px;color:var(--mut);margin-top:8px;line-height:1.5}
 </style></head><body><main>
-<h1>Kekayaan bersih harian: agent vs bot</h1>
+<h1>Daily net worth: agent vs bot</h1>
 <p class="sub" id="sub"></p>
 <div class="bar">
-  <div class="grp"><span class="lbl">Satuan</span>
-    <label><input type="radio" name="m" value="real" checked> Riil (Rp 2027)</label>
+  <div class="grp"><span class="lbl">Units</span>
+    <label><input type="radio" name="m" value="real" checked> Real (2027 Rp)</label>
     <label><input type="radio" name="m" value="nom"> Nominal</label></div>
-  <div class="grp"><span class="lbl">Tampilkan</span><select id="focus"></select></div>
-  <div class="grp" id="cmpgrp"><span class="lbl">Pembanding</span>
-    <label><input type="checkbox" id="cBot"> Bot, seed sama</label>
-    <label><input type="checkbox" id="cMc"> Bot 60 seed</label></div>
+  <div class="grp"><span class="lbl">Show</span><select id="focus"></select></div>
+  <div class="grp" id="cmpgrp"><span class="lbl">Comparison</span>
+    <label><input type="checkbox" id="cBot"> Bot, same seed</label>
+    <label><input type="checkbox" id="cMc"> Bot, 60 seeds</label></div>
 </div>
 <div id="legend"></div>
 <div id="wrap"><canvas id="c"></canvas><div id="tip"></div></div>
 <div class="key" id="key"></div>
-<h2>Umur 40: agent dibanding bot</h2>
+<h2>Age 40: agent compared with bot</h2>
 <table id="tbl"></table>
 <p class="note" id="note"></p>
 </main>
 <script>
 const D=__DATA__;
 const COLORS=["#2f6feb","#d1242f","#1a7f37","#bf8700","#8250df","#bf3989","#0a7d8c","#6e7781"];
-const REG={tekanan:"rgba(212,167,44,.13)",resesi:"rgba(207,34,46,.12)",krisis:"rgba(207,34,46,.24)"};
+const REG={stress:"rgba(212,167,44,.13)",recession:"rgba(207,34,46,.12)",crisis:"rgba(207,34,46,.24)"};
 const ids=Object.keys(D.series),n=D.dates.length,C=D.cmp;
 let mode="real",focus="all";const on={};ids.forEach(i=>on[i]=true);
 const col=id=>COLORS[ids.indexOf(id)%8];
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-function fmt(v){return v==null?"—":(Math.abs(v)>=1000?(v/1000).toLocaleString("id-ID",{minimumFractionDigits:2,maximumFractionDigits:2})+" M":v.toLocaleString("id-ID",{maximumFractionDigits:0})+" jt")}
-// Monte Carlo series per orang (titik tahunan, diawali modal awal)
+function fmt(v){return v==null?"—":(Math.abs(v)>=1000?(v/1000).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})+" bn":v.toLocaleString("en-US",{maximumFractionDigits:0})+" mn")}
+// Monte Carlo series per person (yearly points, starting from the initial capital)
 const mcIdx={};
 if(C&&C.mc){ids.forEach(id=>{const m=C.mc[D.meta[id].mkey];if(!m)return;
   const pts=[[0,D.series[id].real[0],D.series[id].real[0],D.series[id].real[0]]];
@@ -154,11 +161,11 @@ function mcAt(id,i){const p=mcIdx[id];if(!p)return null;for(let k=1;k<p.length;k
 const hasBot=!!(C&&C.bot_daily),hasMc=Object.keys(mcIdx).length>0;
 const cBot=document.getElementById("cBot"),cMc=document.getElementById("cMc");
 const showBot=()=>hasBot&&mode==="real"&&cBot.checked, showMc=()=>hasMc&&mode==="real"&&cMc.checked;
-document.getElementById("sub").textContent=`Run seed ${D.seed}. Aset − utang, dihitung setiap hari, Agustus 2027 (umur 18) sampai Juli 2049 (umur 40). `+
- (C?`Pembanding: bot "orang rata-rata yang hati-hati" di seed yang sama, dan sebaran bot di ${C.mc_seeds} seed ekonomi berbeda per jurusan. `:"Belum ada data pembanding: jalankan  python -m engine compare RUN_DIR. ")+
- `Latar berwarna = tahun tekanan/resesi/krisis.`;
-// kontrol
-const fs=document.getElementById("focus");fs.innerHTML=`<option value="all">Semua orang</option>`+ids.map(id=>`<option value="${id}">${D.meta[id].name} (${D.meta[id].major})</option>`).join("");
+document.getElementById("sub").textContent=`Run seed ${D.seed}. Assets − debt, computed every day, August 2027 (age 18) to July 2049 (age 40). `+
+ (C?`Comparison: the "careful average person" bot in the same seed, and the spread of bots over ${C.mc_seeds} different economic seeds per major. `:"No comparison data yet: run  python -m engine compare RUN_DIR. ")+
+ `Shaded background = stress/recession/crisis years.`;
+// controls
+const fs=document.getElementById("focus");fs.innerHTML=`<option value="all">Everyone</option>`+ids.map(id=>`<option value="${id}">${D.meta[id].name} (${D.meta[id].major})</option>`).join("");
 fs.onchange=e=>setFocus(e.target.value);
 function setFocus(f){focus=f;fs.value=f;cBot.checked=cMc.checked=f!=="all";render()}
 document.querySelectorAll("input[name=m]").forEach(r=>r.onchange=e=>{mode=e.target.value;render()});
@@ -197,26 +204,26 @@ function draw(){const dpr=window.devicePixelRatio||1;W=cv.clientWidth;H=cv.clien
 function render(){document.getElementById("cmpgrp").classList.toggle("dis",mode!=="real");
  leg.style.display=focus==="all"?"flex":"none";
  const k=document.getElementById("key");
- k.innerHTML=`<span><i class="kl"></i>Agent (keputusan subagent)</span>`+
-  (showBot()?`<span><i class="kl" style="border-top-style:dashed"></i>Bot di seed ${D.seed} (nasib ekonomi sama)</span>`:"")+
-  (showMc()?`<span><i class="kl" style="border-top-style:dotted"></i>Median bot ${C.mc_seeds} seed, jurusan sama</span>`+(focus!=="all"?`<span><i class="kb" style="background:${col(focus)};opacity:.2"></i>Rentang p10–p90 bot</span>`:""):"")+
-  `<span><i class="kb" style="background:rgba(212,167,44,.35)"></i>Tekanan</span><span><i class="kb" style="background:rgba(207,34,46,.3)"></i>Resesi</span><span><i class="kb" style="background:rgba(207,34,46,.55)"></i>Krisis</span>`;
+ k.innerHTML=`<span><i class="kl"></i>Agent (subagent decisions)</span>`+
+  (showBot()?`<span><i class="kl" style="border-top-style:dashed"></i>Bot in seed ${D.seed} (same economic fate)</span>`:"")+
+  (showMc()?`<span><i class="kl" style="border-top-style:dotted"></i>Median of bots over ${C.mc_seeds} seeds, same major</span>`+(focus!=="all"?`<span><i class="kb" style="background:${col(focus)};opacity:.2"></i>Bot p10–p90 range</span>`:""):"")+
+  `<span><i class="kb" style="background:rgba(212,167,44,.35)"></i>Stress</span><span><i class="kb" style="background:rgba(207,34,46,.3)"></i>Recession</span><span><i class="kb" style="background:rgba(207,34,46,.55)"></i>Crisis</span>`;
  [...document.querySelectorAll("#tbl tr.click")].forEach(tr=>tr.classList.toggle("sel",tr.dataset.id===focus));
  draw()}
 cv.onmousemove=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left;let i=Math.round((x-PAD.l)/(W-PAD.l-PAD.r)*(n-1));
  if(i<0||i>=n){tip.style.display="none";return}draw();ctx.strokeStyle=css("--mut");ctx.setLineDash([]);ctx.beginPath();ctx.moveTo(X(i),PAD.t);ctx.lineTo(X(i),H-PAD.b);ctx.stroke();
  const age=Math.floor((new Date(D.dates[i])-new Date("2009-08-01"))/31557600000);
- let h=`<b>${D.dates[i]}</b> <span style="color:var(--mut)">· umur ${age}</span>`;
+ let h=`<b>${D.dates[i]}</b> <span style="color:var(--mut)">· age ${age}</span>`;
  if(focus==="all"){const rows=vis().map(id=>[id,D.series[id][mode][i]]).sort((a,b)=>b[1]-a[1]);
   h+=rows.map(([id,v])=>`<div class=r><span><span class=sw style="background:${col(id)}"></span> ${D.meta[id].name}</span><b>Rp${fmt(v)}</b></div>`).join("")}
  else{const id=focus,a=D.series[id][mode][i];h+=`<div class=r><span>Agent ${D.meta[id].name}</span><b>Rp${fmt(a)}</b></div>`;
-  if(showBot()){const b=C.bot_daily[id][i];h+=`<div class=r><span>Bot seed sama</span><span>Rp${fmt(b)}</span></div>`}
-  if(showMc()){const m=mcAt(id,i);if(m)h+=`<div class=r><span>Median ${C.mc_seeds} seed</span><span>Rp${fmt(m[1])}</span></div><div class=r><span style="color:var(--mut)">p10–p90</span><span style="color:var(--mut)">${fmt(m[0])} – ${fmt(m[2])}</span></div>`}}
+  if(showBot()){const b=C.bot_daily[id][i];h+=`<div class=r><span>Bot, same seed</span><span>Rp${fmt(b)}</span></div>`}
+  if(showMc()){const m=mcAt(id,i);if(m)h+=`<div class=r><span>Median, ${C.mc_seeds} seeds</span><span>Rp${fmt(m[1])}</span></div><div class=r><span style="color:var(--mut)">p10–p90</span><span style="color:var(--mut)">${fmt(m[0])} – ${fmt(m[2])}</span></div>`}}
  tip.innerHTML=h;tip.style.display="block";tip.style.left=Math.min(x+14,W-250)+"px";tip.style.top="16px"};
 cv.onmouseleave=()=>{tip.style.display="none";draw()};window.onresize=draw;
-// tabel umur 40
+// age-40 table
 (function(){const t=document.getElementById("tbl");
- let h=`<tr><th>Nama</th><th>Jurusan</th><th>Agent</th>`+(hasBot?`<th>Bot seed sama</th><th>Agent vs bot</th>`:"")+(hasMc?`<th>Median bot ${C.mc_seeds} seed</th><th>p10 – p90</th><th>Persentil agent</th>`:"")+`<th>Bahagia</th></tr>`;
+ let h=`<tr><th>Name</th><th>Major</th><th>Agent</th>`+(hasBot?`<th>Bot, same seed</th><th>Agent vs bot</th>`:"")+(hasMc?`<th>Median bot, ${C.mc_seeds} seeds</th><th>p10 – p90</th><th>Agent percentile</th>`:"")+`<th>Happiness</th></tr>`;
  const rows=ids.map(id=>{const a=D.series[id].real[n-1],b=hasBot?C.bot_daily[id][C.bot_daily[id].length-1]:null,m=hasMc?C.mc[D.meta[id].mkey]:null;
   const pct=m?Math.round(100*m.final.filter(v=>v<a).length/m.final.length):null;return {id,a,b,m,pct}}).sort((x,y)=>y.a-x.a);
  rows.forEach(r=>{const d=r.b?(r.a/r.b-1)*100:null;
@@ -225,6 +232,6 @@ cv.onmouseleave=()=>{tip.style.display="none";draw()};window.onresize=draw;
   (hasMc?`<td>Rp${fmt(r.m.p50[r.m.p50.length-1])}</td><td>${fmt(r.m.p10[r.m.p10.length-1])} – ${fmt(r.m.p90[r.m.p90.length-1])}</td><td>p${r.pct}</td>`:"")+
   `<td>${D.meta[r.id].happy==null?"—":Math.round(D.meta[r.id].happy)}</td></tr>`});
  t.innerHTML=h;t.querySelectorAll("tr.click").forEach(tr=>tr.onclick=()=>{setFocus(focus===tr.dataset.id?"all":tr.dataset.id);cv.scrollIntoView({behavior:"smooth",block:"center"})});
- document.getElementById("note").textContent=C?`Semua angka riil (rupiah 2027), kekayaan bersih di akhir Juli 2049. "Persentil agent" = posisi kekayaan agent di antara ${C.mc_seeds} bot sejurusan (p50 = sama dengan median). Klik baris (atau pilih di "Tampilkan") untuk melihat satu orang beserta pembandingnya. Bot di seed sama memakai aturan engine yang sama dengan run ini.`:"";})();
+ document.getElementById("note").textContent=C?`All figures are real (2027 rupiah), net worth at the end of July 2049. "Agent percentile" = the agent's wealth position among ${C.mc_seeds} bots of the same major (p50 = equal to the median). Click a row (or pick one under "Show") to see one person with their comparisons. The same-seed bot uses the same engine rules as this run.`:"";})();
 render();
 </script></body></html>"""

@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 8,
-    "bahasa_inggris": 2,
-    "sampingan": 2,
-    "jaringan": 6,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 8,
+    "english": 2,
+    "side_work": 2,
+    "networking": 6,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 35,
-      "rdpt": 5,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 35,
+      "fixed_income": 5,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku bertemu Rani. Setelah perceraian, aku tidak menyangka bisa merasa sehangat ini lagi; kebahagiaanku naik ke 83 dan stresku cuma 12. Tapi justru karena pernah gagal, aku tidak mau terburu-buru. Kami baru setahun kenal, dan anak-anakku yang berumur sebelas dan delapan tahun perlu waktu untuk mengenal dan menerima Rani sebelum dia jadi bagian dari rumah kami. Jadi tahun ini kami jalani dulu dengan serius; kalau tahun depan semuanya baik, aku siap melamarnya dengan pesta sederhana. Kekayaanku menembus Rp1 miliar karena IHSG melonjak 36% dan emas naik 25%. Saham sekarang sekitar 36% dari kekayaanku, sementara ekonomi melambat dan perusahaan mulai efisiensi, jadi seperti dulu aku menjual 15% saham untuk mengunci untung dan mengarahkan tabungan ke SBN yang bunganya naik. Karier tetap di PNS; aku tidak mau menukar keamanan dengan gaji swasta saat pasar kerja goyah."
+  "journal": "This year I met Rani. After the divorce, I didn't expect to feel this warm again; my happiness rose to 83 and my stress is only 12. But precisely because I've failed before, I don't want to rush. We've only known each other a year, and my children, aged eleven and eight, need time to get to know and accept Rani before she becomes part of our home. So this year we're taking it seriously first; if everything is good next year, I'm ready to propose with a simple celebration. My wealth broke through Rp1 billion because the IHSG (Jakarta Composite Index) surged 36% and gold rose 25%. Stocks are now about 36% of my wealth, while the economy is slowing and companies are starting to cut costs, so as before I sold 15% of my stocks to lock in gains and directed my savings to government bonds (SBN), whose interest is rising. My career stays as a civil servant (PNS); I don't want to trade security for a private-sector salary when the job market is wobbly."
 }

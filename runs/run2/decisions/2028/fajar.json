@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 12,
-    "sampingan": 8,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 12,
+    "side_work": 8,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah lewat dengan IPK 3,1. Lumayan, tapi aku tahu bisa lebih baik. Ternyata hidup hemat di Jogja cukup nyaman, dan aku malah bisa menabung sekitar Rp4–5 juta, jadi kekayaanku naik ke Rp14,4 juta. Saham turun lagi 36%. Sakit juga melihat porsi kecilku tergerus, tapi jumlahnya kecil dan aku masih punya waktu puluhan tahun, jadi aku tidak panik menjual. Emas naik dan cukup menolong. Tahun ini aku tetap beli saham sedikit-sedikit, menambah SBN supaya dapat bunga tetap yang aman, dan mengurangi porsi deposito. Kabar perusahaan menahan rekrutmen bikin aku sadar harus mulai membangun nilai jual sejak sekarang: lebih banyak belajar skill praktis seperti Excel, analisis data, dan pemasaran digital, menambah sampingan kecil untuk portofolio, dan terus melatih bahasa Inggris. Gaya hidup tetap hemat; aku tidak merasa kekurangan."
+  "journal": "The first year of college is over with a GPA of 3.1. Decent, but I know I can do better. It turns out frugal living in Jogja is quite comfortable, and I could even save about Rp4-5 million, so my wealth rose to Rp14.4 million. Stocks fell another 36%. It hurts to see my small share eroded, but the amount is small and I still have decades ahead, so I didn't panic and sell. Gold rose and helped quite a bit. This year I'm still buying stocks bit by bit, adding government bonds (SBN) to get safe fixed interest, and reducing the time deposit share. The news that companies are holding back on hiring made me realize I need to start building my market value now: learning more practical skills like Excel, data analysis, and digital marketing, adding small side work for my portfolio, and continuing to practice English. My lifestyle stays frugal; I don't feel deprived."
 }

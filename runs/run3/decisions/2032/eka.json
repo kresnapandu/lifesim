@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 10,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1047", "L2032-1043", "L2032-1039", "L2032-1054", "L2032-1051"],
+  "career": {
+    "apply": [
+      "L2032-1047",
+      "L2032-1043",
+      "L2032-1039",
+      "L2032-1054",
+      "L2032-1051"
+    ],
     "resign": false,
-    "studi_lanjut": "advokat",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "advocate",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun menganggur rasanya berat. Semua lamaranku gagal, aku tidak lulus ujian advokat, dan tabungan turun ke Rp37,5 juta. Melihat Dimas, Gita, dan Hadi sudah bekerja membuatku minder, dan aku merasa kurang bahagia. Tapi kalau kulihat lagi, peringkatku sebenarnya tidak buruk: nomor 3 dari 7 di law firm kecil, nomor 5 di sales. Aku hanya kurang beruntung dan salah memilih target. Tahun ini aku membidik lowongan yang pelamarnya sedikit dan kursinya lebih banyak. Calon hakim di kotaku kutaruh pertama walau saingannya banyak, karena itu karier impian yang dekat rumah. Setelah itu legal in-house di Jakarta, law firm kecil dengan 3 kursi, PNS analis, dan sales daerah sebagai cadangan. Aku ikut UPA lagi dan menambah waktu belajar supaya lulus. Kiriman ke rumah kukurangi sementara jadi Rp300 ribu sampai aku dapat gaji. Ibu bilang tidak apa-apa. Aku harus tetap tenang dan tidak panik."
+  "journal": "A year of unemployment feels heavy. All my applications failed, I didn't pass the advocate exam, and my savings fell to Rp37.5 million. Seeing Dimas, Gita, and Hadi already working makes me feel inferior, and I feel less happy. But looking again, my rankings weren't actually bad: 3rd of 7 at a small law firm, 5th in sales. I was just unlucky and picked the wrong targets. This year I'm aiming at openings with few applicants and more seats. I put Candidate Judge in my city first even though competition is heavy, because it's the dream career close to home. After that in-house legal in Jakarta, a small law firm with 3 seats, civil servant (PNS) analyst, and regional sales as a backup. I'm taking the advocate exam (UPA) again and adding study time so I pass. I cut the remittance home temporarily to Rp300 thousand until I get a salary. Mom says it's fine. I have to stay calm and not panic."
 }

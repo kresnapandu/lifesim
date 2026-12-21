@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 14,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 14,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1007", "L2036-1002", "L2036-1008"],
+  "career": {
+    "apply": [
+      "L2036-1007",
+      "L2036-1002",
+      "L2036-1008"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun lalu aku berjanji pada diriku sendiri untuk mengenal Rani lebih dalam sebelum memutuskan menikah. Setahun ini kami banyak bicara soal uang, rumah, dan masa depan, dan aku makin yakin. Kekayaanku sekarang Rp470 juta, IHSG naik 51%, cicilan rumah FLPP cuma Rp1,2 juta, dan gajiku Rp23,3 juta. Walau Rani belum bekerja, aku sanggup menanggung kami berdua tanpa mengorbankan rasa aman. Jadi tahun ini aku menikah dengan sederhana. Uangnya lebih baik untuk fondasi rumah tangga daripada pesta. Anak belum dulu; kami mau menyesuaikan diri sebagai pasangan. Di kantor aku masih kalah bersaing di lamaran startup tahun lalu (peringkat 10 dari 12), jadi aku menambah waktu belajar skill dan jaringan, berhenti sampingan, dan tetap mencoba melamar posisi Mid di startup dan korporat Jakarta supaya tidak perlu pindah dari rumah. Investasi tetap dengan pola yang sama, dana darurat enam bulan."
+  "journal": "A year ago I promised myself to get to know Rani better before deciding to marry. This past year we talked a lot about money, a house, and the future, and I became more certain. My wealth is now Rp470 million, the IHSG rose 51%, the FLPP house installment is only Rp1.2 million, and my salary is Rp23.3 million. Even though Rani isn't working yet, I can support the two of us without sacrificing a sense of security. So this year I'm getting married, simply. The money is better spent on the foundation of a household than on a party. No children yet; we want to adjust as a couple. At the office I still lost out on the startup applications last year (ranked 10th of 12), so I'm adding time for skill learning and networking, stopping side work, and still trying to apply for Mid positions at startups and corporates in Jakarta so I don't have to move out of our home. Investing stays the same pattern, with a six-month emergency fund."
 }

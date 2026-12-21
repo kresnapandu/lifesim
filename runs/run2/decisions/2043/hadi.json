@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 5,
-    "jaringan": 5,
-    "istirahat_keluarga": 21,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 5,
+    "networking": 5,
+    "rest_family": 21,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini bercampur. Kabar baiknya, aku naik jabatan jadi Guru Ahli Muda dan gajiku melonjak ke Rp20 juta. Renovasi rumah juga selesai, dan anak-anak sekarang punya kamar sendiri. Kabar buruknya, aku tertipu lagi dalam penipuan online dan rugi Rp57 juta. Aku sangat malu, karena delapan tahun lalu aku sudah bersumpah tidak akan tertipu lagi. Aturanku sekarang lebih ketat: semua transaksi keuangan harus lewat aplikasi resmi bank atau sekuritas yang kuketik sendiri, tidak pernah lewat tautan atau pesan masuk, dan setiap keputusan uang di atas sejuta kubicarakan dulu dengan Lestari. Kekayaan kami tetap tembus Rp1 miliar karena kami menabung lebih dari Rp100 juta setahun. Karena penghasilan naik, makan keluarga kunaikkan ke level nyaman. Anak-anak sedang tumbuh dan butuh gizi yang baik. Hal lain tetap: investasi seimbang, tidak melamar ke mana-mana, waktu keluarga sedikit kutambah, dan kiriman Rp1 juta ke Ibu tetap jalan."
+  "journal": "This year is mixed. The good news is that I was promoted to Junior Expert Teacher (Guru Ahli Muda) and my salary jumped to Rp20 million. The house renovation is also done, and the kids now have their own room. The bad news is I was scammed again in an online fraud and lost Rp57 million. I'm very ashamed, because eight years ago I swore I wouldn't be scammed again. My rules are stricter now: all financial transactions must go through the official bank or broker app that I type in myself, never through links or incoming messages, and every money decision above a million I discuss with Lestari first. Our wealth still broke Rp1 billion because we save more than Rp100 million a year. Since income rose, I raised the family's food budget to comfortable. The kids are growing and need good nutrition. Everything else stays: balanced investing, not applying anywhere, a bit more family time, and the Rp1 million remittance to Mom continues."
 }

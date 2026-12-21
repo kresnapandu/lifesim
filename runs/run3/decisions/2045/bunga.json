@@ -1,69 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 10,
-    "bahasa_inggris": 6,
-    "sampingan": 2,
-    "jaringan": 4,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 10,
+    "english": 6,
+    "side_work": 2,
+    "networking": 4,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 50
+      "debt_repayment": 50
     },
-    "jual": {"saham": 20},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 20
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 5000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 5000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 36. Hidup kami tetap tenang: gajiku naik ke Rp33,5 juta, Yoga Rp13,5 juta, anak-anak sehat di sekolah negeri, dan kekayaan kami sekarang Rp1,42 miliar, sebagian besar karena IHSG melonjak 57%. Stres 11, kebahagiaan 89. Aku bersyukur dulu tidak panik saat pasar jatuh. Tapi aku juga belajar bahwa kenaikan sebesar ini tidak selalu bertahan, dan sahamku sekarang Rp334 juta, porsi yang terlalu besar untuk orang yang mengutamakan rasa aman. Jadi aku mengambil sebagian untung: 20% saham kujual, dan porsi pelunasan KPR kunaikkan ke 50% sisa uang. Margin KPR-ku tetap 9%, jauh di atas bunga deposito dan SBN saat BI-Rate 4,25%, jadi melunasinya adalah 'imbal hasil' pasti. Sisa utang Rp218 juta, dan aku ingin rumah ini lunas dalam satu-dua tahun lagi, jauh sebelum si sulung masuk SMP. Lowongan Jakarta dan RS swasta tetap tidak kulirik; stabilitas, waktu untuk anak, dan dekat dengan Ayah Ibu lebih berharga. Kiriman Rp5 juta untuk mereka tetap jalan."
+  "journal": "I'm 36. Our life stays calm: my salary rose to Rp33.5 million, Yoga's is Rp13.5 million, the kids are healthy at public school, and our wealth is now Rp1.42 billion, mostly because the IHSG (Jakarta Composite Index) surged 57%. Stress 11, happiness 89. I'm grateful I didn't panic when the market fell. But I also learned that a rise this big doesn't always last, and my stocks are now Rp334 million, too large a share for someone who prioritizes security. So I took some profit: sold 20% of the stocks, and raised the mortgage (KPR) prepayment share to 50% of leftover money. My mortgage margin stays at 9%, far above time deposit and government bond (SBN) interest at a BI rate of 4.25%, so paying it off is a sure \"return\". The remaining debt is Rp218 million, and I want this house paid off in one or two years, long before the eldest enters junior high. I'm still not looking at Jakarta and private hospital openings; stability, time for the kids, and being near Dad and Mom are worth more. The Rp5 million remittance to them continues."
 }

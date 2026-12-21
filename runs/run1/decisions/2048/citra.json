@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 19,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 19,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2048-1029"],
+  "career": {
+    "apply": [
+      "L2048-1029"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku hampir 40. Kekayaan kami Rp4,57 miliar, kami bebas utang, Rizky bekerja, anak-anak sehat, dan kebahagiaanku 97. Anak kos hemat dari Jogja dulu tidak pernah membayangkan ini. IHSG jatuh 34% lagi, tapi deposito, SBN, dan emas yang naik 13% menahan kekayaan kami. Saham sekarang tinggal sekitar 27% aset keuangan, jadi seperti 2042 dan 2046, aku tidak menjual. Porsi saham dari tabungan baru kunaikkan ke 35% untuk membeli selagi murah. Pasar sudah empat kali jatuh lalu pulih di depan mataku. Pengeluaran kami naik ke Rp830 juta, tapi uang masuk Rp1,5 miliar, jadi masih sangat sehat. Gaya hidup tidak kuubah. Lamaran Finance Manager kemarin peringkat 4, dan jaringanku sudah 100, jadi aku mencoba sekali lagi. Kalau gagal pun aku tenang. Pelajaran terbesarku: hidup hemat secukupnya, siapkan uang tunai sebelum pengeluaran besar, jangan panik saat pasar jatuh, dan dahulukan keluarga."
+  "journal": "I'm almost 40. Our wealth is Rp4.57 billion, we're debt-free, Rizky is working, the kids are healthy, and my happiness is 97. The frugal boarding-room (kos) kid from Jogja never imagined this. The IHSG (Jakarta Composite Index) fell 34% again, but time deposits, government bonds (SBN), and gold, which rose 13%, held up our wealth. Stocks are now only about 27% of financial assets, so like 2042 and 2046, I'm not selling. I raised the stock share of new savings to 35% to buy while cheap. I've watched the market fall and recover four times right before my eyes. Our spending rose to Rp830 million, but income is Rp1.5 billion, so it's still very healthy. I haven't changed my lifestyle. My Finance Manager application last time ranked 4th, and my network is already 100, so I'm trying once more. Even if it fails, I'm at peace. My biggest lessons: live frugally but only as much as needed, prepare cash before big expenses, don't panic when the market falls, and put family first."
 }

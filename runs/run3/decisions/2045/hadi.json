@@ -1,84 +1,86 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 28,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 28,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.5
+    "charity_percent": 2.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 10,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 10,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {
-      "deposito": 100,
-      "saham": 40,
-      "emas": 50
+    "sell": {
+      "deposit": 100,
+      "stocks": 40,
+      "gold": 50
     },
-    "beli": [
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_kecil",
-        "kota": "jakarta",
-        "zona": "pinggiran",
-        "kondisi": "baru",
-        "dp_persen": 40,
+        "kind": "house",
+        "type": "house_small",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 40,
         "tenor": 15,
-        "dihuni": true,
-        "syariah": true
+        "occupy": true,
+        "sharia": true
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [1],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [
+      1
+    ],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama menikah dengan Sari berjalan hangat. Anak-anak, sekarang 10 dan 7 tahun, menerimanya dengan baik, dan rumah terasa utuh lagi. Kekayaanku menembus Rp1 miliar, terutama karena IHSG naik 57%. Tahun lalu aku berjanji soal rumah akan kuputuskan bersama Sari setelah melihat keuangan gabungan. Sekarang gambarannya jelas: penghasilan kami sekitar Rp42 juta sebulan, biaya hidup hemat sekitar Rp23 juta, dan rumah subsidi itu sudah terlalu sempit untuk berempat. Jadi kami membeli rumah kecil di pinggiran Jakarta dengan DP 40%. Sisanya kuambil lewat KPR syariah 15 tahun dengan margin tetap 9%. Cicilannya sekitar Rp5,4 juta, dan aku lebih memilih kepastian daripada bunga murah tiga tahun yang lalu mengambang. Uangnya dari deposito, kas, dan sebagian saham yang memang sudah terlalu besar porsinya, plus sebagian emas. Rumah subsidi lama kami jual. Nilainya memang turun, tapi rumah itu sudah menjalankan tugasnya dengan baik. SBN tetap kusimpan sebagai bantalan. Hidup tetap hemat, hanya investasi resmi, dan waktu untuk keluarga kutambah."
+  "journal": "The first year married to Sari has gone warmly. The kids, now 10 and 7, accepted her well, and the house feels whole again. My wealth broke Rp1 billion, mainly because the IHSG (Jakarta Composite Index) rose 57%. Last year I promised to decide about the house with Sari after seeing our combined finances. Now the picture is clear: our income is about Rp42 million a month, frugal living costs are about Rp23 million, and the subsidized house is too cramped for four. So we bought a small house on the outskirts of Jakarta with a 40% down payment. The rest I took through a 15-year sharia mortgage (KPR) with a fixed 9% margin. The installment is about Rp5.4 million, and I'd rather have certainty than a cheap rate that floats after three years. The money came from time deposits, cash, and some stocks whose share was already too large, plus some gold. We sold our old subsidized house. Its value did fall, but that house did its job well. I'm keeping government bonds (SBN) as a cushion. Life stays frugal, official investments only, and I added family time."
 }

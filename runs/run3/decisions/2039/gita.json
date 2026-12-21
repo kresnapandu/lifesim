@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 20,
-    "belajar_skill": 16,
-    "bahasa_inggris": 6,
-    "sampingan": 26,
-    "jaringan": 16,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 20,
+    "skill_study": 16,
+    "english": 6,
+    "side_work": 26,
+    "networking": 16,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1064", "L2039-1055", "L2039-1062"],
+  "career": {
+    "apply": [
+      "L2039-1064",
+      "L2039-1055",
+      "L2039-1062"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 8,
-    "alokasi_sisa": {
-      "tunai": 30,
-      "deposito": 20,
-      "sbn": 20,
-      "rdpt": 10,
-      "saham": 15,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 8,
+    "surplus_allocation": {
+      "cash": 30,
+      "deposit": 20,
+      "bonds": 20,
+      "fixed_income": 10,
+      "stocks": 15,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku kena PHK di bulan kesepuluh, tepat setelah membeli rumah. Rasanya seperti dilempar kembali ke 2031, dan jujur aku takut. Tapi kali ini fondasiku jauh lebih kuat: kekayaan Rp705 juta, kas Rp127 juta, pesangon sudah masuk, cicilan KPR syariahku tetap Rp5 juta, dan Yoga bekerja. Aku tidak mau panik menjual saham atau rumah. Karena sudah menikah dan punya rumah di Jakarta, aku hanya melamar di Jakarta: Junior Designer (turun level tidak apa-apa, pesaingnya sedikit), Sales/Marketing yang pesaingnya cuma enam, dan PNS analis sebagai jalur stabil. Sambil menunggu, aku menghidupkan lagi freelance klien luar negeri karena rupiah Rp54 ribu per dolar, sekaligus memperkuat portofolio yang selalu jadi kelemahanku. Pengeluaran kupangkas: hiburan hemat, tanpa liburan dulu. Dana darurat kunaikkan ke 8 bulan dan uang baru lebih banyak kusimpan di tunai dan deposito. Kami tetap mencoba punya anak; tabungan kami cukup, dan aku tidak mau satu PHK mengatur seluruh hidupku."
+  "journal": "I was laid off in the tenth month, right after buying the house. It felt like being thrown back to 2031, and honestly I'm scared. But this time my foundation is much stronger: wealth of Rp705 million, cash of Rp127 million, severance already in, my Islamic mortgage (KPR syariah) installment still Rp5 million, and Yoga is working. I don't want to panic-sell stocks or the house. Since we're married and have a house in Jakarta, I'm only applying in Jakarta: Junior Designer (a step down in level is fine, few competitors), Sales/Marketing with only six competitors, and civil-servant (PNS) analyst as a stable route. While waiting, I'm reviving freelance for overseas clients because the rupiah is at Rp54 thousand per dollar, which also strengthens the portfolio that has always been my weakness. I trimmed spending: frugal entertainment, no vacations for now. I raised the emergency fund to 8 months and am keeping more new money in cash and time deposits. We're still trying for a child; our savings are enough, and I don't want one layoff to dictate my whole life."
 }

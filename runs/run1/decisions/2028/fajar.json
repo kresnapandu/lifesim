@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 8,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 10,
+    "side_work": 8,
+    "networking": 8,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai. IPK-ku 3,03, lumayan tapi belum memuaskan untuk anak PTN top. Kalau mau bersaing saat cari magang dan kerja nanti, aku harus lebih serius kuliah, jadi porsi waktu kuliah kunaikkan. Kabar baiknya, hidup hemat ternyata berhasil: uang masukku lebih besar daripada pengeluaran, dan kekayaanku naik ke sekitar Rp16 juta. Emas naik tajam, sementara saham masih turun sedikit. Aku tidak mau mengejar emas yang sudah naik, jadi alokasinya tetap 10%. Porsi saham tetap 30% karena horizonku panjang dan harganya masih murah. Deposito sedikit kugeser ke SBN supaya imbal hasilnya lebih baik tapi tetap aman. Ekonomi melambat dan perusahaan menahan rekrutmen, jadi aku sadar portofolio nyata itu penting. Waktu sampingan kutambah sedikit, misalnya ikut proyek kecil atau jualan online, supaya punya pengalaman yang bisa ditunjukkan. Aku tetap pulang mudik, karena orang tua pasti juga sedang berat."
+  "journal": "The first year of college is done. My GPA is 3.03, decent but not satisfying for a student at a top public university (PTN). If I want to compete for internships and jobs later, I need to take my studies more seriously, so I'm increasing my study time. The good news is that frugal living worked: my income is bigger than my spending, and my wealth rose to about Rp16 million. Gold rose sharply, while stocks are still down slightly. I don't want to chase gold after it has gone up, so its allocation stays at 10%. The stock share stays at 30% because my horizon is long and prices are still cheap. I'm shifting some of my time deposits into government bonds (SBN) for a better yield while staying safe. The economy is slowing and companies are holding back on hiring, so I realize a real portfolio matters. I'm adding a bit of side time, such as joining small projects or selling online, so I have experience I can show. I'm still going home for mudik, because my parents must be having a hard time too."
 }

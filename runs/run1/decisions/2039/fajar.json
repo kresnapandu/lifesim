@@ -1,68 +1,79 @@
 {
-  "waktu": {
-    "kerja_utama": 0,
-    "belajar_skill": 20,
-    "bahasa_inggris": 5,
-    "sampingan": 25,
-    "jaringan": 25,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 0,
+    "skill_study": 20,
+    "english": 5,
+    "side_work": 25,
+    "networking": 25,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1081", "L2039-1079", "L2039-1029", "L2039-1025", "L2039-1082"],
+  "career": {
+    "apply": [
+      "L2039-1081",
+      "L2039-1079",
+      "L2039-1029",
+      "L2039-1025",
+      "L2039-1082"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": {"jenis": "usaha", "bidang": "toko_online", "modal": 30000000, "penuh_waktu": false},
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": {
+      "kind": "business",
+      "field": "online_store",
+      "capital": 30000000,
+      "full_time": false
+    },
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua tahun menganggur, dan sekarang Sari juga kehilangan pekerjaan. Untuk pertama kalinya kami berdua tanpa gaji, dengan anak berumur tiga tahun. Jujur aku malu dan khawatir, walau angka-angkanya masih menenangkan: aset likuid sekitar Rp530 juta, cukup untuk hidup hemat sekitar tiga tahun. Sebelas lamaran tahun lalu nyaris semua tipis. Aku peringkat 4 untuk 3 kursi, peringkat 3 untuk 2 kursi, dan peringkat 3 dari 29. Kelemahan terbesarku jelas portofolio. Tahun ini ada lowongan Key Account Manager di kota sendiri dengan hanya 7 pesaing, posisi yang dulu pernah kupegang, jadi itu prioritas pertama. Lalu Sales Executive, Staff Accountant, Big 4 lokal, dan Key Account Manager di daerah sebagai cadangan. Aku juga akhirnya membuka toko online paruh waktu bermodal Rp30 juta, kurang dari 5% kekayaan kami. Usaha ini bisa jadi penghasilan, sekaligus bukti nyata kemampuan bisnisku. Kiriman ke orang tua terpaksa kuturunkan ke Rp500 ribu sampai salah satu dari kami bekerja lagi. Mereka pasti mengerti."
+  "journal": "Two years unemployed, and now Sari has lost her job too. For the first time we're both without a salary, with a three-year-old child. Honestly I'm ashamed and worried, even though the numbers are still reassuring: liquid assets of about Rp530 million, enough to live frugally for roughly three years. Almost all eleven applications last year were narrow misses. I ranked 4th for 3 seats, 3rd for 2 seats, and 3rd out of 29. My biggest weakness is clearly my portfolio. This year there's a Key Account Manager opening in my own city with only 7 competitors, a position I once held, so that's first priority. Then Sales Executive, Staff Accountant, a local Big 4, and Key Account Manager in the regions as backups. I've also finally opened a part-time online shop with Rp30 million in capital, less than 5% of our wealth. This venture could become income, and also real proof of my business ability. I had to lower my remittance to my parents to Rp500 thousand until one of us works again. They'll surely understand."
 }

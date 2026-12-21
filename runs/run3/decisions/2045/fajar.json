@@ -1,83 +1,85 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 5,
-    "jaringan": 7,
-    "istirahat_keluarga": 31,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 5,
+    "networking": 7,
+    "rest_family": 31,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 30
+      "debt_repayment": 30
     },
-    "jual": {
-      "saham": 20,
-      "deposito": 100
+    "sell": {
+      "stocks": 20,
+      "deposit": 100
     },
-    "beli": [
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_kecil",
-        "kota": "kota_menengah",
-        "zona": "pusat",
-        "kondisi": "baru",
-        "dp_persen": 70,
+        "kind": "house",
+        "type": "house_small",
+        "city": "mid_city",
+        "zone": "center",
+        "condition": "new",
+        "down_payment_percent": 70,
         "tenor": 10,
-        "dihuni": true,
-        "syariah": true
+        "occupy": true,
+        "sharia": true
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [1],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [
+      1
+    ],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "IHSG naik 57% tahun lalu, dan kekayaan kami tembus Rp1,8 miliar. Saham sekarang sekitar 45% dari kekayaan, terlalu besar, jadi 20% kujual. Seperti janjiku tahun lalu, aku dan Nadia sudah menghitung soal rumah dengan tenang. Rumah subsidi ini sudah sempit untuk dua anak yang makin besar, dan banjir dulu masih membekas. Rumah FLPP juga tidak boleh disewakan, jadi kalau pindah, lebih baik dijual. Kami memutuskan membeli rumah kecil baru di zona pusat seharga Rp823 juta: lebih dekat sekolah dan kantor, dan risiko banjirnya lebih kecil. DP 70% kubayar dari deposito yang bunganya tinggal kecil dan hasil jual saham. Sisanya kuambil lewat KPR syariah dengan margin tetap 9% dan tenor 10 tahun, supaya cicilannya pasti dan tidak ikut bunga mengambang. Uang hasil jual rumah lama dan sebagian surplus bulanan akan kupakai untuk melunasi utang itu lebih cepat. SBN dan emas tetap kupegang sebagai dana darurat. Aku tetap PNS dan tidak melamar ke mana pun, kiriman untuk orang tua tetap, dan liburan keluarga tetap jalan."
+  "journal": "The IHSG (Jakarta Composite Index) rose 57% last year, and our wealth broke through Rp1.8 billion. Stocks are now about 45% of our wealth, too large, so I sold 20%. As I promised last year, Nadia and I calmly worked out the house question. This subsidized house is already too small for two growing children, and the old floods still linger in memory. An FLPP house can't be rented out either, so if we move, it's better to sell. We decided to buy a new small house in the central zone for Rp823 million: closer to school and the office, with less flood risk. I'm paying the 70% down payment from time deposits, whose interest has become small, and from the stock sale. The rest I'm taking through a sharia mortgage (KPR) with a fixed 9% margin and a 10-year tenor, so the installment is certain and doesn't follow floating rates. The proceeds from selling the old house and part of the monthly surplus will go toward paying that debt off faster. I'm keeping government bonds (SBN) and gold as an emergency fund. I'm staying a civil servant (PNS) and not applying anywhere, the remittance to my parents stays, and family vacations continue."
 }

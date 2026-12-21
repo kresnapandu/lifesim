@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 10,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1066", "L2031-1063", "L2031-1073", "L2031-1067", "L2031-1064"],
+  "career": {
+    "apply": [
+      "L2031-1066",
+      "L2031-1063",
+      "L2031-1073",
+      "L2031-1067",
+      "L2031-1064"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus S1 dengan IPK 3,06 dan sekarang pulang ke rumah orang tua sambil mencari kerja. Rasanya campur aduk: lega karena lulus tepat waktu, tapi cemas karena hampir semua teman seangkatan juga masih menganggur. Pasar kerja sedang dingin. Aku melamar lima lowongan. Prioritas pertama Sales/Marketing Executive di Jakarta, karena saingannya sedikit dan gajinya bisa naik tinggi sesuai performa, cocok dengan jurusanku. Lalu MT BUMN Jakarta, PNS analis, sales di daerah, dan MT BUMN di kota menengah sebagai cadangan. Sambil menunggu, aku ambil sampingan untuk mengisi portofolio, belajar skill, dan memperbaiki bahasa Inggris. Tinggal bersama orang tua membuat biaya hidupku cuma sekitar Rp2,3 juta. Dengan inflasi setinggi ini, aku memberi Rp300 ribu per bulan untuk dapur rumah, sebagai rasa terima kasih. Kekayaanku Rp62 juta, kebanyakan masih tunai. Dana darurat tetap 6 bulan. Sisanya lebih kuarahkan ke SBN dan deposito yang bunganya tinggi. Saham kukurangi jadi 30% karena aku belum punya penghasilan tetap."
+  "journal": "I graduated with my bachelor's with a GPA of 3.06 and am now back at my parents' house while looking for work. It feels mixed: relieved that I graduated on time, but anxious because almost all my classmates are also still unemployed. The job market is cold. I applied for five openings. First priority is Sales/Marketing Executive in Jakarta, because the competition is small and the pay can rise high depending on performance, which suits my major. Then a state-owned enterprise (BUMN) management trainee role in Jakarta, a civil servant (PNS) analyst post, sales in the regions, and a BUMN management trainee role in a mid-sized city as a backup. While waiting, I'm taking side work to fill my portfolio, learning skills, and improving my English. Living with my parents keeps my living costs at only about Rp2.3 million. With inflation this high, I give Rp300 thousand a month for the household kitchen, as thanks. My wealth is Rp62 million, mostly still in cash. My emergency fund stays at 6 months. I'm directing more of the rest into government bonds (SBN) and time deposits with high interest. I'm cutting stocks to 30% because I don't have a steady income yet."
 }

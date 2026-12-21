@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 13,
-    "bahasa_inggris": 5,
-    "sampingan": 8,
-    "jaringan": 9,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 13,
+    "english": 5,
+    "side_work": 8,
+    "networking": 9,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1094"],
+  "career": {
+    "apply": [
+      "L2035-1094"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku belajar pelajaran mahal. Di awal tahun aku tertipu investasi bodong online dan rugi hampir Rp35 juta. Aku malu dan kesal pada diri sendiri, karena selama ini aku selalu berhati-hati dan tidak ikut-ikutan. Aturanku sekarang: kalau imbal hasilnya terlalu bagus untuk jadi kenyataan, pasti penipuan. Aku hanya memakai deposito, SBN, reksa dana resmi, saham lewat sekuritas terdaftar, dan emas. Untungnya pasar saham naik 33%, jadi kekayaanku tetap tumbuh ke Rp242 juta. Seleksi guru PNS tahun lalu gagal, aku peringkat 34 dari 107. Tahun ini aku mencoba lagi di kotaku, sambil menambah waktu belajar supaya kemampuan mengajarku makin tajam. Posisi PPPK-ku tetap aman, jadi tidak ada ruginya mencoba. Ada lowongan wakasek di Jakarta, tapi aku belum mau meninggalkan orang tua dan stabilitas di sini. Aku masih tinggal di rumah, rutin mengirim uang ke Ibu, dan masih berharap bertemu seseorang."
+  "journal": "This year I learned an expensive lesson. At the start of the year I fell for a fake online investment and lost almost Rp35 million. I'm ashamed and annoyed at myself, because I've always been careful and never followed the crowd. My rule now: if the return is too good to be real, it's a scam. I only use time deposits, government bonds (SBN), official mutual funds, stocks through registered brokers, and gold. Luckily the stock market rose 33%, so my wealth still grew to Rp242 million. Last year's civil servant (PNS) teacher selection failed; I ranked 34th of 107. This year I'm trying again in my city, while adding study time so my teaching ability gets sharper. My PPPK position is still secure, so there's no harm in trying. There's a vice-principal opening in Jakarta, but I don't want to leave my parents and the stability here yet. I'm still living at home, regularly sending money to Ibu, and still hoping to meet someone."
 }

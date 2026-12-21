@@ -1,69 +1,75 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1024", "L2034-1018", "L2034-1025", "L2034-1017", "L2034-1023"],
+  "career": {
+    "apply": [
+      "L2034-1024",
+      "L2034-1018",
+      "L2034-1025",
+      "L2034-1017",
+      "L2034-1023"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Internsip selesai dan aku resmi jadi dokter dengan STR. Rasanya lega sekali. Tahun lalu aku juga bertemu Bayu. Dia baik, mapan, dan aku bahagia bersamanya. Tapi kami baru kenal setahun, jadi belum saatnya menikah. Aku ingin mengenalnya lebih dalam dan punya penghasilan sendiri dulu. Sekarang aku belum bekerja, jadi prioritasku mencari kerja. Pilihan pertamaku dokter PNS/PPPK di kota sendiri, karena stabil dan ada peluang tugas belajar PPDS nanti. Cadanganku RS swasta di kota menengah supaya tetap tinggal bersama orang tua dan hemat, lalu opsi daerah dan Jakarta. PPDS universitas Rp46 juta per tahun tanpa gaji belum terjangkau dengan tabungan Rp60 juta, jadi aku mau kerja dua-tiga tahun dulu sambil menabung dan belajar untuk seleksi. Waktu belajar dan bahasa Inggris kutambah. Saham naik 62%, tapi aku tetap disiplin dengan alokasi yang sama."
+  "journal": "The internship is done and I'm officially a doctor with a registration certificate (STR). I feel so relieved. Last year I also met Bayu. He's kind, established, and I'm happy with him. But we've only known each other a year, so it isn't time to marry yet. I want to get to know him better and have my own income first. I don't have a job right now, so my priority is finding one. My first choice is a civil servant doctor (PNS/PPPK) in my own city, because it's stable and there's a chance of study-assignment for the specialist residency (PPDS) later. My backup is a private hospital in a mid-sized city so I can keep living with my parents and save money, then options in the regions and Jakarta. The university PPDS costs Rp46 million per year with no salary, which isn't affordable with Rp60 million in savings, so I'll work two or three years first while saving and studying for the selection. I'm adding study time and English. Stocks rose 62%, but I'm staying disciplined with the same allocation."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 12,
-    "jaringan": 10,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 12,
+    "networking": 10,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 55,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 55,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama berjalan cukup baik. IPK-ku 3,46, skill desain naik, dan kekayaanku justru bertambah jadi sekitar Rp15 juta berkat hidup hemat dan sedikit pemasukan tambahan. Tapi aku kaget melihat angka portofolioku: hampir nol. Di DKV, portofolio itu segalanya. IPK bagus tidak cukup kalau nanti tidak ada karya yang bisa ditunjukkan, apalagi perusahaan sedang menahan rekrutmen. Jadi tahun ini aku menambah waktu untuk proyek sampingan, seperti desain logo, poster acara kampus, dan konten UMKM, supaya ada karya nyata sekaligus uang tambahan. Waktu kuliah sedikit kukurangi, tapi aku tetap serius menjaga nilai. Gaya hidup tetap hemat karena masih nyaman dan stresku rendah. Emas naik tinggi tahun lalu, saham turun lagi. Aku tidak mau mengejar harga, jadi aku hanya sedikit menyeimbangkan alokasi dan tetap mengutamakan deposito. Aku belum mau pacaran dulu, mau fokus membangun diri."
+  "journal": "The first year went fairly well. My GPA is 3.46, my design skills improved, and my wealth actually grew to around Rp15 million thanks to living frugally and a bit of extra income. But I was shocked to see my portfolio numbers: almost zero. In Visual Communication Design (VCD), the portfolio is everything. A good GPA isn't enough if I have no work to show later, especially when companies are holding back on hiring. So this year I'm adding time for side projects, like logo design, campus event posters, and content for small businesses (UMKM), so I have real work and extra money at the same time. I've cut my study time a little, but I'm still serious about keeping my grades up. My lifestyle stays frugal because I'm still comfortable and my stress is low. Gold rose a lot last year, and stocks fell again. I don't want to chase prices, so I only rebalanced my allocation slightly and still prioritize time deposits. I don't want to date yet, I want to focus on building myself."
 }

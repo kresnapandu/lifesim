@@ -1,68 +1,75 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 12,
-    "bahasa_inggris": 3,
-    "sampingan": 18,
-    "jaringan": 12,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 12,
+    "english": 3,
+    "side_work": 18,
+    "networking": 12,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2041-1099", "L2041-1101", "L2041-1093", "L2041-1096"],
+  "career": {
+    "apply": [
+      "L2041-1099",
+      "L2041-1101",
+      "L2041-1093",
+      "L2041-1096"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 30},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 30
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1600000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1600000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhir tahun ini aku kena PHK lagi, tepat di bulan ke-12, sementara Rizky masih belum bekerja. Rasanya seperti 2037 terulang, dan gelombang AI masih menggerus posisi desain. Tapi kali ini aku jauh lebih siap: kekayaan kami Rp1,42 miliar berkat IHSG yang naik 78%, ditambah pesangon dan JHT. Saham sekarang hampir separuh kekayaan, terlalu berisiko untuk keluarga tanpa gaji, jadi 30% kujual untuk mengamankan untung dan kupindah ke deposito serta SBN. Dana darurat kunaikkan jadi 12 bulan. Orang tua sudah pensiun dan butuh Rp1,6 jt sebulan; itu kupenuhi, mereka prioritas. Liburan kuhapus dulu dan rencana anak kedua kutunda sampai ada gaji lagi, karena aku tidak mau hamil saat kami berdua menganggur. Untuk karier aku melamar yang realistis di Jakarta: Mid Product Designer sebagai prioritas, Senior Product Designer sebagai tembakan, lalu Graphic Designer (+AI) yang pelamarnya sedikit, dan Senior/Art Director. Pencarian otomatis tetap kunyalakan. Sambil menunggu, freelance, belajar alat AI, dan jaringan kutambah."
+  "journal": "At the end of this year I was laid off again, exactly in the 12th month, while Rizky still isn't working. It feels like 2037 repeating, and the AI wave keeps eroding design positions. But this time I'm much better prepared: our wealth is Rp1.42 billion thanks to the IHSG (Jakarta Composite Index) rising 78%, plus severance and JHT old-age savings. Stocks are now almost half our wealth, too risky for a family without a salary, so I sold 30% to secure profits and moved it to time deposits and government bonds (SBN). I raised the emergency fund to 12 months. My parents have retired and need Rp1.6 mn a month; I'm meeting that, they're a priority. I cut vacations for now and postponed the second-child plan until there's a salary again, because I don't want to be pregnant while we're both unemployed. For my career I'm applying for realistic ones in Jakarta: Mid Product Designer as the priority, Senior Product Designer as a long shot, then Graphic Designer (+AI) with few applicants, and Senior/Art Director. I'm keeping automatic search on. While waiting, I'm adding freelance, learning AI tools, and networking."
 }

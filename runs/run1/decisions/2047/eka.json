@@ -1,80 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 5,
-    "bahasa_inggris": 2,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 29,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 5,
+    "english": 2,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 29,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 50,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 50,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
+    "sell": {},
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_kecil",
-        "kota": "jakarta",
-        "zona": "pusat",
-        "kondisi": "baru",
-        "dp_persen": 100,
+        "kind": "house",
+        "type": "house_small",
+        "city": "jakarta",
+        "zone": "center",
+        "condition": "new",
+        "down_payment_percent": 100,
         "tenor": 0,
-        "dihuni": true,
-        "syariah": false
+        "occupy": true,
+        "sharia": false
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 10000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 10000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang dan hangat. Ekonomi pulih, gajiku sebagai partner naik ke Rp369,5 juta, dan kekayaan bersih kami Rp11,7 miliar meski IHSG turun 8%. Anak-anak sekarang empat dan dua tahun, dan apartemen 2BR mulai terasa sempit: mainan di mana-mana, kamar anak dan ART berebut ruang, dan si sulung sebentar lagi sekolah. Dulu aku berjanji akan memikirkan rumah yang lebih besar saat anak-anak mulai sekolah, dan sekarang waktunya. Kami membeli rumah kecil di pusat Jakarta seharga Rp1,45 miliar, dibayar tunai dari kas dan deposito, jadi kami tetap tanpa utang. Tetap di pusat supaya aku tidak habis waktu di jalan dan bisa pulang menemani anak-anak. Apartemen lama tidak kujual; biarkan disewakan sebagai pemasukan kecil yang stabil. Tahun ini kami juga mengajak anak-anak liburan pertama ke Asia Tenggara. Aku tidak melamar ke mana pun. Ayah dan Ibu makin tua, jadi kiriman untuk mereka kunaikkan jadi Rp10 juta sebulan."
+  "journal": "This year is calm and warm. The economy has recovered, my partner salary rose to Rp369.5 million, and our net worth is Rp11.7 billion even though the IHSG (Jakarta Composite Index) fell 8%. The kids are now four and two, and the 2BR apartment is starting to feel cramped: toys everywhere, the kids' room and the housekeeper's (ART) room fighting for space, and the eldest will soon start school. I once promised to think about a bigger house when the kids start school, and now is the time. We bought a small house in central Jakarta for Rp1.45 billion, paid in cash from cash and time deposits, so we remain debt-free. Staying central so I don't lose time on the road and can come home to be with the kids. I'm not selling the old apartment; I'll let it be rented out as a small, stable income. This year we also took the kids on their first vacation to Southeast Asia. I'm not applying anywhere. Dad and Mom are getting older, so I raised their remittance to Rp10 million a month."
 }

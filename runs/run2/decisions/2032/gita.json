@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 15,
-    "jaringan": 5,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 15,
+    "networking": 5,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1090", "L2032-1083"],
+  "career": {
+    "apply": [
+      "L2032-1090",
+      "L2032-1083"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku dapat kerja. Aku jadi Junior Designer di sebuah kabupaten dan diterima sebagai peringkat pertama. Gajinya baru Rp4,3 jt, tapi pengalaman setahun ini berharga, dan ditambah freelance kekayaanku sudah tembus Rp110 jt. Aku bangga, walau sedikit iri melihat Andi yang anak IT malah dapat posisi UI/UX di kota menengah. Tahun lalu aku juga nyaris lolos posisi junior di Jakarta, peringkat 2 dari 11 pelamar. Jadi tahun ini aku mencoba lagi. Prioritas pertamaku UI/UX di kota asal karena gajinya lebih baik dan aku bisa tinggal bersama orang tua, jadi tabunganku akan melonjak. Pilihan kedua junior designer di Jakarta untuk mengembangkan karier. Posisi PNS tidak kulirik karena aku ingin tetap di dunia desain. Freelance tetap jalan untuk menambah portofolio. Porsi saham kunaikkan sedikit karena horizon investasiku masih panjang. Kiriman ke orang tua tetap Rp500 ribu, dan aku masih tetap hidup hemat."
+  "journal": "I finally got a job. I'm a Junior Designer in a regency and was accepted ranked first. The salary is only Rp4.3 mn, but this year's experience is valuable, and with freelance my wealth has broken Rp110 mn. I'm proud, though a little envious seeing Andi, the IT guy, land a UI/UX position in a mid-sized city. Last year I also nearly made a junior position in Jakarta, ranked 2nd of 11 applicants. So this year I'm trying again. My first priority is UI/UX in my hometown because the pay is better and I can live with my parents, so my savings will soar. Second choice is junior designer in Jakarta to grow my career. I'm not looking at civil servant (PNS) posts because I want to stay in design. Freelance continues to add to my portfolio. I raised the stock share slightly because my investment horizon is still long. My remittance to my parents stays at Rp500 thousand, and I'm still living frugally."
 }

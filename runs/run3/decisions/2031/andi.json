@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 30,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 20,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 30,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 20,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1047", "L2031-1046", "L2031-1040", "L2031-1035", "L2031-1036"],
+  "career": {
+    "apply": [
+      "L2031-1047",
+      "L2031-1046",
+      "L2031-1040",
+      "L2031-1035",
+      "L2031-1036"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus S1 dengan IPK 3,15 dan sempat magang tiga bulan. Itu melegakan, tapi aku lulus tepat saat resesi. PDB minus, PHK besar, dan hampir semua teman seangkatan juga menganggur. Tidak ada satu pun lowongan software. Aku pulang ke rumah ortu, dan jujur ada rasa malu, tapi ini keputusan paling rasional karena biaya hidupku jadi cuma Rp1,7 juta. Tabunganku Rp54 juta cukup untuk bertahan lama, jadi aku tidak perlu panik. Aku melamar lima posisi yang paling masuk akal. Prioritasku UI/UX di kota sendiri, karena peluangnya cukup baik dan dekat skill-ku. Lalu UI/UX Jakarta, PNS, dan BUMN untuk stabilitas, plus sales sebagai cadangan. Sambil menunggu, aku pakai banyak waktu untuk proyek sampingan dan freelance supaya portofolio naik. Dengan rupiah Rp33 ribu per dolar, klien luar negeri sangat menarik. Dana darurat kunaikkan ke 6 bulan, dan aku memberi ortu Rp300 ribu per bulan sebagai rasa terima kasih."
+  "journal": "I graduated with my bachelor's with a GPA of 3.15 and did a three-month internship. That's a relief, but I graduated right in the recession. GDP is negative, there are big layoffs, and almost all my classmates are unemployed too. Not a single software opening. I went home to my parents' house, and honestly I feel some shame, but it's the most rational decision because my living costs become only Rp1.7 million. My Rp54 million savings can last a long time, so I don't need to panic. I'm applying for the five most sensible positions. My priority is UI/UX in my own city, because the chances are decent and it's close to my skills. Then UI/UX in Jakarta, civil servant (PNS), and state-owned enterprise (BUMN) for stability, plus sales as a backup. While waiting, I'm using lots of time for side projects and freelance so my portfolio goes up. With the rupiah at Rp33 thousand per dollar, foreign clients are very attractive. I raised the emergency fund to 6 months, and I give my parents Rp300 thousand a month as thanks."
 }

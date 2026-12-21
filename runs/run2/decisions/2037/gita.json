@@ -1,68 +1,75 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 15,
-    "bahasa_inggris": 4,
-    "sampingan": 18,
-    "jaringan": 10,
-    "istirahat_keluarga": 11,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 15,
+    "english": 4,
+    "side_work": 18,
+    "networking": 10,
+    "rest_family": 11,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1083", "L2037-1081", "L2037-1079", "L2037-1071"],
+  "career": {
+    "apply": [
+      "L2037-1083",
+      "L2037-1081",
+      "L2037-1079",
+      "L2037-1071"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 22,
-      "emas": 8,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 22,
+      "gold": 8,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 10},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 10
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini seperti roller coaster. Awal tahun aku diterima sebagai UI/UX Designer dengan gaji Rp13,9 jt, peringkat pertama. Tapi di bulan ketujuh aku kena PHK, dan Rizky juga kehilangan pekerjaannya. Rasanya menakutkan, kami berdua menganggur di Jakarta. Untungnya kebiasaan hemat bertahun-tahun menyelamatkan kami: kekayaan kami Rp770 jt, cukup untuk hidup bertahun-tahun, jadi aku tidak perlu panik. Tahun ini aku melamar empat posisi di Jakarta, dari Senior dan Mid Product Designer sampai UI/UX Designer yang dua kursinya paling realistis, ditambah Associate startup sebagai cadangan. Waktu untuk portofolio, belajar alat AI, dan jaringan kutambah, karena terbukti portofolio yang tipis selalu menjegalku. Hiburan dan liburan kupangkas dulu. IHSG naik 41%, jadi sebagian saham kujual untuk mengamankan keuntungan dan menambah deposito serta SBN. Kami tetap berusaha punya anak karena tabungan kami cukup, dan BPJS kunaikkan ke kelas 2. Kiriman ke orang tua tetap jalan."
+  "journal": "This year was like a roller coaster. At the start of the year I was accepted as a UI/UX Designer with a salary of Rp13.9 million, ranked first. But in the seventh month I was laid off (PHK), and Rizky lost his job too. It was frightening, the two of us unemployed in Jakarta. Luckily years of frugal habits saved us: our wealth is Rp770 million, enough to live on for years, so I don't need to panic. This year I'm applying for four positions in Jakarta, from Senior and Mid Product Designer to UI/UX Designer, whose two seats are the most realistic, plus startup Associate as a backup. I added time for my portfolio, learning AI tools, and networking, because a thin portfolio has proven to trip me up every time. I'm cutting entertainment and vacations for now. The IHSG (Jakarta Composite Index) rose 41%, so I sold part of my stocks to lock in gains and add to time deposits and government bonds (SBN). We're still trying for a child because our savings are enough, and I raised BPJS health insurance to class 2. The remittance to my parents continues."
 }

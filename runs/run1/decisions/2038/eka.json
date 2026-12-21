@@ -1,67 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1066", "L2038-1067", "L2038-1062"],
+  "career": {
+    "apply": [
+      "L2038-1066",
+      "L2038-1067",
+      "L2038-1062"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 15
+      "debt_repayment": 15
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun tinggal di apartemen sendiri ternyata keputusan yang tepat. Pengeluaranku turun, tempatnya nyaman, dan aku merasa lebih tenang punya tempat pulang. Kekayaan bersihku menembus Rp1 miliar, sesuatu yang dulu, saat menganggur di rumah Ayah dan Ibu, tidak berani kubayangkan. Lamaran lateral ke law firm lain gagal lagi, bahkan peringkatku buruk. Sepertinya pindah ke sesama law firm bukan jalanku. Tahun ini aku mencoba Legal Counsel in-house, baik di Jakarta maupun di kota menengah dekat orang tua. Gajinya tinggi dan ritme kerjanya mungkin lebih seimbang. Kalau gagal pun, aku tetap senang di posisiku sekarang. Margin KPR-ku 9% tetap, lebih tinggi daripada imbal hasil SBN saat BI-Rate cuma 5,25%, jadi sebagian sisa uang kuarahkan untuk melunasi KPR lebih cepat. Hampir semua temanku sudah berkeluarga dan punya anak. Kadang aku merasa sepi, jadi aku tetap membuka hati dan meluangkan waktu untuk bergaul."
+  "journal": "A year living in my own apartment turned out to be the right decision. My spending dropped, the place is comfortable, and I feel calmer having somewhere to come home to. My net worth broke through Rp1 billion, something I never dared imagine when I was unemployed at Dad and Mom's house. My lateral application to another law firm failed again, and my ranking was even poor. It seems moving between law firms isn't my path. This year I'm trying in-house Legal Counsel, both in Jakarta and in a mid-sized city near my parents. The pay is high and the work rhythm may be more balanced. Even if it fails, I'm still happy in my current position. My mortgage (KPR) margin is a fixed 9%, higher than the return on government bonds (SBN) with the BI rate at only 5.25%, so I'm directing part of the leftover money to pay off the mortgage sooner. Almost all my friends are already married with children. Sometimes I feel lonely, so I'm keeping my heart open and making time to socialize."
 }

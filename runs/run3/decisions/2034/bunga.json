@@ -1,69 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 15,
-    "jaringan": 8,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 15,
+    "networking": 8,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1014", "L2034-1013", "L2034-1015", "L2034-1017"],
+  "career": {
+    "apply": [
+      "L2034-1014",
+      "L2034-1013",
+      "L2034-1015",
+      "L2034-1017"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 20,
-      "deposito": 45,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 5,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 20,
+      "deposit": 45,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 5,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Internsip selesai dan aku resmi dokter dengan STR. Itu momen yang kutunggu bertahun-tahun. Tapi tahun lalu ternyata berat: pengeluaranku Rp55 juta, jauh di atas pemasukan Rp44 juta, jadi tiga kali aku terpaksa menjual aset dan kekayaanku turun ke Rp27,6 juta. Sekarang aku belum bekerja, dan itu membuatku cemas. Prioritasku jelas: segera dapat pekerjaan sebagai dokter umum. Aku melamar ke klinik atau RS swasta di kota menengah lebih dulu supaya tetap dekat Yoga dan keluarga, lalu Jakarta dan daerah sebagai cadangan. Sambil menunggu, aku kembali mengajar les privat supaya tabungan tidak terus terkikis. Soal menikah, aku sudah berjanji pada diri sendiri untuk menikah setelah punya STR dan pekerjaan tetap. STR sudah ada, pekerjaan belum. Aku akan jujur pada Yoga bahwa begitu aku diterima kerja, kami langsung merencanakan pernikahan sederhana. Uang kutaruh lebih banyak di deposito supaya likuid, dan saham kukurangi karena IHSG masih turun."
+  "journal": "The internship is done and I'm officially a doctor with an STR (medical registration certificate). That's a moment I waited years for. But last year turned out hard: my spending was Rp55 million, far above income of Rp44 million, so three times I was forced to sell assets and my wealth fell to Rp27.6 million. Now I'm not working yet, and that makes me anxious. My priority is clear: get a job as a general practitioner soon. I'm applying first to private clinics or hospitals in a mid-sized city so I stay close to Yoga and family, then Jakarta and the regions as backups. While waiting, I'm back to private tutoring so my savings don't keep eroding. About marriage, I promised myself to marry after I have an STR and a steady job. The STR is there, the job isn't. I'll be honest with Yoga that as soon as I'm hired, we'll plan a simple wedding right away. I'm putting more money in time deposits so it's liquid, and cut stocks because the IHSG (Jakarta Composite Index) is still falling."
 }

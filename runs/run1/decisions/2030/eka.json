@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 5,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 5,
+    "english": 10,
+    "side_work": 10,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat: PDB anjlok 13%, inflasi 42%, rupiah tembus Rp35 ribu per dolar, dan PHK di mana-mana. Sahamku tergerus, tapi untungnya sebagian besar uangku ada di kas, deposito, dan emas. Magang tiga bulan kemarin memberiku pengalaman pertama dan sedikit pemasukan. Masalahnya, biaya hidup hematku sekarang Rp3,9 juta sebulan, jauh di atas uang saku. Aku tidak tega minta tambahan ke Ayah dan Ibu, karena mereka pasti juga kesulitan. Jadi aku kembali ambil sampingan dan magang lagi, sambil tetap mengejar skripsi supaya lulus tepat waktu. PKPA advokat kutunda dulu sampai keuangan lebih jelas, karena Rp7,5 juta terlalu besar untuk sekarang. Dengan BI-Rate hampir 28%, aku arahkan sisa uang ke deposito dan SBN yang bunganya tinggi dan aman, dan hanya sebagian kecil ke saham yang sedang sangat murah. Aku cemas soal lapangan kerja setelah lulus, tapi panik tidak akan menolong."
+  "journal": "This year is frightening. The economy is in deep crisis: GDP plunged 13%, inflation is 42%, the rupiah broke through Rp35 thousand per dollar, and there are layoffs everywhere. My stocks are eroding, but fortunately most of my money is in cash, time deposits, and gold. The three-month internship last time gave me my first experience and a bit of income. The problem is that my frugal living costs are now Rp3.9 million a month, far above my allowance. I can't bear to ask Dad and Mom for more, because they must be struggling too. So I'm taking side jobs and another internship again, while still pushing on my thesis to graduate on time. I'm postponing the advocate professional education (PKPA) until my finances are clearer, because Rp7.5 million is too much right now. With the BI rate near 28%, I'm directing the rest of my money into time deposits and government bonds (SBN), which pay high interest and are safe, and only a small part into stocks, which are very cheap right now. I'm anxious about jobs after graduation, but panicking won't help."
 }

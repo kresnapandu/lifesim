@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 15,
-    "bahasa_inggris": 12,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 11,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 15,
+    "english": 12,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 11,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "IPK-ku turun ke 3,28, dan itu jadi alarm. Sepertinya aku terlalu membagi perhatian. Di sisi lain kekayaanku sudah Rp20 juta, emas naik 28%, dan untung aku tidak pernah ikut-ikutan Bitcoin yang anjlok separuh. Rupiah makin lemah dan perusahaan masih menahan rekrutmen. Karena itu keputusan terbesarku tahun ini adalah magang. Portofolio dan pengalaman kerjaku masih nol, padahal saat lulus nanti aku harus bersaing di pasar kerja yang sepi. Aku berhenti kerja sampingan supaya waktunya bisa dipakai untuk magang tanpa mengorbankan kuliah lagi, dan aku sedikit menambah waktu istirahat agar tidak burnout. Dengan BI-Rate 6,75%, porsi SBN kunaikkan. Saham tetap kupegang dengan porsi kecil. Jujur, tiga tahun di Jogja aku merasa agak sepi. Kalau ada orang yang cocok, aku mau membuka diri, asal tidak mengganggu kuliah."
+  "journal": "My GPA dropped to 3.28, and that's an alarm. It seems I'm dividing my attention too much. On the other hand my wealth is now Rp20 million, gold rose 28%, and I'm glad I never joined the Bitcoin craze that crashed by half. The rupiah is weakening further and companies are still holding back on hiring. So my biggest decision this year is an internship. My portfolio and work experience are still zero, while when I graduate I'll have to compete in a quiet job market. I'm stopping side work so the time can go to the internship without sacrificing my studies again, and I'm adding a little rest time to avoid burnout. With the BI rate at 6.75%, I raised the government bond (SBN) share. I'm still holding stocks in a small share. Honestly, after three years in Jogja I feel a bit lonely. If someone compatible comes along, I want to open up, as long as it doesn't interfere with my studies."
 }

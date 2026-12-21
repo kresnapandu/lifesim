@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1034", "L2031-1025", "L2031-1027", "L2031-1028", "L2031-1036"],
+  "career": {
+    "apply": [
+      "L2031-1034",
+      "L2031-1025",
+      "L2031-1027",
+      "L2031-1028",
+      "L2031-1036"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus S1 tepat empat tahun dengan IPK 3,34, lalu pulang ke rumah orang tua. Rasanya lega tapi juga cemas, karena hampir semua teman seangkatan masih menganggur. Ekonomi masih goyah: inflasi 17%, rupiah sudah Rp40 ribu per dolar, dan IHSG jatuh lagi. Untungnya kebiasaan hemat membuat kekayaanku Rp50 juta, dan biaya hidup di rumah hanya Rp2,3 juta. Aku melamar lima lowongan. Prioritas pertama PNS Pemeriksa di DJP/BPK Jakarta karena gajinya tinggi dan stabil di tengah krisis. Lalu Big 4 di kota menengah untuk jalur karier audit, staff accountant di Jakarta, staff accountant di kota asal yang peluangnya paling besar, dan DJP di daerah. Sambil menunggu, aku memperdalam skill dan bahasa Inggris, menjaga jaringan, dan mengambil sedikit kerja sampingan. Aku ikut menyumbang Rp500 ribu sebulan untuk rumah. Rasanya tidak pantas menumpang gratis saat ekonomi keluarga juga sedang tertekan."
+  "journal": "I graduated with my bachelor's in exactly four years with a GPA of 3.34, then went back to my parents' house. It feels like relief but also anxiety, because almost all my classmates are still unemployed. The economy is still shaky: inflation is 17%, the rupiah is already at Rp40 thousand per dollar, and the IHSG (Jakarta Composite Index) has fallen again. Fortunately my frugal habits have brought my wealth to Rp50 million, and living costs at home are only Rp2.3 million. I applied for five openings. First priority is an examiner civil servant (PNS) position at DJP/BPK in Jakarta because the pay is high and stable during the crisis. Then a Big 4 firm in a mid-sized city for an audit career path, staff accountant in Jakarta, staff accountant in my hometown where my chances are best, and DJP in the regions. While waiting, I'm deepening my skills and English, maintaining my network, and taking a bit of side work. I contribute Rp500 thousand a month to the household. It wouldn't feel right to live here for free while the family's finances are under pressure too."
 }

@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 15,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 15,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1074", "L2031-1075", "L2031-1066", "L2031-1067", "L2031-1064"],
+  "career": {
+    "apply": [
+      "L2031-1074",
+      "L2031-1075",
+      "L2031-1066",
+      "L2031-1067",
+      "L2031-1064"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus dengan IPK 3,05. Tidak membanggakan, tapi aku lulus tepat waktu. Sekarang aku pulang ke rumah orang tua dan menganggur, sama seperti hampir semua teman seangkatan. Rasanya campur aduk: lega, malu, dan cemas. Magang dua kali ditolak, dan portofolioku masih tipis. Aku melamar ke posisi desainer dulu, Jakarta dan daerah, karena itu bidangku. Sales/marketing kujadikan cadangan karena pelamarnya sedikit dan bisa memberi pengalaman. Sambil menunggu, aku ambil proyek freelance desain sebanyak mungkin untuk menambah portofolio dan pemasukan. Bahasa Inggris juga kulatih, karena rupiah anjlok ke 40 ribu per dolar dan klien luar negeri bisa jadi peluang besar. Tinggal dengan orang tua membuat biaya hidupku hanya Rp2,3 juta. Aku tetap ingin ikut bantu Rp500 ribu per bulan karena krisis juga memukul mereka. Dana darurat kunaikkan jadi 6 bulan karena aku belum punya penghasilan tetap."
+  "journal": "I graduated with a GPA of 3.05. Nothing to be proud of, but I graduated on time. Now I've gone home to my parents' house and I'm unemployed, like almost all my batchmates. It feels mixed: relieved, ashamed, and anxious. My internship applications were rejected twice, and my portfolio is still thin. I'm applying for designer positions first, in Jakarta and the regions, because that's my field. I'm keeping sales/marketing as a backup because there are few applicants and it can give experience. While waiting, I'm taking on as many freelance design projects as I can to build my portfolio and income. I'm also practicing my English, because the rupiah has crashed to 40 thousand per dollar and overseas clients could be a big opportunity. Living with my parents keeps my living cost at only Rp2.3 million. I still want to help out with Rp500 thousand per month because the crisis has hit them too. I raised my emergency fund to 6 months because I don't have a steady income yet."
 }

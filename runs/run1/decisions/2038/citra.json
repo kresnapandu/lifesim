@@ -1,70 +1,82 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 19,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 19,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1032"],
-    "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
-  },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
-  },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
-    "zakat": true,
-    "sedekah_persen": 1.5
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
-      "bitcoin": 0,
-      "pelunasan_utang": 0
-    },
-    "jual": {},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 100, "tenor": 20, "dihuni": true, "syariah": false}
+  "career": {
+    "apply": [
+      "L2038-1032"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
+  },
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
+  },
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
+    "zakat": true,
+    "charity_percent": 1.5
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
+      "bitcoin": 0,
+      "debt_repayment": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_small",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 100,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir dengan sehat. Sekarang kami berempat, dan kebahagiaanku 96, setinggi-tingginya. Ekonomi pulih, dan kekayaan kami sudah Rp1,44 miliar. Tapi rumah subsidi kami mulai sesak untuk dua balita, dan stresku pelan-pelan naik. Keputusan terbesarku tahun ini adalah membeli rumah kecil di pinggiran Jakarta seharga sekitar Rp647 juta secara tunai. KPR sekarang 7% lalu mengambang sekitar 11%, lebih mahal dari imbal hasil deposito, jadi membayar tunai lebih rasional. Setelah itu dana darurat enam bulan masih aman. Rumah FLPP lama tetap kupegang dan akan disewakan, karena cicilannya murah dengan bunga 5% tetap. Kami juga mulai memakai ART supaya aku dan Rizky tidak kelelahan dan punya waktu untuk anak-anak, dan waktu keluarga kutambah. Dua anak sudah cukup, jadi kami berhenti mencoba. Kiriman untuk orang tua kunaikkan ke Rp2 juta karena mereka makin tua. Aku tetap mencoba melamar Finance Manager Jakarta, tanpa berharap banyak."
+  "journal": "Our second child was born healthy. Now we're four, and my happiness is 96, the maximum. The economy has recovered, and our wealth is already Rp1.44 billion. But our subsidized house is getting cramped for two toddlers, and my stress is slowly rising. My biggest decision this year was buying a small house on the outskirts of Jakarta for about Rp647 million in cash. The mortgage (KPR) is now 7% and then floats at around 11%, more expensive than time deposit yields, so paying cash is more rational. After that the six-month emergency fund is still safe. I'm keeping the old FLPP house and will rent it out, because its installment is cheap with a fixed 5% interest. We also started using a housekeeper (ART) so Rizky and I don't get exhausted and have time for the kids, and I added family time. Two children are enough, so we've stopped trying. I raised the remittance to my parents to Rp2 million because they're getting older. I'm still trying to apply for Finance Manager in Jakarta, without expecting much."
 }

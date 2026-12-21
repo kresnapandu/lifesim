@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 11,
-    "jaringan": 10,
-    "istirahat_keluarga": 26,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 11,
+    "networking": 10,
+    "rest_family": 26,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1091", "L2042-1096", "L2042-1097"],
+  "career": {
+    "apply": [
+      "L2042-1091",
+      "L2042-1096",
+      "L2042-1097"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 25,
-      "rdpt": 15,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 25,
+      "fixed_income": 15,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 10
+      "debt_repayment": 10
     },
-    "jual": {"saham": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku diterima sebagai Graphic Designer (+AI) di Jakarta, peringkat satu dari 16, dan gajiku sekarang Rp24,9 juta. Kekayaan kami tembus Rp1,3 miliar, sebagian besar karena IHSG naik 41%. Uang masuk jauh di atas pengeluaran, jadi ikat pinggang yang kukencangkan tahun lalu bisa sedikit kulonggarkan: hiburan sedikit lebih nyaman dan sekali liburan domestik bersama Yoga dan si kecil. Saham sekarang hampir 40% kekayaan, terlalu berat, jadi aku mengambil untung 15% dan uang baru lebih banyak kutaruh di SBN, deposito, dan sebagian untuk mempercepat pelunasan KPR. Soal karier, sudah hampir sepuluh tahun bekerja, aku mau naik ke level senior: Senior/Art Director Jakarta sebagai prioritas karena pesaingnya paling sedikit, Mid Product Designer sebagai jalur produk, dan Senior Product Designer sebagai tembakan jauh. Portofolio masih kelemahanku, jadi sampingan sedikit kutambah. Anak kami sudah dua tahun dan keuangan kuat; kami siap mencoba anak kedua."
+  "journal": "This year I was accepted as a Graphic Designer (+AI) in Jakarta, ranked first out of 16, and my salary is now Rp24.9 million. Our wealth broke through Rp1.3 billion, mostly because the IHSG (Jakarta Composite Index) rose 41%. Income is far above spending, so the belt I tightened last year can loosen a little: entertainment a bit more comfortable and one domestic vacation with Yoga and the little one. Stocks are now almost 40% of our wealth, too heavy, so I took 15% in profit and am putting more new money into government bonds (SBN), time deposits, and partly into paying off the mortgage (KPR) faster. On career, after nearly ten years of work, I want to move up to senior level: Senior/Art Director in Jakarta as a priority because it has the fewest competitors, Mid Product Designer as the product track, and Senior Product Designer as a long shot. My portfolio is still my weakness, so I added a little side work. Our child is two and our finances are strong; we're ready to try for a second child."
 }

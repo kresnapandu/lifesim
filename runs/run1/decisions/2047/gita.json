@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 48,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 8,
-    "jaringan": 10,
-    "istirahat_keluarga": 21,
-    "lembur": 0
+  "time": {
+    "main_work": 48,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 8,
+    "networking": 10,
+    "rest_family": 21,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 5,
-      "sbn": 25,
-      "rdpt": 10,
-      "saham": 50,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 5,
+      "bonds": 25,
+      "fixed_income": 10,
+      "stocks": 50,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang, dan aku bersyukur. Resesi sudah lewat, aku melewati tahun kedua sebagai Senior Product Designer dengan aman, gajiku naik ke Rp78,1 juta, dan kekayaan bersih kami melewati Rp3,1 miliar. Fajar juga sudah bekerja lagi, dan itu membuatku lega. Kebahagiaanku stabil di 89. Ada lowongan Senior Product Designer dengan rentang gaji lebih tinggi, tapi aku tidak tergoda. Pindah kerja berarti mulai lagi sebagai orang baru, dan dari PHK tahun 2042 aku belajar bahwa posisi yang stabil itu berharga. Sisa uang kami sekitar Rp400 juta setahun, jadi aku merasa sudah saatnya sedikit menikmati hasil kerja tanpa berubah jadi boros. Makan keluarga kunaikkan ke nyaman karena anak-anak sedang tumbuh, dan waktu untuk keluarga kutambah. Kiriman untuk Ayah dan Ibu kunaikkan ke Rp4 juta karena mereka makin tua, dan sedekah kunaikkan sedikit. Dana darurat tetap 9 bulan, dan investasi tetap disiplin dengan saham 50% untuk jangka panjang."
+  "journal": "This year is calm, and I'm grateful. The recession has passed, I got through my second year as Senior Product Designer safely, my salary rose to Rp78.1 million, and our net worth passed Rp3.1 billion. Fajar is working again too, which relieves me. My happiness is steady at 89. There's a Senior Product Designer opening with a higher salary range, but I'm not tempted. Changing jobs means starting over as the new person, and from the 2042 layoff I learned that a stable position is valuable. Our leftover money is about Rp400 million a year, so I feel it's time to enjoy some of the fruits of my work without turning wasteful. I raised the family's food budget to comfortable because the kids are growing, and added family time. I raised my remittance to Dad and Mom to Rp4 million because they're getting older, and raised charity giving slightly. The emergency fund stays at 9 months, and investing stays disciplined with 50% stocks for the long term."
 }

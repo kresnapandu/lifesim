@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 70,
-    "belajar_skill": 4,
-    "bahasa_inggris": 3,
-    "sampingan": 5,
-    "jaringan": 6,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 70,
+    "skill_study": 4,
+    "english": 3,
+    "side_work": 5,
+    "networking": 6,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun kedua koas. IPK-ku naik ke 3,39, dan skill klinisku makin terasa. Tapi stresku juga naik ke 33. Untuk pertama kalinya sejak tahun pertama, keuanganku sedikit minus: uang masuk Rp39,9 juta, pengeluaran Rp40,3 juta, karena les privat kukurangi sementara biaya hidup terus naik. Untungnya emas naik 40% dan menolong nilai tabunganku. Yoga masih belum bekerja. Aku sayang dia, tapi aku jujur pada diri sendiri: menikah dengan pasangan yang belum punya penghasilan, saat aku sendiri belum digaji, itu berisiko. Teman-temanku pun baru sebagian yang dapat kerja. Jadi pernikahan kutunda lagi, dan aku akan mendorong Yoga mencari kerja dengan serius. Les privat sedikit kunaikkan supaya tidak defisit, dengan mengurangi waktu bahasa Inggris. Fokusku menyelesaikan koas dan lulus UKMPPD, lalu internsip di Jawa supaya dekat keluarga."
+  "journal": "The second year of clinical rotations (koas). My GPA rose to 3.39, and my clinical skills feel stronger. But my stress also rose to 33. For the first time since the first year, my finances are slightly negative: income Rp39.9 mn, spending Rp40.3 mn, because I cut private tutoring while living costs keep rising. Luckily gold rose 40% and helped the value of my savings. Yoga still isn't working. I love him, but I'm honest with myself: marrying a partner without income, while I'm not paid myself, is risky. Many of my friends have only partly found work too. So I'm postponing the wedding again, and I'll push Yoga to look for work seriously. I'm raising private tutoring slightly to avoid a deficit, cutting English time. My focus is finishing koas and passing the national medical competency exam (UKMPPD), then an internship (internsip) in Java so I'm near family."
 }

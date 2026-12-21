@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 54,
-    "belajar_skill": 8,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 54,
+    "skill_study": 8,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun hidup dengan satu penghasilan ternyata baik-baik saja. Gajiku naik ke Rp39,9 juta, kami masih surplus walau tipis, dan kekayaan kami Rp2,65 miliar. Berhenti memakai ART juga tidak terasa berat karena Rani di rumah dan anak-anak sudah sekolah. Penjualan seperempat saham tahun lalu ternyata tepat waktu: IHSG kemudian turun 10%, sementara emas naik 25%. Portofolio kami sekarang cukup seimbang, jadi aku tidak menjual apa pun. Uang baru sedikit kuarahkan ke saham yang sedang turun dan dikurangi untuk emas yang sudah naik, tanpa mengejar harga. Inflasi naik ke 4,5% dan orang tua sudah pensiun, jadi kiriman untuk mereka kunaikkan jadi Rp3 juta. Anggaran infrastruktur dipangkas lagi dan perusahaan menahan rekrutmen. Gaji Senior Engineer tambang memang tinggi, tapi aku tetap tidak melamar. Kursi PNS yang tenang, dekat rumah, dan bebas lembur adalah fondasi keluarga kami, apalagi sekarang aku satu-satunya pencari nafkah. Kesehatanku terus pulih, dan waktu bersama keluarga tetap kujaga."
+  "journal": "A year living on one income turned out to be fine. My salary rose to Rp39.9 million, we still run a surplus, though thin, and our wealth is Rp2.65 billion. Stopping the housekeeper (ART) didn't feel hard either, because Rani is home and the children are in school. Selling a quarter of the stocks last year turned out to be well timed: the IHSG (Jakarta Composite Index) then fell 10%, while gold rose 25%. Our portfolio is now fairly balanced, so I'm not selling anything. I slightly directed new money to the falling stocks and reduced it for gold, which has already risen, without chasing prices. Inflation rose to 4.5% and my parents have retired, so I raised the remittance for them to Rp3 million. The infrastructure budget was cut again and companies are holding back on hiring. The salary of a mining Senior Engineer is high, but I'm still not applying. A calm civil servant (PNS) seat, near home and free of overtime, is the foundation of our family, especially since I'm now the sole breadwinner. My health keeps recovering, and I'm protecting time with family."
 }

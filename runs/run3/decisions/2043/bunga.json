@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 10,
-    "bahasa_inggris": 6,
-    "sampingan": 2,
-    "jaringan": 4,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 10,
+    "english": 6,
+    "side_work": 2,
+    "networking": 4,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 25
+      "debt_repayment": 25
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 5000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 5000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kami sudah pindah ke rumah kecil di pusat kota, dan rasanya seperti beban yang lama akhirnya terangkat. Tidak ada lagi was-was setiap musim hujan, sekolah si sulung yang tahun ini masuk SD juga dekat, dan aku tidak perlu jauh-jauh ke puskesmas. Kebahagiaanku 88 dan stresku turun ke 14. Kekayaan kami hampir Rp1 miliar, walaupun IHSG turun 28% dan sebagian sahamku ikut tergerus. Aku tidak panik. Saham ini untuk jangka panjang, dan aku sudah mengalami pasar jatuh berkali-kali. Tahun ini hidup kami tetap sama. Kiriman Rp5 juta untuk Ayah dan Ibu tetap jalan, ART tetap ada, dan anak-anak sekolah negeri. Yang kuubah hanya cara mengelola sisa uang. Dengan BI-Rate 5%, bunga deposito dan SBN rendah, sedangkan KPR syariahku bermargin tetap 9%. Jadi seperempat sisa uang kupakai untuk melunasi KPR lebih cepat, dan sisanya tetap kubagi ke deposito, SBN, saham, dan sedikit emas. Bitcoin yang naik 200% tidak kusentuh."
+  "journal": "We've moved into a small house in the city center, and it feels like an old burden has finally been lifted. No more worrying every rainy season, the eldest's school, where he starts elementary this year, is nearby, and I no longer need to travel far to the community health center (puskesmas). My happiness is 88 and my stress dropped to 14. Our wealth is almost Rp1 billion, even though the IHSG (Jakarta Composite Index) fell 28% and part of my stocks were eroded. I'm not panicking. These stocks are for the long term, and I've lived through the market falling many times. This year our life stays the same. The Rp5 million remittance for Dad and Mom continues, the housekeeper (ART) stays, and the kids are in public school. All I changed is how I manage the leftover money. With the BI rate at 5%, time deposit and government bond (SBN) interest is low, while my Islamic mortgage (KPR syariah) has a fixed 9% margin. So a quarter of the leftover goes to paying off the mortgage faster, and the rest I still split among time deposits, SBN, stocks, and a little gold. I didn't touch Bitcoin, which rose 200%."
 }

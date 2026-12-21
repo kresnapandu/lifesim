@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 14,
-    "bahasa_inggris": 6,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 14,
+    "english": 6,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "cpa",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": "cpa",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun lalu aku berjanji pada diriku sendiri: rumah dan tabungan ditata dulu, baru menikah. Sekarang rumah FLPP sudah kutempati, cicilannya ringan, dan kekayaan bersihku Rp229 juta. Gajiku naik ke Rp14,5 juta dan pekerjaan di DJP stabil. Jadi tahun ini aku menikahi Tomi secara sederhana. Pesta mewah tidak perlu, yang penting keluarga hadir dan kami mulai hidup tanpa utang konsumtif. Tomi belum bekerja, jadi pengeluaran rumah tangga akan naik. Karena itu gaya hidupku tetap hemat, dana darurat tetap 6 bulan, dan aku belum mencoba punya anak sampai keuangan kami sebagai pasangan lebih jelas. Untuk karier, aku sudah punya pengalaman dua tahun, jadi aku mulai ujian CPA sambil bekerja. Sertifikat itu menambah nilai di DJP dan membuka pintu kalau suatu hari aku pindah ke KAP. Aku tidak melamar kerja lain karena tempat ini aman. Kiriman ke orang tua tetap Rp1 juta sebulan, dan investasiku tetap terdiversifikasi."
+  "journal": "A year ago I promised myself: sort out the house and savings first, then marry. Now I'm living in the FLPP house, the installment is light, and my net worth is Rp229 million. My salary rose to Rp14.5 million and my job at the DJP is stable. So this year I'm marrying Tomi, simply. No lavish party is needed; what matters is that family is there and we start life without consumer debt. Tomi isn't working yet, so household spending will rise. Because of that my lifestyle stays frugal, the emergency fund stays at 6 months, and I'm not trying for children until our finances as a couple are clearer. For my career, I now have two years of experience, so I'm starting the CPA exams while working. That certificate adds value at the DJP and opens doors if I someday move to an accounting firm (KAP). I'm not applying for other jobs because this place is secure. The remittance to my parents stays at Rp1 million a month, and my investments stay diversified."
 }

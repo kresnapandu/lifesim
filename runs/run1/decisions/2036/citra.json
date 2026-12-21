@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1034", "L2036-1026", "L2036-1031"],
+  "career": {
+    "apply": [
+      "L2036-1034",
+      "L2036-1026",
+      "L2036-1031"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir tahun ini, dan aku naik jabatan jadi Ahli Muda. Kebahagiaanku di puncak, rasanya hidup sudah utuh. Kekayaan kami Rp779 juta, saham naik 51% lagi, walau emas turun 19%. Tapi aku sadar satu hal: uang masuk Rp519 juta, pengeluaran Rp466 juta. Sisanya tipis sekali, padahal dulu aku bangga dengan hidup hemat. Sejak ada bayi, biaya hidup melonjak dan hiburan kami cukup boros. Jadi hiburan kuturunkan ke hemat; makan tetap nyaman karena itu menyangkut kesehatan anak dan Rizky. Lamaran tahun lalu gagal semua, dan aku cuma peringkat sembilan dan sebelas. Jaringanku masih lemah, jadi waktu untuk membangun jaringan kutambah. Aku tetap melamar Finance Manager, Senior Associate Big 4, dan Senior Accountant di Jakarta, karena keluarga kami di sini dan posisiku di PNS aman kalau gagal. Waktu keluarga juga kutambah, karena anak kecil hanya sekali. Anak kedua kami tunda dulu. Alokasi investasi tetap; aku tidak mengejar saham yang sudah naik tinggi."
+  "journal": "Our first child was born this year, and I was promoted to Junior Expert (Ahli Muda). My happiness is at its peak; life feels complete. Our wealth is Rp779 million, and stocks rose another 51%, though gold fell 19%. But I realized one thing: income was Rp519 million and spending Rp466 million. What's left is very thin, even though I used to be proud of living frugally. Since the baby arrived, living costs have jumped and our entertainment has been rather lavish. So I'm cutting entertainment to frugal; food stays comfortable because that concerns the health of the baby and Rizky. Last year's applications all failed, and I ranked only ninth and eleventh. My network is still weak, so I'm adding time to build it. I'm still applying for Finance Manager, Big 4 Senior Associate, and Senior Accountant in Jakarta, because our family is here and my civil servant (PNS) position is safe if I fail. I'm also adding family time, because a child is only small once. We're postponing a second child for now. The investment allocation stays; I'm not chasing stocks that have already gone up so high."
 }

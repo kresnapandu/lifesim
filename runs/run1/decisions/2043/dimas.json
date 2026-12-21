@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 12,
-    "bahasa_inggris": 4,
-    "sampingan": 8,
-    "jaringan": 14,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 12,
+    "english": 4,
+    "side_work": 8,
+    "networking": 14,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2043-1075", "L2043-1045", "L2043-1053", "L2043-1042", "L2043-1048"],
+  "career": {
+    "apply": [
+      "L2043-1075",
+      "L2043-1045",
+      "L2043-1053",
+      "L2043-1042",
+      "L2043-1048"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": true
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": true
   },
-  "jurnal": "Tahun ini dua pukulan datang sekaligus. Ayah dan Ibu sakit dengan tagihan Rp251,7 juta yang tidak ditanggung BPJS, lalu di bulan terakhir aku kena PHK setelah sembilan tahun bekerja. Rasanya seperti mimpi buruk 2031 terulang. Bedanya, sekarang aku siap. KPR sudah lunas, kekayaan bersih kami Rp1,5 miliar, kas Rp480 juta, dan pesangon serta JHT sudah cair. Tagihan orang tua kubayar penuh tanpa ragu. Dulu mereka menanggung biaya sakitku waktu aku belum bisa apa-apa, sekarang giliranku. Sisa kas masih cukup untuk dana darurat 9 bulan. Gaji Rani juga menutup sebagian biaya rutin. Aku tidak akan pindah kota karena Rani bekerja di sini dan anak-anak masih kecil. Jadi aku melamar lima lowongan di kota ini. Prioritas pertama sales executive, karena itu keahlianku yang terbukti, disusul beberapa posisi sipil sebagai kesempatan kembali ke bidangku. Pencarian otomatis kuaktifkan sebagai cadangan. Sambil menunggu, aku mengasah skill, memperluas jaringan, dan mengambil les privat. Gaya hidup tetap hemat dan kiriman Rp2 juta untuk orang tua tetap jalan."
+  "journal": "This year two blows came at once. Dad and Mom fell ill with bills of Rp251.7 million not covered by BPJS, and then in the last month I was laid off after nine years of work. It feels like the nightmare of 2031 repeating. The difference is that now I'm ready. The mortgage (KPR) is fully paid off, our net worth is Rp1.5 billion, cash is Rp480 million, and the severance and JHT old-age savings have been paid out. I paid my parents' bills in full without hesitation. They bore the cost of my illness when I couldn't do anything yet, so now it's my turn. The remaining cash is still enough for a 9-month emergency fund. Rani's salary also covers part of the routine costs. I won't move cities because Rani works here and the kids are still small. So I'm applying for five openings in this city. First priority is sales executive, because that's my proven skill, followed by several civil-engineering positions as chances to return to my field. I've turned on automatic search as a backup. While waiting, I'm sharpening my skills, widening my network, and taking private tutoring students. Lifestyle stays frugal and the Rp2 million remittance to my parents continues."
 }

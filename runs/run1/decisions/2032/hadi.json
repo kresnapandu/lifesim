@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 8,
-    "sampingan": 15,
-    "jaringan": 10,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 8,
+    "side_work": 15,
+    "networking": 10,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1074", "L2032-1076", "L2032-1072", "L2032-1075", "L2032-1073"],
+  "career": {
+    "apply": [
+      "L2032-1074",
+      "L2032-1076",
+      "L2032-1072",
+      "L2032-1075",
+      "L2032-1073"
+    ],
     "resign": false,
-    "studi_lanjut": "seleksi_pppk",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "pppk_selection",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "PPG selesai, dan sertifikat pendidik sudah di tangan. Tapi tahun lalu tabunganku tergerus: penghasilan dari les privat cuma Rp25 juta, sementara pengeluaran hampir Rp40 juta. Kekayaanku turun ke Rp51 juta. Aku sadar tidak bisa terus menganggur dan hidup dari tabungan. Melihat Citra sudah jadi PNS di Jakarta bikin aku makin terpacu. Tahun ini aku mengejar PPPK guru dan CPNS guru di Jakarta, karena sertifikat PPG-ku jadi nilai tambah. Sebagai cadangan yang lebih realistis, aku melamar guru yayasan dan honorer di kotaku, juga di daerah. Gaji honorer kecil, tapi pengalaman kerja nyata akan membantu di seleksi berikutnya. Les privat tetap jalan. Kiriman ke orang tua kukurangi jadi Rp300 ribu sampai aku punya gaji. Ibu juga bilang tidak apa-apa. Dengan Sari makin serius, tapi menikah tunggu aku bekerja dulu. Investasi tetap; bunga SBN masih jauh di atas inflasi."
+  "journal": "The PPG (teacher professional education) is done, and the teaching certificate is in my hands. But my savings eroded last year: my income from private tutoring was only Rp25 million, while spending was almost Rp40 million. My wealth fell to Rp51 million. I realize I can't keep being unemployed and living off savings. Seeing Citra already a civil servant (PNS) in Jakarta spurs me on even more. This year I'm going after PPPK (government contract) teacher and civil-service (CPNS) teacher positions in Jakarta, because my PPG certificate is a plus. As a more realistic backup, I'm applying for foundation-school and honorary teacher positions in my city, and also in the regions. Honorary teacher pay is small, but real work experience will help in the next selection. Private tutoring continues. I cut my remittance to my parents to Rp300 thousand until I have a salary. Mom also said it's fine. Things with Sari are getting more serious, but marriage waits until I have a job. Investments stay as they are; SBN (government bond) interest is still far above inflation."
 }

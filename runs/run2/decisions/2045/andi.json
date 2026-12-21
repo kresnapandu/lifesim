@@ -1,70 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 44,
-    "belajar_skill": 11,
-    "bahasa_inggris": 6,
-    "sampingan": 9,
-    "jaringan": 10,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 44,
+    "skill_study": 11,
+    "english": 6,
+    "side_work": 9,
+    "networking": 10,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 65,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 65,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {
-      "saham": 15
+    "sell": {
+      "stocks": 15
     },
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya tembus! Peringkat satu dari tiga belas, dan sekarang aku Senior Engineer di bank Jakarta yang baru dengan gaji Rp69,2 jt, dua kali lipat dari sebelumnya. Lamaran startup juga peringkat satu, tapi aku memilih bank yang lebih stabil. Kekayaanku sekarang sekitar Rp4,26 miliar. IHSG naik 36% sehingga saham kini lebih dari separuh hartaku, padahal ekonomi melambat dan perusahaan mulai efisiensi. Aku masih ingat IHSG jatuh berkali-kali waktu aku kuliah, jadi aku jual 15% saham dan uang baru kuarahkan lebih banyak ke SBN yang imbal hasilnya naik; emas yang naik 25% juga kukurangi porsinya. Dana darurat kunaikkan ke sembilan bulan. Tahun ini aku tidak melamar ke mana pun: baru setahun di tempat baru, aku ingin membuktikan diri, jadi waktu kerja utama kutambah. Kiriman ke ibu kunaikkan jadi Rp3 jt karena aku mampu dan ayah-ibu makin tua. Eka sudah menikah; tinggal aku yang lajang. Waktu istirahat dan bertemu orang kutambah lagi, semoga tahun ini aku bertemu seseorang."
+  "journal": "Finally broke through! Ranked first out of thirteen, and now I'm a Senior Engineer at a new Jakarta bank with a salary of Rp69.2 mn, double my previous one. My startup application also ranked first, but I chose the more stable bank. My wealth is now around Rp4.26 billion. The IHSG (Jakarta Composite Index) rose 36%, so stocks are now more than half of my assets, even though the economy is slowing and companies are starting to cut costs. I still remember the IHSG falling many times when I was in college, so I sold 15% of stocks and directed more new money to government bonds (SBN), whose yields are rising; I also cut the share of gold, which rose 25%. I raised the emergency fund to nine months. This year I'm not applying anywhere: it's only been a year at the new place, I want to prove myself, so I raised my main working time. I raised the remittance to Mom to Rp3 mn because I can afford it and Dad and Mom are getting older. Eka is already married; only I am still single. I added rest time and time for meeting people again, hopefully this year I meet someone."
 }

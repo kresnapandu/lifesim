@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 3,
-    "jaringan": 6,
-    "istirahat_keluarga": 24,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 3,
+    "networking": 6,
+    "rest_family": 24,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 20
+      "debt_repayment": 20
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini penuh berkah. Anak kedua kami lahir, aku naik jabatan menjadi Guru Ahli Muda, dan kami sudah pindah ke rumah yang lebih layak. Kekayaan bersih kami hampir Rp1 miliar. Tapi aku tertipu lagi, rugi Rp17,5 juta. Ini yang ketiga kalinya, dan aku benar-benar marah pada diriku sendiri. Sekarang aturanku: semua transaksi keuangan hanya lewat aplikasi resmi, tidak pernah mengklik tautan dari pesan, dan setiap tawaran kubicarakan dulu dengan Sari. Dengan dua anak kecil, aku dan Sari sama-sama bekerja, dan stresku naik ke 30. Karena itu kami mengambil ART. Biayanya sepadan dengan waktu dan kewarasan yang kami dapat, dan les privat hampir kuhentikan supaya ada lebih banyak waktu untuk keluarga. Dua anak sudah cukup bagi kami. Tahun lalu kas sempat kurang sampai aset harus dijual tiga kali, jadi dana darurat tetap enam bulan. Sebagian sisa uang sekarang kupakai untuk mempercepat pelunasan KPR syariah 9%, karena itu imbal hasil pasti yang lebih tinggi daripada SBN. Investasi lainnya tetap disiplin."
+  "journal": "This year has been full of blessings. Our second child was born, I was promoted to Junior Expert Teacher (Guru Ahli Muda), and we moved into a more decent house. Our net worth is almost Rp1 billion. But I got scammed again, losing Rp17.5 million. This is the third time, and I'm truly angry at myself. My rules now: all financial transactions only through official apps, never clicking links from messages, and every offer gets discussed with Sari first. With two small children, and Sari and I both working, my stress rose to 30. So we hired a housekeeper (ART). The cost is worth the time and sanity we gain, and I almost stopped private tutoring so there's more time for family. Two children are enough for us. Last year cash fell short and assets had to be sold three times, so the emergency fund stays at six months. I'm now using part of the leftover money to speed up paying off the 9% sharia mortgage (KPR), because that's a guaranteed return higher than government bonds (SBN). My other investments stay disciplined."
 }

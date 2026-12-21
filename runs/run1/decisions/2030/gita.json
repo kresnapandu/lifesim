@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 8,
-    "sampingan": 10,
-    "jaringan": 14,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 8,
+    "side_work": 10,
+    "networking": 14,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat, inflasi 42%, rupiah jatuh ke 35 ribu per dolar, dan PHK di mana-mana. Biaya hidup hematku melonjak ke Rp3,9 juta per bulan. Di atas kertas kekayaanku naik ke Rp41 juta, tapi nilai riilnya hampir tidak bertambah. Lamaran magangku juga ditolak, dan IPK turun lagi ke 3,08. Aku khawatir pada Ayah yang kerja di swasta. Semoga beliau aman. Tahun ini tahun terakhir kuliahku, jadi aku harus menyelesaikan skripsi dengan baik dan menahan penurunan IPK. Aku akan mencoba magang lagi karena portofolio dan pengalaman kerja sangat menentukan di pasar kerja yang sempit. Waktu jaringan kutambah karena saat lowongan langka, kenalan sering lebih berguna daripada lamaran biasa. Soal uang, aku tetap hidup hemat dan menaikkan dana darurat jadi 4 bulan. Emas kutambah sebagai pelindung dari rupiah yang anjlok, dan deposito serta SBN berbunga tinggi kupertahankan. Saham sudah jatuh sangat dalam, jadi porsinya kujaga untuk jangka panjang."
+  "journal": "This year is frightening. The economy is in severe crisis, inflation is 42%, the rupiah has fallen to 35 thousand per dollar, and there are layoffs (PHK) everywhere. My frugal cost of living jumped to Rp3.9 million a month. On paper my wealth rose to Rp41 million, but its real value has barely grown. My internship application was rejected too, and my GPA dropped again to 3.08. I'm worried about Ayah, who works in the private sector. I hope he stays safe. This is my last year of college, so I have to finish my thesis well and stop my GPA from sliding. I'll try for an internship again because a portfolio and work experience matter so much in a tight job market. I'm adding networking time because when openings are scarce, acquaintances are often more useful than ordinary applications. On money, I'm still living frugally and raising my emergency fund to 4 months. I'm adding gold as a hedge against the plunging rupiah, and keeping the high-interest time deposits and government bonds (SBN). Stocks have already fallen very deep, so I'm keeping their share for the long term."
 }

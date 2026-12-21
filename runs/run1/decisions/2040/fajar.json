@@ -1,68 +1,76 @@
 {
-  "waktu": {
-    "kerja_utama": 0,
-    "belajar_skill": 20,
-    "bahasa_inggris": 5,
-    "sampingan": 30,
-    "jaringan": 25,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 0,
+    "skill_study": 20,
+    "english": 5,
+    "side_work": 30,
+    "networking": 25,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2040-1079", "L2040-1036", "L2040-1082", "L2040-1083", "L2040-1035"],
+  "career": {
+    "apply": [
+      "L2040-1079",
+      "L2040-1036",
+      "L2040-1082",
+      "L2040-1083",
+      "L2040-1035"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 60000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 60000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tiga tahun menganggur. Toko online berjalan pelan tapi nilainya naik, dan portofolioku akhirnya mulai terisi. Lamaran-lamaranku selalu nyaris: peringkat 3 atau 4, tapi tidak pernah masuk. Kebahagiaanku turun ke 66. Untungnya kami tetap sehat dan rukun, dan IHSG yang naik 41% membuat kekayaan kami bertahan di Rp619 juta. Yang mengkhawatirkan, kas tinggal Rp31 juta. Aku tidak mau terpaksa menjual aset saat harga jatuh, jadi sekarang, ketika saham sedang tinggi, aku menjual Rp60 juta saham untuk memperkuat kas dan deposito. Porsi saham ke depan juga kukurangi selama belum ada gaji. Soal karier, aku harus realistis. Setelah bicara dengan Sari, kami siap pindah kalau memang itu jalannya. Lamaran tahun ini: Sales Executive dan Staff Accountant di kota sendiri yang pesaingnya sedikit, Key Account Manager di kota ini dan di daerah, serta Staff Accountant di Jakarta sebagai pilihan terakhir. Waktu sampingan kunaikkan supaya toko online bisa lebih menghasilkan."
+  "journal": "Three years unemployed. The online store runs slowly but its value is rising, and my portfolio is finally starting to fill. My applications are always near misses: ranked 3rd or 4th, but never in. My happiness fell to 66. Fortunately we're still healthy and getting along, and the IHSG (Jakarta Composite Index) rising 41% kept our wealth at Rp619 million. What worries me is that cash is down to Rp31 million. I don't want to be forced to sell assets when prices fall, so now, while stocks are high, I'm selling Rp60 million of stocks to strengthen cash and time deposits. I'm also cutting the stock share going forward as long as there's no salary. As for my career, I have to be realistic. After talking with Sari, we're ready to move if that's the way. This year's applications: Sales Executive and Staff Accountant in my own city where competition is small, Key Account Manager in this city and in the regions, and Staff Accountant in Jakarta as a last resort. I raised my side-work time so the online store can earn more."
 }

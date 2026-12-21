@@ -1,67 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir tahun ini. Melihat Dewi menggendongnya, aku merasa hidupku lengkap. Kekayaanku naik ke Rp520 juta, tapi hampir seluruhnya karena IHSG melonjak 41%. Arus kasku justru defisit: pengeluaran Rp227 juta, lebih besar dari uang masuk Rp211 juta, dan sekali aset harus dijual untuk menutup kas. Ini tanda bahaya. Satu gaji sekarang menanggung tiga orang, dan biaya susu serta popok baru permulaan. Keputusan terbesarku tahun ini adalah merapikan keuangan rumah tangga. Hiburan kuturunkan ke hemat, dan 15% saham kujual setelah lonjakan besar untuk mengamankan untung dan menebalkan deposito sebagai dana darurat. Porsi saham untuk tabungan baru juga sedikit kukurangi. Kami sepakat belum menambah anak dulu, beri jarak beberapa tahun. Lowongan tambang dan site manager bergaji besar tetap tidak kulirik, karena anak kecil butuh ayah yang pulang setiap hari. Karier tetap di PU, KPR 5% tidak dipercepat, dan kiriman untuk orang tua tetap jalan."
+  "journal": "Our first child was born this year. Watching Dewi hold him, I feel my life is complete. My wealth rose to Rp520 million, but almost entirely because the IHSG (Jakarta Composite Index) jumped 41%. My cash flow is actually in deficit: spending was Rp227 million, more than money in of Rp211 million, and once assets had to be sold to cover cash. This is a warning sign. One salary now supports three people, and formula and diapers are only the beginning. My biggest decision this year is tidying up the household finances. I cut entertainment to frugal, and sold 15% of my stocks after the big surge to lock in gains and thicken the time deposit as an emergency fund. I also slightly reduced the stock share of new savings. We agreed not to have another child yet, to leave a gap of a few years. The high-paying mining and site manager openings still don't tempt me, because a small child needs a father who comes home every day. My career stays at Public Works, I'm not accelerating the 5% mortgage (KPR), and the remittance to my parents continues."
 }

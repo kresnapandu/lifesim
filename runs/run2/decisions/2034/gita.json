@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 12,
-    "bahasa_inggris": 6,
-    "sampingan": 16,
-    "jaringan": 8,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 12,
+    "english": 6,
+    "side_work": 16,
+    "networking": 8,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1089", "L2034-1083"],
+  "career": {
+    "apply": [
+      "L2034-1089",
+      "L2034-1083"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 28,
-      "emas": 12,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 28,
+      "gold": 12,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini hidupku berubah besar. Aku diterima sebagai UI/UX Designer di Jakarta, peringkat satu dari 21 pelamar. Gajiku langsung lebih dari dua kali lipat, sekarang Rp10,2 jt. Kekayaanku naik ke Rp251 jt, walau emas turun 13%. Rizky sekarang juga bekerja dengan gaji Rp16,6 jt. Tahun lalu aku menunda menikah karena karier kami belum mapan. Sekarang alasan itu sudah tidak ada. Kami sudah dua tahun bersama, aku yakin padanya, dan gabungan penghasilan kami cukup untuk membangun rumah tangga. Jadi aku memutuskan menikah dengan pesta sederhana. Uangnya lebih baik untuk masa depan daripada untuk satu hari. Kami akan mengontrak rumah kecil di pinggiran Jakarta dan menunda membeli rumah sampai kondisi keuangan kami sebagai pasangan lebih jelas. Anak juga belum dulu. Untuk karier, aku hanya melamar dua posisi yang benar-benar naik level: Mid Product Designer dan Graphic Designer (+AI) di Jakarta. Waktu sampingan tetap kupakai untuk memperkuat portofolio. Hiburan sedikit kulonggarkan, tapi selebihnya aku tetap hemat. Kiriman ke orang tua tetap jalan."
+  "journal": "My life changed a lot this year. I was accepted as a UI/UX Designer in Jakarta, ranked first of 21 applicants. My salary more than doubled right away, now Rp10.2 million. My wealth rose to Rp251 million, even though gold fell 13%. Rizky is now working too with a salary of Rp16.6 million. Last year I put off marriage because our careers weren't established. Now that reason is gone. We've been together two years, I'm sure of him, and our combined income is enough to build a household. So I've decided to marry with a simple celebration. The money is better spent on the future than on one day. We'll rent a small house on the outskirts of Jakarta and put off buying a house until our finances as a couple are clearer. No children yet either. For my career, I'm only applying for two positions that are a real step up: Mid Product Designer and Graphic Designer (+AI) in Jakarta. I'm still using side-work time to strengthen my portfolio. I loosened entertainment a little, but otherwise I'm staying frugal. The remittance to my parents continues."
 }

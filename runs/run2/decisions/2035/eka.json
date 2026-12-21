@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 56,
-    "belajar_skill": 14,
-    "bahasa_inggris": 8,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 56,
+    "skill_study": 14,
+    "english": 8,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1059", "L2035-1054", "L2035-1060", "L2035-1065", "L2035-1055"],
+  "career": {
+    "apply": [
+      "L2035-1059",
+      "L2035-1054",
+      "L2035-1060",
+      "L2035-1065",
+      "L2035-1055"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku kena tipu online lagi, rugi Rp18 juta. Malu sekali, padahal aku sudah berjanji pada diri sendiri. Mulai sekarang aturannya mutlak: tidak menanggapi tawaran apa pun lewat chat atau telepon, dan semua transaksi hanya lewat aplikasi resmi. Untungnya IHSG naik 33%, jadi kekayaanku tetap naik ke Rp193 juta. Yang mengganggu, pengeluaranku melonjak ke Rp93 juta. Hiburan dan belanja pribadi membengkak, padahal kebahagiaanku tidak naik sama sekali. Jadi hiburan kukembalikan ke hemat. Soal karier, semua lamaran gagal. Law firm top makin jauh, aku turun ke peringkat 15, jadi tahun ini tidak kucoba dulu. Aku fokus ke target yang realistis: Legal Officer Jakarta, Associate di law firm menengah Jakarta, Legal Officer di kota asal, Jaksa di kota asal (dulu aku nyaris lolos), dan law firm di kota asal. Kalau dapat yang di kota asal, aku bisa tinggal lagi dengan orang tua dan menabung lebih banyak. Waktu belajar skill kutambah supaya lebih kompetitif. Aku masih terbuka untuk bertemu pasangan. Teman-teman satu per satu sudah menikah, tapi aku tidak mau terburu-buru."
+  "journal": "I got scammed online again, losing Rp18 million. I'm so ashamed, even though I'd promised myself. From now on the rule is absolute: I won't respond to any offer via chat or phone, and all transactions only go through official apps. Luckily the IHSG (Jakarta Composite Index) rose 33%, so my wealth still rose to Rp193 million. What bothers me is that my spending jumped to Rp93 million. Entertainment and personal shopping ballooned, even though my happiness didn't rise at all. So I'm putting entertainment back to frugal. On my career, all my applications failed. Top law firms are getting further away, I dropped to rank 15, so I'm not trying them this year. I'm focusing on realistic targets: Legal Officer in Jakarta, Associate at a mid-sized law firm in Jakarta, Legal Officer in my hometown, Prosecutor in my hometown (I nearly made it before), and a law firm in my hometown. If I get one in my hometown, I can live with my parents again and save more. I'm adding skill-learning time to be more competitive. I'm still open to meeting a partner. Friends are getting married one by one, but I don't want to rush."
 }

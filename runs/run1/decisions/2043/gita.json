@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 48,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 10,
-    "jaringan": 12,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 48,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 10,
+    "networking": 12,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 10,
-      "saham": 40,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 10,
+      "stocks": 40,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun lalu aku di-PHK, dan sekarang aku Senior/Art Director dengan gaji Rp60 juta, peringkat 1 dari 14 pelamar. Rasanya seperti mimpi. Ternyata bertahun-tahun mencicil portofolio dan jaringan akhirnya terbayar. Kekayaan bersih kami hampir Rp2 miliar karena saham bangkit 42% setelah aku menambah porsinya saat jatuh. Tahun ini aku tidak melamar ke mana-mana. Lowongan yang ada tidak jauh lebih baik, dan aku ingin membangun reputasi di posisi baru, jadi waktu kerja utama sedikit kutambah. Dengan penghasilan sebesar ini dan Arif di rumah, aku dan Arif sepakat mencoba punya anak kedua. Anak kami sudah tujuh tahun, dan umurku 34, jadi rasanya ini saat yang tepat. Kiriman untuk Ayah dan Ibu kunaikkan jadi Rp3 juta karena mereka makin tua. Aku juga mengizinkan sedikit hiburan lebih nyaman, karena tahun lalu sangat melelahkan. Dana darurat tetap 9 bulan. Sisa uang kuarahkan ke SBN, saham, dan emas untuk jangka panjang."
+  "journal": "A year ago I was laid off, and now I'm a Senior/Art Director with a salary of Rp60 million, ranked 1st out of 14 applicants. It feels like a dream. It turns out years of building up my portfolio and network have finally paid off. Our net worth is almost Rp2 billion because stocks rebounded 42% after I added to their share when they fell. This year I'm not applying anywhere. The openings out there aren't much better, and I want to build a reputation in the new position, so I raised my main working time a little. With an income this size and Arif at home, Arif and I agreed to try for a second child. Our child is seven and I'm 34, so it feels like the right time. I raised the remittance for Dad and Mom to Rp3 million because they're getting older. I also allowed a bit more comfortable entertainment, because last year was exhausting. The emergency fund stays at 9 months. I'm directing the leftover money to government bonds (SBN), stocks, and gold for the long term."
 }

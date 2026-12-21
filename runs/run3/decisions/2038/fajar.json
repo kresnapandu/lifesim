@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 2,
-    "jaringan": 10,
-    "istirahat_keluarga": 29,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 2,
+    "networking": 10,
+    "rest_family": 29,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1041"],
+  "career": {
+    "apply": [
+      "L2038-1041"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir. Rasanya tidak bisa kugambarkan; kebahagiaanku belum pernah setinggi ini. Nadia sehat, persalinannya lancar, dan biayanya kecil berkat BPJS. Kekayaan kami naik ke Rp873 juta, walaupun saham turun 6% dan emas anjlok 24%. Untung tahun lalu aku sudah mengambil untung, jadi pukulannya terasa ringan. Sekarang BI-Rate turun ke 5,75%, jadi bunga deposito makin kecil, sementara saham sedang terkoreksi. Uang baru lebih banyak kuarahkan ke saham dan porsi deposito kukurangi; ini kebalikan dari dua tahun terakhir, sesuai prinsipku membeli saat murah. Untuk sementara kami belum mencoba anak kedua karena ingin memberi jarak dan fokus membesarkan si kecil. Waktuku untuk keluarga kutambah, dan sampingan kukurangi. Aku hanya melamar satu posisi, pemeriksa DJP di kotaku, karena kursinya sedikit tapi pelamarnya juga sedikit, gajinya lebih tinggi, dan tetap PNS. Rumah subsidi kami masih cukup untuk bertiga."
+  "journal": "Our first child was born. I can't describe it; my happiness has never been this high. Nadia is healthy, the delivery went smoothly, and the cost was small thanks to BPJS. Our wealth rose to Rp873 million, even though stocks fell 6% and gold plunged 24%. Luckily I took profits last year, so the blow felt light. Now the BI rate has fallen to 5.75%, so time deposit interest is smaller, while stocks are correcting. I'm directing more new money to stocks and cutting the time deposit share; this is the opposite of the past two years, per my principle of buying when cheap. For now we're not trying for a second child because we want to leave a gap and focus on raising the little one. I added time for family and cut side work. I'm applying for only one position, DJP examiner in my city, because there are few seats but also few applicants, the pay is higher, and it's still civil service (PNS). Our subsidized house is still enough for three."
 }

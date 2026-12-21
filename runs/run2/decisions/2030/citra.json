@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 18,
-    "bahasa_inggris": 10,
-    "sampingan": 3,
-    "jaringan": 12,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 18,
+    "english": 10,
+    "side_work": 3,
+    "networking": 12,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaran magangku ditolak. Sakit rasanya, apalagi ekonomi resmi resesi dan PHK terjadi di mana-mana. IPK-ku terus turun ke 3,23, dan untuk pertama kalinya pengeluaranku sedikit lebih besar dari uang masuk. Bitcoin naik 118%, dan aku sempat menyesal tidak punya. Tapi tahun lalu Bitcoin anjlok separuh, jadi aku tidak mau mengejar sesuatu yang tidak kupahami. Tahun terakhir ini keputusanku jelas: aku mencoba magang lagi, karena tanpa pengalaman aku akan kalah bersaing di pasar kerja yang sedang sepi. Porsi belajar skill kunaikkan, terutama untuk persiapan skripsi dan materi audit/pajak, dan aku tetap rajin datang ke acara himpunan untuk membangun jaringan. Aku juga kembali mengambil sedikit kerja sampingan supaya arus kasku tidak minus. Gaya hidupku tetap hemat. Untung UKT masih ditanggung orang tua kalau aku perlu satu semester tambahan."
+  "journal": "My internship application was rejected. It hurts, especially with the economy officially in recession and layoffs (PHK) everywhere. My GPA keeps falling to 3.23, and for the first time my spending is slightly more than my income. Bitcoin rose 118%, and I briefly regretted not owning any. But last year Bitcoin halved, so I don't want to chase something I don't understand. My decision for this final year is clear: I'm trying for an internship again, because without experience I'll lose out in a quiet job market. I raised the share of skill learning, especially for thesis preparation and audit/tax material, and I keep going diligently to student association events to build my network. I'm also taking a little side work again so my cash flow doesn't go negative. My lifestyle stays frugal. Luckily my parents still cover tuition (UKT) if I need an extra semester."
 }

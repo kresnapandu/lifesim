@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1066", "L2034-1065", "L2034-1070", "L2034-1071", "L2034-1063"],
+  "career": {
+    "apply": [
+      "L2034-1066",
+      "L2034-1065",
+      "L2034-1070",
+      "L2034-1071",
+      "L2034-1063"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku disumpah menjadi advokat. Rasanya seperti menutup satu bab panjang sejak PKPA di masa menganggur dulu. Lamaran jaksa dan hakim kembali gagal. Aku mulai menerima bahwa jalur PNS bukan jalanku, dan itu tidak apa-apa. Kabar baiknya, IHSG naik 62% dan kekayaanku sekarang Rp175 juta. Dengan status advokat dan pengalaman tiga tahun, lowongan yang terbuka jauh lebih menarik. Aku melamar ke posisi Mid Associate dan Junior Associate di law firm top-tier, Legal Officer di Jakarta, dan dua posisi di kota asal. Posisi di kota asal gajinya lebih kecil, tapi aku bisa tinggal bersama orang tua dan menemani mereka yang makin tua. Gaya hidup tidak kuubah. Kos AC dan sesekali liburan sudah cukup membuatku bahagia. Alokasi saham sedikit kunaikkan karena BI-Rate mulai turun. Teman-teman mulai menikah dan punya rumah; kadang aku merasa tertinggal, tapi aku memilih fokus membangun karier dulu sambil tetap membuka hati."
+  "journal": "I was finally sworn in as an advocate. It feels like closing a long chapter that began with the advocate training (PKPA) back in my unemployed days. My applications for prosecutor and judge failed again. I'm starting to accept that the civil-servant (PNS) path isn't mine, and that's okay. The good news is that the IHSG rose 62% and my wealth is now Rp175 million. With advocate status and three years of experience, the openings available are far more attractive. I'm applying for Mid Associate and Junior Associate positions at top-tier law firms, Legal Officer in Jakarta, and two positions in my hometown. The hometown positions pay less, but I could live with my parents and keep them company as they get older. I'm not changing my lifestyle. An air-conditioned boarding room (kos) and the occasional vacation are enough to keep me happy. I raised my stock allocation slightly because the BI rate is starting to fall. Friends are starting to marry and buy houses; sometimes I feel left behind, but I'm choosing to focus on building my career first while keeping my heart open."
 }

@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 15,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 15,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1001", "L2031-1005", "L2031-1013", "L2031-1014", "L2031-1009"],
+  "career": {
+    "apply": [
+      "L2031-1001",
+      "L2031-1005",
+      "L2031-1013",
+      "L2031-1014",
+      "L2031-1009"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus S1 dengan IPK 3,02. Bukan angka yang membanggakan, tapi aku lega bisa lulus tepat waktu di tengah krisis. Magang dua kali ditolak, dan sekarang aku pulang ke rumah orang tua sebagai pencari kerja. Hampir semua teman seangkatan juga menganggur, jadi aku tidak sendirian, walau tetap terasa berat. Untungnya kekayaanku sudah Rp55 juta berkat hidup hemat dan sampingan. Tahun ini aku melamar lima posisi. Prioritas pertama software engineer korporat/bank di Jakarta karena kursinya tiga dan pesaingnya sedikit, lalu startup, PNS pranata komputer, dan BUMN di kota menengah. Sambil menunggu, aku terus freelance. Dengan rupiah Rp40 ribu per dolar, klien luar negeri sangat menguntungkan. Aku juga mau menyumbang Rp500 ribu sebulan ke orang tua karena sudah tinggal dan makan di rumah. Dengan BI-Rate 24%, porsi SBN kunaikkan untuk mengunci imbal hasil tinggi."
+  "journal": "I graduated with a bachelor's degree with a GPA of 3.02. Not a number to be proud of, but I'm relieved to have graduated on time in the middle of a crisis. My internship applications were rejected twice, and now I've gone home to my parents' house as a job seeker. Almost all my batchmates are unemployed too, so I'm not alone, though it still feels heavy. Fortunately my wealth is already Rp55 million thanks to living frugally and side jobs. This year I'm applying for five positions. First priority is corporate/bank software engineer in Jakarta because there are three seats and few competitors, then a startup, civil servant (PNS) computer specialist, and a state-owned enterprise (BUMN) in a mid-sized city. While waiting, I keep freelancing. With the rupiah at Rp40 thousand per dollar, overseas clients are very profitable. I also want to contribute Rp500 thousand a month to my parents since I'm living and eating at home. With the BI rate at 24%, I raised the government bond (SBN) share to lock in high yields."
 }

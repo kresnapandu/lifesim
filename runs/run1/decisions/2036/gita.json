@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 48,
-    "belajar_skill": 12,
-    "bahasa_inggris": 7,
-    "sampingan": 11,
-    "jaringan": 11,
-    "istirahat_keluarga": 11,
-    "lembur": 0
+  "time": {
+    "main_work": 48,
+    "skill_study": 12,
+    "english": 7,
+    "side_work": 11,
+    "networking": 11,
+    "rest_family": 11,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1095", "L2036-1093"],
+  "career": {
+    "apply": [
+      "L2036-1095",
+      "L2036-1093"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 10
+      "debt_repayment": 10
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun pertama menikah dengan Arif berjalan hangat. Kami tinggal di apartemen sendiri, gajiku naik ke Rp23,5 juta, dan kekayaan bersihku sekitar Rp555 juta meski sempat harus menjual aset tiga kali untuk menutup biaya pernikahan dan DP. Yang menampar adalah lamaranku: peringkat 24 dari 25, 17 dari 19. Jelas skill-ku cukup, tapi portofolio dan jaringanku lemah sekali. Jadi tahun ini waktu untuk proyek sampingan dan jaringan kutambah, supaya ada karya yang bisa ditunjukkan dan orang yang mengenalku. Aku tetap mencoba Senior Product Designer dan Mid Product Designer di Jakarta, tanpa berharap terlalu tinggi. Aku dan Arif sepakat mulai mencoba punya anak; umurku 27, keuangan kami stabil, dan satu kamar memang sudah disiapkan. Karena itu BPJS kunaikkan ke kelas 2. Sebagian sisa uang kupakai mencicil lebih cepat KPR yang marginnya 9%, karena itu imbal hasil pasti. Kiriman untuk Ayah dan Ibu kunaikkan jadi Rp2 juta; mereka sudah banyak berkorban untukku."
+  "journal": "The first year of marriage with Arif has been warm. We live in our own apartment, my salary rose to Rp23.5 million, and my net worth is about Rp555 million, even though I had to sell assets three times to cover the wedding costs and the down payment. What stung was my job applications: ranked 24th of 25, and 17th of 19. Clearly my skills are adequate, but my portfolio and network are very weak. So this year I'm adding time for side projects and networking, so I have work to show and people who know me. I'm still trying for Senior Product Designer and Mid Product Designer in Jakarta, without expecting too much. Arif and I agreed to start trying for a child; I'm 27, our finances are stable, and a room has already been prepared. Because of that I raised my BPJS health insurance to class 2. I'm using part of my leftover money to pay down faster the mortgage (KPR) with a 9% margin, because that's a guaranteed return. I raised the remittance to Ayah and Ibu to Rp2 million; they've sacrificed a lot for me."
 }

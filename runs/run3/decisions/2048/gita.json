@@ -1,67 +1,67 @@
 {
-  "waktu": {
-    "kerja_utama": 46,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 5,
-    "jaringan": 8,
-    "istirahat_keluarga": 29,
-    "lembur": 0
+  "time": {
+    "main_work": 46,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 5,
+    "networking": 8,
+    "rest_family": 29,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 8,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 15,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 8,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 15,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi lagi. PDB minus 4,2%, IHSG anjlok 34%, dan gelombang PHK besar di mana-mana. Aku teringat 2031 dan 2039, dua kali hidupku goyah karena keadaan seperti ini. Tapi sekarang aku berdiri di tempat yang jauh lebih kokoh: rumah lunas tanpa utang, kekayaan Rp3,1 miliar, gaji Senior Product Designer Rp66,7 juta, dan Yoga tetap bekerja. Aku tidak melamar ke mana pun; berpindah kerja saat resesi justru mempertaruhkan posisi yang sudah aman. Waktu kerja utama sedikit kutambah supaya aku tetap jadi orang yang dipertahankan kalau kantor memangkas. Dana darurat kunaikkan ke 8 bulan, jaga-jaga kalau PHK datang lagi. Saham sekarang hanya sekitar 15% kekayaan setelah anjlok, jadi aku tidak panik menjual; uang baru justru lebih banyak kucicil ke saham selagi murah, dengan SBN tetap jadi bantalan. Gaya hidup tidak kuubah: anak-anak sudah delapan dan enam tahun, dan waktu bersama mereka adalah hal yang paling ingin kujaga menjelang umur empat puluh."
+  "journal": "Recession again. GDP down 4.2%, the IHSG (Jakarta Composite Index) plunged 34%, and a big wave of layoffs everywhere. I remember 2031 and 2039, two times my life wobbled because of conditions like this. But now I stand in a much sturdier place: a paid-off house with no debt, wealth of Rp3.1 billion, a Senior Product Designer salary of Rp66.7 million, and Yoga is still working. I'm not applying anywhere; switching jobs in a recession would actually gamble a position that's already safe. I raised my main working time a little so I remain the one they keep if the office makes cuts. I raised the emergency fund to 8 months in case a layoff comes again. Stocks are now only about 15% of my wealth after the plunge, so I'm not panic-selling; I'm actually buying more stocks in installments with new money while cheap, with government bonds (SBN) staying as the cushion. I haven't changed our lifestyle: the kids are eight and six, and time with them is what I most want to protect as I approach forty."
 }

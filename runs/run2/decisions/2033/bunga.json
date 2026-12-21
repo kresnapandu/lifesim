@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 62,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 2,
-    "jaringan": 9,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 62,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 2,
+    "networking": 9,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku resmi dokter. UKMPPD lulus di percobaan pertama. Waktu membaca pengumumannya aku menangis, lalu langsung menelepon ibu. Sekarang aku internsip di Jawa dengan BBH Rp4,1 jt sebulan. Ini gaji pertamaku sebagai dokter. Jumlahnya kecil dibanding teman-teman, tapi tetap terasa berarti. Biaya hidup hemat sekitar Rp3,8 jt, jadi aku masih bisa menabung sedikit tanpa minta kiriman lagi. Karena itu aku tetap di kos murah dan tidak menaikkan gaya hidup. Les privat kukurangi lagi karena internsip menyita tenaga. Aku sadar jaringanku sangat lemah. Setelah internsip aku butuh kenalan untuk dapat kerja di RS atau puskesmas, jadi waktu untuk jaringan kutambah: kenal dokter senior, perawat, dan kepala puskesmas. Belajar mandiri tetap jalan karena aku mulai memikirkan PPDS atau jalur PNS dokter. Investasi kubiarkan seperti biasa. Aku juga mau lebih membuka diri soal pasangan dan tidak menolak kalau ada ajakan makan setelah jaga."
+  "journal": "I'm finally an official doctor. I passed the national medical competency exam (UKMPPD) on the first attempt. When I read the announcement I cried, then immediately called my mother. Now I'm doing my internship (internsip) in Java with a living-cost allowance (BBH) of Rp4.1 mn a month. It's my first salary as a doctor. The amount is small compared to my friends', but it still feels meaningful. Frugal living costs about Rp3.8 mn, so I can still save a little without asking for money anymore. So I'm staying in a cheap boarding room (kos) and not raising my lifestyle. I cut private tutoring again because the internship drains my energy. I realize my network is very weak. After the internship I need contacts to get work at a hospital or community health center (puskesmas), so I'm adding networking time: getting to know senior doctors, nurses, and puskesmas heads. Self-study continues because I'm starting to think about a specialist residency (PPDS) or a civil servant (PNS) doctor route. I'm leaving investments as usual. I also want to be more open about a partner and not turn down an invitation to eat after a shift."
 }

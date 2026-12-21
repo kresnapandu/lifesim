@@ -1,69 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 5,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 5,
+    "english": 5,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 50
+      "debt_repayment": 50
     },
-    "jual": {"emas": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "gold": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2600000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 2600000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Si kecil sudah dua tahun. Dia sudah berlari-lari di rumah kecil kami dan memanggilku 'Bu' dengan suara cadelnya. Tahun ini tenang: aku sehat, stres hanya 16, kebahagiaanku tetap 85, dan kekayaanku naik ke Rp931 jt. Sisa KPR tinggal Rp225 jt. Kali ini emas yang naik tinggi, 26%, jadi aku menjual 15% emas untuk menjaga keseimbangan, seperti yang kulakukan pada saham tahun lalu. Porsi pelunasan KPR kunaikkan lagi jadi 50%. Margin 9% tetap lebih mahal daripada imbal SBN atau deposito, dan aku ingin rumah ini lunas jauh sebelum anak-anak masuk SMA. Sesuai kesepakatan dengan Rizky tahun lalu, tubuhku sudah pulih dan si kecil sudah cukup besar, jadi kami mulai mencoba anak kedua. Umurku 33, dan aku tidak ingin menunggu terlalu lama. Karier tidak kuubah. Lowongan swasta memang menawarkan gaji lebih tinggi, tapi PNS puskesmas memberiku stabilitas, jam yang jelas, dan waktu untuk keluarga. Kiriman untuk ayah ibu tetap jalan."
+  "journal": "The little one is two. He's running around our small house and calling me \"Mom\" in his lisping voice. This year is calm: I'm healthy, stress is only 16, my happiness is still 85, and my wealth rose to Rp931 mn. The remaining mortgage (KPR) is only Rp225 mn. This time gold rose high, 26%, so I sold 15% of the gold to keep balance, as I did with stocks last year. I raised the mortgage prepayment share again to 50%. The 9% margin is still more expensive than government bond (SBN) or deposit yields, and I want this house paid off long before the kids start high school. As agreed with Rizky last year, my body has recovered and the little one is big enough, so we're starting to try for a second child. I'm 33, and I don't want to wait too long. I'm not changing my career. Private-sector openings do offer higher pay, but a civil servant (PNS) job at the community health center (puskesmas) gives me stability, clear hours, and time for family. The remittance to Mom and Dad continues."
 }

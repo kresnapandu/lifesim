@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1058", "L2034-1062", "L2034-1063", "L2034-1057"],
+  "career": {
+    "apply": [
+      "L2034-1058",
+      "L2034-1062",
+      "L2034-1063",
+      "L2034-1057"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun yang besar: aku pindah ke Jakarta sebagai legal staff in-house dan disumpah jadi advokat. Waktu melamar, aku peringkat satu, dan untuk law firm top aku sudah peringkat 4 dari 23, jadi aku mulai percaya diri. Kekayaanku sekarang Rp165 juta, walaupun biaya hidup di Jakarta jauh lebih mahal dan kos murahku sempit. Dengan status advokat dan tiga tahun pengalaman, aku sekarang bisa melamar posisi Legal Officer. Urutanku: Mid Associate law firm top-tier (gajinya sangat tinggi, peluangnya kecil tapi nyata), Legal Officer Jakarta yang pesaingnya cuma sekitar 6 orang, Legal Officer di kota asal supaya bisa tinggal lagi dengan orang tua dan menabung banyak, lalu Associate di law firm kota asal. Kalau semua gagal, aku tetap di sini dan terus menabung. Jaringanku justru turun sejak pindah, jadi waktu untuk membangun jaringan kutambah. Aku juga sedikit melonggarkan hiburan, karena hidup terlalu sepi di kota besar dan aku ingin lebih sering bertemu orang, siapa tahu ketemu pasangan. Investasi tetap disiplin di instrumen resmi. Emas turun 13%, tapi aku tidak panik."
+  "journal": "A big year: I moved to Jakarta as in-house legal staff and was sworn in as an advocate. When I applied, I ranked first, and for a top law firm I already ranked 4th out of 23, so I'm starting to feel confident. My wealth is now Rp165 million, even though living costs in Jakarta are much higher and my cheap boarding room (kos) is cramped. With advocate status and three years of experience, I can now apply for Legal Officer positions. My order: Mid Associate at a top-tier law firm (the pay is very high, the chance is slim but real), Legal Officer in Jakarta with only about 6 competitors, Legal Officer in my hometown so I can live with my parents again and save a lot, then Associate at a law firm in my hometown. If all fail, I'll stay here and keep saving. My network has actually dropped since moving, so I added time for building it. I also loosened entertainment a little, because life is too lonely in a big city and I want to meet people more often, who knows, maybe I'll meet a partner. Investing stays disciplined in official instruments. Gold fell 13%, but I'm not panicking."
 }

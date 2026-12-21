@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 13,
-    "jaringan": 5,
-    "istirahat_keluarga": 23,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 13,
+    "networking": 5,
+    "rest_family": 23,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2047-1006", "L2047-1010"],
+  "career": {
+    "apply": [
+      "L2047-1006",
+      "L2047-1010"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 32,
-      "emas": 13,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 32,
+      "gold": 13,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun setelah perceraian, hidupku mulai stabil lagi. Stresku turun ke 25, kebahagiaanku naik ke 83, dan anak-anak baik-baik saja. Yang sulung sudah dua belas tahun dan adiknya sembilan. Gajiku naik ke Rp82,8 juta dan kekayaanku pulih ke Rp2,5 miliar walau IHSG jatuh 22%. Lamaran senior startup kemarin cuma peringkat 7. Tahun ini aku melamar senior engineer bank Jakarta, tempat aku pernah peringkat 2, dan remote engineer berbasis Jakarta. Kursi remote ada tiga dan gajinya luar biasa, dan aku tidak perlu pindah dari anak-anak. Remote di kota menengah tetap kulewati. Saham sekarang hanya sekitar seperlima kekayaan setelah turun, jadi seperti tahun 2043, porsi saham di alokasi kunaikkan untuk membeli di harga murah, sementara SBN dan emas sedikit kukurangi. Aku juga mulai membuka hati lagi untuk bertemu seseorang, pelan-pelan dan tanpa terburu-buru. Waktu untuk anak-anak tetap jadi prioritasku."
+  "journal": "A year after the divorce, my life is stabilizing again. My stress fell to 25, my happiness rose to 83, and the kids are fine. The elder is twelve and the younger nine. My salary rose to Rp82.8 million and my wealth recovered to Rp2.5 billion even though the IHSG (Jakarta Composite Index) fell 22%. Last time's senior startup application only ranked 7th. This year I'm applying for senior engineer at a Jakarta bank, where I once ranked 2nd, and a Jakarta-based remote engineer role. The remote role has three seats and an incredible salary, and I wouldn't have to move away from the kids. I'm still skipping the remote role in a mid-sized city. Stocks are now only about a fifth of my wealth after falling, so like 2043, I raised the stock share in the allocation to buy at cheap prices, while slightly cutting government bonds (SBN) and gold. I'm also starting to open my heart again to meeting someone, slowly and without rushing. Time for the kids remains my priority."
 }

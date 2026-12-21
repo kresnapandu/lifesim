@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 12,
-    "sampingan": 5,
-    "jaringan": 13,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 12,
+    "side_work": 5,
+    "networking": 13,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 10,
-      "rdpt": 0,
-      "saham": 40,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 10,
+      "fixed_income": 0,
+      "stocks": 40,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,34. Lumayan, tapi aku tahu bisa lebih baik. Ekonomi masih lesu, perusahaan menahan rekrutmen, rupiah makin lemah. Itu membuatku sadar bahwa saat lulus nanti persaingan akan ketat, jadi aku harus punya nilai lebih. Kabar baiknya, keuanganku sehat: kekayaanku naik ke Rp15,2 juta karena aku tetap hemat dan ada sedikit pemasukan sampingan. Emas melonjak 32%, saham sedikit turun, tapi aku tidak panik karena horizon waktuku masih panjang. Tahun ini gaya hidupku tetap sama. Waktu untuk jaringan kutambah sedikit: ikut organisasi, moot court, atau LBH kampus, supaya tahun depan lebih mudah dapat magang di kantor hukum. Bahasa Inggris tetap kulatih. Sebagian deposito kualihkan ke SBN karena bunganya lebih menarik saat BI-Rate tinggi. Aku merasa cukup tenang, walau kadang bosan dengan hidup yang serba irit."
+  "journal": "The first year of college is done with a GPA of 3.34. Decent, but I know I can do better. The economy is still sluggish, companies are holding back on hiring, and the rupiah is getting weaker. That made me realize competition will be tough when I graduate, so I need to have something extra. The good news is that my finances are healthy: my wealth rose to Rp15.2 million because I stayed frugal and had a little side income. Gold surged 32% and stocks fell slightly, but I'm not panicking because my time horizon is still long. My lifestyle stays the same this year. I'm adding a bit more time for networking: joining organizations, moot court, or the campus legal aid clinic (LBH), so next year it's easier to get an internship at a law firm. I'm still practicing my English. I moved part of my time deposit into government bonds (SBN) because the interest is more attractive while the BI rate is high. I feel fairly calm, though I sometimes get bored with a life that's all about saving."
 }

@@ -1,70 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 10, "tenor": 20, "dihuni": true, "syariah": false}
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 10,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua tahun jadi PNS PU, dan kekayaanku sudah Rp300 juta. Rasanya tidak percaya, mengingat dua tahun lalu aku masih menganggur dan cemas. IHSG naik 18% dan porsi sahamku yang kucicil sejak harga jatuh akhirnya berbuah. Kesabaran itu terbayar. Kabar pemangkasan anggaran infrastruktur membuatku bersyukur memilih PNS, bukan kontraktor. Keputusan terbesarku tahun ini adalah membeli rumah subsidi FLPP di pinggiran kota asalku. Gajiku masih di bawah batas Rp15 juta, dan kesempatan ini bisa hilang begitu gajiku naik. Bunga 5% tetap selama 20 tahun itu murah sekali, sementara harga rumah terus naik. Aku pakai DP 10% supaya cicilannya ringan, sekitar Rp1 jutaan sebulan, dan sisa uangku tetap diinvestasikan. Rumahnya masih sekota dengan orang tua, jadi aku tetap bisa sering pulang dan tetap mengirim Rp1 juta per bulan. Aku juga ingin belajar mandiri dan menyiapkan diri kalau nanti bertemu pasangan. Tahun lalu kasku dua kali kurang dan aset harus dijual, jadi dana darurat enam bulan tetap kujaga. Karier tetap: aku tidak melamar ke mana pun."
+  "journal": "Two years as a Public Works civil servant (PNS), and my wealth is already Rp300 million. I can't believe it, considering two years ago I was unemployed and anxious. The IHSG (Jakarta Composite Index) rose 18% and my stock share, which I built in installments since prices fell, finally paid off. That patience paid off. News of infrastructure budget cuts makes me grateful I chose civil service, not a contractor. My biggest decision this year was buying a subsidized FLPP house on the outskirts of my hometown. My salary is still below the Rp15 million limit, and this chance could vanish once my pay rises. A fixed 5% interest for 20 years is very cheap, while house prices keep rising. I used a 10% down payment so the installment is light, around Rp1 million a month, and my leftover money stays invested. The house is in the same city as my parents, so I can still go home often and keep sending Rp1 million per month. I also want to learn to be independent and prepare for when I meet a partner. Last year my cash fell short twice and assets had to be sold, so I'm keeping the six-month emergency fund. Career stays the same: I'm not applying anywhere."
 }

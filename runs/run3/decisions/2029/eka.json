@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 12,
-    "bahasa_inggris": 12,
-    "sampingan": 3,
-    "jaringan": 15,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 12,
+    "english": 12,
+    "side_work": 3,
+    "networking": 15,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "IPK-ku turun ke 3,23. Itu jadi pelajaran: waktu kuliah yang kukurangi tahun lalu ternyata ada harganya. Tahun ini porsi kuliah kukembalikan ke 50%. Ekonomi makin kacau: rupiah sudah Rp27 ribuan per dolar, inflasi hampir 7%, BI-Rate 8,5%, dan IHSG jatuh lagi. Aku bersyukur hidupku hemat dan tidak punya utang, jadi kekayaanku masih naik ke Rp20 juta. Bunga yang tinggi justru kesempatan, jadi sebagian sisa uang kupindahkan ke SBN supaya imbal hasilnya terkunci. Saham tetap kubeli sedikit-sedikit selagi murah. Aku tidak mau menyentuh kripto. Sekarang aku sudah tahun ketiga, jadi aku mendaftar magang. Pengalaman di LBH atau firma hukum akan sangat berarti saat lulus nanti, apalagi perusahaan sedang menahan rekrutmen. Waktu jaringan juga kutambah. Aku agak khawatir dengan pekerjaan Ayah di tengah gelombang efisiensi ini. Semoga keluarga di rumah baik-baik saja."
+  "journal": "My GPA dropped to 3.23. That's a lesson: the class time I cut last year had a price. This year I'm restoring the class share to 50%. The economy is getting more chaotic: the rupiah is around Rp27 thousand per dollar, inflation is almost 7%, the BI rate is 8.5%, and the IHSG (Jakarta Composite Index) fell again. I'm grateful my life is frugal and debt-free, so my wealth still rose to Rp20 million. High interest is actually an opportunity, so I moved part of my leftover money into government bonds (SBN) to lock in the yield. I'm still buying stocks bit by bit while they're cheap. I don't want to touch crypto. I'm in my third year now, so I signed up for an internship. Experience at a legal aid clinic (LBH) or a law firm will matter a great deal when I graduate, especially with companies holding back on hiring. I also added networking time. I'm a little worried about my father's job amid this wave of cost-cutting. I hope the family at home is okay."
 }

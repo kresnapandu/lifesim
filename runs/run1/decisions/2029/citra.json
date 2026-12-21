@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 12,
-    "bahasa_inggris": 12,
-    "sampingan": 3,
-    "jaringan": 13,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 12,
+    "english": 12,
+    "side_work": 3,
+    "networking": 13,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Sudah tahun ketiga. IPK-ku 3,37, hampir tidak naik walaupun aku menambah jam belajar. Sepertinya menambah jam kuliah saja hasilnya makin kecil. Ekonomi mulai pulih: PDB tumbuh 5,5%, IHSG naik 14%, dan sahamku yang kubeli saat murah ikut naik. Kekayaanku sekarang Rp20,8 juta, dan aku bangga karena hidup hemat itu ada hasilnya. Tahun ini aku mulai boleh magang, jadi aku mau ambil kesempatan itu. Pengalaman kerja nyata dan kenalan di KAP atau perusahaan akan jauh lebih berguna daripada sekadar menaikkan IPK sedikit. Waktu kuliah kukurangi sedikit, waktu membangun jaringan kutambah. Suku bunga turun, jadi porsi saham kunaikkan sedikit dari deposito. Jujur aku juga merasa hidupku agak datar, dengan kebahagiaan yang tidak bergerak. Umurku sudah 20, dan aku mau lebih terbuka kalau ada orang yang cocok. Tidak terburu-buru, tapi juga tidak menutup diri."
+  "journal": "It's already the third year. My GPA is 3.37, barely up even though I added study hours. It seems adding more class time alone gives smaller and smaller returns. The economy is starting to recover: GDP grew 5.5%, the IHSG rose 14%, and the stocks I bought when they were cheap went up too. My wealth is now Rp20.8 million, and I'm proud that living frugally paid off. This year I'm finally allowed to do internships, so I want to take that opportunity. Real work experience and contacts at an accounting firm (KAP) or a company will be far more useful than raising my GPA a little. I'm cutting class time slightly and adding time for building a network. Interest rates are down, so I'm raising my stock share a bit at the expense of time deposits. Honestly, I also feel my life is a bit flat, with happiness that isn't moving. I'm already 20, and I want to be more open if someone compatible comes along. No rush, but I'm not closing myself off either."
 }

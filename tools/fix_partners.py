@@ -1,7 +1,7 @@
-"""Satu kali: ganti nama pasangan NPC sesama jenis menjadi lawan jenis di sebuah run (state, laporan, keputusan,
-ingatan, ringkasan). Pasangan hanya nama + penghasilan, jadi angka simulasi tidak berubah.
+"""One-off: rename same-sex NPC partners to opposite-sex ones in a run (state, reports, decisions,
+memory, summary). A partner is only a name + income, so the simulation numbers do not change.
 
-Pakai: python tools/fix_partners.py RUN_DIR
+Usage: python tools/fix_partners.py RUN_DIR
 """
 import glob
 import json
@@ -13,18 +13,18 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from engine import params as P  # noqa: E402
 
 NAME_OF = {pid: name for pid, name, _ in P.PEOPLE}
-PAT = re.compile(r"(Bertemu pasangan: |MENIKAH dengan |menikah dengan )([A-Z][a-z]+)")
+PAT = re.compile(r"(Met a partner: |MARRIED |married to )([A-Z][a-z]+)")
 
 
 def collect(st):
-    """pid -> {nama lama: nama baru} untuk pasangan yang gendernya sama dengan agent."""
+    """pid -> {old name: new name} for partners whose gender equals the agent's."""
     out = {}
     for pid, p in st["people"].items():
         names = set()
         if p["family"].get("partner"):
             names.add(p["family"]["partner"]["name"])
         for h in p.get("history", []):
-            for e in h.get("peristiwa", []):
+            for e in h.get("events", []):
                 names.update(m.group(2) for m in PAT.finditer(e))
         m = {n: P.partner_name_for(pid, n) for n in names if n in P.PARTNER_GENDER}
         m = {a: b for a, b in m.items() if a != b}
@@ -34,9 +34,9 @@ def collect(st):
 
 
 def spouse_word_fix(text, pid):
-    if P.GENDER[pid] == "P":
-        return re.sub(r"\bistri", "suami", text)
-    return re.sub(r"\bsuami", "istri", text)
+    if P.GENDER[pid] == "F":
+        return re.sub(r"\bwife", "husband", text)
+    return re.sub(r"\bhusband", "wife", text)
 
 
 def fix_text(text, pid, mp, own):
@@ -46,7 +46,7 @@ def fix_text(text, pid, mp, own):
         return t
     if own:
         return spouse_word_fix(sub_all(text), pid)
-    # file orang lain: hanya baris yang menyebut nama agent ini
+    # someone else's file: only lines that mention this agent's name
     return "\n".join(sub_all(ln) if NAME_OF[pid] in ln else ln for ln in text.split("\n"))
 
 
@@ -66,7 +66,7 @@ def main(run):
         st = json.load(fh)
     maps = collect(st)
     if not maps:
-        print(f"{run}: tidak ada pasangan sesama jenis.")
+        print(f"{run}: no same-sex partners.")
         return
     for pid, mp in maps.items():
         print(f"{run}: {NAME_OF[pid]} ({P.GENDER_LABEL[P.GENDER[pid]]}) " +
@@ -77,7 +77,7 @@ def main(run):
             st["people"][qid] = walk(st["people"][qid], lambda t, q=qid: fix_text(t, pid, mp, q == pid))
     with open(sp, "w", encoding="utf-8") as fh:
         json.dump(st, fh, ensure_ascii=False)
-    # file teks
+    # text files
     files = (glob.glob(os.path.join(run, "reports", "*", "*.md")) + glob.glob(os.path.join(run, "decisions", "*", "*.json"))
              + glob.glob(os.path.join(run, "memory", "*.md")) + glob.glob(os.path.join(run, "*.md")))
     n = 0
@@ -91,7 +91,7 @@ def main(run):
             with open(f, "w", encoding="utf-8") as fh:
                 fh.write(t)
             n += 1
-    print(f"{run}: {n} file diperbarui.")
+    print(f"{run}: {n} files updated.")
 
 
 if __name__ == "__main__":

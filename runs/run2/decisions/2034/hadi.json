@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 6,
-    "sampingan": 8,
-    "jaringan": 9,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 6,
+    "side_work": 8,
+    "networking": 9,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1096"],
+  "career": {
+    "apply": [
+      "L2034-1096"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun pertama sebagai guru PPPK berjalan tenang dan menyenangkan. Gajiku naik jadi Rp9,1 juta dan kekayaanku melonjak ke Rp185 juta, karena aku masih tinggal bersama orang tua. Aku merasa lebih bahagia: bisa mengirim Rp1 juta tiap bulan ke Ibu, sesekali jalan-jalan, dan tidak lagi minder. Emas turun 13% dan saham datar, tapi aku tidak panik. Itu memang naik turun, jadi alokasiku tetap. Tahun ini aku ikut seleksi guru PNS di kotaku sendiri. Pesaingnya banyak, tapi status PNS lebih aman dan ada pensiun, dan kalau gagal aku tetap punya posisi PPPK. Waktu untuk jaringan sedikit kutambah, karena selain berguna untuk karier, aku juga ingin bertemu lebih banyak orang. Teman-teman mulai menikah dan punya rumah. Aku sempat menimbang rumah subsidi FLPP, tapi selama masih lajang aku lebih memilih menabung di rumah orang tua dulu, dan membeli rumah saat rencana hidupku lebih jelas. Sedekah kunaikkan sedikit sebagai rasa syukur."
+  "journal": "The first year as a PPPK (government contract) teacher has been calm and pleasant. My salary rose to Rp9.1 million and my wealth jumped to Rp185 million, because I'm still living with my parents. I feel happier: I can send Rp1 million every month to Mom, take an occasional trip, and no longer feel inferior. Gold fell 13% and stocks were flat, but I'm not panicking. That's just the ups and downs, so my allocation stays. This year I'm joining the civil servant (PNS) teacher selection in my own city. There are many competitors, but PNS status is safer and comes with a pension, and if I fail I still have my PPPK position. I added a little networking time because besides being useful for my career, I also want to meet more people. My friends are starting to marry and own houses. I considered a subsidized FLPP house, but while I'm single I'd rather save at my parents' house first, and buy a house when my life plans are clearer. I raised charity giving slightly as gratitude."
 }

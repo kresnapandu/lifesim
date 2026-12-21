@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 62,
-    "belajar_skill": 7,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 17,
-    "lembur": 0
+  "time": {
+    "main_work": 62,
+    "skill_study": 7,
+    "english": 4,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 17,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 10
+      "debt_repayment": 10
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Hidup hemat ternyata berhasil. Pengeluaran turun dari Rp340 juta ke Rp219 juta, dan kekayaan kami naik ke Rp359 juta. Kami juga tidak lagi menjual aset atau memakai kartu kredit. Tapi dunia di luar kembali suram: resesi, PHK besar, IHSG turun 31%. Yang paling menamparku, Fajar, yang jabatannya sama denganku, sekarang menganggur. Aku ingat betapa pahitnya tiga tahun menganggur dulu. Karena itu dana darurat kunaikkan jadi 9 bulan, dan aku bekerja lebih keras supaya tidak masuk daftar PHK. Aku tidak melamar ke tempat lain. Kontraktor sedang memangkas pegawai, dan pindah kerja saat resesi berarti jadi orang baru yang paling gampang dilepas. Saham sedang murah, dan pelajaran tahun 2027 dan 2032 mengingatkanku untuk membeli saat pasar jatuh, jadi porsinya kunaikkan. Sebagian kecil kuarahkan untuk melunasi KPR yang marginnya 9%. Janjiku tahun lalu kutepati: keuangan sudah kokoh, jadi aku dan Rani mulai mencoba punya anak. Penghasilan kami berdua dan BPJS kelas 1 cukup untuk menanggungnya. Kiriman untuk orang tua tetap Rp1,5 juta."
+  "journal": "Living frugally actually worked. Spending dropped from Rp340 million to Rp219 million, and our wealth rose to Rp359 million. We also no longer sell assets or use a credit card. But the world outside is bleak again: recession, big layoffs, the IHSG (Jakarta Composite Index) down 31%. What hit me hardest was Fajar, whose position is the same as mine, now unemployed. I remember how bitter three years of unemployment was. So I raised my emergency fund to 9 months, and I'm working harder so I'm not on the layoff list. I'm not applying elsewhere. Contractors are cutting staff, and changing jobs in a recession means being the newcomer who is easiest to let go. Stocks are cheap, and the lessons of 2027 and 2032 remind me to buy when the market falls, so I raised their share. I'm putting a small portion toward paying off the mortgage (KPR) with its 9% margin. I kept last year's promise: our finances are solid, so Rani and I are starting to try for a child. Our combined income and BPJS health insurance class 1 are enough to cover it. My remittance to my parents stays at Rp1.5 million."
 }

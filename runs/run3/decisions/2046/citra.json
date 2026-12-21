@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 12,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 37,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 12,
+    "english": 3,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 37,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 55,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 55,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"deposito": 150000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "deposit": 150000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang dan hangat. Anak kami sudah dua tahun dan mulai lincah. Yoga tetap bekerja, gajiku naik ke Rp47,9 juta, stresku hampir nol, dan aku bahagia. Kekayaan kami sekarang Rp1,76 miliar. Untung tahun lalu aku menjual seperempat saham sebelum IHSG turun 10%. Emas naik 25%, tapi aku tidak mau mengejarnya. Kami belum dikaruniai anak kedua. Umurku 37 dan waktunya makin sempit, jadi kami masih mencoba, tanpa memaksakan diri. Di kantor aku belum naik level, tapi aku tidak tergoda melamar ke mana-mana. Finance Manager selalu gagal, dan pasar sedang bergejolak, jadi stabilitas PNS jauh lebih berharga untuk keluarga kecil kami. Waktu untuk keluarga kutambah lagi. BI-Rate naik ke 6,5%, jadi sebagian deposito kupindahkan ke SBN supaya bunga yang lebih tinggi bisa terkunci lebih lama. Karena inflasi naik dan Ayah serta Ibu makin tua, kiriman untuk mereka kunaikkan ke Rp4 juta."
+  "journal": "This year is calm and warm. Our child is two and getting lively. Yoga is still working, my salary rose to Rp47.9 million, my stress is almost zero, and I'm happy. Our wealth is now Rp1.76 billion. Luckily last year I sold a quarter of the stocks before the IHSG (Jakarta Composite Index) fell 10%. Gold rose 25%, but I don't want to chase it. We haven't been blessed with a second child. I'm 37 and time is getting tight, so we're still trying, without forcing it. At the office I haven't moved up a level, but I'm not tempted to apply anywhere. Finance Manager always fails, and the market is volatile, so civil servant (PNS) stability is far more valuable for our small family. I added family time again. The BI rate rose to 6.5%, so I moved some time deposits into government bonds (SBN) so the higher interest can be locked in longer. Because inflation rose and Dad and Mom are getting older, I raised their remittance to Rp4 million."
 }

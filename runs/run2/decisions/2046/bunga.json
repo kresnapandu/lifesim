@@ -1,71 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 5,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 5,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 10,
-      "sbn": 45,
-      "rdpt": 5,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 10,
+      "bonds": 45,
+      "fixed_income": 5,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {
-      "emas": 10
+    "sell": {
+      "gold": 10
     },
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang dan hangat. Si sulung sudah enam tahun dan mulai masuk SD, adiknya tiga tahun dan sedang lucu-lucunya. Stresku cuma 10, kebahagiaanku 89, dan aku sehat. Kekayaan kami naik ke Rp1,57 miliar. Tapi aku memperhatikan satu hal: pengeluaran rutin naik jadi Rp375 jt, sehingga sisa uang tahun lalu hanya sekitar Rp45 jt. ART, asuransi swasta, dan kebutuhan anak memang berat, tapi semuanya kupilih dengan sadar. ART memberiku waktu untuk anak-anak, dan asuransi melindungi keluarga dari biaya rumah sakit besar. Jadi kupertahankan, sambil menjaga pos lain tetap hemat. Emas naik 18% lagi, jadi aku menjual 10% emas dan mengalihkannya ke SBN yang imbalnya masih menarik di BI-Rate 5,5%. Gelombang AI memangkas banyak pekerjaan administrasi, dan aku bersyukur dokter puskesmas masih dibutuhkan. Lowongan di Jakarta gajinya lebih tinggi, tapi aku tidak mau memindahkan keluarga dan menjauh dari ayah ibu. Karier tidak kuubah, dan kiriman Rp3 jt untuk ayah ibu tetap jalan."
+  "journal": "This year is calm and warm. The eldest is six and starting elementary school, the younger is three and at the cutest age. My stress is only 10, my happiness 89, and I'm healthy. Our wealth rose to Rp1.57 billion. But I noticed one thing: routine spending rose to Rp375 mn, so what was left last year is only about Rp45 mn. The housekeeper (ART), private insurance, and the kids' needs are heavy, but I chose all of them consciously. The ART gives me time for the kids, and the insurance protects the family from big hospital costs. So I'm keeping them, while keeping other items frugal. Gold rose another 18%, so I sold 10% of the gold and moved it to government bonds (SBN), whose yield is still attractive at a BI rate of 5.5%. The AI wave is cutting many administrative jobs, and I'm grateful community health center (puskesmas) doctors are still needed. Openings in Jakarta pay more, but I don't want to move the family and get away from Mom and Dad. I'm not changing my career, and the Rp3 mn remittance to Mom and Dad continues."
 }

@@ -1,67 +1,67 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 7,
-    "bahasa_inggris": 1,
-    "sampingan": 8,
-    "jaringan": 10,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 7,
+    "english": 1,
+    "side_work": 8,
+    "networking": 10,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1600000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1600000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku bertemu Arif. Rasanya hangat bisa jatuh cinta lagi setelah perceraian, tapi tak lama kemudian dia kehilangan pekerjaannya di tengah resesi dan gelombang PHK. Aku sayang dia, tapi aku belajar dari pernikahan pertamaku: jangan memutuskan hal sebesar itu terburu-buru, apalagi kami baru kenal setahun dan anak-anakku masih sepuluh dan lima tahun. Jadi menikah kutunda dulu. Aku ingin melihat bagaimana Arif melewati masa sulit ini, dan bagaimana dia dengan anak-anak. Posisiku sebagai Art Director tetap aman dengan gaji Rp28,3 jt, dan di tengah resesi aku tidak mau mempertaruhkan lima tahun masa kerja, jadi aku tidak melamar ke mana-mana. Kekayaanku Rp1,94 miliar, stres rendah, dan aku bahagia. Pembagian waktu tetap. Emas sudah naik 15%, jadi porsi uang baru untuk emas kukurangi dan kugeser ke saham yang sedang turun, untuk jangka panjang. ART, asuransi, dan kiriman ke orang tua tetap jalan."
+  "journal": "This year I met Arif. It felt warm to fall in love again after the divorce, but not long after, he lost his job in the middle of the recession and layoff wave. I care for him, but I learned from my first marriage: don't decide something that big in a rush, especially since we've only known each other a year and my children are still ten and five. So I'm postponing marriage. I want to see how Arif gets through this hard time, and how he is with the children. My position as Art Director stays safe with a salary of Rp28.3 mn, and in the middle of a recession I don't want to gamble five years of tenure, so I'm not applying anywhere. My wealth is Rp1.94 billion, my stress is low, and I'm happy. Time allocation stays the same. Gold has already risen 15%, so I cut the gold share of new money and shifted it to stocks, which are falling, for the long term. The housekeeper (ART), insurance, and remittance to my parents continue."
 }

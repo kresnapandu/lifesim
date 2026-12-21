@@ -1,68 +1,87 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 24,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 24,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2046-1068"],
+  "career": {
+    "apply": [
+      "L2046-1068"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 25, "sbn": 400000000, "deposito": 250000000, "emas": 150000000},
-    "beli": [{"jenis": "rumah", "tipe": "rumah_kecil", "kota": "jakarta", "zona": "pusat", "kondisi": "baru", "dp_persen": 100, "tenor": 10, "dihuni": true, "syariah": false}],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 25,
+      "bonds": 400000000,
+      "deposit": 250000000,
+      "gold": 150000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_small",
+        "city": "jakarta",
+        "zone": "center",
+        "condition": "new",
+        "down_payment_percent": 100,
+        "tenor": 10,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir tahun ini. Sekarang kami berempat, dan kebahagiaanku 88, tertinggi sepanjang hidupku. Gajiku naik ke Rp94,7 juta dan kekayaan kami Rp4,6 miliar. Tapi apartemen 2BR mulai terasa sempit untuk dua balita dan ART. Keputusan terbesarku: membeli rumah kecil di Jakarta pusat secara tunai. Aku sengaja tidak memilih pinggiran karena rumah tapak di sana lebih rawan banjir, dan di pusat aku tidak perlu menempuh perjalanan jauh. Bunga KPR mengambang sekarang sekitar 11,5%, jadi tunai jauh lebih masuk akal. Apartemen lama tidak kujual. Biar disewakan saja, jadi ada penghasilan pasif. Untuk membayarnya, aku menjual seperempat saham yang porsinya sudah terlalu besar, sebagian SBN, deposito, dan emas. Dua anak sudah cukup untuk kami, jadi kami berhenti mencoba. Aku tetap mencoba Legal Counsel Jakarta yang rentang gajinya lebih tinggi. Waktu untuk keluarga kutambah lagi, karena masa kecil anak-anak tidak akan terulang."
+  "journal": "Our second child was born this year. Now there are four of us, and my happiness is 88, the highest of my life. My salary rose to Rp94.7 million and our wealth is Rp4.6 billion. But the 2BR apartment is starting to feel cramped for two toddlers and a housekeeper (ART). My biggest decision: buying a small house in central Jakarta in cash. I deliberately didn't choose the outskirts because landed houses there are more flood-prone, and in the center I don't have to commute far. Floating mortgage (KPR) interest is now around 11.5%, so cash makes far more sense. I'm not selling the old apartment. I'll just rent it out, so there's passive income. To pay for it, I sold a quarter of my stocks, whose share had grown too big, plus some government bonds (SBN), time deposits, and gold. Two children are enough for us, so we've stopped trying. I'm still trying for Legal Counsel in Jakarta, which has a higher salary range. I added family time again, because the children's early years won't come again."
 }

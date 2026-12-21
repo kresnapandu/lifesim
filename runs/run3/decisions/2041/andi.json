@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 12,
-    "bahasa_inggris": 5,
-    "sampingan": 13,
-    "jaringan": 4,
-    "istirahat_keluarga": 21,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 12,
+    "english": 5,
+    "side_work": 13,
+    "networking": 4,
+    "rest_family": 21,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2041-1006", "L2041-1009"],
+  "career": {
+    "apply": [
+      "L2041-1006",
+      "L2041-1009"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 5,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 5,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 50
+      "debt_repayment": 50
     },
-    "jual": {"deposito": 100},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "deposit": 100
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Untuk kedua kalinya berturut-turut aku peringkat 2 untuk mid engineer bank Jakarta. Rasanya sedikit getir, tapi aku menerimanya. Gajiku naik sendiri ke Rp29,6 juta, kebahagiaanku tetap 89, dan kekayaan kami hampir Rp1,49 miliar. Anak sulung sudah enam tahun dan mulai sekolah. Tahun ini lowongan di Jakarta tidak banyak. Aku melamar mid engineer startup Jakarta yang gajinya bisa jauh lebih tinggi dengan tiga belas pesaing. Aku juga mencoba remote engineer berbasis Jakarta, karena kursinya satu dan pesaingnya hanya tiga puluh, jauh lebih sedikit daripada sebelumnya. Aku tidak mau pindah kota karena keluarga dan rumah kami di sini. Untuk keuangan, sisa KPR tinggal Rp211 juta dengan margin 9%, lebih mahal daripada bunga deposito. Kas sudah cukup untuk dana darurat enam bulan, jadi seluruh deposito kucairkan dan porsi pelunasan KPR kunaikkan ke 50%. Targetku, rumah lunas dalam satu atau dua tahun, supaya kami benar-benar bebas utang sebelum biaya sekolah anak membesar."
+  "journal": "For the second year in a row I ranked 2nd for mid engineer at a Jakarta bank. It feels a little bitter, but I accept it. My salary rose on its own to Rp29.6 million, my happiness is still 89, and our wealth is almost Rp1.49 billion. Our eldest is six and starting school. This year there aren't many openings in Jakarta. I'm applying for mid engineer at a Jakarta startup, where the salary could be far higher, with thirteen competitors. I'm also trying a Jakarta-based remote engineer role, because there's one seat and only thirty competitors, far fewer than before. I don't want to move cities because our family and house are here. On finances, the remaining mortgage (KPR) is only Rp211 million at a 9% margin, more expensive than time deposit interest. Cash is already enough for a six-month emergency fund, so I cashed out all my time deposits and raised the mortgage prepayment share to 50%. My target is a paid-off house within one or two years, so we're truly debt-free before the children's school costs grow."
 }

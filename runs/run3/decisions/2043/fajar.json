@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 5,
-    "jaringan": 7,
-    "istirahat_keluarga": 31,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 5,
+    "networking": 7,
+    "rest_family": 31,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2043-1039"],
+  "career": {
+    "apply": [
+      "L2043-1039"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"deposito": 80000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "deposit": 80000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini penuh kejutan. Di bulan pertama rumah kami kebanjiran, dan perbaikannya menghabiskan Rp52,5 juta. IHSG jatuh 28%, sehingga kekayaan kami turun ke Rp1,11 miliar. Untung aku sudah mengambil untung saham dua tahun berturut-turut, jadi pukulannya tidak terlalu dalam. Kabar baiknya, Nadia bekerja lagi dengan gaji Rp12,6 juta, jadi arus kas kami seharusnya tidak lagi minus. Sesuai prinsipku membeli saat murah, Rp80 juta deposito yang bunganya makin kecil karena BI-Rate tinggal 5% kucairkan, dan uang baru lebih banyak kuarahkan ke saham. Lamaranku ke DJP tahun lalu nyaris berhasil, peringkat 11 dari 98, jadi tahun ini aku mencoba lagi. Kursinya empat dan pelamarnya lebih sedikit. Remote engineer itu menggiurkan, tapi status PNS tetap jangkarku. Kami sudah bertahun-tahun tidak liburan. Sekarang ada dua penghasilan, jadi tahun ini aku ingin mengajak Nadia dan anak-anak liburan domestik sekali. Rumah kecil ini masih kami pertahankan karena cicilannya sangat murah."
+  "journal": "This year is full of surprises. In the first month our house flooded, and the repairs cost Rp52.5 million. The IHSG (Jakarta Composite Index) fell 28%, so our wealth dropped to Rp1.11 billion. Luckily I had taken stock profits two years in a row, so the blow wasn't too deep. The good news: Nadia is working again with a salary of Rp12.6 million, so our cash flow shouldn't be negative anymore. In line with my principle of buying when cheap, I cashed out Rp80 million of time deposits, whose interest is getting smaller because the BI rate is down to 5%, and I'm directing new money more into stocks. My DJP application last year nearly succeeded, ranked 11th of 98, so I'm trying again this year. There are four seats and fewer applicants. The remote engineer role is tempting, but civil servant (PNS) status remains my anchor. We haven't taken a vacation for years. Now there are two incomes, so this year I want to take Nadia and the kids on one domestic vacation. We're keeping this small house because the installment is very cheap."
 }

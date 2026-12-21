@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2045-1036"],
+  "career": {
+    "apply": [
+      "L2045-1036"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 150000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 150000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun hidup dari satu gaji ternyata baik-baik saja. Gajiku naik ke Rp82,5 juta, pengeluaran tetap terkendali, dan kekayaan kami sekarang Rp3,66 miliar. Menghentikan ART memang keputusan yang tepat, dan stresku hanya 30. IHSG naik 33% lagi, sehingga saham kembali sekitar separuh aset keuangan kami. Dengan Rizky belum bekerja, porsi itu terlalu berisiko. Jadi seperti tahun 2040 dan 2043, aku mengambil untung sekitar Rp150 juta, dan tabungan baru lebih banyak kuarahkan ke deposito dan SBN. Emas turun 21%, tapi tetap kupegang sebagai penyeimbang. Bitcoin naik 99%, dan aku tetap tidak ikut, karena aku hanya memakai instrumen yang kupahami. Lamaran Finance Manager kemarin peringkat 5. Tahun ini lowongannya ada di kota menengah. Kalau diterima, kami bisa tinggal dekat Ayah dan Ibu yang makin tua, dan biaya hidup juga lebih murah. Kalau gagal, posisiku sebagai Supervisor di Big 4 sudah lebih dari cukup. Gaya hidup dan kiriman untuk orang tua tidak kuubah."
+  "journal": "A year living on one salary turned out fine. My salary rose to Rp82.5 million, spending stays under control, and our wealth is now Rp3.66 billion. Letting the housekeeper (ART) go was the right decision, and my stress is only 30. The IHSG (Jakarta Composite Index) rose another 33%, so stocks are back to about half of our financial assets. With Rizky not working yet, that share is too risky. So, like in 2040 and 2043, I took profits of about Rp150 million, and I'm directing more of the new savings to time deposits and government bonds (SBN). Gold fell 21%, but I'm keeping it as a counterbalance. Bitcoin rose 99%, and I still didn't join, because I only use instruments I understand. My Finance Manager application last time ranked 5th. This year the opening is in a mid-sized city. If accepted, we could live near Dad and Mom, who are getting older, and living costs would be lower too. If it fails, my position as Supervisor at a Big 4 firm is more than enough. I haven't changed my lifestyle or the remittance to my parents."
 }

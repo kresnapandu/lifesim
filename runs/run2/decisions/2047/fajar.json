@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 6,
-    "bahasa_inggris": 2,
-    "sampingan": 1,
-    "jaringan": 4,
-    "istirahat_keluarga": 35,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 6,
+    "english": 2,
+    "side_work": 1,
+    "networking": 4,
+    "rest_family": 35,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2
+    "charity_percent": 2
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 35,
-      "rdpt": 5,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 35,
+      "fixed_income": 5,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku menikah dengan Rani dalam resepsi sederhana, persis seperti yang kujanjikan. Rumah kecil kami kini berisi empat orang dan terasa hangat; stresku cuma 10 dan kebahagiaanku 86. Aku juga menerima warisan Rp440 juta. Rasanya campur aduk, karena warisan selalu datang bersama kehilangan, dan itu membuatku makin ingin menjaga keluarga yang masih ada. Kekayaanku sekarang Rp1,6 miliar. Ekonomi kembali resesi dan PHK di mana-mana, jadi aku sangat bersyukur ada di PNS. Lowongan manajer bergaji tinggi tidak kulirik; keamanan lebih berharga. Aku dan Rani sudah bicara soal anak, dan kami sepakat mencurahkan perhatian untuk dua anakku yang sedang menuju remaja. Rumah kecil ini masih cukup, dan harga rumah sedang turun, jadi aku tidak buru-buru pindah. Alokasi uang tetap karena sudah seimbang. Satu hal kecil kuubah: makan sedikit lebih nyaman dan sedekah naik jadi 2%, karena kami mampu dan hidup juga perlu dinikmati serta dibagi. Waktu untuk keluarga kutambah."
+  "journal": "This year I married Rani in a simple reception, just as I promised. Our small house now holds four people and feels warm; my stress is only 10 and my happiness 86. I also received an inheritance of Rp440 million. It feels mixed, because an inheritance always comes with loss, and it makes me want even more to look after the family I still have. My wealth is now Rp1.6 billion. The economy is in recession again with layoffs everywhere, so I'm very grateful to be in the civil service (PNS). I'm not looking at high-paying manager openings; security is worth more. Rani and I have talked about children, and we agreed to devote our attention to my two children heading toward their teens. This small house is still enough, and house prices are falling, so I'm not in a hurry to move. The money allocation stays since it's balanced. One small thing I changed: slightly more comfortable food and charity up to 2%, because we can afford it and life should also be enjoyed and shared. I added family time."
 }

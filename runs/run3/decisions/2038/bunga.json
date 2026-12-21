@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 6,
-    "sampingan": 2,
-    "jaringan": 4,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 6,
+    "side_work": 2,
+    "networking": 4,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir tahun lalu. Rasanya tidak bisa kugambarkan: lelah, kurang tidur, tapi kebahagiaanku naik ke 81, angka tertinggi selama ini. Kabar baik lain, Yoga akhirnya bekerja lagi dengan gaji Rp10,4 juta. Kekayaan kami sekarang Rp526 juta, dan rumah kecil kami cicilannya tetap ringan. Karena sekarang kami berdua bekerja dan bayi masih kecil, aku memutuskan memakai ART supaya anak terurus dan aku tidak burnout. Waktu sampingan kukurangi dan waktu untuk keluarga kutambah, karena tahun-tahun pertama anak tidak akan terulang. Kami belum mau menambah anak dulu, jadi jaraknya kuatur. Aku tetap di PNS puskesmas karena stabil dan dekat rumah. Tawaran Jakarta memang menggiurkan, tapi keluarga lebih penting. PPDS masih kupikirkan untuk beberapa tahun lagi, saat anak sudah lebih besar, jadi aku tetap belajar dan menjaga bahasa Inggris. BI-Rate turun ke 5,75%, jadi porsi deposito sedikit kupindah ke saham untuk jangka panjang."
+  "journal": "Our first child was born last year. I can't describe it: tired, sleep-deprived, but my happiness rose to 81, the highest so far. More good news, Yoga is finally working again with a salary of Rp10.4 million. Our wealth is now Rp526 million, and our small house's installment stays light. Since we both work and the baby is still small, I decided to use a housekeeper (ART) so the child is looked after and I don't burn out. I cut side-work time and added family time, because a child's first years won't come again. We don't want to add another child yet, so I'm managing the gap. I'm staying a civil servant (PNS) at the community health center (puskesmas) because it's stable and near home. The Jakarta offer is tempting, but family matters more. A specialist residency (PPDS) I still think about for a few years from now, when the child is older, so I keep studying and maintaining my English. The BI rate fell to 5.75%, so I moved part of the time deposit share into stocks for the long term."
 }

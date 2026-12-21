@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 4,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi berlalu tanpa menyentuh pekerjaanku. Gajiku naik ke Rp31,4 juta, dan kekayaan bersih kami Rp1,87 miliar walaupun IHSG masih turun 8%. Fajar juga sudah bekerja lagi, dan aku ikut lega. Biaya sekolah anak-anak naik dua kali lipat karena mereka sudah 10 dan 7 tahun, tapi kami masih menyisihkan sekitar Rp160 juta. Karena keadaan sudah tenang, waktu kerja kukembalikan seperti biasa dan waktu untuk keluarga kutambah. Anak-anak sedang di umur yang tidak akan terulang. Hiburan kunaikkan sedikit ke nyaman supaya kami lebih sering jalan bareng. Makan tetap hemat, karena aku sudah dua kali belajar bahwa pos itu paling cepat membengkak. Orang tuaku makin tua, jadi kirimanku naik ke Rp2,5 juta. Lowongan Supervisor Lapangan di kotaku memang menggoda, tapi aku sudah dua tahun di jabatan ini dan karier sales-ku stabil. Aku tidak mau mempertaruhkannya demi mimpi lama. Saham yang sedang murah tetap kubeli dengan porsi 45%, dan dana darurat tetap 9 bulan."
+  "journal": "The recession passed without touching my job. My salary rose to Rp31.4 million, and our net worth is Rp1.87 billion even though the IHSG (Jakarta Composite Index) is still down 8%. Fajar is also working again, and I'm relieved for him. The kids' school costs doubled because they're now 10 and 7, but we still set aside about Rp160 million. Since things have calmed down, I'm returning my working time to normal and adding family time. The kids are at an age that won't come again. I raised entertainment slightly to comfortable so we can go out together more often. Food stays frugal, because I've learned twice that this line item balloons fastest. My parents are getting older, so my remittance rose to Rp2.5 million. The Field Supervisor opening in my city is tempting, but I've been two years in this position and my sales career is stable. I don't want to gamble it on an old dream. Stocks, which are cheap, I keep buying with a 45% share, and the emergency fund stays at 9 months."
 }

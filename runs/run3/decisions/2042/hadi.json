@@ -1,70 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.5
+    "charity_percent": 2.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {
-      "saham": 25
+    "sell": {
+      "stocks": 25
     },
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku naik jabatan jadi Guru Ahli Madya, dan gajiku sekarang Rp28,8 juta. Kekayaanku Rp575 juta, terutama karena IHSG naik 41%. Anak-anak sehat. Yang sulung 7 tahun, adiknya 4. Stres rendah dan aku merasa cukup bahagia. Tapi aku tidak mau gaji yang naik membuatku lengah. Porsi saham sekarang terlalu besar, sekitar 40% dari aset likuid, jadi seperempatnya kujual dan kupindahkan ke SBN, sama seperti yang kulakukan tahun 2037. KPR FLPP bunganya cuma 5% tetap dan lebih murah daripada imbal hasil SBN, jadi tidak kulunasi lebih cepat. Rumah kecil kami memang mulai sempit, tapi rumah kecil di Jakarta harganya Rp756 juta, dan KPR-nya nanti berbunga mengambang hampir 13%. Itu terlalu berat untukku sebagai orang tua tunggal. Soal pindah akan kupikirkan lagi saat tabungan DP sudah jauh lebih kuat. Orang tuaku makin tua, jadi kirimanku naik jadi Rp1 juta. Sedekah kunaikkan ke 2,5% sebagai rasa syukur. Aku tetap di jalur PNS karena aman untuk anak-anak, dan tetap membuka hati pelan-pelan untuk seseorang yang bisa menerima mereka."
+  "journal": "I was promoted to Intermediate Expert Teacher (Guru Ahli Madya), and my salary is now Rp28.8 million. My wealth is Rp575 million, mainly because the IHSG (Jakarta Composite Index) rose 41%. The children are healthy. The eldest is 7, the younger 4. My stress is low and I feel fairly happy. But I don't want a rising salary to make me careless. The stock share is now too large, about 40% of liquid assets, so I sold a quarter of it and moved it into government bonds (SBN), just as I did in 2037. The FLPP mortgage (KPR) has only a fixed 5% interest and is cheaper than SBN yields, so I'm not paying it off faster. Our small house is getting cramped, but a small house in Jakarta costs Rp756 million, and its mortgage would float at almost 13%. That's too heavy for me as a single parent. I'll think about moving again when the down-payment savings are much stronger. My parents are getting older, so my remittance rose to Rp1 million. I raised charity to 2.5% as gratitude. I'm staying on the civil servant (PNS) track because it's safe for the children, and slowly keeping my heart open to someone who can accept them."
 }

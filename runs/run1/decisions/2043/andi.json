@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 53,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 6,
-    "jaringan": 8,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 53,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 6,
+    "networking": 8,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2043-1007", "L2043-1011"],
+  "career": {
+    "apply": [
+      "L2043-1007",
+      "L2043-1011"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 35
+      "debt_repayment": 35
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 7500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 7500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Keputusanku tidak panik tahun lalu terbayar. IHSG naik 42%, saham yang kubeli saat murah sekarang bernilai Rp701 juta, dan kekayaan kami menembus Rp2 miliar. Tapi rumah baru kami kebanjiran dan perbaikannya Rp70 juta. Risiko yang dulu kubaca di laporan sekarang nyata. Aku belum mau pindah lagi karena biaya jual-beli besar, tapi kami harus siap. Saham sekarang terlalu dominan di kekayaan kami, jadi uang baru tidak kutambahkan banyak ke saham. Uang baru kuarahkan ke pelunasan KPR bermargin 9%, SBN, dan kas, supaya dana darurat kembali enam bulan setelah biaya banjir. Saham yang ada tidak kujual. Gaya hidup dan kiriman Rp7,5 juta untuk orang tua tetap. Lamaran remote ke perusahaan luar negeri kalah jauh (peringkat 30 dari 96), jadi tahun ini aku fokus ke Senior korporat Jakarta yang tahun lalu hampir dapat, plus startup sebagai percobaan. Anak kedua belum datang, dan kami tetap mencoba tanpa memaksakan."
+  "journal": "My decision not to panic last year paid off. The IHSG (Jakarta Composite Index) rose 42%, the stocks I bought when they were cheap are now worth Rp701 million, and our wealth broke through Rp2 billion. But our new house flooded and the repairs cost Rp70 million. The risk I once read about in reports is now real. I don't want to move again because the costs of buying and selling are large, but we have to be ready. Stocks are now too dominant in our wealth, so I'm not adding much new money to stocks. New money goes to prepaying the mortgage (KPR) with its 9% margin, government bonds (SBN), and cash, so the emergency fund is back to six months after the flood costs. I'm not selling existing stocks. Lifestyle and the Rp7.5 million remittance to my parents stay the same. My remote application to a foreign company lost by a wide margin (ranked 30th out of 96), so this year I'm focusing on the Jakarta corporate Senior position I nearly got last year, plus a startup as a trial. The second child hasn't come, and we keep trying without forcing it."
 }

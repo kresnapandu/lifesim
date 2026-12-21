@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 7,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 8,
+    "networking": 7,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 45,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 45,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku resmi jadi mahasiswa DKV di Jogja. Senang sekali, tapi berita ekonomi bikin deg-degan: IHSG anjlok 40%, rupiah terlemah, banyak PHK. Ayah kerja swasta, jadi aku tidak mau menambah beban orang tua. Uang saku Rp2,5 jt sebulan, sementara biaya hidup hemat sekitar Rp2,6 jt, jadi aku tetap di kos murah pinggiran, naik transport umum, dan makan hemat. Tabungan Rp10 jt kujadikan bantalan dana darurat. Waktuku kufokuskan ke kuliah, tapi aku juga sisihkan waktu untuk latihan software desain dan mulai membangun portofolio. Di DKV, portofolio lebih penting daripada ijazah. Aku coba ambil proyek kecil seperti desain poster atau logo UMKM untuk menutup selisih biaya dan menambah pengalaman. Bahasa Inggris juga kulatih supaya nanti bisa dapat klien luar negeri. Sisa uang kebanyakan kutaruh di deposito, sedikit di saham karena harganya sedang murah, dan sedikit di emas untuk jaga-jaga kalau rupiah melemah lagi. Pelan-pelan saja, yang penting aman."
+  "journal": "I'm finally an official Visual Communication Design (VCD) student in Jogja. Very happy, but the economic news is making me nervous: the IHSG (Jakarta Composite Index) crashed 40%, the rupiah is at its weakest, and there are many layoffs. Dad works in the private sector, so I don't want to add to my parents' burden. My allowance is Rp2.5 mn a month, while frugal living costs are about Rp2.6 mn, so I'm staying in a cheap boarding room (kos) on the outskirts, taking public transport, and eating cheaply. I'm making my Rp10 mn savings an emergency fund cushion. I'm focusing my time on classes, but I'm also setting aside time to practice design software and start building a portfolio. In VCD, a portfolio matters more than a diploma. I'll try small projects like poster or small-business logo design to cover the cost gap and add experience. I'm practicing English too so I can later get clients abroad. Most of my leftover money goes into time deposits, a little into stocks since prices are cheap, and a little into gold just in case the rupiah weakens again. Slowly does it; the important thing is to be safe."
 }

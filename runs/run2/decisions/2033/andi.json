@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 15,
-    "bahasa_inggris": 8,
-    "sampingan": 8,
-    "jaringan": 10,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 15,
+    "english": 8,
+    "side_work": 8,
+    "networking": 10,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1004", "L2033-1091", "L2033-1014", "L2033-1013"],
+  "career": {
+    "apply": [
+      "L2033-1004",
+      "L2033-1091",
+      "L2033-1014",
+      "L2033-1013"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun di Jakarta sebagai Junior Engineer di bank. Gajiku naik ke Rp9,7 jt, dan walau harus kos murah tanpa AC, aku betah: kesehatan bagus, stres rendah, dan kekayaanku sudah sekitar Rp167 jt. IHSG naik 18%, jadi kesabaran mencicil saham waktu harga jatuh akhirnya terbayar. Tahun ini aku ingin naik ke level Mid Engineer di Jakarta; pesaingnya cuma sekitar sepuluh orang. Aku juga melamar Mid Product Designer karena pengalaman UI/UX-ku masih berguna, plus PNS pranata komputer di kotaku dan di Jakarta sebagai jalur aman. Kalau dapat PNS di rumah, aku bisa dekat ayah-ibu dan menabung jauh lebih banyak. Kelemahanku jelas: jaringan dan portofolio masih tipis, jadi waktu untuk keduanya kutambah. Kas yang menumpuk terlalu banyak, jadi alokasi sisa uang kugeser ke saham dan SBN; dana darurat enam bulan tetap aman. Kiriman ke ibu kunaikkan jadi Rp750 ribu. Belum ada pasangan, tapi aku tetap membuka diri."
+  "journal": "A year in Jakarta as a Junior Engineer at a bank. My salary rose to Rp9.7 mn, and even though I have to live in a cheap boarding room (kos) without air conditioning, I'm settled in: good health, low stress, and my wealth is already around Rp167 mn. The IHSG (Jakarta Composite Index) rose 18%, so my patience in buying stocks in installments when prices fell has finally paid off. This year I want to move up to Mid Engineer level in Jakarta; there are only about ten competitors. I'm also applying for Mid Product Designer because my UI/UX experience is still useful, plus civil servant (PNS) computer specialist in my city and in Jakarta as a safe route. If I get a PNS job at home, I can be near Dad and Mom and save far more. My weakness is clear: my network and portfolio are still thin, so I added time for both. Cash has piled up too much, so I shifted the allocation of leftover money to stocks and government bonds (SBN); the six-month emergency fund stays safe. I raised my remittance to Mom to Rp750 thousand. No partner yet, but I'm keeping myself open."
 }

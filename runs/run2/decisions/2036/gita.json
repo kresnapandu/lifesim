@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 3,
-    "sampingan": 16,
-    "jaringan": 8,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 3,
+    "side_work": 16,
+    "networking": 8,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1082", "L2036-1085"],
+  "career": {
+    "apply": [
+      "L2036-1082",
+      "L2036-1085"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 22,
-      "rdpt": 0,
-      "saham": 28,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 22,
+      "fixed_income": 0,
+      "stocks": 28,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini terasa campur aduk. Semua lamaranku gagal, bahkan dua di antaranya aku peringkat terakhir. Itu menampar. Gelombang AI generatif juga membuat banyak perusahaan memangkas posisi desain junior, dan aku takut bidangku menyempit. Untungnya aku masih bekerja sebagai UI/UX Designer di Jakarta, gajiku naik ke Rp11,5 jt, Rizky juga naik, dan kekayaan kami Rp562 jt. Kami masih berusaha punya anak. Aku sadar mengejar posisi senior dengan portofolio 35 itu tidak realistis. Jadi tahun ini fokusku adaptasi: waktu belajar skill kutambah untuk menguasai alat desain berbasis AI, dan proyek sampingan tetap jalan supaya portofolio benar-benar tebal. Aku hanya melamar dua posisi yang masuk akal di Jakarta: Graphic Designer (+AI) dan UI/UX dengan rentang gaji lebih tinggi. Kami tetap mengontrak karena membeli rumah masih jauh lebih mahal daripada sewa. Emas sudah naik 21%, jadi aku tidak mengejarnya; porsi uang baru sedikit kugeser ke SBN. Kiriman ke orang tua tetap jalan."
+  "journal": "This year feels mixed. All my applications failed, and in two of them I even ranked last. That stung. The wave of generative AI is also making many companies cut junior design positions, and I fear my field is narrowing. Fortunately I'm still working as a UI/UX Designer in Jakarta, my salary rose to Rp11.5 mn, Rizky's rose too, and our wealth is Rp562 mn. We're still trying to have a child. I realize chasing a senior position with a portfolio of 35 isn't realistic. So this year my focus is adaptation: I added skill-study time to master AI-based design tools, and side projects continue so my portfolio is genuinely thick. I'm only applying for two sensible positions in Jakarta: Graphic Designer (+AI) and UI/UX with a higher salary range. We're still renting because buying a house is still far more expensive than renting. Gold has already risen 21%, so I'm not chasing it; I shifted a little of the new money share to government bonds (SBN). The remittance to my parents continues."
 }

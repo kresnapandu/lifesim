@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 15,
-    "bahasa_inggris": 8,
-    "sampingan": 13,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 15,
+    "english": 8,
+    "side_work": 13,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaran magangku tahun lalu ditolak, dan rasanya cukup menampar. IPK-ku juga turun ke 2,89, sementara banyak lowongan mensyaratkan minimal 3,0. Di sisi lain proyek sampingan berjalan baik: uang masuk Rp55 juta dan kekayaanku sudah Rp47 juta, angka yang dulu tak terbayang. Tapi uang sampingan tidak ada artinya kalau aku lulus dengan nilai pas-pasan dan tanpa pengalaman resmi. Tahun keempat ini aku harus menyelesaikan tugas akhir dengan baik, jadi porsi waktu kuliah kunaikkan lagi untuk mengangkat IPK. Aku melamar magang sekali lagi, kali ini dengan portofolio yang lebih rapi, dan memperbanyak kenalan di industri. Proyek sampingan sedikit kukurangi, tapi tidak kuhentikan. Inflasi 7% dan BI-Rate 9%, jadi porsi SBN untuk uang baru kutambah karena kuponnya tinggi dan relatif aman. Aku juga mulai membuka diri untuk mengenal seseorang; hidup bukan cuma kerja dan tabungan."
+  "journal": "My internship application last year was rejected, and it stung quite a bit. My GPA also dropped to 2.89, while many openings require at least 3.0. On the other hand, my side projects went well: income of Rp55 million and my wealth is already Rp47 million, a number I could never have imagined before. But side income means nothing if I graduate with barely passable grades and no official experience. This fourth year I have to finish my final project well, so I raised my study share again to lift my GPA. I'm applying for an internship once more, this time with a tidier portfolio, and widening my contacts in the industry. I cut side projects a little, but I'm not stopping them. Inflation is 7% and the BI rate 9%, so I added to the government bond (SBN) share of new money because the coupons are high and relatively safe. I'm also starting to open up to getting to know someone; life isn't only work and savings."
 }

@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2045-1012"],
+  "career": {
+    "apply": [
+      "L2045-1012"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 7500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 7500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun lalu dimulai dengan ketakutan, tapi berakhir jauh lebih baik dari dugaanku. Di awal tahun aku diterima lagi sebagai Senior Engineer di korporat Jakarta dengan peringkat pertama, dan gajiku sekarang Rp100 juta sebulan. IHSG naik 33%, rumah kami bebas utang, dan kekayaan kami Rp3,28 miliar. PHK itu mengajariku bahwa pekerjaan tidak pernah benar-benar aman, jadi dana darurat tidak kuturunkan ke enam bulan. Aku pasang sembilan bulan karena Rani belum bekerja dan aku satu-satunya pencari nafkah. Kas yang menumpuk Rp427 juta akan mengalir ke SBN dan saham. Gaya hidup kukembalikan seperti sebelum PHK: makan dan hiburan nyaman, liburan domestik bersama Rani dan anak kami, transport tetap umum. Kiriman Rp7,5 juta untuk ayah-ibu tetap jalan. Dulu aku berjanji menunda anak kedua sampai bekerja lagi, dan sekarang aku sudah bekerja, jadi kami mencoba lagi. Soal rumah yang rawan banjir, aku mau melihat setahun dulu di kantor baru. Aku hanya iseng melamar posisi remote, karena gaji lowongan lain di bawah gajiku sekarang."
+  "journal": "Last year started with fear but ended far better than I expected. Early in the year I was accepted again as a Senior Engineer at a corporation in Jakarta, ranked first, and my salary is now Rp100 million a month. The IHSG (Jakarta Composite Index) rose 33%, our house is debt-free, and our wealth is Rp3.28 billion. That layoff (PHK) taught me that a job is never truly safe, so I didn't lower the emergency fund to six months. I set it at nine months because Rani isn't working yet and I'm the sole breadwinner. The Rp427 million of accumulated cash will flow into government bonds (SBN) and stocks. I restored our lifestyle to what it was before the layoff: comfortable food and entertainment, domestic vacations with Rani and our child, and public transport still. The Rp7.5 million remittance for my parents continues. I once promised to put off a second child until I was working again, and now I'm working, so we're trying again. As for the flood-prone house, I want to watch for a year first at the new office. I only applied half-heartedly for a remote position, since the pay of the other openings is below my current salary."
 }

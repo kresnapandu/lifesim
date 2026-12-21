@@ -1,67 +1,67 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama pernikahan dengan Dewi berjalan hangat, dan aku naik jabatan menjadi Ahli Muda dengan gaji Rp18,1 juta. Kekayaanku sedikit turun ke Rp457 juta karena biaya resepsi dan pengeluaran rumah tangga berdua, ditambah IHSG turun 4%. Untungnya emas naik 21% dan menahan portofolio. Lowongan Site Manager dan tambang bergaji lebih besar memang menggoda, tapi itu berarti proyek berpindah-pindah atau jauh dari rumah, keluarga, dan orang tua. Stabilitas PNS di kota sendiri tetap pilihanku. Keputusan terbesarku tahun ini: Dewi dan aku sepakat mulai mencoba punya anak. Kami sudah menikmati setahun masa awal menikah, rumah sudah ada dengan cicilan ringan berbunga tetap 5%, dan dana darurat enam bulan aman. Karena itu waktu untuk keluarga kutambah, dan sedikit waktu belajar bahasa Inggris kukurangi. Gaya hidup tidak kunaikkan supaya ada ruang untuk biaya kehamilan dan anak. KPR tidak kupercepat karena bunganya murah. Investasi tetap rutin, dan kiriman Rp1 juta untuk orang tua tetap jalan."
+  "journal": "The first year of marriage with Dewi has been warm, and I was promoted to Junior Expert (Ahli Muda) with a salary of Rp18.1 million. My wealth dipped slightly to Rp457 million because of reception costs and the household spending of two, plus the IHSG (Jakarta Composite Index) falling 4%. Fortunately gold rose 21% and held up the portfolio. Site Manager and mining openings with higher pay are tempting, but they mean moving between projects or being far from home, family, and parents. The stability of civil service (PNS) in my own city remains my choice. My biggest decision this year: Dewi and I agreed to start trying for a child. We've enjoyed a year of early marriage, we have a house with a light installment at a fixed 5% interest, and the six-month emergency fund is safe. So I added time for family and cut a little English study time. I'm not raising my lifestyle so there's room for pregnancy and child costs. I'm not accelerating the mortgage (KPR) because its interest is cheap. Investing stays routine, and the Rp1 million remittance for my parents continues."
 }

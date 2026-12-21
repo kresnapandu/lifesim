@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 4,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 4,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini dua kabar besar sekaligus. Aku lolos CPNS analis di kota sendiri, peringkat satu dari 69 pelamar, setelah dulu gagal di peringkat empat. Gajiku sekarang Rp11,4 juta dan, yang lebih penting, pekerjaanku jauh lebih aman. Lalu anak kedua kami lahir di bulan kesebelas. Kekayaan kami Rp794 juta, stresku rendah, dan aku merasa sangat bersyukur. Setelah pernah kena PHK, aku tidak mau menukar keamanan ini dengan gaji swasta yang lebih tinggi, jadi tahun ini aku tidak melamar ke mana-mana dan fokus naik pangkat di PNS seperti Dimas dan Citra. Dengan dua anak, keluarga kami terasa lengkap, jadi kami berhenti mencoba punya anak lagi. Waktu untuk Nadia dan si kecil yang baru lahir kutambah, belajar skill tetap jalan. Karena pekerjaanku kini stabil, dana darurat kuturunkan ke enam bulan dan porsi saham sedikit kunaikkan untuk dana pendidikan anak-anak jangka panjang. Orang tua mulai menua, jadi kirimanku kunaikkan jadi Rp750 ribu per bulan. Rumah FLPP masih cukup untuk sekarang; pindah ke rumah lebih besar kupikirkan nanti saat anak-anak lebih besar."
+  "journal": "This year brought two big pieces of news at once. I passed the civil-service (CPNS) analyst selection in my own city, ranked first out of 69 applicants, after once failing at fourth. My salary is now Rp11.4 million and, more importantly, my job is far more secure. Then our second child was born in the eleventh month. Our wealth is Rp794 million, my stress is low, and I feel very grateful. Having once been laid off, I don't want to trade this security for a higher private-sector salary, so this year I'm not applying anywhere and am focusing on moving up the civil-service ranks like Dimas and Citra. With two children, our family feels complete, so we've stopped trying for more. I added time for Nadia and the newborn, and skill study continues. Since my job is now stable, I lowered the emergency fund to six months and raised the stock share a little for the children's long-term education fund. My parents are aging, so I raised my remittance to Rp750 thousand per month. The FLPP house is still enough for now; I'll think about moving to a bigger house later when the children are older."
 }

@@ -1,8 +1,8 @@
-"""Putar ulang sebuah run dengan engine sekarang, memakai keputusan agent yang sudah tercatat.
+"""Replay a run with the current engine, using the agents' recorded decisions.
 
-Pakai: python tools/replay.py runs/run1 OUT_DIR
-Seed dan state["rules"] diambil dari run asli. Mencetak kekayaan riil akhir asli vs putar ulang.
-Catatan: keputusan agent tidak berubah walaupun hasil tahun sebelumnya berbeda (agent tidak bereaksi ulang).
+Usage: python tools/replay.py runs/run1 OUT_DIR
+Seed and state["rules"] are taken from the original run. Prints original vs replayed final real wealth.
+Note: agent decisions do not change even when earlier results differ (agents do not react again).
 """
 import json
 import os
@@ -29,11 +29,11 @@ def main(src, out):
     sim.save_state(st, out)
     rows = []
     for pid, p in st["people"].items():
-        a = orig["people"][pid]["history"][-1]["kekayaan_riil_2027"] / 1e6
-        b = p["history"][-1]["kekayaan_riil_2027"] / 1e6
+        a = orig["people"][pid]["history"][-1]["real_wealth_2027"] / 1e6
+        b = p["history"][-1]["real_wealth_2027"] / 1e6
         rows.append((pid, round(a), round(b)))
-        print(f"{p['name']:6s} asli {a:8,.0f}  putar ulang {b:8,.0f}  ({b - a:+,.0f})")
-    json.dump(rows, open(os.path.join(out, "banding.json"), "w"), indent=1)
+        print(f"{p['name']:6s} original {a:8,.0f}  replay {b:8,.0f}  ({b - a:+,.0f})")
+    json.dump(rows, open(os.path.join(out, "comparison.json"), "w"), indent=1)
 
 
 if __name__ == "__main__":

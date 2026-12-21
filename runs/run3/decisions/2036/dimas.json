@@ -1,67 +1,67 @@
 {
-  "waktu": {
-    "kerja_utama": 56,
-    "belajar_skill": 14,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 13,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 56,
+    "skill_study": 14,
+    "english": 5,
+    "side_work": 0,
+    "networking": 13,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Alhamdulillah, tahun lalu aku naik jabatan jadi Ahli Muda dan gajiku sekarang Rp22,8 juta. Kekayaanku sudah Rp612 juta, stres rendah, kesehatan bagus, dan aku cukup bahagia. Ekonomi juga sehat: PDB tumbuh 5,2% dan IHSG naik 46%. Lowongan Senior Engineer tambang dengan gaji sampai Rp56 juta memang menggoda. Tapi pelamarnya banyak, posisinya tidak stabil, dan kalau rumah FLPP-ku kosong setahun, subsidi bunga 5% itu dicabut. Kursi PNS yang baru naik level ini terlalu berharga untuk dipertaruhkan, jadi aku tetap di sini dan tidak melamar ke mana pun. Portofolio dan sertifikatku masih kosong, jadi waktu belajar skill sedikit kutambah. Targetku tahun ini sertifikat keahlian. Porsi saham kunaikkan sedikit dan emas kukurangi sedikit supaya lebih seimbang, tanpa mengejar harga. KPR 5% tetap tidak dipercepat. Kiriman ke orang tua kunaikkan jadi Rp1,2 juta, sedekah jadi 1,5%. Teman-teman sudah banyak yang berkeluarga, jadi aku terus membuka hati dan menambah waktu bersosialisasi."
+  "journal": "Thank God, last year I was promoted to Junior Expert (Ahli Muda) and my salary is now Rp22.8 million. My wealth is Rp612 million, my stress is low, my health is good, and I'm fairly happy. The economy is healthy too: GDP grew 5.2% and the IHSG (Jakarta Composite Index) rose 46%. A mining Senior Engineer opening with a salary up to Rp56 million is tempting. But there are many applicants, the position isn't stable, and if my FLPP house sits empty for a year, the 5% interest subsidy is revoked. This civil servant (PNS) seat I just moved up in is too valuable to gamble, so I'm staying here and not applying anywhere. My portfolio and certificates are still empty, so I raised skill-study time a little. My target this year is a professional certification. I raised the stock share a little and cut gold a little to be more balanced, without chasing prices. The 5% mortgage (KPR) still isn't accelerated. I raised the remittance to my parents to Rp1.2 million and charity to 1.5%. Many friends already have families, so I keep opening my heart and added time for socializing."
 }

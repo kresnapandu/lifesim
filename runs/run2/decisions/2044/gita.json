@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 8,
-    "bahasa_inggris": 2,
-    "sampingan": 12,
-    "jaringan": 12,
-    "istirahat_keluarga": 24,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 8,
+    "english": 2,
+    "side_work": 12,
+    "networking": 12,
+    "rest_family": 24,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2044-1093"],
+  "career": {
+    "apply": [
+      "L2044-1093"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1600000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1600000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Awal tahun ini aku sakit berat. Biayanya Rp361 jt, untung sebagian besar ditanggung BPJS, tapi aku tetap harus membayar Rp84 jt sendiri dan sempat menjual aset untuk menutup kas. Rasanya menakutkan, karena aku sadar betapa rapuhnya semua ini kalau aku jatuh. Anak-anakku masih tujuh dan dua tahun. Syukurlah kekayaan kami tetap naik ke Rp2,19 miliar, Rizky bekerja dengan gaji bagus, dan rumah kami sudah lunas. Pelajaran tahun ini soal kesehatan, bukan karier. Jadi aku mulai ikut asuransi kesehatan swasta sebagai pelengkap BPJS, dan waktu istirahat dan keluarga kutambah, sedangkan jam belajar dan jaringan sedikit kukurangi. Posisi Art Director ini sudah pas, dekat orang tua, dan stresku rendah. Aku hanya melamar satu tembakan jauh, Senior Product Designer di kota ini, tanpa berharap banyak. Alokasi investasi tetap karena sudah seimbang. Bitcoin anjlok 76%, dan aku lega tidak pernah ikut-ikutan. Kiriman ke orang tua tetap Rp1,6 jt."
+  "journal": "Early this year I got seriously ill. The cost was Rp361 mn; fortunately most was covered by BPJS, but I still had to pay Rp84 mn myself and sold assets to cover cash. It was scary, because I realized how fragile all this is if I go down. My children are still seven and two. Thankfully our wealth still rose to Rp2.19 billion, Rizky works with a good salary, and our house is paid off. This year's lesson is about health, not career. So I started private health insurance as a complement to BPJS, and I added rest and family time, while cutting study hours and networking slightly. This Art Director position is just right, near my parents, with low stress. I'm only applying for one long shot, Senior Product Designer in this city, without expecting much. The investment allocation stays since it's balanced. Bitcoin plunged 76%, and I'm relieved I never jumped on it. My remittance to my parents stays at Rp1.6 mn."
 }

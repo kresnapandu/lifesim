@@ -1,5 +1,5 @@
-# run2, seed 1030 (dunia median dari 60 dunia Monte Carlo). Semua aturan baru berlaku sejak awal.
-# generasi 1 (mulai 2027)
+# run2, seed 1030 (the median world of 60 Monte Carlo worlds). All new rules apply from the start.
+# generation 1 (from 2027)
 andi a350e4307af71aa84
 bunga a381ff2f2fa5df5bd
 citra ae995d7dd8e1b0540
@@ -8,7 +8,7 @@ eka a09858035ec02cfb2
 fajar af4569c5f3615f8ac
 gita a2d3fbb21b1c41626
 hadi a4223a3cd8761b355
-# generasi 2 (mulai 2033)
+# generation 2 (from 2033)
 andi a4a918b55b4c7aa17
 bunga a414b01418b2460d4
 citra ab9db1a9f676546f3
@@ -17,7 +17,7 @@ eka afe90078c993c48d9
 fajar a395f319873809695
 gita ae34ad3e83e08bbe9
 hadi ae54b2f7ca396e8c1
-# generasi 3 (mulai 2036)
+# generation 3 (from 2036)
 andi abedfd7ba0b86cfa4
 bunga af166326e1f57b1bb
 citra a35da1effa67572fe
@@ -26,7 +26,7 @@ eka a6b505c8c0a672314
 fajar a1bb9463b2403447d
 gita a42db1d20fa4e973d
 hadi a2f8d6ea5339162c6
-# generasi 4 (mulai 2038; setelah koreksi gender & pasangan lawan jenis)
+# generation 4 (from 2038; after the gender & opposite-sex partner correction)
 andi aed036c6db20a7934
 bunga a7f83dd9ee65fe9ac
 citra a26bf1b091b399da8
@@ -35,7 +35,7 @@ eka a8f0066bbdcdc71e4
 fajar ac3eaa11970536324
 gita abcfbcf7b14ae7a65
 hadi ac0894be0e107e6f9
-# generasi 5 (mulai 2041)
+# generation 5 (from 2041)
 andi abfb8d33bbcc52f2a
 bunga a0bcbee6cadf60d2e
 citra a734dc7454e69da2b
@@ -44,7 +44,7 @@ eka a771a45a1c9b38b59
 fajar a5cc8e04a4937a9a6
 gita af589a674e0ae0cfc
 hadi a9d39f5f05ab8de4c
-# generasi 6 (mulai 2044)
+# generation 6 (from 2044)
 andi a7cf930b15716b173
 bunga aa0125864e8f247eb
 citra a779e1c1c8e28c329
@@ -53,7 +53,7 @@ eka a7ebed555078beb99
 fajar a00f4844aa9f4bd04
 gita aea8294b090932405
 hadi a4517f5af9f8dc5ef
-# generasi 7 (mulai 2047)
+# generation 7 (from 2047)
 andi ab3ecd6d46cccb545
 bunga af41bc681657aa85c
 citra ab391ceefb35ab2d7

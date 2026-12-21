@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 17,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 17,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 5,
-      "sbn": 10,
-      "rdpt": 0,
-      "saham": 40,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 5,
+      "bonds": 10,
+      "fixed_income": 0,
+      "stocks": 40,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 40
+      "debt_repayment": 40
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 5000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 5000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun pertama di apartemen 2BR bersama Arif terasa hangat. Kami masih menunggu kehadiran anak, dan aku belajar sabar soal itu. Gajiku sebagai Senior Associate naik ke Rp139 juta, dan kekayaan bersih kami menembus Rp3,4 miliar berkat IHSG yang naik 19%. Emas turun 14%, jadi aku berhenti menambah emas. Keputusan utamaku tahun ini: melunasi sisa KPR Rp285 juta secepatnya. Marginnya 9% tetap, sedangkan BI-Rate cuma 3,75%, jadi deposito dan SBN tidak mungkin mengalahkannya. Porsi pelunasan utang kunaikkan jadi 40% dari sisa uang. Dana darurat tetap 6 bulan, karena dengan rencana punya anak, rasa aman itu penting. Aku tidak melamar ke mana pun, karena semua lowongan gajinya di bawah posisiku sekarang. Waktu bergaul sedikit kukurangi supaya lebih banyak waktu untuk Arif. Ayah dan Ibu makin tua, jadi kirimanku untuk mereka kunaikkan jadi Rp5 juta sebulan. Hidupku sudah cukup. Sekarang yang kujaga adalah keluarga dan ketenangan."
+  "journal": "The first year in the 2BR apartment with Arif feels warm. We're still waiting for a child to arrive, and I'm learning patience about that. My salary as Senior Associate rose to Rp139 million, and our net worth broke through Rp3.4 billion thanks to the IHSG (Jakarta Composite Index) rising 19%. Gold fell 14%, so I stopped adding gold. My main decision this year: pay off the remaining Rp285 million mortgage (KPR) as fast as possible. The margin is a fixed 9%, while the BI rate is only 3.75%, so time deposits and government bonds (SBN) can't possibly beat it. I raised the debt repayment share to 40% of leftover money. The emergency fund stays at 6 months, because with plans for a child, that sense of security matters. I'm not applying anywhere, because all the openings pay less than my current position. I cut socializing time a little so there's more time for Arif. Dad and Mom are getting older, so I raised my remittance to them to Rp5 million a month. My life is already enough. What I'm protecting now is family and peace."
 }

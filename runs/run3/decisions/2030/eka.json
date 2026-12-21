@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 10,
-    "sampingan": 2,
-    "jaringan": 15,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 10,
+    "side_work": 2,
+    "networking": 15,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku dapat magang tiga bulan waktu libur semester. Rasanya beda sekali melihat langsung bagaimana berkas perkara disusun dan klien ditangani. Uang masukku juga naik, dan kekayaanku sekarang Rp31 juta. Tapi IPK-ku terus turun pelan-pelan ke 3,16, dan itu menggangguku. Ini tahun terakhir kuliah normal, jadi aku menaikkan porsi kuliah ke 55% dan menuntaskan skripsi dengan serius. Harapannya IPK naik lagi sebelum lulus. Aku tetap mengambil magang lagi karena pengalaman itu nyata nilainya di pasar kerja yang lesu. Ada tawaran PKPA dan ujian advokat seharga Rp7,5 juta. Itu penting untuk karierku, tapi kurasa lebih tepat diambil setelah lulus, supaya tidak mengganggu skripsi. Uangnya sudah ada di tabungan. Keuangan kubiarkan dengan alokasi yang sama. BI-Rate 9% membuat deposito dan SBN masih menarik di tengah inflasi 7%. Urusan pacar nanti dulu."
+  "journal": "I finally got a three-month internship during the semester break. It felt very different to see firsthand how case files are put together and clients are handled. My income also rose, and my wealth is now Rp31 million. But my GPA keeps slowly falling to 3.16, and that bothers me. This is the last year of regular college, so I'm raising the class share to 55% and finishing my thesis seriously. I hope my GPA rises again before graduation. I'm still taking another internship because that experience has real value in a sluggish job market. There's an offer for the advocate training (PKPA) and advocate exam at Rp7.5 million. It matters for my career, but I think it's better taken after graduating, so it doesn't interfere with the thesis. The money is already in my savings. I'm leaving finances with the same allocation. A BI rate of 9% keeps time deposits and government bonds (SBN) attractive amid 7% inflation. Dating can wait."
 }

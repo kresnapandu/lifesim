@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 3,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 30
+      "debt_repayment": 30
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kami sudah pindah ke apartemen 2 kamar. Tidak ada lagi cemas tiap musim hujan, dan rumah lama terjual dengan sisa bersih Rp80 juta. Kekayaan bersih kami menembus Rp1 miliar untuk pertama kalinya. Aku hampir tidak percaya, mengingat sepuluh tahun lalu aku masih menganggur di rumah orang tua. Stresku rendah, kesehatan bagus, dan anak-anak tumbuh sehat. Aku tidak mau mengubah apa yang sudah berjalan baik, jadi aku tetap di DJP, tetap hemat, dan tetap memberi banyak waktu untuk keluarga. Satu hal yang kubenahi adalah KPR syariah dengan margin 9%. Angka itu jauh di atas imbal hasil deposito dan SBN, jadi melunasinya lebih cepat sama dengan investasi pasti 9%. Mulai tahun ini 30% sisa uang kupakai untuk mempercepat pelunasan, porsi deposito dan SBN kukurangi, sementara saham dan emas tetap. Dana darurat 6 bulan tetap utuh. Ekonomi mulai melambat, dan aku bersyukur pekerjaanku sebagai PNS aman."
+  "journal": "We've moved into a 2-bedroom apartment. No more worry every rainy season, and the old house sold with a net Rp80 million left over. Our net worth broke Rp1 billion for the first time. I can hardly believe it, considering ten years ago I was unemployed at my parents' house. My stress is low, my health is good, and the kids are growing up healthy. I don't want to change what's working well, so I'm staying at DJP, staying frugal, and still giving lots of time to family. One thing I'm fixing is the sharia mortgage (KPR) with a 9% margin. That figure is far above time deposit and government bond (SBN) yields, so paying it off faster equals a sure 9% investment. From this year 30% of leftover money goes to accelerating repayment, the time deposit and SBN share is reduced, while stocks and gold stay. The 6-month emergency fund stays intact. The economy is starting to slow, and I'm grateful my civil servant (PNS) job is secure."
 }

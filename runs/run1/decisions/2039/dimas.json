@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 7,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 9,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 7,
+    "english": 4,
+    "side_work": 0,
+    "networking": 9,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 25
+      "debt_repayment": 25
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anakku sudah dua tahun dan mulai belajar bicara. Kebahagiaanku naik lagi ke 76. Tapi angka keuangan tahun ini membuatku berhenti sejenak. Pengeluaran Rp387 juta hampir sama dengan pemasukan Rp390 juta, jadi praktis kami tidak menabung setahun penuh. Penyebabnya jelas: makan nyaman ternyata Rp11 juta sebulan, ditambah asuransi swasta, susu, dan popok. Ini mirip tahun 2035, ketika gaya hidup diam-diam membengkak. Jadi makan kembali ke hemat. Asuransi swasta kuhentikan karena BPJS kelas 1 sudah cukup untuk keluarga kami, sementara dana darurat 9 bulan dan kas Rp166 juta menjadi bantalan kalau ada yang sakit. Liburan domestik dan mudik tetap jalan supaya keluarga tetap bahagia. Lamaranku ke posisi Site Manager kemarin hanya peringkat 14 dari 15. Pelajarannya, tanpa portofolio di bidang sipil aku tidak kompetitif. Aku berhenti mengejar mimpi lama itu dan fokus pada karier sales yang memang sudah menghidupi keluarga, sementara Fajar masih menganggur. Kiriman untuk orang tua tetap Rp2 juta, dan sebagian sisa uang tetap untuk mempercepat pelunasan KPR."
+  "journal": "My child is two now and starting to learn to talk. My happiness rose again to 76. But this year's financial numbers made me stop for a moment. Spending of Rp387 million is almost equal to income of Rp390 million, so we effectively saved nothing for the whole year. The cause is clear: comfortable food turned out to be Rp11 million a month, plus private insurance, formula, and diapers. This is like 2035, when our lifestyle quietly ballooned. So food goes back to frugal. I'm dropping the private insurance because BPJS class 1 is enough for our family, while the 9-month emergency fund and Rp166 million of cash cushion us if someone gets sick. Domestic vacations and the homecoming trip (mudik) continue so the family stays happy. My application for a Site Manager position the other day only ranked 14th of 15. The lesson: without a civil engineering portfolio I'm not competitive. I'm giving up chasing that old dream and focusing on the sales career that is already supporting the family, while Fajar is still unemployed. The remittance to my parents stays at Rp2 million, and part of the leftover money still goes to paying off the mortgage (KPR) sooner."
 }

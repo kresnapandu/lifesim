@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 48,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 10,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 48,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 10,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 40,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 40,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun kedua memberiku pelajaran. Proyek sampingan memang menambah uang, jadi kekayaanku naik ke Rp28 juta, dan skill desainku membaik. Tapi IPK-ku turun dari 3,46 ke 3,19. Itu alarm buatku. Portofolioku juga baru 7, masih jauh dari cukup. Sekarang aku sudah tahun ketiga dan boleh magang. Menurutku magang di studio desain atau agensi adalah cara terbaik membangun portofolio sekaligus pengalaman kerja nyata, jadi aku ambil. Waktu kuliah kunaikkan sedikit untuk memulihkan IPK. Sampingan kukurangi karena magang sudah memberi karya, dan waktu jaringan kutambah karena kenalan di industri penting untuk cari kerja nanti. Ekonomi mulai pulih dan BI-Rate turun, jadi aku menyebar tabungan ke SBN dan sedikit menambah saham untuk jangka panjang. Aku juga mulai membuka diri untuk kenal seseorang. Umurku 20 dan rasanya tidak apa-apa kalau hidup tidak cuma soal kerja."
+  "journal": "The second year taught me a lesson. Side projects did add money, so my wealth rose to Rp28 million, and my design skills improved. But my GPA fell from 3.46 to 3.19. That's an alarm for me. My portfolio is also only 7, still far from enough. Now I'm in my third year and allowed to do an internship. I think an internship at a design studio or agency is the best way to build a portfolio and real work experience at the same time, so I'm taking it. I'm raising my study time slightly to recover my GPA. I'm cutting side work because the internship already gives me work to show, and adding networking time because industry contacts matter for finding a job later. The economy is starting to recover and the BI rate is falling, so I'm spreading my savings into government bonds (SBN) and adding a bit more stock for the long term. I'm also starting to open up to meeting someone. I'm 20 and it feels okay if life isn't only about work."
 }

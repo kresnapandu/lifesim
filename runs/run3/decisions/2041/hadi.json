@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 1,
-    "jaringan": 6,
-    "istirahat_keluarga": 24,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 1,
+    "networking": 6,
+    "rest_family": 24,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 5
+      "debt_repayment": 5
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun setelah perceraian, hidupku pelan-pelan tenang lagi. Tidak ada kejadian besar, gajiku naik ke Rp22,3 juta, dan kekayaanku pulih ke Rp454 juta. Stres turun dan kebahagiaan naik. Anak-anak sehat. Yang sulung sudah 6 tahun dan mulai sekolah, adiknya 3 tahun. Waktu bersama mereka adalah bagian terbaik dari hari-hariku, jadi waktu keluarga tetap besar. Bitcoin jatuh 62%, dan aku lega tidak pernah ikut. Rumah kecil kami tetap cukup, cicilannya ringan, jadi aku tidak mau menambah utang. Asuransi memang mahal, tapi selama anak-anak bergantung padaku seorang, itu harga ketenangan. Sedekah kukembalikan ke 2% karena arus kas sudah stabil. Investasi tetap seimbang dan hanya di instrumen resmi. Keputusan terbesarku tahun ini adalah membuka hati lagi. Aku tidak terburu-buru, tapi aku juga tidak mau menutup diri selamanya. Kalau bertemu seseorang yang baik, yang bisa menerima anak-anakku, aku mau mencoba pelan-pelan. Jaringan juga sedikit kutambah."
+  "journal": "A year after the divorce, my life is slowly calm again. Nothing big happened, my salary rose to Rp22.3 million, and my wealth recovered to Rp454 million. Stress fell and happiness rose. The kids are healthy. The elder is 6 and starting school, the younger is 3. Time with them is the best part of my days, so family time stays large. Bitcoin fell 62%, and I'm relieved I never joined in. Our small house is still enough, the installment is light, so I don't want to add debt. Insurance is expensive, but as long as the kids depend on me alone, it's the price of peace of mind. I returned charity to 2% because cash flow is stable. Investments stay balanced and only in official instruments. My biggest decision this year is opening my heart again. I'm not in a hurry, but I also don't want to close myself off forever. If I meet someone good, who can accept my children, I want to try slowly. I added a little networking too."
 }

@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 12,
-    "bahasa_inggris": 5,
-    "sampingan": 12,
-    "jaringan": 4,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 12,
+    "english": 5,
+    "side_work": 12,
+    "networking": 4,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1001", "L2039-1003", "L2039-1009"],
+  "career": {
+    "apply": [
+      "L2039-1001",
+      "L2039-1003",
+      "L2039-1009"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 30
+      "debt_repayment": 30
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir tahun ini. Rumah jadi lebih ramai, lebih capek, tapi kebahagiaanku 89, tertinggi selama ini. Kekayaan kami akhirnya menembus Rp1 miliar, terutama karena IHSG naik 24% dan kami konsisten menabung. Dua anak sudah cukup bagi kami, jadi aku dan Sari berhenti mencoba punya anak lagi. Di karier, lamaran ke luar gagal lagi: peringkat 6 untuk mid dan hampir paling bawah untuk remote. Portofolio 35 masih jadi kelemahanku. Tahun ini aku melamar mid engineer bank Jakarta yang pesaingnya cuma delapan dan gajinya bisa lebih tinggi, mencoba senior Jakarta karena pengalamanku sudah enam tahun, dan tetap menaruh remote di urutan terakhir karena tidak ada ruginya. Aku tidak mau pindah kota. Waktu keluarga sedikit kutambah karena ada bayi, sementara sampingan tetap jalan untuk portofolio. BI-Rate naik ke 7%, tapi KPR 9% tetap masih lebih mahal daripada imbal hasil aman, jadi porsi pelunasan kunaikkan ke 30%. Kiriman ke ortu kunaikkan jadi Rp1,5 juta karena mereka makin tua."
+  "journal": "Our second child was born this year. The house is busier, more tiring, but my happiness is 89, the highest so far. Our wealth finally broke through Rp1 billion, mainly because the IHSG (Jakarta Composite Index) rose 24% and we consistently saved. Two children are enough for us, so Sari and I have stopped trying for more. In my career, outside applications failed again: ranked 6th for mid and nearly last for remote. My portfolio of 35 is still my weakness. This year I'm applying for mid engineer at a Jakarta bank with only eight competitors and possibly higher pay, trying senior in Jakarta because I now have six years of experience, and still placing remote last because there's nothing to lose. I don't want to move cities. I added a little family time because there's a baby, while side work continues for the portfolio. The BI rate rose to 7%, but the fixed 9% mortgage (KPR) is still costlier than safe returns, so I raised the prepayment share to 30%. I raised the remittance to my parents to Rp1.5 million because they're getting older."
 }

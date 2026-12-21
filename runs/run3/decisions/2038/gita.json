@@ -1,70 +1,85 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 14,
-    "bahasa_inggris": 4,
-    "sampingan": 12,
-    "jaringan": 12,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 14,
+    "english": 4,
+    "side_work": 12,
+    "networking": 12,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1094", "L2038-1087"],
-    "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
-  },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
-  },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
-    "zakat": true,
-    "sedekah_persen": 1.0
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 15,
-      "saham": 25,
-      "emas": 10,
-      "bitcoin": 0,
-      "pelunasan_utang": 0
-    },
-    "jual": {"deposito": 100},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 25, "tenor": 20, "dihuni": true, "syariah": true}
+  "career": {
+    "apply": [
+      "L2038-1094",
+      "L2038-1087"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
+  },
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
+  },
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
+    "zakat": true,
+    "charity_percent": 1.0
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 15,
+      "stocks": 25,
+      "gold": 10,
+      "bitcoin": 0,
+      "debt_repayment": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {
+      "deposit": 100
+    },
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_small",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 25,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": true
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama menikah dengan Yoga terasa hangat, dan aku lebih bahagia dari sebelumnya. Karierku juga melompat: aku diterima sebagai Mid Product Designer dengan peringkat satu dari 20 pelamar, dan gajiku sekarang Rp22,9 juta. Kekayaan kami Rp616 juta. Semua teman seangkatan sudah punya rumah, dan aku merasa sekarang waktunya. Inflasi rendah dan harga rumah terus naik, jadi aku membeli rumah kecil di pinggiran Jakarta dengan DP 25%. Aku memilih KPR syariah dengan margin tetap 9% supaya cicilan tidak melonjak saat bunga naik lagi; aku masih ingat masa BI-Rate 10%. Cicilannya sekitar Rp5 juta, masih jauh di bawah batas aman untuk penghasilan kami berdua. Deposito kucairkan untuk DP, dan sisa tabungan tetap cukup untuk dana darurat. Kami juga mulai mencoba punya anak, jadi BPJS kunaikkan ke kelas 1 dan waktu untuk keluarga kutambah. Lamaran ke posisi senior tetap kucoba, tapi aku tidak terburu-buru."
+  "journal": "The first year of marriage with Yoga has felt warm, and I'm happier than before. My career also leapt: I was accepted as a Mid Product Designer, ranked first of 20 applicants, and my salary is now Rp22.9 million. Our wealth is Rp616 million. All my batchmates already own houses, and I feel now is the time. Inflation is low and house prices keep rising, so I bought a small house on the outskirts of Jakarta with a 25% down payment. I chose a sharia mortgage (KPR) with a fixed 9% margin so the installment doesn't jump when rates rise again; I still remember the days of a 10% BI rate. The installment is about Rp5 million, still far below the safe limit for our combined income. I cashed out my time deposit for the down payment, and the remaining savings are still enough for the emergency fund. We're also starting to try for a child, so I raised BPJS health insurance to class 1 and added family time. I'm still trying applications for senior positions, but I'm not in a hurry."
 }

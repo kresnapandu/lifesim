@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 7,
-    "bahasa_inggris": 2,
-    "sampingan": 2,
-    "jaringan": 5,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 7,
+    "english": 2,
+    "side_work": 2,
+    "networking": 5,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 35,
-      "rdpt": 5,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 35,
+      "fixed_income": 5,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini dua kabar baik. Aku akhirnya naik jadi Ahli Madya dengan gaji Rp22,8 juta, menyusul Dimas dan Citra, dan hubunganku dengan Rani tetap hangat setelah dua tahun. Anak-anakku yang berumur dua belas dan sembilan tahun sudah mengenal dan nyaman dengannya. Tahun lalu aku berjanji pada diriku sendiri: kalau semuanya baik, aku akan melamar Rani dengan pesta sederhana. Sekarang aku menepatinya. Aku tidak butuh pesta besar; yang penting keluarga baru ini dibangun dengan tenang dan tanpa beban utang. Rumah kecil kami masih cukup untuk sekarang, dan nanti akan kami pikirkan bersama kalau memang terasa sempit. Soal anak lagi, aku belum memutuskan, karena itu harus dibicarakan berdua dengan Rani setelah kami menikah. Uang kubiarkan seperti sekarang; alokasinya seimbang dan saham sekitar sepertiga kekayaan masih wajar. Waktu untuk keluarga kutambah, karier tetap di PNS."
+  "journal": "Two pieces of good news this year. I was finally promoted to Associate Expert (Ahli Madya) with a salary of Rp22.8 million, following Dimas and Citra, and my relationship with Rani stays warm after two years. My children, twelve and nine, know her and are comfortable with her. Last year I promised myself: if everything goes well, I'll propose to Rani with a simple party. Now I'm keeping that promise. I don't need a big party; what matters is that this new family is built calmly and without the burden of debt. Our small house is still enough for now, and we'll think about it together later if it feels cramped. As for more children, I haven't decided, because that has to be discussed with Rani once we're married. I'm leaving the money as is; the allocation is balanced and stocks at about a third of wealth are still reasonable. I'm adding family time, and my career stays in the civil service (PNS)."
 }

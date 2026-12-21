@@ -1,11 +1,11 @@
-"""Monte Carlo per player dengan keputusan yang diacak di sekitar gaya tiap agent.
+"""Per-player Monte Carlo with decisions randomized around each agent's style.
 
-Klon tiap agent (runs/mc_player/klon.json) dibuat N variasi: setiap keputusan digeser sedikit
-(porsi saham ±10 poin, biaya hidup ±10%, umur menikah ±2 thn, kadang karier lain, ...).
-Setiap variasi (8 orang sekaligus, pasar kerja bersama) dijalankan di W dunia yang sama.
-Hasilnya kekayaan per player setelah hoki dunia DAN detail kecil keputusan dirata-ratakan.
+Each agent's clone (runs/mc_player/clones.json) gets N variants: every decision is nudged a little
+(stock share ±10 points, living cost ±10%, marriage age ±2 yrs, sometimes another career, ...).
+Each variant (all 8 people at once, shared job market) runs in the same W worlds.
+The result is wealth per player after averaging out both world luck AND small decision details.
 
-Pakai:  python -m engine.mc_jitter --variants 50 --worlds 200 --out runs/mc_jitter
+Usage:  python -m engine.mc_jitter --variants 50 --worlds 200 --out runs/mc_jitter
         python -m engine.mc_jitter --report-only --out runs/mc_jitter
 """
 import argparse
@@ -22,56 +22,56 @@ from . import params as P
 from .mc_player import simulate
 from .persona import KNOBS, KNOB_LABEL
 
-EXTRA = {"karier_favorit": "Tetap di jalur karier agent", "kejar_spesialis": "Kejar spesialis (dokter)"}
+EXTRA = {"favorite_career": "Stay on the agent's career track", "pursue_specialist": "Pursue specialist (doctor)"}
 NAMES = {pid: name for pid, name, _ in P.PEOPLE}
 
 
 def perturb(q, seed):
-    """Satu variasi keputusan di sekitar klon q (deterministik dari seed)."""
+    """One decision variant around clone q (deterministic from the seed)."""
     r = random.Random(f"jitter-{seed}")
     q = copy.deepcopy(q)
-    a = q["alokasi"]
-    saham = min(90, max(0, a["saham"] + r.uniform(-10, 10)))
-    emas = min(40, max(0, a["emas"] + r.uniform(-5, 5)))
-    rest_old = max(1e-9, a["deposito"] + a["sbn"] + a["bitcoin"])
-    rest_new = max(0, 100 - saham - emas)
-    q["alokasi"] = {"deposito": round(a["deposito"] / rest_old * rest_new), "sbn": round(a["sbn"] / rest_old * rest_new),
-                    "saham": round(saham), "emas": round(emas), "bitcoin": round(a["bitcoin"] / rest_old * rest_new)}
-    q["rasio_hidup"] = round(min(0.95, max(0.30, q["rasio_hidup"] * r.uniform(0.9, 1.1))), 3)
-    w = dict(q["waktu"])
-    for k, d in (("kerja_utama", 5), ("sampingan", 5), ("istirahat_keluarga", 5), ("belajar_skill", 3), ("jaringan", 3)):
+    a = q["allocation"]
+    stocks = min(90, max(0, a["stocks"] + r.uniform(-10, 10)))
+    gold = min(40, max(0, a["gold"] + r.uniform(-5, 5)))
+    rest_old = max(1e-9, a["deposit"] + a["bonds"] + a["bitcoin"])
+    rest_new = max(0, 100 - stocks - gold)
+    q["allocation"] = {"deposit": round(a["deposit"] / rest_old * rest_new), "bonds": round(a["bonds"] / rest_old * rest_new),
+                       "stocks": round(stocks), "gold": round(gold), "bitcoin": round(a["bitcoin"] / rest_old * rest_new)}
+    q["living_ratio"] = round(min(0.95, max(0.30, q["living_ratio"] * r.uniform(0.9, 1.1))), 3)
+    w = dict(q["time"])
+    for k, d in (("main_work", 5), ("side_work", 5), ("rest_family", 5), ("skill_study", 3), ("networking", 3)):
         w[k] = max(0, w[k] + r.uniform(-d, d))
     tot = sum(w.values()) or 1
     w = {k: round(v * 100 / tot) for k, v in w.items()}
-    w["kerja_utama"] += 100 - sum(w.values())
-    q["waktu"] = w
-    q["lembur"] = max(0, q["lembur"] + r.choice([-5, 0, 0, 5]))
-    q["jumlah_lamaran"] = min(3, max(0, q["jumlah_lamaran"] + r.choice([-1, 0, 0, 1])))
-    q["ambang_pindah_kerja"] = round(q["ambang_pindah_kerja"] * r.uniform(0.75, 1.25), 3)
+    w["main_work"] += 100 - sum(w.values())
+    q["time"] = w
+    q["overtime"] = max(0, q["overtime"] + r.choice([-5, 0, 0, 5]))
+    q["applications_per_year"] = min(3, max(0, q["applications_per_year"] + r.choice([-1, 0, 0, 1])))
+    q["job_switch_threshold"] = round(q["job_switch_threshold"] * r.uniform(0.75, 1.25), 3)
     if r.random() < 0.15:
-        q["mobilitas"] = "lokal" if q["mobilitas"] == "bebas" else "bebas"
+        q["mobility"] = "local" if q["mobility"] == "anywhere" else "anywhere"
     if r.random() < 0.2:
-        q["track_favorit"] = []          # kadang memilih karier lain (semua jalur jurusannya)
-    q["umur_menikah"] += r.randint(-2, 2)
-    q["umur_anak"] = max(q["umur_menikah"], q["umur_anak"] + r.randint(-2, 2))
+        q["favorite_tracks"] = []          # sometimes pick another career (all tracks of the major)
+    q["marriage_age"] += r.randint(-2, 2)
+    q["child_age"] = max(q["marriage_age"], q["child_age"] + r.randint(-2, 2))
     if r.random() < 0.3:
-        q["target_anak"] = max(0, q["target_anak"] + r.choice([-1, 1]))
+        q["target_children"] = max(0, q["target_children"] + r.choice([-1, 1]))
     if r.random() < 0.1:
-        q["beli_rumah"] = not q["beli_rumah"]
-    q["umur_rumah"] += r.randint(-2, 2)
-    q["bantu_ortu_maks"] = round(min(0.5, q["bantu_ortu_maks"] * r.uniform(0.8, 1.2)), 3)
-    q["dana_darurat"] = max(1, q["dana_darurat"] + r.choice([-3, 0, 0, 3]))
+        q["buy_house"] = not q["buy_house"]
+    q["house_age"] += r.randint(-2, 2)
+    q["parent_support_max"] = round(min(0.5, q["parent_support_max"] * r.uniform(0.8, 1.2)), 3)
+    q["emergency_fund"] = max(1, q["emergency_fund"] + r.choice([-3, 0, 0, 3]))
     if r.random() < 0.2:
-        q["jual_panik"] = round(r.uniform(0.2, 0.6), 2)
+        q["panic_sell"] = round(r.uniform(0.2, 0.6), 2)
     if r.random() < 0.15:
-        q["kejar_spesialis"] = not q["kejar_spesialis"]
+        q["pursue_specialist"] = not q["pursue_specialist"]
     return q
 
 
 def knob_values(q):
     v = {k: round(fn(q), 4) for k, fn in KNOBS.items()}
-    v["karier_favorit"] = 1.0 if q.get("track_favorit") else 0.0
-    v["kejar_spesialis"] = 1.0 if q.get("kejar_spesialis") else 0.0
+    v["favorite_career"] = 1.0 if q.get("favorite_tracks") else 0.0
+    v["pursue_specialist"] = 1.0 if q.get("pursue_specialist") else 0.0
     return v
 
 
@@ -81,18 +81,18 @@ def variants(clones, run, n):
 
 def run(out, n_var, n_worlds, jobs):
     os.makedirs(out, exist_ok=True)
-    clones = json.load(open("runs/mc_player/klon.json", encoding="utf-8"))
+    clones = json.load(open("runs/mc_player/clones.json", encoding="utf-8"))
     worlds = [1000 + i for i in range(n_worlds)]
     var = {r: variants(clones, r, n_var) for r in clones}
-    json.dump(var, open(os.path.join(out, "variasi.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(var, open(os.path.join(out, "variants.json"), "w", encoding="utf-8"), ensure_ascii=False)
     tasks = [(w, var[r][v], None, f"{r}:{v}") for r in var for v in range(n_var) for w in worlds]
     path = os.path.join(out, "results.csv")
     done = set()
-    if os.path.exists(path):           # lanjutkan kalau sempat terputus
+    if os.path.exists(path):           # resume if interrupted
         for row in csv.DictReader(open(path, encoding="utf-8")):
             done.add((row["tag"], int(row["world"])))
     tasks = [t for t in tasks if (t[3], t[0]) not in done]
-    print(f"{len(tasks)} simulasi tersisa", flush=True)
+    print(f"{len(tasks)} simulations left", flush=True)
     new = not done
     with open(path, "a", newline="", encoding="utf-8") as fh, ProcessPoolExecutor(max_workers=jobs) as ex:
         wr = None
@@ -116,36 +116,37 @@ def pct(xs, q):
 
 
 def fmt(x):
-    return f"{x:,.0f}".replace(",", ".")
+    return f"{x:,.0f}"
 
 
 def report(out):
     import numpy as np
-    var = json.load(open(os.path.join(out, "variasi.json"), encoding="utf-8"))
-    base = defaultdict(list)            # klon tanpa variasi, dari runs/mc_player
+    var = json.load(open(os.path.join(out, "variants.json"), encoding="utf-8"))
+    base = defaultdict(list)            # clones without variation, from runs/mc_player
     for r in csv.DictReader(open("runs/mc_player/results.csv", encoding="utf-8")):
         if ":" not in r["tag"] and not r["tag"].startswith(("valid", "grid")):
-            base[(r["tag"], r["pid"])].append(float(r["kekayaan_riil"]))
+            base[(r["tag"], r["pid"])].append(float(r["real_wealth_mn"]))
     W = defaultdict(lambda: defaultdict(dict))      # (run,pid) -> v -> world -> wealth
     for r in csv.DictReader(open(os.path.join(out, "results.csv"), encoding="utf-8")):
         run_, v = r["tag"].split(":")
-        W[(run_, r["pid"])][int(v)][int(r["world"])] = float(r["kekayaan_riil"])
+        W[(run_, r["pid"])][int(v)][int(r["world"])] = float(r["real_wealth_mn"])
     pids = [pid for pid, _, _ in P.PEOPLE]
     runs = list(var)
     n_var = len(var[runs[0]])
     n_world = len(next(iter(W[(runs[0], pids[0])].values())))
-    L = [f"# Monte Carlo per player: {n_var} variasi keputusan × {n_world} dunia", "",
-         "Setiap klon agent (lihat `runs/mc_player/laporan.md`) dibuat "
-         f"{n_var} variasi. Keputusannya digeser sedikit: porsi saham ±10 poin, emas ±5, batas biaya hidup ±10%, "
-         "pembagian waktu ±3–5 poin, lembur ±5, jumlah lamaran ±1, umur menikah dan punya anak ±2 tahun, jumlah anak ±1 "
-         "(30%), beli rumah atau tidak (dibalik 10%), umur beli rumah ±2, bantuan ortu ±20%, dana darurat ±3 bulan, "
-         "jual panik (20%), mau kerja di kota lain (dibalik 15%), dan pindah ke jalur karier lain (20%). "
-         "Kedelapan variasi orang dijalankan bersama (pasar kerja bersama) di dunia 1000–"
+    L = [f"# Per-player Monte Carlo: {n_var} decision variants × {n_world} worlds", "",
+         "Each agent clone (see `runs/mc_player/report.md`) gets "
+         f"{n_var} variants. Its decisions are nudged a little: stock share ±10 points, gold ±5, living-cost cap ±10%, "
+         "time split ±3–5 points, overtime ±5, number of applications ±1, age at marriage and first child ±2 years, "
+         "number of children ±1 (30%), buy a house or not (flipped 10%), age at house purchase ±2, support to parents "
+         "±20%, emergency fund ±3 months, panic selling (20%), willing to work in another city (flipped 15%), and "
+         "switching to another career track (20%). "
+         "The eight people's variants run together (shared job market) in worlds 1000–"
          f"{999 + n_world}.", "",
-         "Dengan begitu hoki dunia (ekonomi, PHK, jodoh, sakit) **dan** detail kecil keputusan dirata-ratakan. "
-         "Yang tersisa adalah nilai gaya hidup dan strategi tiap agent. Angka adalah kekayaan bersih riil umur 40, "
-         "dalam juta rupiah 2027.", ""]
-    # 1. peringkat
+         "This averages out both world luck (economy, layoffs, partners, illness) **and** small decision details. "
+         "What remains is the value of each agent's lifestyle and strategy. Numbers are real net worth at age 40, "
+         "in million 2027 rupiah.", ""]
+    # 1. ranking
     stats = {}
     for run_ in runs:
         for pid in pids:
@@ -157,8 +158,8 @@ def report(out):
                                   "exact": statistics.median(base[(run_, pid)]) if base[(run_, pid)] else None,
                                   "p1m": sum(x >= 1000 for x in allx) / len(allx)}
     allrank = sorted(stats, key=lambda k: -stats[k]["median"])
-    L += ["## 1. Peringkat tanpa hoki (semua variasi × semua dunia)", "",
-          "| # | Player | Median | p10 | p90 | P(≥1 M) | Rentang strategi* | Klon persis (median) | Bot default jurusan |",
+    L += ["## 1. Ranking without luck (all variants × all worlds)", "",
+          "| # | Player | Median | p10 | p90 | P(≥1 bn) | Strategy range* | Exact clone (median) | Default bot, same major |",
           "|---|---|---|---|---|---|---|---|---|"]
     for i, k in enumerate(allrank, 1):
         s = stats[k]
@@ -166,16 +167,16 @@ def report(out):
         dflt = statistics.median(base[("default", pid)]) if base[("default", pid)] else 0
         L.append(f"| {i} | {NAMES[pid]} ({run_}) | **{fmt(s['median'])}** | {fmt(s['p10'])} | {fmt(s['p90'])} | "
                  f"{100 * s['p1m']:.0f}% | {fmt(s['v10'])} – {fmt(s['v90'])} | {fmt(s['exact'])} | {fmt(dflt)} |")
-    L += ["", f"\\* Rata-rata kekayaan (di {n_world} dunia) variasi p10 vs p90: seberapa jauh geseran kecil keputusan bisa "
-          "mengubah hasil. Rentang sempit = strategi stabil.", ""]
-    # 2. pengaruh tiap geseran per player (regresi rata-rata variasi pada tombol)
+    L += ["", f"\\* Average wealth (over {n_world} worlds) of the p10 vs p90 variant: how far small decision nudges can "
+          "move the result. A narrow range = a stable strategy.", ""]
+    # 2. effect of each nudge per player (regression of variant means on the knobs)
     keys = list(KNOBS) + list(EXTRA)
     label = {**KNOB_LABEL, **EXTRA}
-    L += ["## 2. Geseran keputusan yang paling menaikkan/menurunkan kekayaan tiap player", "",
-          f"Regresi rata-rata kekayaan tiap variasi (di semua dunia) pada tombol keputusannya, {', '.join(runs)} digabung "
-          f"({len(runs) * n_var} variasi per orang, dengan penanda run). Angka = perubahan kekayaan kalau tombol digeser sebesar variasi "
-          "yang dicoba (1 simpangan baku). Hanya 3 pengaruh terbesar yang ditampilkan, dan hanya yang cukup "
-          "jelas (|t| ≥ 2).", "", "| Player | Menaikkan | Menurunkan | R² |", "|---|---|---|---|"]
+    L += ["## 2. Decision nudges that raise/lower each player's wealth the most", "",
+          f"Regression of each variant's average wealth (over all worlds) on its decision knobs, {', '.join(runs)} pooled "
+          f"({len(runs) * n_var} variants per person, with a run indicator). Number = change in wealth when the knob moves "
+          "by the tried variation (1 standard deviation). Only the 3 largest effects are shown, and only clear ones "
+          "(|t| ≥ 2).", "", "| Player | Raises | Lowers | R² |", "|---|---|---|---|"]
     for pid in pids:
         X, y = [], []
         for run_ in runs:
@@ -197,7 +198,7 @@ def report(out):
         r2 = 1 - resid @ resid / max(1e-9, ((y - y.mean()) ** 2).sum())
         eff = []
         for j, i in enumerate(use):
-            if keys[i:i + 1] == ["kejar_spesialis"] and P.PEOPLE[pids.index(pid)][2] != "kedokteran":
+            if keys[i:i + 1] == ["pursue_specialist"] and P.PEOPLE[pids.index(pid)][2] != "medicine":
                 continue
             if i < len(keys) and abs(beta[j] / se[j]) >= 2:
                 eff.append((beta[j], label[keys[i]]))
@@ -205,15 +206,15 @@ def report(out):
         dn = sorted([e for e in eff if e[0] < 0])[:3]
         f = lambda es: "; ".join(f"{n} {'+' if b > 0 else '−'}{fmt(abs(b))}" for b, n in es) or "-"
         L.append(f"| {NAMES[pid]} | {f(up)} | {f(dn)} | {r2:.2f} |")
-    L += ["", "Arah tanda: \"+\" artinya menaikkan nilai tombol itu (misalnya porsi saham lebih besar, atau ya untuk "
-          "pilihan ya/tidak) menaikkan kekayaan.", ""]
-    path = os.path.join(out, "laporan.md")
+    L += ["", "Sign: \"+\" means raising that knob (for example a larger stock share, or yes for a yes/no "
+          "choice) raises wealth.", ""]
+    path = os.path.join(out, "report.md")
     open(path, "w", encoding="utf-8").write("\n".join(L) + "\n")
     return path
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description="Per-player Monte Carlo with decision variants around each clone.")
     ap.add_argument("--variants", type=int, default=50)
     ap.add_argument("--worlds", type=int, default=200)
     ap.add_argument("--out", default="runs/mc_jitter")
@@ -222,7 +223,7 @@ def main():
     a = ap.parse_args()
     if not a.report_only:
         run(a.out, a.variants, a.worlds, a.jobs)
-    print("Laporan:", report(a.out))
+    print("Report:", report(a.out))
 
 
 if __name__ == "__main__":

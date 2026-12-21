@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1034"],
+  "career": {
+    "apply": [
+      "L2039-1034"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 30. Kami sudah tinggal di rumah baru yang lebih lega, dibeli tunai tanpa utang, dan rumah lama disewakan. Kekayaan kami Rp1,65 miliar, dan aku merasa hidup kami sudah sangat cukup. Tapi aku mengulang kesalahan lama: membeli rumah menguras kas, sehingga aset harus dijual lima kali untuk menutup kekurangan. Deposito dan emas kami hampir habis. Untungnya kas sekarang Rp252 juta, kira-kira sudah enam bulan pengeluaran, jadi tahun ini tidak ada pengeluaran besar dan alokasi rutin akan membangun lagi deposito dan emas. Bitcoin anjlok 73%, dan aku lega tidak pernah ikut. Lamaran Finance Manager gagal lagi, peringkat 14 dari 15. Rupanya aku belum siap untuk posisi itu, jadi waktu untuk skill dan jaringan sedikit kutambah, dan aku mencoba sekali lagi tanpa melepas Big 4. Dengan dua anak kecil yang bergantung padaku, aku mulai membeli asuransi swasta sebagai perlindungan. Pengeluaran ART memang besar, tapi itu yang menjaga stres kami tetap rendah dan kebahagiaan tinggi."
+  "journal": "I'm 30. We're now living in a new, roomier house, bought in cash with no debt, and the old house is rented out. Our wealth is Rp1.65 billion, and I feel our life is more than sufficient. But I repeated an old mistake: buying the house drained our cash, so assets had to be sold five times to cover the shortfall. Our time deposits and gold are almost gone. Fortunately our cash is now Rp252 million, roughly six months of spending, so this year there's no big expense and the routine allocation will rebuild deposits and gold. Bitcoin crashed 73%, and I'm relieved I never joined. My Finance Manager application failed again, ranking 14 out of 15. Apparently I'm not ready for that position, so I added a little time for skills and networking, and I'm trying one more time without leaving the Big 4. With two small children depending on me, I'm starting to buy private insurance as protection. The housekeeper (ART) expense is big, but it's what keeps our stress low and happiness high."
 }

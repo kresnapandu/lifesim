@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 8,
-    "sampingan": 15,
-    "jaringan": 10,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 8,
+    "side_work": 15,
+    "networking": 10,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1086", "L2031-1085", "L2031-1088"],
+  "career": {
+    "apply": [
+      "L2031-1086",
+      "L2031-1085",
+      "L2031-1088"
+    ],
     "resign": false,
-    "studi_lanjut": "ppg",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "teacher_cert",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku sudah lulus, walaupun IPK-ku cuma 3,04, dan sekarang pulang ke rumah orang tua. Hampir semua teman seangkatan juga masih menganggur karena ekonomi belum pulih. Kabar baiknya, aku pacaran dengan Sari. Dia baik dan sudah bekerja. Tapi aku belum mau menikah selama belum punya pekerjaan tetap, karena aku tidak mau memulai rumah tangga dalam keadaan bergantung. Langkah utamaku tahun ini ikut PPG. Gratis kalau lolos, dan sertifikat pendidik membuka jalan ke tunjangan profesi serta peluang PNS/PPPK yang jauh lebih baik. Sambil itu aku melamar CPNS guru, guru honorer di kotaku, dan guru yayasan di daerah, dan les privat kuperbanyak supaya tetap ada pemasukan. Biaya hidup di rumah murah, jadi aku menyumbang Rp500 ribu per bulan ke Ayah dan Ibu karena harga-harga naik gila-gilaan. Tabungan tetap disiplin: SBN berbunga tinggi, dan saham sedikit kutambah karena harganya sudah sangat jatuh."
+  "journal": "I've graduated, even though my GPA is only 3.04, and now I'm back at my parents' house. Almost all my batchmates are still unemployed too because the economy hasn't recovered. The good news is that I'm dating Sari. She's kind and already working. But I don't want to marry until I have a steady job, because I don't want to start a household while dependent. My main step this year is the teacher professional program (PPG). It's free if I pass, and the educator certificate opens the way to a professional allowance and much better civil servant (PNS/PPPK) opportunities. Meanwhile I'm applying for teacher positions in civil-service hiring (CPNS), as a contract teacher (honorer) in my city, and at foundation-run schools in the regions, and I'm taking on more private tutoring so there's still income. Living costs at home are cheap, so I give Rp500 thousand a month to Ayah and Ibu because prices are rising insanely. I'm still disciplined with savings: high-yield government bonds (SBN), and I added a little to stocks because prices have already fallen so far."
 }

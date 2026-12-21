@@ -1,67 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1066", "L2036-1061"],
+  "career": {
+    "apply": [
+      "L2036-1066",
+      "L2036-1061"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "center"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaranku ke Mid Associate tahun lalu gagal telak, peringkat 22 dari 23, tapi ternyata firma sendiri menaikkanku jadi Mid Associate dengan gaji Rp51,9 juta. Rasanya lucu dan sangat melegakan. IHSG naik 51% dan kekayaanku sekarang Rp622 juta. Di atas kertas besar, tapi kalau dihitung dengan rupiah 2027 nilainya sekitar Rp266 juta, jadi aku tidak mau jumawa. Tahun ini aku mencoba Legal Counsel in-house di Jakarta. Gajinya lebih tinggi, pesaingnya cuma sekitar sepuluh orang, dan jam kerjanya mungkin lebih manusiawi daripada law firm. Lamaran lateral Mid Associate kucoba juga. Gaya hidup tidak kuubah karena aku sudah nyaman dan bahagia. Emas turun dan porsinya kukurangi, sebagian kupindah ke deposito. Kiriman untuk Ayah dan Ibu kunaikkan ke Rp3 juta karena mereka makin tua. Semua teman sudah menikah dan punya rumah. Aku ingin lebih serius membuka hati, jadi waktu untuk bergaul kutambah. Soal rumah, aku mulai menghitung apartemen di pusat, tapi kutunggu sampai jelas akan menetap di mana dan dengan siapa."
+  "journal": "My application for Mid Associate last year failed completely, ranking 22 out of 23, but the firm itself promoted me to Mid Associate with a salary of Rp51.9 million. It feels funny and very relieving. The IHSG (Jakarta Composite Index) rose 51% and my wealth is now Rp622 million. On paper that's large, but in 2027 rupiah it's worth about Rp266 million, so I don't want to get cocky. This year I'm trying for in-house Legal Counsel in Jakarta. The pay is higher, there are only about ten competitors, and the hours may be more humane than at a law firm. I'm also trying a lateral Mid Associate application. I'm not changing my lifestyle because I'm already comfortable and happy. Gold fell so I cut its share, moving some into time deposits. I raised my remittance to Dad and Mom to Rp3 million because they're getting older. All my friends are already married and have houses. I want to open my heart more seriously, so I added time for socializing. As for a house, I'm starting to calculate a central-city apartment, but I'll wait until it's clear where I'll settle and with whom."
 }

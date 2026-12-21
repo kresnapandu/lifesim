@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 12,
-    "sampingan": 5,
-    "jaringan": 8,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 12,
+    "side_work": 5,
+    "networking": 8,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 55,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 55,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama selesai, dan IPK-ku cuma 2,82. Jujur aku kecewa pada diri sendiri. Untuk masuk KAP besar atau BUMN, IPK di bawah 3 bisa langsung tersaring, apalagi sekarang perusahaan sedang menahan rekrutmen dan AI mulai menggantikan pekerjaan administrasi junior. Jadi tahun ini aku menambah porsi waktu untuk kuliah. Bahasa Inggris sedikit kukurangi tapi tetap jalan, dan ikut organisasi sedikit kukurangi juga. Keuanganku ternyata lumayan: kekayaan naik ke Rp15 juta karena hidup hemat. Emasku naik 55%, tapi aku tidak mau ikut-ikutan mengejar harga yang sudah naik tinggi. Porsi emas untuk uang baru kuturunkan ke 20%, deposito kunaikkan, dan saham tetap sedikit. Aku tetap ngekos murah dan makan hemat. Rasanya cukup, dan aku bisa fokus belajar."
+  "journal": "The first year is over, and my GPA is only 2.82. Honestly I'm disappointed in myself. To get into a big public accounting firm (KAP) or a state-owned enterprise (BUMN), a GPA under 3 can be screened out immediately, especially now that companies are holding back on hiring and AI is starting to replace junior administrative work. So this year I'm increasing my share of time for classes. I'm cutting English slightly but keeping it going, and cutting organization activities slightly too. My finances turned out decent: wealth rose to Rp15 million thanks to frugal living. My gold rose 55%, but I don't want to chase a price that has already gone up so high. I'm lowering the gold share of new money to 20%, raising time deposits, and keeping stocks small. I'm still in a cheap boarding room (kos) and eating frugally. It feels enough, and I can focus on studying."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 6,
-    "sampingan": 10,
-    "jaringan": 7,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 6,
+    "side_work": 10,
+    "networking": 7,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya! Aku lolos PPPK dan sekarang resmi guru PPPK di kotaku sendiri dengan gaji Rp8,7 juta sebulan. Setelah dua tahun minder melihat teman-teman bekerja lebih dulu, rasanya seperti bisa bernapas lega. Sempat jadi honorer bergaji Rp2,6 juta juga, dan pengalaman itu membuatku menghargai posisi ini. Kekayaanku sudah Rp109 juta. Tahun ini aku tidak melamar ke mana-mana dulu, fokus mengajar dengan baik, mengasah keterampilan, dan menambah sedikit bahasa Inggris. Les privat kukurangi supaya tidak kelelahan. Aku tetap tinggal dengan orang tua karena itu paling hemat dan aku senang dekat mereka. Sebagai gantinya kiriman ke Ibu kunaikkan jadi Rp1 juta sebulan, karena sekarang aku mampu dan mereka sudah banyak berkorban. Aku juga mau sedikit menikmati hidup: hiburan agak lebih longgar dan sesekali liburan domestik. Karena penghasilan sudah tetap, porsi saham kunaikkan lagi dan tunai kukurangi. Dan jujur, aku mulai ingin membuka hati untuk mencari pasangan."
+  "journal": "Finally! I passed PPPK and am now officially a PPPK teacher in my own city with a salary of Rp8.7 million a month. After two years of feeling inferior seeing friends work before me, it feels like I can finally breathe. I was also once an honorary teacher paid Rp2.6 million, and that experience makes me value this position. My wealth is already Rp109 million. This year I'm not applying anywhere for now, focusing on teaching well, sharpening my skills, and adding a little English. I cut private tutoring so I don't get exhausted. I'm still living with my parents because it's the most frugal and I like being near them. In return, I raised my remittance to Mom to Rp1 million a month, because now I can afford it and they've sacrificed a lot. I also want to enjoy life a little: slightly looser entertainment and the occasional domestic vacation. Since my income is now steady, I raised the stock share again and cut cash. And honestly, I'm starting to want to open my heart to finding a partner."
 }

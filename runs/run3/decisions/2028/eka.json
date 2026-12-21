@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 15,
-    "sampingan": 5,
-    "jaringan": 12,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 15,
+    "side_work": 5,
+    "networking": 12,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 20,
-      "deposito": 50,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 20,
+      "deposit": 50,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,38. Lumayan, tapi aku tahu bisa lebih baik. Kabar baiknya, keuanganku malah naik ke Rp15,3 juta karena hidup hemat dan les privat kecil-kecilan. Emas naik 55%, tapi aku tidak mau ikut-ikutan memborong hanya karena harganya sudah melonjak. Alokasiku tetap sama dan disiplin. Yang bikin aku berpikir adalah berita soal AI yang memangkas posisi administrasi junior. Pekerjaan hukum yang cuma menyusun dokumen rutin bisa ikut terancam. Jadi tahun ini aku menambah waktu untuk belajar skill di luar kelas: riset hukum, menulis legal opinion, ikut debat dan peradilan semu. Aku juga menambah waktu jaringan lewat organisasi dan kenalan dengan kakak tingkat yang sudah magang. Bahasa Inggris tetap kugenjot. Waktu istirahat sedikit berkurang, tapi stresku masih rendah, jadi kurasa masih aman. Tahun depan aku sudah bisa magang, dan aku ingin siap."
+  "journal": "The first year of college is done with a GPA of 3.38. Decent, but I know I can do better. The good news is that my finances actually rose to Rp15.3 million because I live frugally and do small private tutoring. Gold rose 55%, but I don't want to buy it up just because the price has surged. My allocation stays the same and disciplined. What made me think was the news about AI cutting junior administrative positions. Legal work that only drafts routine documents could be threatened too. So this year I'm adding time to learn skills outside class: legal research, writing legal opinions, joining debate and moot court. I'm also adding networking time through organizations and meeting seniors who have already interned. I'm still pushing my English. Rest time is a little shorter, but my stress is still low, so I think it's still safe. Next year I can intern already, and I want to be ready."
 }

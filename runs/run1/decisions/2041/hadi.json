@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 2,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 2,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 0,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 0,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 30
+      "debt_repayment": 30
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang, dan aku sangat bersyukur. Kekayaan bersih kami sudah lewat Rp1,1 miliar, kebahagiaanku 93, dan stresku turun ke 20. Rupanya keputusan mengambil ART tahun lalu memang tepat. Anak sulung sudah lima tahun dan sebentar lagi masuk SD, si kecil dua tahun, dan keduanya sehat. Tahun ini tidak ada penipuan, karena aturan ketatku berjalan: semua lewat aplikasi resmi dan setiap tawaran kubicarakan dulu dengan Sari. Aku tidak mau mengubah banyak hal. Aku tetap guru PNS di kotaku dan tidak melamar ke mana pun, karena tidak ada lowongan yang lebih baik dari posisiku sekarang tanpa harus mengorbankan keluarga. Waktu belajar kunaikkan sedikit untuk persiapan naik ke Guru Ahli Madya, dan waktu keluarga juga sedikit kutambah. Dengan BI-Rate cuma 3,75%, deposito hampir tidak berguna, jadi porsinya kualihkan ke pelunasan KPR syariah 9%. Itu imbal hasil pasti yang jauh lebih tinggi. Emas turun 14% dan Bitcoin anjlok lagi, tapi aku tidak panik. Alokasi saham, SBN, dan emas tetap. Dana darurat tetap enam bulan."
+  "journal": "This year is calm, and I'm very grateful. Our net worth is now past Rp1.1 billion, my happiness is 93, and my stress is down to 20. It seems the decision to hire a housekeeper (ART) last year was right. Our eldest is five and about to start elementary school, the little one is two, and both are healthy. This year there were no scams, because my strict rule is working: everything goes through official apps and I talk over every offer with Sari first. I don't want to change much. I'm still a civil-servant (PNS) teacher in my city and I'm not applying anywhere, because there's no opening better than my current position without sacrificing family. I raised study time a little to prepare for promotion to Intermediate Expert Teacher (Guru Ahli Madya), and added a little family time too. With the BI rate only 3.75%, time deposits are almost useless, so I redirected their share to prepaying the 9% Islamic mortgage (KPR syariah). That's a guaranteed return that is far higher. Gold fell 14% and Bitcoin crashed again, but I'm not panicking. The allocation to stocks, government bonds (SBN), and gold stays. The emergency fund stays at six months."
 }

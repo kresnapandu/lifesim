@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 13,
-    "jaringan": 5,
-    "istirahat_keluarga": 24,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 13,
+    "networking": 5,
+    "rest_family": 24,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2046-1005"],
+  "career": {
+    "apply": [
+      "L2046-1005"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 45,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 45,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini hidupku retak. Aku dan Sari bercerai di bulan kesembilan, dan harta yang kami bangun bersama dibagi dua. Kekayaanku turun ke Rp2,17 miliar, tapi yang paling sakit bukan uangnya. Rumah yang dulu ramai kini terasa sepi, dan aku terus memikirkan anak-anak, yang sulung sebelas tahun dan adiknya delapan. Kebahagiaanku turun ke 80, stres naik. Aku tidak mau mengambil keputusan besar sambil terluka. Fokusku sekarang anak-anak: waktu untuk mereka kutambah, sementara sampingan dan belajar sedikit kukurangi. Aku belum mau mencari pasangan baru. Lamaran senior bank kemarin peringkat 2, nyaris lagi. Tahun ini aku hanya melamar senior startup Jakarta, karena posisi lain gajinya di bawah gajiku sekarang. Saham sekarang sekitar seperempat kekayaan dan baru turun 10%, jadi aku tidak menjual apa pun. Alokasi tetap. Aku tetap tinggal di rumah ini supaya anak-anak punya tempat yang mereka kenal. Kiriman ke ortu tetap Rp3 juta."
+  "journal": "This year my life cracked. Sari and I divorced in the ninth month, and the assets we built together were split in half. My wealth dropped to Rp2.17 billion, but the most painful part isn't the money. The once-lively house now feels empty, and I keep thinking about the children, the eldest eleven and the younger eight. My happiness fell to 80 and stress rose. I don't want to make big decisions while hurting. My focus now is the children: I added time for them, while slightly cutting side work and study. I don't want to look for a new partner yet. The senior bank application the other day ranked 2nd, close again. This year I'm only applying for senior at a Jakarta startup, because the other positions pay below my current salary. Stocks are now about a quarter of my wealth and have only fallen 10%, so I'm not selling anything. The allocation stays. I'm staying in this house so the children have a place they know. The remittance to my parents stays at Rp3 million."
 }

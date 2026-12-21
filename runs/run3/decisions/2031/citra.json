@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 10,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1017", "L2031-1040", "L2031-1035", "L2031-1036", "L2031-1037"],
+  "career": {
+    "apply": [
+      "L2031-1017",
+      "L2031-1040",
+      "L2031-1035",
+      "L2031-1036",
+      "L2031-1037"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 40,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 40,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku sudah lulus S1 dengan IPK 3,03. Tapi aku lulus tepat saat resesi, PHK di mana-mana, dan hampir semua teman seangkatanku juga menganggur. Magang dua kali ditolak, jadi aku pulang ke rumah orang tua. Rasanya campur aduk: malu, tapi juga bersyukur, karena biaya hidupku jadi cuma sekitar Rp1,7 juta. Tabunganku Rp30 juta cukup untuk bertahan lebih dari setahun. Aku melamar lima lowongan. Yang paling cocok dengan jurusanku kutaruh di depan: staf keuangan BUMN, analis PNS, dan management trainee BUMN. Saingannya memang banyak, jadi aku juga melamar dua posisi sales sebagai cadangan, karena pelamarnya sedikit dan pengalaman kerja apa pun lebih baik daripada nol. Sambil menunggu, aku belajar skill praktis seperti pajak dan software akuntansi, dan mencoba mencari kerja sampingan menjadi pembukuan UMKM supaya punya pengalaman dan portofolio. Dana darurat kunaikkan menjadi 6 bulan karena aku belum punya penghasilan."
+  "journal": "I've graduated with a bachelor's with a GPA of 3.03. But I graduated right in a recession, with layoffs (PHK) everywhere and almost all my batchmates unemployed too. Two internships were rejected, so I moved back to my parents' house. It feels mixed: ashamed, but also grateful, because my cost of living is now only about Rp1.7 million. My Rp30 million savings is enough to hold out for more than a year. I'm applying for five openings. The ones that best fit my major go first: finance staff at a state-owned company (BUMN), a civil servant (PNS) analyst, and a BUMN management trainee. There are many competitors, so I'm also applying for two sales positions as backups, because they have few applicants and any work experience is better than none. While waiting, I'm learning practical skills like tax and accounting software, and trying to find side work doing bookkeeping for small businesses (UMKM) to gain experience and a portfolio. I raised the emergency fund to 6 months because I have no income yet."
 }

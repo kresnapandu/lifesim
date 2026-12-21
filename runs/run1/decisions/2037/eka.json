@@ -1,69 +1,81 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1033"],
-    "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
-  },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pusat"
-  },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
-    "zakat": true,
-    "sedekah_persen": 1.0
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
-      "bitcoin": 0,
-      "pelunasan_utang": 0
-    },
-    "jual": {},
-    "beli": [
-      {"jenis": "apartemen", "tipe": "apartemen_studio", "kota": "jakarta", "zona": "pusat", "kondisi": "baru", "dp_persen": 30, "tenor": 15, "dihuni": true, "syariah": true}
+  "career": {
+    "apply": [
+      "L2037-1033"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
+  },
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "center"
+  },
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
+    "zakat": true,
+    "charity_percent": 1.0
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
+      "bitcoin": 0,
+      "debt_repayment": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {},
+    "buy": [
+      {
+        "kind": "apartment",
+        "type": "apartment_studio",
+        "city": "jakarta",
+        "zone": "center",
+        "condition": "new",
+        "down_payment_percent": 30,
+        "tenor": 15,
+        "occupy": true,
+        "sharia": true
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini resesi datang lagi. IHSG jatuh 31% dan PHK di mana-mana, bahkan Fajar sekarang menganggur. Kedua lamaranku gagal, tapi aku tetap aman di law firm dengan gaji Rp52,7 juta, dan kekayaanku tetap naik ke Rp781 juta karena aku banyak menabung dan SBN-ku kuat. Aku sangat bersyukur. Keputusan terbesar tahun ini: aku membeli apartemen studio di pusat Jakarta. Harganya turun 7% jadi Rp459 juta, sementara sewa kosku sudah Rp84 juta setahun, hampir seperlima harga apartemen itu. Setelah kuhitung, cicilan, perawatan, dan bunga yang hilang jauh lebih murah daripada terus menyewa. Kalau nanti menikah dan pindah, apartemen ini bisa disewakan. Aku memilih KPR syariah dengan margin tetap 9% supaya cicilannya pasti, karena aku tidak mau kaget saat bunga mengambang. DP 30% masih menyisakan SBN dan kas yang cukup, dan dana darurat kunaikkan ke 6 bulan karena situasi kerja sedang rawan. Saham sedang murah, jadi alokasinya tetap. Aku hanya mencoba satu lamaran lateral karena posisiku sekarang sudah baik."
+  "journal": "The recession has come again this year. The IHSG fell 31% and there are layoffs everywhere; even Fajar is now unemployed. Both of my applications failed, but I'm still safe at the law firm with a salary of Rp52.7 million, and my wealth still rose to Rp781 million because I saved a lot and my government bonds (SBN) are strong. I'm very grateful. The biggest decision this year: I bought a studio apartment in central Jakarta. The price dropped 7% to Rp459 million, while my boarding room (kos) rent is already Rp84 million a year, almost a fifth of the apartment's price. After calculating, the installments, maintenance, and lost interest are far cheaper than renting forever. If I later marry and move, this apartment can be rented out. I chose a sharia mortgage (KPR) with a fixed 9% margin so the installment is certain, because I don't want to be shocked by floating rates. The 30% down payment still leaves enough SBN and cash, and I raised my emergency fund to 6 months because the work situation is precarious. Stocks are cheap right now, so the allocation stays. I'm only trying one lateral application because my current position is already good."
 }

@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1038", "L2033-1046", "L2033-1040", "L2033-1024", "L2033-1058"],
+  "career": {
+    "apply": [
+      "L2033-1038",
+      "L2033-1046",
+      "L2033-1040",
+      "L2033-1024",
+      "L2033-1058"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya penantian itu berakhir. Awal tahun aku diterima sebagai Junior Associate di law firm kecil di Jakarta, dan aku lulus Ujian Profesi Advokat. Rasanya lega sekali, seperti beban setahun menganggur terangkat. Gajiku sekarang Rp6,5 juta, sementara biaya hidup hemat di Jakarta sekitar Rp5,7 juta, jadi sisanya tipis. Aku tetap di kos murah dan hidup sederhana. Kekayaanku naik ke Rp49,7 juta, sebagian karena emas naik 47%. Aku tidak mau mengejar emas, jadi porsinya kuturunkan dan SBN kunaikkan selagi BI-Rate 9,5%. Pekerjaan ini kupertahankan, karena setahun lagi pengalamanku cukup untuk diangkat jadi advokat. Tapi aku tetap melamar ke tempat yang lebih baik: law firm top-tier, jaksa, legal in-house Jakarta yang pelamarnya sedikit, pemeriksa BPK/DJP, dan startup. Kalau gagal pun aku tidak rugi. Jaringanku masih lemah, jadi waktu untuk itu kutambah. Sekarang aku sudah bergaji, jadi kiriman ke rumah kunaikkan lagi ke Rp500 ribu seperti dulu. Ibu dan Ayah sudah banyak bersabar denganku."
+  "journal": "The wait is finally over. At the start of the year I was accepted as Junior Associate at a small law firm in Jakarta, and I passed the Advocate Professional Exam. I feel so relieved, as if the weight of a year of unemployment has lifted. My salary is now Rp6.5 million, while frugal living in Jakarta costs about Rp5.7 million, so what's left is thin. I'm still in a cheap boarding room (kos) and living simply. My wealth rose to Rp49.7 million, partly because gold rose 47%. I don't want to chase gold, so I lowered its share and raised government bonds (SBN) while the BI rate is 9.5%. I'm keeping this job, because in one more year my experience is enough to be appointed an advocate. But I'm still applying to better places: top-tier law firms, prosecutor, in-house legal in Jakarta with few applicants, BPK/DJP examiner, and startups. If I fail, I lose nothing. My network is still weak, so I'm adding time for it. Now that I'm paid, I raised my remittance home again to Rp500 thousand like before. Mom and Dad have been very patient with me."
 }

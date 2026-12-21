@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1024", "L2033-1018", "L2033-1059"],
+  "career": {
+    "apply": [
+      "L2033-1024",
+      "L2033-1018",
+      "L2033-1059"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku bekerja! Bulan kelima tahun lalu aku diterima sebagai Staff Accountant di kotaku sendiri, dan sekarang gajiku Rp7,4 juta. Rasanya lega sekali setelah setahun menganggur dan minder. Kekayaanku sudah Rp116 juta, sebagian besar karena emas naik 47% dan aku masih tinggal hemat bersama orang tua. Karena sekarang aku punya penghasilan, kiriman untuk Ayah dan Ibu kunaikkan ke Rp500 ribu per bulan. Ini juga tanda terima kasihku. Tapi aku tidak mau berhenti di sini. Aku melamar Pemeriksa DJP/BPK di kotaku sebagai prioritas karena gajinya jauh lebih tinggi, stabil, dan aku tetap dekat keluarga. Big 4 di Jakarta kutaruh di urutan kedua karena pelamarnya sedikit dan jalurnya bagus untuk CPA, lalu analis PNS sebagai cadangan. Sampingan kukurangi supaya aku fokus bekerja dan belajar skill. Hiburan sedikit kunaikkan karena aku juga butuh bahagia. Emas sudah naik tinggi, jadi aku tidak mau mengejarnya. Uang baru lebih banyak kutaruh di SBN yang bunganya tinggi, dan saham sedikit kutambah karena harganya sedang turun."
+  "journal": "I'm finally working! In the fifth month of last year I was accepted as a Staff Accountant in my own city, and now my salary is Rp7.4 million. I feel so relieved after a year of unemployment and feeling inferior. My wealth is already Rp116 million, mostly because gold rose 47% and I'm still living frugally with my parents. Since I now have income, I raised the remittance to Ayah and Ibu to Rp500 thousand a month. It's also my thank-you. But I don't want to stop here. I'm applying for Examiner at the DJP/BPK in my city as the priority because the salary is far higher, stable, and I stay close to family. Big 4 in Jakarta is second because it has few applicants and a good path to the CPA, then a civil servant (PNS) analyst post as a backup. I cut side work so I can focus on work and skills. I slightly raised entertainment because I need to be happy too. Gold has already risen high, so I don't want to chase it. More of the new money goes into high-interest government bonds (SBN), and I slightly added to stocks because prices are falling."
 }

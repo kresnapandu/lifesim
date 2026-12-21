@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 17,
-    "jaringan": 10,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 17,
+    "networking": 10,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1066", "L2034-1065", "L2034-1068", "L2034-1063"],
+  "career": {
+    "apply": [
+      "L2034-1066",
+      "L2034-1065",
+      "L2034-1068",
+      "L2034-1063"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Semua lamaranku tahun lalu gagal, dan peringkatnya bahkan lebih buruk dari sebelumnya. Rasanya menampar, tapi pesannya jelas: portofolioku yang cuma 26 tidak cukup untuk bersaing. Di sisi lain kekayaanku naik ke Rp220 juta dan gajiku Rp6,1 juta. Banyak teman malah kehilangan pekerjaan, jadi aku bersyukur masih punya kerja. Rupiah sekarang hampir Rp60 ribu per dolar, jadi klien luar negeri sangat berharga. Waktu sampingan dan bahasa Inggris kutambah supaya aku mengerjakan proyek dengan klien global yang bisa menjadi isi portofolio sekaligus pemasukan dolar. Aku tetap melamar dengan fokus ke kota yang realistis: Graphic Designer (+AI) di daerahku sebagai prioritas, lalu kota menengah, UI/UX kota menengah, dan Junior Designer Jakarta. Yoga masih belum bekerja, jadi aku belum mau menikah. Aku sayang dia, tapi pernikahan butuh fondasi yang stabil dari kami berdua. Keuangan tetap hemat dan disiplin, dengan SBN sebagai andalan selagi BI-Rate hampir 10%."
+  "journal": "All my applications last year failed, and my rankings were even worse than before. It was a slap, but the message is clear: my portfolio score of only 26 isn't enough to compete. On the other hand my wealth rose to Rp220 million and my salary is Rp6.1 million. Many friends actually lost their jobs, so I'm grateful to still have work. The rupiah is now almost Rp60 thousand per dollar, so overseas clients are very valuable. I added side-work and English time so I work on projects with global clients that can fill my portfolio and bring in dollar income at once. I'm still applying, focusing on realistic cities: Graphic Designer (+AI) in my area as the priority, then a mid-sized city, UI/UX in a mid-sized city, and Junior Designer in Jakarta. Yoga still isn't working, so I don't want to marry yet. I love him, but marriage needs a stable foundation from both of us. Finances stay frugal and disciplined, with government bonds (SBN) as the mainstay while the BI rate is almost 10%."
 }

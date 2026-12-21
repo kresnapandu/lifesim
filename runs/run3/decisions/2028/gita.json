@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 12,
-    "jaringan": 10,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 12,
+    "networking": 10,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 55,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 55,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah berjalan lumayan. IPK-ku 3,02, belum istimewa tapi aman. Skill desainku naik, tapi portofolioku masih hampir kosong. Berita paling menakutkan tahun ini soal AI generatif: banyak perusahaan memangkas posisi desainer junior, padahal itu jalurku nanti. Aku tidak mau panik pindah jurusan, tapi aku juga tidak boleh santai. Kesimpulanku, desainer yang cuma bisa mengerjakan hal teknis akan tergeser. Yang masih dicari adalah yang paham konsep, bisa memakai AI sebagai alat, dan punya portofolio nyata. Jadi waktu belajar skill dan proyek sampingan kutambah. Aku mau mengerjakan proyek desain sungguhan untuk UMKM dan organisasi kampus supaya portofolio terisi. Waktu kuliah sedikit kukurangi, tapi IPK tetap kujaga. Keuanganku sehat, tabungan malah naik, jadi gaya hidup hemat kupertahankan. Emas sudah naik 55%, aku tidak mau ikut-ikutan mengejar, jadi porsi emas untuk uang baru kukurangi dan deposito kutambah."
+  "journal": "The first year of college went fairly well. My GPA is 3.02, nothing special but safe. My design skills improved, but my portfolio is still almost empty. The scariest news this year is about generative AI: many companies are cutting junior designer positions, which is exactly my path later. I don't want to panic and switch majors, but I can't relax either. My conclusion: designers who can only do technical work will be displaced. Those still in demand understand concepts, can use AI as a tool, and have a real portfolio. So I added skill-study and side-project time. I want to do real design projects for small businesses (UMKM) and campus organizations so my portfolio fills up. I cut study time a little, but I'm still protecting my GPA. My finances are healthy, savings actually rose, so I'm keeping my frugal lifestyle. Gold has already risen 55%, I don't want to chase it, so I cut the gold share of new money and added time deposits."
 }

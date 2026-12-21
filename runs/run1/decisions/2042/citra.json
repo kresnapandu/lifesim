@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1037"],
+  "career": {
+    "apply": [
+      "L2042-1037"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 15
+      "debt_repayment": 15
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini ada dua pukulan. IHSG jatuh 47%, dan aku tertipu investasi bodong sampai rugi Rp62,8 juta. Yang kedua itu paling menyakitkan, karena aku akuntan dan seharusnya tahu bahwa imbal hasil yang terlalu bagus pasti ada apa-apanya. Mulai sekarang aturanku tegas: uang hanya masuk ke instrumen resmi yang kupahami, yaitu deposito, SBN, saham, dan emas. Untung tahun lalu aku sempat mengambil untung saham. Kekayaan kami tetap naik sedikit ke Rp2,48 miliar. Saham sekarang tinggal sekitar 29% dari aset keuangan. Aku sudah tiga kali melihat pasar jatuh lalu pulih, jadi aku tidak menjual. Porsi saham dari tabungan baru justru kunaikkan ke 35% untuk membeli selagi harganya murah, sedangkan porsi deposito dan emas kukurangi. Pelunasan KPR FLPP tetap jalan. Lamaran Finance Manager kemarin hampir berhasil, aku peringkat 3 dari 14, jadi aku melamar lagi. Stresku sedikit naik, tapi kebahagiaan masih tinggi, dan anak-anak sehat. Gaya hidup tidak kuubah."
+  "journal": "This year brought two blows. The IHSG (Jakarta Composite Index) fell 47%, and I fell for a fake investment scheme and lost Rp62.8 million. The second one hurts the most, because I'm an accountant and should have known that a return that's too good must have something wrong with it. From now on my rule is firm: money goes only into official instruments I understand, namely time deposits, government bonds (SBN), stocks, and gold. Luckily I took profits on stocks last year. Our wealth still rose slightly to Rp2.48 billion. Stocks are now only about 29% of our financial assets. I've seen the market fall and then recover three times, so I'm not selling. In fact I raised the stock share of new savings to 35% to buy while prices are cheap, while cutting the time deposit and gold shares. Prepayment of the FLPP mortgage (KPR) continues. My Finance Manager application last time nearly succeeded, I ranked 3rd out of 14, so I'm applying again. My stress is up a little, but happiness is still high, and the kids are healthy. I haven't changed my lifestyle."
 }

@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 11,
-    "bahasa_inggris": 8,
-    "sampingan": 13,
-    "jaringan": 10,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 11,
+    "english": 8,
+    "side_work": 13,
+    "networking": 10,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2044-1007", "L2044-1015", "L2044-1011"],
+  "career": {
+    "apply": [
+      "L2044-1007",
+      "L2044-1015",
+      "L2044-1011"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 55,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 55,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 35. Lamaran Senior Engineer bank Jakarta lagi-lagi berhenti di peringkat dua, kali ini dari sebelas. Remote Engineer peringkat tiga dari sembilan belas, lumayan untuk pasar global. Gajiku sekarang Rp33,9 jt dan kekayaanku hampir Rp2,95 miliar, jadi sebenarnya aku tidak kekurangan apa-apa. Pasar tenang: IHSG naik 3%, emas turun sedikit, Bitcoin anjlok 76% dan aku lega tidak pernah ikut. Saham sekitar 44% dari hartaku, masih nyaman, jadi alokasi tidak kuubah. KPR FLPP 5% tetap kubiarkan berjalan karena SBN memberi hasil setara dan lebih likuid. Tahun ini aku mencoba lagi: Senior bank Jakarta yang pesaingnya dua belas, Remote Engineer Jakarta yang kini punya dua kursi, dan Senior startup sebagai tembakan jauh. Kalau gagal, aku tetap betah di sini. Semua temanku sudah berkeluarga, dan Gita pun kini menikah. Waktu kerja kukurangi sedikit untuk istirahat dan bertemu orang, karena di umur 35 aku sadar yang kurang dari hidupku bukan uang, tapi seseorang untuk berbagi."
+  "journal": "I'm 35. My Senior Engineer application at a Jakarta bank once again stopped at 2nd place, this time out of eleven. Remote Engineer 3rd out of nineteen, not bad for the global market. My salary is now Rp33.9 mn and my wealth is almost Rp2.95 billion, so actually I lack nothing. The market is calm: the IHSG (Jakarta Composite Index) rose 3%, gold fell slightly, Bitcoin crashed 76% and I'm relieved I never joined. Stocks are about 44% of my assets, still comfortable, so I'm not changing the allocation. I'm letting the 5% FLPP mortgage (KPR) keep running because government bonds (SBN) give an equivalent return and are more liquid. This year I'm trying again: Senior at a Jakarta bank with twelve competitors, Remote Engineer in Jakarta that now has two seats, and Senior at a startup as a long shot. If it fails, I'm still happy here. All my friends already have families, and even Gita is now married. I cut my working time a little for rest and meeting people, because at 35 I realize what's missing from my life isn't money, but someone to share it with."
 }

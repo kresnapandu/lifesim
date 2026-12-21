@@ -1,67 +1,67 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 13,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 13,
+    "english": 4,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun menikah dengan Rani, dan ini tahun paling bahagia dalam hidupku. Resepsi sederhana kemarin terasa pas: hangat dan tidak memberatkan. Pengeluaran rumah tangga memang naik hampir dua kali lipat, tapi penghasilan kami berdua cukup, dan kekayaan kami hampir Rp1 miliar. Teman-teman seangkatan sudah banyak yang punya anak. Aku dan Rani sepakat mulai mencoba punya anak tahun ini. Karena itu perlindungan kesehatan keluarga kutingkatkan: BPJS naik ke kelas 2 dan aku ambil asuransi swasta untuk persiapan persalinan dan risiko lain. Waktu untuk keluarga kutambah. Karierku tetap di PNS PU yang stabil dan dekat rumah. Remote engineer gajinya menggiurkan, tapi pelamarnya 53 dan portofolioku masih nol. BI-Rate turun ke 5,75%, jadi porsi deposito sedikit kukurangi dan saham kunaikkan, karena IHSG sedang turun. Emas yang anjlok 24% tidak kujual. KPR 5% tetap tidak dipercepat, dan rumah FLPP ini masih cukup untuk kami."
+  "journal": "A year married to Rani, and this is the happiest year of my life. The simple reception the other day felt just right: warm and not burdensome. Household spending did rise almost twofold, but our combined income is enough, and our wealth is almost Rp1 billion. Many batchmates already have children. Rani and I agreed to start trying for a child this year. Because of that I improved the family's health protection: BPJS health insurance up to class 2 and I took private insurance to prepare for delivery and other risks. I added family time. My career stays at the stable Public Works civil servant (PNS) post, near home. The remote engineer pay is tempting, but there are 53 applicants and my portfolio is still zero. The BI rate fell to 5.75%, so I slightly cut the time deposit share and raised stocks, because the IHSG (Jakarta Composite Index) is falling. I'm not selling the gold that plunged 24%. I'm still not accelerating the 5% mortgage (KPR), and this FLPP house is still enough for us."
 }

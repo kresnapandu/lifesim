@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 28,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 28,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.5
+    "charity_percent": 2.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 5,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 5,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 20
+      "debt_repayment": 20
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi lagi. PDB minus 4,2 persen, IHSG jatuh 34 persen, dan PHK besar terjadi di mana-mana. Tapi di rumah kami semuanya tenang. Gajiku naik ke Rp36 juta, Sari tetap bekerja, dan anak-anak sehat. Yang sulung sudah 13 tahun dan masuk SMP, adiknya 10. Kekayaan kami masih sekitar Rp1,17 miliar. Di saat seperti ini aku makin bersyukur memilih jalur PNS sejak awal: aman dan pasti untuk keluarga. Jadi aku tidak melamar ke mana pun. Saham sedang murah, jadi porsi alokasi saham kunaikkan sedikit ke 35 persen dan SBN kuturunkan ke 30 persen. Aku tetap membeli saat orang lain panik, seperti tahun 2043 dan 2047. Bitcoin jatuh lagi, dan aku tetap tidak menyentuhnya. Dana darurat 6 bulan tetap kujaga, karena kas kami sudah cukup. Pelunasan KPR tetap 20 persen supaya kami bebas utang sebelum anak-anak kuliah. Kiriman untuk orang tua tetap Rp1 juta, sedekah tetap 2,5 persen. Hidup tetap hemat, dan waktu untuk keluarga tetap yang utama."
+  "journal": "Recession again. GDP is down 4.2 percent, the IHSG (Jakarta Composite Index) fell 34 percent, and big layoffs are happening everywhere. But at our house everything is calm. My salary rose to Rp36 million, Sari is still working, and the kids are healthy. The eldest is 13 and starting junior high, the younger 10. Our wealth is still around Rp1.17 billion. In times like this I'm even more grateful I chose the civil servant (PNS) path from the start: safe and certain for the family. So I'm not applying anywhere. Stocks are cheap, so I raised the stock share in the allocation slightly to 35 percent and cut government bonds (SBN) to 30 percent. I keep buying when others panic, as in 2043 and 2047. Bitcoin fell again, and I still don't touch it. I'm keeping the 6-month emergency fund, since our cash is already enough. Mortgage (KPR) prepayment stays at 20 percent so we're debt-free before the kids go to college. The remittance to my parents stays at Rp1 million, charity stays at 2.5 percent. Life stays frugal, and family time stays first."
 }

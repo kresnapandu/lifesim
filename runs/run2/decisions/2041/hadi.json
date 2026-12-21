@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 6,
-    "jaringan": 5,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 6,
+    "networking": 5,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 25},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 25
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir dengan selamat di awal tahun, dan rumah kecil kami sekarang ramai sekali. Lestari dan aku sepakat dua anak sudah cukup, jadi kami berhenti mencoba. Kekayaan kami melonjak ke Rp797 juta, terutama karena IHSG naik 78%. Saham sekarang hampir separuh kekayaan, padahal rencanaku hanya seperempat. Aku belajar dari tahun-tahun jatuh dulu: kenaikan setinggi ini bisa berbalik. Jadi aku menjual seperempat saham untuk mengunci sebagian keuntungan dan memindahkannya ke SBN dan deposito, dan porsi saham di tabungan baru kuturunkan. Bitcoin anjlok 75%, sekali lagi aku bersyukur tidak ikut. Aku sudah PNS, jadi tidak ada yang perlu dilamar. Waktu keluarga kutambah karena ada bayi, dan les sore sedikit kukurangi. Rumah FLPP memang mulai sempit untuk empat orang, tapi bunganya tetap 5% dan dekat orang tua, jadi pindah rumah kupikirkan nanti saat anak-anak lebih besar. Kiriman Rp1 juta ke Ibu tetap jalan, itu janjiku."
+  "journal": "Our second child was born safely at the start of the year, and our small house is now very lively. Lestari and I agreed two children are enough, so we've stopped trying. Our wealth jumped to Rp797 million, mainly because the IHSG (Jakarta Composite Index) rose 78%. Stocks are now almost half of our wealth, when my plan was only a quarter. I learned from the years of falling markets: a rise this high can reverse. So I sold a quarter of my stocks to lock in part of the gains and moved them into government bonds (SBN) and time deposits, and lowered the stock share of new savings. Bitcoin plunged 75%, and once again I'm grateful I didn't join in. I'm already a civil servant (PNS), so there's nothing to apply for. I added family time because there's a baby, and slightly cut evening tutoring. The FLPP house is getting small for four people, but the interest is fixed at 5% and it's close to my parents, so I'll think about moving later when the children are older. The Rp1 million remittance to Ibu continues, that's my promise."
 }

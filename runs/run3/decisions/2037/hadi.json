@@ -1,70 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 4,
-    "sampingan": 3,
-    "jaringan": 6,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 4,
+    "side_work": 3,
+    "networking": 6,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "ppg",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "teacher_cert",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {
-      "saham": 20
+    "sell": {
+      "stocks": 20
     },
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku tertipu investasi bodong dan rugi Rp46,6 juta. Rasanya malu dan marah pada diri sendiri, karena aku selalu bangga hidup hati-hati. Pelajarannya jelas: tidak ada imbal hasil tinggi yang pasti, dan aku hanya akan menaruh uang di bank, SBN, reksa dana, dan saham lewat sekuritas resmi. Aku juga sudah cerita ke Nadia supaya kami saling mengingatkan. Untungnya kekayaan kami tetap naik ke Rp375 juta, terutama karena IHSG naik 56%. Justru karena saham naik setinggi itu, porsinya sekarang terlalu besar, jadi kujual 20% dan kupindahkan ke SBN yang bunganya masih tinggi. Aku tidak mau ikut Bitcoin meski naik dua kali lipat. Karier tetap di jalur PNS karena aman dan pasti untuk keluarga, dan PPG kucoba lagi demi tunjangan profesi. Anak kami sekarang 2 tahun, jadi waktu keluarga tetap besar dan gaya hidup tetap hemat dengan liburan domestik sesekali."
+  "journal": "This year I fell for a fake investment scheme and lost Rp46.6 million. I feel ashamed and angry at myself, because I was always proud of living carefully. The lesson is clear: no high return is certain, and I'll only put money in banks, government bonds (SBN), mutual funds, and stocks through official brokers. I've also told Nadia so we remind each other. Fortunately our wealth still rose to Rp375 million, mainly because the IHSG (Jakarta Composite Index) rose 56%. Precisely because stocks rose so high, their share is now too big, so I sold 20% and moved it to SBN, whose interest is still high. I don't want to join Bitcoin even though it doubled. My career stays on the civil servant (PNS) track because it's safe and certain for the family, and I'm trying PPG (teacher professional education) again for the professional allowance. Our child is now 2, so family time stays large and lifestyle stays frugal with an occasional domestic vacation."
 }

@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 7,
-    "sampingan": 15,
-    "jaringan": 5,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 7,
+    "side_work": 15,
+    "networking": 5,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1068"],
+  "career": {
+    "apply": [
+      "L2032-1068"
+    ],
     "resign": false,
-    "studi_lanjut": "ppg",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "teacher_cert",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun yang penuh kejutan. Aku gagal PPG, dan itu cukup menyakitkan. Tapi bulan kelima aku diterima jadi guru di sekolah yayasan di Jakarta, sementara banyak teman masih menganggur. Lalu aku bertemu Nadia. Dia baik, pekerja keras, dan membuatku lebih bahagia. Tapi jujur, gajiku Rp4,4 juta, sementara hidup hemat di Jakarta saja Rp5,3 juta sebulan. Aku belum pantas mengajak menikah sekarang. Aku mau punya pijakan dulu, jadi pernikahan kutunda dulu sambil hubungan kami tumbuh. Tahun ini aku mencoba PPG lagi, karena sertifikat pendidik adalah kunci tunjangan profesi. Aku juga melamar posisi guru yayasan lain yang rentang gajinya lebih tinggi, dan menambah jam les privat karena les di Jakarta dibayar lumayan. Investasi tetap tidak kusentuh, dan kiriman kecil untuk orang tua tetap jalan."
+  "journal": "A year full of surprises. I failed the teacher professional education (PPG), and that was quite painful. But in the fifth month I was accepted as a teacher at a foundation school in Jakarta, while many friends are still unemployed. Then I met Nadia. She's kind, hardworking, and makes me happier. But honestly, my salary is Rp4.4 million, while frugal living in Jakarta alone is Rp5.3 million a month. I'm not yet fit to propose marriage. I want a foothold first, so I'm postponing marriage while our relationship grows. This year I'm trying PPG again, because the educator certificate is the key to professional allowances. I'm also applying for another foundation-school teacher position with a higher salary range, and adding private tutoring hours because tutoring in Jakarta pays decently. I'm not touching my investments, and the small remittance to my parents continues."
 }

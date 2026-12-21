@@ -1,70 +1,82 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 10,
-    "bahasa_inggris": 2,
-    "sampingan": 12,
-    "jaringan": 14,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 10,
+    "english": 2,
+    "side_work": 12,
+    "networking": 14,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"deposito": 400000000},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 100, "tenor": 0, "dihuni": true, "syariah": false}
+    "sell": {
+      "deposit": 400000000
+    },
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_small",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 100,
+        "tenor": 0,
+        "occupy": true,
+        "sharia": false
+      }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1600000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1600000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini rasanya semua kepingan hidupku jatuh di tempat yang pas. Aku diterima sebagai Art Director di kota menengah, peringkat satu, dan gajiku sekarang Rp26,8 jt. Anak kedua kami lahir sehat, dan Rizky akhirnya bekerja lagi dengan gaji Rp30,5 jt. Kami juga lebih dekat dengan orang tuaku yang sudah pensiun. Kekayaan kami hampir Rp1,8 miliar. Selama di Jakarta aku selalu menolak membeli rumah karena hitungannya tidak masuk akal. Di sini lain ceritanya. Rumah kecil di pinggiran harganya Rp468 jt, sementara bunga deposito cuma sekitar 4%. Membeli tunai hampir setara biaya sewa, dan anak-anak butuh rumah yang tetap. Jadi tahun ini kami membeli rumah kecil baru secara tunai, tanpa KPR, dengan sebagian deposito. Dua anak sudah cukup, jadi kami berhenti mencoba punya anak. Aku tidak melamar ke mana-mana karena posisi ini sudah sesuai harapanku. Waktu untuk keluarga dan membangun jaringan di kota baru kutambah. Dana darurat kembali 6 bulan, dan porsi saham untuk uang baru sedikit kunaikkan."
+  "journal": "This year it feels like all the pieces of my life fell into place. I was accepted as an Art Director in a mid-sized city, ranked first, and my salary is now Rp26.8 million. Our second child was born healthy, and Rizky is finally working again with a salary of Rp30.5 million. We're also closer to my retired parents. Our wealth is almost Rp1.8 billion. While in Jakarta I always refused to buy a house because the math didn't work. Here it's a different story. A small house on the outskirts costs Rp468 million, while time deposit interest is only about 4%. Buying with cash costs roughly the same as renting, and the children need a permanent home. So this year we bought a small new house with cash, no mortgage (KPR), using part of our time deposits. Two children are enough, so we've stopped trying for more. I'm not applying anywhere because this position already meets my hopes. I added time for family and for building a network in the new city. The emergency fund is back to 6 months, and I slightly raised the stock share of new money."
 }

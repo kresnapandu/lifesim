@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1034", "L2035-1028"],
+  "career": {
+    "apply": [
+      "L2035-1034",
+      "L2035-1028"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus CPA! Rasanya kerja keras dua tahun terbayar. Kekayaan kami sudah Rp613 juta, saham naik 28%, dan emas naik 32%. Sertifikat CPA membuka pintu baru. Ada lowongan Finance Manager di Jakarta dengan gaji Rp65–155 juta, lebih dari dua kali gajiku di DJP. Aku melamar posisi itu dan Senior Associate Big 4 Jakarta. Kalau tidak diterima, aku tetap tenang karena posisiku di PNS aman. Keluar dari PNS memang berisiko, tapi dengan tabungan besar, gaji Rizky, dan cicilan rumah yang kecil, aku sanggup menanggungnya. Tahun ini kami juga mulai mencoba punya anak. Umurku 26 dan keuangan sudah siap. BPJS kelas 1 sudah aktif. Aku sedikit menaikkan kualitas makan, sedekah, dan kiriman untuk orang tua. Bunga turun ke 9%, jadi porsi saham kunaikkan sedikit karena horizonku masih panjang."
+  "journal": "I passed the CPA! It feels like two years of hard work paid off. Our wealth is already Rp613 million, stocks rose 28%, and gold rose 32%. The CPA certificate opens new doors. There's a Finance Manager opening in Jakarta with a salary of Rp65–155 million, more than double my pay at the DJP. I'm applying for that position and for Senior Associate at a Big 4 firm in Jakarta. If I'm not accepted, I'll still be calm because my civil servant (PNS) position is secure. Leaving the civil service is risky, but with large savings, Rizky's salary, and a small house installment, I can bear it. This year we're also starting to try for a child. I'm 26 and our finances are ready. BPJS class 1 health insurance is already active. I'm slightly upgrading the quality of my food, charity giving, and remittances to my parents. Rates fell to 9%, so I'm raising my stock share a little because my horizon is still long."
 }

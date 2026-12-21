@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 20,
-      "deposito": 55,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 20,
+      "deposit": 55,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku resmi jadi mahasiswa DKV di Jogja. Senang, tapi juga deg-degan. Berita ekonomi lagi suram: IHSG anjlok, rupiah terlemah, banyak PHK. Aku sadar Ayah dan Ibu pasti ikut tertekan, jadi aku tidak mau menambah beban. Uang saku Rp2,5 juta hampir pas dengan biaya hidup hemat Rp2,6 juta, jadi aku tetap di kos murah pinggiran, makan hemat, naik transport umum. Kekurangan kecil ditutup dari tabungan Rp10 juta, yang sebagian besar tetap kusimpan sebagai dana darurat di deposito. Sedikit kutaruh di saham karena harganya sedang jatuh, tapi jumlahnya kecil supaya aku tidak panik kalau turun lagi. Tahun pertama ini fokusku jelas: kuliah sungguh-sungguh, latihan skill desain di luar kelas, mulai bangun portofolio, perbaiki bahasa Inggris, dan kenalan dengan teman serta kakak tingkat. Sesekali ambil proyek kecil desain kalau ada. Aku ingin pondasi yang kuat dulu sebelum memikirkan hal lain."
+  "journal": "I'm finally an official Visual Communication Design (VCD) student in Jogja. Happy, but nervous too. The economic news is grim: the IHSG (Jakarta Composite Index) has crashed, the rupiah is at its weakest, and there are lots of layoffs (PHK). I realize Ayah and Ibu must be under pressure too, so I don't want to add to their burden. My Rp2.5 million allowance almost covers my frugal cost of living of Rp2.6 million, so I'm staying in a cheap boarding room (kos) on the outskirts, eating frugally, and taking public transport. The small shortfall is covered from my Rp10 million savings, most of which I'm keeping as an emergency fund in a time deposit. I'm putting a little into stocks because prices are falling, but only a small amount so I won't panic if they drop again. My focus this first year is clear: study seriously, practice design skills outside class, start building a portfolio, improve my English, and get to know friends and seniors. Once in a while I'll take on a small design project if one comes up. I want a strong foundation before thinking about anything else."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir dengan selamat di awal tahun, dan rumah kecil kami sekarang ramai sekali. Kebahagiaanku 87, stres cuma 9, dan kekayaan bersih kami menembus Rp601 juta, sebagian karena IHSG naik 41%. Gajiku sekarang Rp23,5 juta dan Rizky Rp12,7 juta. Dua anak sudah cukup bagi kami, jadi kami berhenti mencoba punya anak lagi. Aku ingin fokus membesarkan mereka dengan baik dan menyiapkan biaya sekolah. Lowongan Legal Counsel bergaji besar muncul lagi, tapi jawabanku tetap sama: kejaksaan memberi kepastian yang dibutuhkan keluarga dengan dua balita. Rumah subsidi memang mulai sempit. Tapi rumah kecil di Jakarta harganya Rp756 juta, dan cicilan FLPP Rp1,3 juta dengan bunga tetap 5% terlalu berharga untuk dilepas sekarang. Mungkin nanti, saat anak-anak lebih besar. Pengeluaran rutin Rp277 juta masih jauh di bawah pemasukan, jadi gaya hidup hemat kupertahankan. Alokasi investasi tetap disiplin, dan aku tidak mengejar saham yang sedang naik. Kiriman Rp1,5 juta untuk Ayah dan Ibu tetap jalan."
+  "journal": "Our second child was born safely at the start of the year, and our small house is now very lively. My happiness is 87, stress is only 9, and our net worth broke through Rp601 million, partly because the IHSG (Jakarta Composite Index) rose 41%. My salary is now Rp23.5 million and Rizky's is Rp12.7 million. Two children are enough for us, so we've stopped trying for more. I want to focus on raising them well and preparing school costs. A high-paying Legal Counsel opening appeared again, but my answer is still the same: the prosecutor's office gives the certainty a family with two toddlers needs. The subsidized house is getting cramped. But a small house in Jakarta costs Rp756 million, and an FLPP installment of Rp1.3 million at a fixed 5% interest is too valuable to give up now. Maybe later, when the children are older. Routine spending of Rp277 million is still far below income, so I'm keeping the frugal lifestyle. The investment allocation stays disciplined, and I'm not chasing the stocks that are rising. The Rp1.5 million remittance for Ayah and Ibu continues."
 }

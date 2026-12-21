@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 12,
-    "sampingan": 5,
-    "jaringan": 13,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 12,
+    "side_work": 5,
+    "networking": 13,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah lewat dengan cukup baik. IPK-ku 3,41, lumayan, tapi kalau mau bersaing masuk firma hukum besar atau dapat beasiswa, aku masih harus naik. Ternyata hidup hemat di kos murah bisa kujalani tanpa terlalu tertekan, dan malah ada sisa uang sekitar Rp4–5 juta, jadi kekayaanku sekarang Rp14,4 juta. Pasar saham turun lagi 36%. Saham kecilku ikut merugi, tapi jumlahnya kecil dan aku tidak panik. Justru karena harganya murah, aku tetap menyisihkan 20% untuk saham. Emas naik dan rupiah makin lemah, jadi porsi emas dan SBN kutambah sedikit sebagai pelindung. Tahun kedua ini aku mau lebih aktif di organisasi dan komunitas debat hukum supaya jaringan dan portofolioku tumbuh menjelang magang di tahun ketiga. Bahasa Inggris tetap kulatih. Pola hidup tidak kuubah karena nyaman dan aman."
+  "journal": "My first year of college went fairly well. My GPA is 3.41, decent, but to compete for a big law firm or win a scholarship, I still need to go up. It turns out I can live frugally in a cheap boarding room (kos) without too much pressure, and there's even about Rp4–5 million left over, so my wealth is now Rp14.4 million. The stock market fell another 36%. My small stocks lost too, but the amount is small and I'm not panicking. Precisely because prices are cheap, I'm still setting aside 20% for stocks. Gold rose and the rupiah is weakening further, so I added a little to gold and government bonds (SBN) as protection. This second year I want to be more active in organizations and the legal debate community so my network and portfolio grow ahead of the internship in third year. I'm still practicing my English. I'm not changing my lifestyle because it's comfortable and safe."
 }

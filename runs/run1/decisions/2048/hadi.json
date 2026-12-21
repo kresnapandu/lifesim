@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 2,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 2,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 0,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 0,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 39, dan kekayaan bersih kami sudah lewat Rp2 miliar. Waktu masih anak kos di Jogja dengan tabungan Rp10 juta, angka ini tidak pernah terbayang. IHSG jatuh lagi 34%, dan saham kami menyusut ke Rp390 juta. Tapi emas naik 13%, SBN terus tumbuh, dan aku sudah berkali-kali melihat pasar jatuh lalu pulih. Karena itu aku tidak menjual dan tetap mencicil dengan alokasi yang sama. Dengan BI-Rate 6,25%, SBN 40% juga makin menarik. Kebahagiaanku 98, kesehatanku prima, dan anak-anak sudah dua belas dan sembilan tahun. Ayah dan Ibu tercukupi dengan kiriman Rp4 juta sebulan. Aku tidak akan mengubah apa pun. Aku tetap guru PNS di kotaku, waktu untuk keluarga tetap dijaga, dana darurat tetap enam bulan, dan aturan anti-penipuanku tetap berlaku. Kalau melihat ke belakang, kuncinya sederhana: PPG, sabar mengejar status PNS, rumah dengan bunga tetap, hidup hemat tapi tidak pelit, dan tidak pernah panik di pasar."
+  "journal": "I'm 39, and our net worth has passed Rp2 billion. When I was a boarding-room (kos) kid in Jogja with Rp10 million in savings, this number was unimaginable. The IHSG (Jakarta Composite Index) fell another 34%, and our stocks shrank to Rp390 million. But gold rose 13%, government bonds (SBN) keep growing, and I've watched the market fall and recover many times. So I'm not selling and keep buying in installments at the same allocation. With the BI rate at 6.25%, the 40% in SBN is getting more attractive too. My happiness is 98, my health is excellent, and the kids are twelve and nine. Dad and Mom are well provided for with Rp4 million a month. I won't change anything. I'm still a civil servant (PNS) teacher in my city, family time stays protected, the emergency fund stays at six months, and my anti-scam rule still applies. Looking back, the key is simple: teacher professional education (PPG), patience in pursuing civil servant status, a house with a fixed interest rate, living frugally but not stingily, and never panicking in the market."
 }

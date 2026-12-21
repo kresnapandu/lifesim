@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 10,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 6,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 10,
+    "english": 10,
+    "side_work": 5,
+    "networking": 6,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 20,
-      "deposito": 40,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 20,
+      "deposit": 40,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku resmi jadi mahasiswa Kedokteran di Jogja. Senang, tapi juga deg-degan. Beritanya suram: IHSG anjlok, rupiah melemah, banyak orang kena PHK. Ayah kerja di swasta, jadi aku nggak mau jadi beban tambahan. Uang saku Rp2,5 juta hampir pas dengan biaya hidup hemat Rp2,6 juta, jadi aku tetap di kos murah, makan hemat, dan naik transport umum. Kekurangannya akan kututup pelan-pelan dengan les privat sesekali untuk anak SMA, tapi kuliah tetap prioritas utama. Fondasi anatomi dan fisiologi itu penting buat seterusnya. Aku juga mau rutin latihan bahasa Inggris karena jurnal kedokteran semuanya berbahasa Inggris. Tabungan Rp10 juta kusimpan sebagian besar sebagai dana darurat. Sisanya kubagi ke deposito, emas, dan sedikit reksa dana saham. Harga saham sedang jatuh dan jangka waktuku masih panjang, jadi menurutku ini saat yang wajar untuk mulai mencicil. Aku tetap pulang kampung saat libur karena keluarga penting buatku, dan tidur cukup supaya nggak burnout di tahun pertama."
+  "journal": "I'm finally an official Medicine student in Jogja. I'm happy, but nervous too. The news is grim: the IHSG (Jakarta Composite Index) has crashed, the rupiah is weakening, and lots of people are being laid off. Dad works in the private sector, so I don't want to be an extra burden. My Rp2.5 million allowance almost covers my frugal living costs of Rp2.6 million, so I'm staying in a cheap boarding room (kos), eating cheaply, and taking public transport. I'll cover the small shortfall bit by bit with occasional private tutoring for high school kids, but classes remain my top priority. The foundations of anatomy and physiology matter for everything that comes after. I also want to practice my English regularly because all the medical journals are in English. Most of my Rp10 million savings I'm keeping as an emergency fund. The rest I'm splitting between time deposits, gold, and a little in equity mutual funds. Stock prices are falling and my time horizon is still long, so I think this is a reasonable time to start buying in installments. I'll still go home during breaks because family matters to me, and I'll get enough sleep so I don't burn out in the first year."
 }

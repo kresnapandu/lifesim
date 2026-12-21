@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 8,
-    "jaringan": 5,
-    "istirahat_keluarga": 17,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 8,
+    "networking": 5,
+    "rest_family": 17,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 2
+    "charity_percent": 2
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Alhamdulillah, akhirnya aku jadi guru PNS di kotaku sendiri, peringkat satu dari 34 pelamar. Setelah gagal tiga kali, rasanya seperti mimpi. Ayah dan Ibu menangis waktu kuberi kabar. Gajiku sekarang Rp14,6 juta dan ada pensiun di ujung jalan. Lestari juga mulai bekerja dengan gaji Rp8,6 juta, jadi keluarga kami jauh lebih lega. Kekayaan kami sudah Rp510 juta dan liburan domestik tahun lalu sangat menyenangkan. Tahun ini tidak ada yang perlu dilamar lagi, aku mau fokus jadi guru yang baik dan naik pangkat pelan-pelan. Karena anak kami sudah tiga tahun, dua penghasilan, dan tabungan kuat, Lestari dan aku sepakat mulai mencoba anak kedua. Les sore sedikit kukurangi supaya ada lebih banyak waktu di rumah. Sedekah kunaikkan jadi 2% sebagai rasa syukur. Rumah FLPP dengan bunga tetap 5% tetap kami pertahankan, investasi tetap aman dan resmi, dan kiriman Rp1 juta untuk Ibu tetap jalan."
+  "journal": "Thank God, I finally became a civil servant (PNS) teacher in my own city, ranked first out of 34 applicants. After failing three times, it feels like a dream. Dad and Mom cried when I told them. My salary is now Rp14.6 million and there's a pension at the end of the road. Lestari has also started working with a salary of Rp8.6 million, so our family is much more at ease. Our wealth is already Rp510 million and last year's domestic vacation was wonderful. This year there's nothing left to apply for, I want to focus on being a good teacher and moving up slowly. Because our child is already three, we have two incomes and strong savings, Lestari and I agreed to start trying for a second child. I cut evening tutoring a little so there's more time at home. I raised charity giving to 2% as gratitude. We're keeping the FLPP house with its fixed 5% interest, investments stay safe and official, and the Rp1 million remittance to Mom continues."
 }

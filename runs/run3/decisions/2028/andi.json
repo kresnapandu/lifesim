@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 7,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 8,
+    "networking": 7,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 40,
-      "sbn": 10,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 40,
+      "bonds": 10,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama berjalan lumayan. IPK 3,5, skill naik, dan kekayaanku sekarang Rp15,3 juta. Emas melonjak 55%, untung kecil buatku. Tapi berita yang paling bikin aku kepikiran adalah gelombang AI generatif. Banyak perusahaan memangkas posisi junior, dan rekrutmen ditahan. Kalau aku lulus cuma dengan IPK bagus tanpa bukti kerja nyata, aku bisa tersingkir. Portofolioku masih hampir nol. Jadi tahun ini porsi kuliah sedikit kukurangi (IPK cukup dijaga), lalu waktu belajar skill mandiri kunaikkan, terutama yang sulit digantikan AI: sistem, backend, dan cara memakai AI dengan baik. Waktu sampingan juga kutambah untuk proyek kecil dan freelance supaya ada portofolio. Bahasa Inggris tetap jalan. Gaya hidup tetap hemat karena masih ada sisa dari uang saku. Strategi investasi tidak kuubah. Aku tidak mau mengejar emas yang sudah naik tinggi, cukup rutin dan seimbang saja."
+  "journal": "The first year went fairly well. GPA 3.5, skills improved, and my wealth is now Rp15.3 million. Gold surged 55%, a small profit for me. But the news that has me thinking the most is the wave of generative AI. Many companies are cutting junior positions, and hiring is being held back. If I graduate with only a good GPA and no proof of real work, I could be pushed out. My portfolio is still almost zero. So this year I cut my study share a little (the GPA only needs maintaining), then raised independent skill-study time, especially for things AI can't easily replace: systems, backend, and using AI well. I also added side-work time for small projects and freelance so there's a portfolio. English study continues. Lifestyle stays frugal because there's still some left from my allowance. I haven't changed my investment strategy. I don't want to chase gold that has already risen a lot, just stay routine and balanced."
 }

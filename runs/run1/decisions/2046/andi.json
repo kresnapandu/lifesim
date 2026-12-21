@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2046-1005", "L2046-1007"],
+  "career": {
+    "apply": [
+      "L2046-1005",
+      "L2046-1007"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 7500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 7500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi datang lagi. PDB minus 3,8%, IHSG jatuh 33%, dan gelombang PHK besar terjadi di mana-mana. Fajar, temanku sendiri, sekarang menganggur. Aku masih bekerja sebagai Senior Engineer dan kebahagiaanku naik ke 84, tapi aku belum lupa rasanya kena PHK dua tahun lalu. Karena itu dana darurat kunaikkan lagi ke dua belas bulan, dan kas serta deposito kami cukup untuk itu. Saham tidak kujual. Sudah tiga kali aku melihat pasar jatuh lalu pulih, jadi porsi uang baru untuk saham malah kunaikkan selagi harganya murah. Emas sudah naik, jadi porsinya kukurangi. Rumah kami kebanjiran lagi. Biayanya memang kecil, tapi ini sudah kedua kalinya. Aku tidak mau membeli rumah baru di tengah resesi dan ancaman PHK, jadi keputusan pindah kutunda sampai ekonomi lebih jelas. Gaya hidup dan kiriman untuk ayah-ibu tetap, karena surplus kami masih sekitar Rp300 juta. Aku mencoba melamar Senior di korporat dan startup Jakarta yang gajinya lebih tinggi. Kalau gagal, aku tetap di sini. Anak kedua belum datang, dan kami tetap mencoba."
+  "journal": "Recession has come again. GDP is down 3.8%, the IHSG (Jakarta Composite Index) fell 33%, and a big wave of layoffs is happening everywhere. Fajar, my own friend, is now unemployed. I'm still working as a Senior Engineer and my happiness rose to 84, but I haven't forgotten how it felt to be laid off two years ago. So I raised the emergency fund again to twelve months, and our cash and time deposits are enough for it. I'm not selling stocks. I've seen the market fall and recover three times, so I actually raised the share of new money going to stocks while prices are cheap. Gold has risen, so I cut its share. Our house flooded again. The cost is small, but this is the second time. I don't want to buy a new house in the middle of a recession and layoff threat, so I postponed the decision to move until the economy is clearer. Lifestyle and the remittance to Dad and Mom stay the same, because our surplus is still about Rp300 million. I'm trying to apply for Senior positions at corporates and startups in Jakarta with higher pay. If it fails, I'll stay here. The second child hasn't come, and we keep trying."
 }

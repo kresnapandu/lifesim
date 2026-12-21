@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 4,
-    "jaringan": 6,
-    "istirahat_keluarga": 33,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 4,
+    "networking": 6,
+    "rest_family": 33,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 40,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 40,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 20
+      "debt_repayment": 20
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi datang lagi. PDB minus 4,2%, IHSG jatuh 34%, dan PHK besar di mana-mana. Ini mengingatkanku pada tahun aku lulus dan menganggur dua tahun. Bedanya, sekarang aku PNS Ahli Madya dengan gaji Rp31,3 juta, Nadia masih bekerja, dan kekayaan kami tetap Rp1,82 miliar. Tahun lalu kami surplus hampir Rp270 juta, dan sisa KPR tinggal Rp30,6 juta, jadi sebentar lagi rumah ini sepenuhnya milik kami. Porsi saham turun ke sekitar 23%. Sesuai prinsipku sejak 2027, saat saham jatuh aku membeli, bukan menjual, jadi porsi saham untuk uang baru kunaikkan ke 40%. Sisanya ke SBN yang bunganya masih 6%, dan 20% untuk menuntaskan KPR. Dana darurat enam bulan tetap kujaga, karena di resesi seperti ini pekerjaan Nadia bisa hilang lagi. Aku tidak melamar ke mana pun. Lowongan manajer sales itu menggiurkan, tapi ketenangan dan stres serendah ini jauh lebih berharga. Tahun depan aku berumur 40. Waktu untuk keluarga kutambah, kiriman untuk Ayah dan Ibu tetap, dan liburan domestik bersama anak-anak tetap jalan."
+  "journal": "The recession has come again. GDP is down 4.2%, the IHSG (Jakarta Composite Index) fell 34%, and there are big layoffs (PHK) everywhere. It reminds me of the year I graduated and was unemployed for two years. The difference is that now I'm a civil servant (PNS) Intermediate Expert (Ahli Madya) with a salary of Rp31.3 million, Nadia is still working, and our wealth stays at Rp1.82 billion. Last year we ran a surplus of almost Rp270 million, and the remaining mortgage (KPR) is only Rp30.6 million, so soon this house will be fully ours. The stock share fell to about 23%. According to my principle since 2027, when stocks fall I buy rather than sell, so I raised the stock share of new money to 40%. The rest goes to government bonds (SBN), whose interest is still 6%, and 20% to finish off the KPR. I'm keeping the six-month emergency fund, because in a recession like this Nadia's job could vanish again. I'm not applying anywhere. That sales manager opening is tempting, but calm and stress this low are far more valuable. Next year I turn 40. I'm adding family time, the remittance to Ayah and Ibu stays, and domestic vacations with the children continue."
 }

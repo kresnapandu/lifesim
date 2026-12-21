@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 14,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 14,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 14,
+    "english": 7,
+    "side_work": 0,
+    "networking": 14,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1063", "L2042-1069", "L2042-1066", "L2042-1070"],
+  "career": {
+    "apply": [
+      "L2042-1063",
+      "L2042-1069",
+      "L2042-1066",
+      "L2042-1070"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 25
+      "debt_repayment": 25
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaanku sekarang hampir Rp2 miliar, dan sisa KPR tinggal Rp37 juta. Menjual sebagian saham tahun lalu terasa tepat: IHSG hanya naik 9%, sedangkan emas naik 26%. Tahun ini KPR akan lunas dari alokasi pelunasan sebelum bunganya berubah jadi mengambang. Porsi saham sekarang sekitar sepertiga dan emas sudah cukup besar, jadi uang baru kuarahkan lebih banyak ke SBN dan saham, dan emas kukurangi. Soal karier, aku lagi-lagi peringkat 2 untuk Mid Associate law firm top, dan peringkat 2 untuk Legal Officer Jakarta. Rasanya tinggal selangkah. Jadi aku coba lagi: Mid Associate, Legal Counsel Jakarta, Legal Officer Jakarta yang gajinya bisa sampai Rp40 juta, dan Legal Counsel daerah sebagai percobaan. Legal Officer di kota asal kulewati karena gajinya jauh di bawahku. Kebahagiaanku naik ke 75. Untuk pertama kalinya aku mau liburan ke Asia Tenggara. Aku sudah bekerja keras sebelas tahun, dan biayanya kecil dibanding tabunganku. Aku masih lajang dan tetap terbuka bertemu orang yang cocok."
+  "journal": "My wealth is now almost Rp2 billion, and the remaining mortgage (KPR) is only Rp37 million. Selling some stocks last year felt right: the IHSG (Jakarta Composite Index) rose only 9%, while gold rose 26%. This year the mortgage will be paid off from the prepayment allocation before its rate turns floating. Stocks are now about a third and gold is already quite large, so I'm directing new money more to government bonds (SBN) and stocks, and cutting gold. On my career, I again ranked 2nd for Mid Associate at a top law firm, and 2nd for Legal Officer in Jakarta. It feels like just one step away. So I'm trying again: Mid Associate, Legal Counsel in Jakarta, Legal Officer in Jakarta with a salary up to Rp40 million, and regional Legal Counsel as a trial. I skipped Legal Officer in my hometown because its pay is far below mine. My happiness rose to 75. For the first time I want to vacation in Southeast Asia. I've worked hard for eleven years, and the cost is small compared to my savings. I'm still single and still open to meeting someone suitable."
 }

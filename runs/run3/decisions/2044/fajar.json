@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 5,
-    "jaringan": 7,
-    "istirahat_keluarga": 31,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 5,
+    "networking": 7,
+    "rest_family": 31,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2
+    "charity_percent": 2
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku naik jabatan jadi Analis Ahli Madya dengan gaji Rp27,1 juta. Lamaran ke DJP gagal lagi, tapi tidak apa-apa: posisi itu sekarang malah di bawah jabatanku, jadi aku berhenti mengejarnya. Nadia bekerja, arus kas kami akhirnya surplus lagi, dan liburan domestik kemarin membuat anak-anak sangat senang. IHSG naik 40%, membuktikan bahwa membeli saat jatuh tahun lalu memang benar. Sekarang saham sudah sekitar 41% dari kekayaan, jadi seperti biasa 15% kujual. Alokasi uang baru kukembalikan ke pola seimbang yang lebih berat ke SBN dan deposito. Rumah subsidi kami mulai terasa sempit untuk dua anak yang tumbuh, dan banjir dua tahun lalu masih kuingat. Tapi cicilannya Rp1,2 juta dengan bunga 5% tetap, terlalu murah untuk dilepas terburu-buru. Tahun ini aku dan Nadia akan menghitung dengan tenang pilihan rumah kecil di zona pusat, lalu memutuskannya tahun depan. Kiriman untuk orang tua tetap, dan sedekah kunaikkan ke 2% sebagai syukur."
+  "journal": "This year I was promoted to Intermediate Expert Analyst (Analis Ahli Madya) with a salary of Rp27.1 million. My application to the DJP (tax office) failed again, but that's okay: that position is now actually below my rank, so I stopped chasing it. Nadia works, our cash flow is finally in surplus again, and last year's domestic vacation made the kids very happy. The IHSG (Jakarta Composite Index) rose 40%, proving that buying when it fell last year was right. Stocks are now about 41% of our wealth, so as usual I sold 15%. I returned the new money allocation to the balanced pattern, heavier on government bonds (SBN) and time deposits. Our subsidized house is starting to feel cramped for two growing kids, and I still remember the flood two years ago. But the installment is Rp1.2 million at a fixed 5% interest, too cheap to let go in a hurry. This year Nadia and I will calmly work out the option of a small house in the central zone, then decide next year. The remittance for my parents stays, and I raised charity to 2% as gratitude."
 }

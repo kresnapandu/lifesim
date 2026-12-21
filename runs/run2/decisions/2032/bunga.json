@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 63,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 3,
-    "jaringan": 7,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 63,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 3,
+    "networking": 7,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama koas lewat. Melelahkan, tapi skill klinisku terasa jauh lebih matang. Kabar di grup alumni berubah: hampir semua teman sudah bekerja, Citra bahkan sudah jadi PNS di Jakarta, dan hanya Hadi yang masih mencari kerja. Kadang aku iri melihat mereka sudah punya gaji sendiri, sementara aku masih hidup dari uang saku dan les kecil-kecilan. Tapi aku ingat, jalurku memang lebih panjang. Tahun ini kuncinya menyelesaikan stase, lalu ujian kompetensi dan internsip. Keuanganku impas: tabungan bertahan di sekitar Rp25 jt, dan itu cukup. Aku tetap hemat dan tidak mengubah investasi. Waktu belajar mandiri sedikit kutambah untuk persiapan UKMPPD. Internsip nanti kupilih di Jawa supaya tidak jauh dari keluarga. Satu hal yang kusadari: kebahagiaanku pelan-pelan turun, dan hidupku isinya hanya rumah sakit dan kos. Mungkin sudah saatnya membuka hati kalau bertemu orang yang cocok."
+  "journal": "The first year of clinical rotation (koas) is over. Exhausting, but my clinical skills feel much more mature. The news in the alumni group has changed: almost all my friends are working, Citra is even already a civil servant (PNS) in Jakarta, and only Hadi is still looking for work. Sometimes I'm envious seeing them with their own salaries, while I still live on an allowance and small tutoring jobs. But I remind myself my path is longer. This year the key is finishing the rotations, then the competency exam and the internship. My finances are break-even: savings held at around Rp25 million, and that's enough. I'm staying frugal and not changing my investments. I slightly added self-study time to prepare for the national medical competency exam (UKMPPD). I'll choose my internship in Java so I'm not far from family. One thing I've noticed: my happiness is slowly falling, and my life is only the hospital and my boarding room (kos). Maybe it's time to open my heart if I meet someone compatible."
 }

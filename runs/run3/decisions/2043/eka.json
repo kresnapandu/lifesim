@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": {"rumah_id": 1, "biaya": 75000000}
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": {
+      "house_id": 1,
+      "cost": 75000000
+    }
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku naik jabatan jadi Jaksa Madya, dan gajiku melonjak ke Rp35,9 juta. Rasanya semua kesabaran memilih kejaksaan terbayar. Kekayaan bersih kami sekarang Rp744 juta, kebahagiaanku 87, stres cuma 7. Anak-anak sudah 4 dan 2 tahun, dan rumah subsidi kami mulai terasa sesak. Aku sempat menghitung pindah ke rumah kecil seharga Rp806 juta. Tapi itu berarti melepas KPR FLPP berbunga tetap 5% dan mengambil KPR yang nanti mengambang sekitar 11%. Jadi aku memilih jalan tengah: merenovasi rumah sendiri sekitar Rp75 juta untuk menambah ruang bagi anak-anak, dibayar tunai tanpa utang baru. IHSG jatuh 28%, dan aku tidak panik. Justru porsi saham di alokasi sisa kunaikkan sedikit ke 20% selagi harganya murah, karena horizonku masih panjang. Bitcoin naik tiga kali lipat, tapi aku tetap tidak menyentuhnya. Gaya hidup tetap hemat. Ayah dan Ibu makin tua, jadi kiriman untuk mereka kunaikkan jadi Rp2 juta."
+  "journal": "This year I was promoted to Intermediate Prosecutor (Jaksa Madya), and my salary jumped to Rp35.9 million. It feels like all the patience of choosing the prosecutor's office has paid off. Our net worth is now Rp744 million, my happiness is 87, stress just 7. The children are 4 and 2, and our subsidized house is starting to feel cramped. I did calculate moving to a small house for Rp806 million. But that would mean giving up the FLPP mortgage (KPR) with its fixed 5% interest and taking a mortgage that would later float at around 11%. So I chose a middle path: renovating our own house for about Rp75 million to add space for the children, paid in cash with no new debt. The IHSG (Jakarta Composite Index) fell 28%, and I'm not panicking. Actually I raised the stock share of the leftover allocation a little to 20% while prices are cheap, because my horizon is still long. Bitcoin tripled, but I still didn't touch it. Lifestyle stays frugal. Dad and Mom are getting older, so I raised their remittance to Rp2 million."
 }

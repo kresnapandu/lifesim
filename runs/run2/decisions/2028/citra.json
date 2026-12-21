@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 15,
-    "bahasa_inggris": 12,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 15,
+    "english": 12,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,42. Cukup bagus, tapi aku tahu masih bisa lebih baik. Hidup hemat ternyata tidak terlalu berat. Tabunganku malah naik jadi Rp14,5 juta karena uang dari orang tua dan sedikit kerja sampingan. Saham turun lagi 36%. Rasanya sakit melihat porsi kecilku ikut menyusut, tapi jumlahnya kecil dan aku memang menganggapnya sebagai bahan belajar jangka panjang, jadi tidak kujual. Emas naik 10%, lumayan sebagai penyeimbang. Dengan BI-Rate 6%, aku mulai menaruh sebagian sisa uang di SBN supaya imbalnya lebih pasti daripada deposito. Tahun ini aku mau sedikit lebih aktif ikut organisasi atau himpunan supaya jaringanku tumbuh, karena tahun depan aku sudah boleh magang dan relasi pasti membantu. Belajar Excel, akuntansi, dan bahasa Inggris tetap jalan. Aku tetap tinggal di kos murah, karena perusahaan sedang menahan rekrutmen dan masa depan masih belum pasti."
+  "journal": "The first year of college is done with a GPA of 3.42. Quite good, but I know I can do better. Frugal living turned out not to be too hard. My savings actually rose to Rp14.5 million because of money from my parents and a bit of side work. Stocks fell another 36%. It hurts to see my small share shrink too, but the amount is small and I see it as long-term learning material anyway, so I didn't sell. Gold rose 10%, a decent counterweight. With the BI rate at 6%, I'm starting to put part of my leftover money in government bonds (SBN) so the returns are more certain than time deposits. This year I want to be a bit more active in organizations or the student association so my network grows, because next year I'm allowed to intern and connections will surely help. Learning Excel, accounting, and English continues. I'm staying in a cheap boarding room (kos), because companies are holding back on hiring and the future is still uncertain."
 }

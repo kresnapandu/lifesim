@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 8,
-    "bahasa_inggris": 2,
-    "sampingan": 2,
-    "jaringan": 7,
-    "istirahat_keluarga": 29,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 8,
+    "english": 2,
+    "side_work": 2,
+    "networking": 7,
+    "rest_family": 29,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 5,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 5,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 35. Tahun ini tenang: gajiku naik jadi Rp17 juta, stresku turun ke 14, kebahagiaanku 79, dan anak-anak sekarang sepuluh dan tujuh tahun, sehat dan sudah terbiasa bolak-balik antara aku dan ibunya. Kekayaanku naik ke Rp855 juta. Yang sedikit mengganjal, nilai rumahku tercatat jauh di bawah harga beli, tapi rumah itu untuk ditinggali, bukan dijual, jadi aku tidak ambil pusing. Lowongan Sales Manager dengan gaji dua sampai tiga kali lipat memang menggoda, tapi portofolioku hampir nol, dulu aku kalah telak di level itu, dan aku pernah merasakan PHK. Untuk anak-anak, gaji PNS yang pasti lebih berharga daripada angka besar yang rapuh. Jadi aku tetap di sini dan terus belajar supaya naik ke Ahli Madya. Uang kuatur hampir sama; porsi tunai baru sedikit kugeser ke reksa dana pendapatan tetap karena kas sudah cukup. Aku masih membuka hati, pelan-pelan, tanpa memaksa."
+  "journal": "I'm 35. This year is calm: my salary rose to Rp17 million, my stress dropped to 14, my happiness is 79, and the kids are now ten and seven, healthy and used to going back and forth between me and their mother. My wealth rose to Rp855 million. What nags a bit is that my house's recorded value is far below its purchase price, but that house is for living in, not selling, so I'm not bothered. A Sales Manager opening with two to three times the pay is tempting, but my portfolio is almost zero, I once lost badly at that level, and I've experienced a layoff. For the kids, a certain civil servant (PNS) salary is worth more than a big, fragile number. So I'm staying here and keep studying to move up to Intermediate Expert (Ahli Madya). I'm arranging my money almost the same; I shifted a little of the new cash share to fixed-income mutual funds because cash is already enough. I'm still opening my heart, slowly, without forcing it."
 }

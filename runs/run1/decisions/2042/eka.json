@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 17,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 17,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1067"],
+  "career": {
+    "apply": [
+      "L2042-1067"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 60,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 60,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 5000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 5000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "KPR apartemen kami akhirnya lunas. Aku dan Arif sekarang bebas utang, dan rasanya sangat melegakan. IHSG justru jatuh 47%, jadi nilai sahamku tergerus ratusan juta. Untungnya kekayaan bersih kami tetap naik ke Rp3,68 miliar karena tabungan dari gaji besar. Aku tidak panik. Pengalaman 2027 dan 2037 mengajariku bahwa pasar yang jatuh biasanya kesempatan, apalagi horizon kami masih panjang. Porsi pelunasan utang yang kini tidak terpakai kualihkan ke saham, yang sedang murah, dan sebagian ke SBN supaya tetap ada bantalan aman. Dana darurat tetap 6 bulan, karena Fajar kembali menganggur dan aku tahu nasib bisa berbalik. Ada satu lowongan Legal Counsel in-house di Jakarta yang gajinya bisa melebihi gajiku sekarang, dengan jam kerja yang mungkin lebih manusiawi, jadi aku mencoba melamar. Kalau gagal pun tidak apa-apa. Kami belum dikaruniai anak, kadang itu membuatku dan Arif sedih, tapi kami tetap berusaha dan saling menguatkan."
+  "journal": "Our apartment mortgage (KPR) is finally paid off. Arif and I are now debt-free, and it's a huge relief. The IHSG (Jakarta Composite Index) actually fell 47%, so the value of my stocks eroded by hundreds of millions. Fortunately our net worth still rose to Rp3.68 billion thanks to savings from big salaries. I'm not panicking. The experience of 2027 and 2037 taught me that a falling market is usually an opportunity, especially since our horizon is still long. I'm redirecting the debt prepayment share that's now unused into stocks, which are cheap, and partly into government bonds (SBN) so there's still a safe cushion. The emergency fund stays at 6 months, because Fajar is unemployed again and I know fortune can reverse. There's an in-house Legal Counsel opening in Jakarta whose pay could exceed my current salary, with possibly more humane hours, so I'm trying to apply. It's fine if I fail. We haven't been blessed with children yet, which sometimes makes Arif and me sad, but we keep trying and strengthening each other."
 }

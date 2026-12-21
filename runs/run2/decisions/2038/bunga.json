@@ -1,71 +1,86 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1021", "L2038-1023"],
-    "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
-  },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
-  },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
-    "zakat": true,
-    "sedekah_persen": 1.0
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
-      "bitcoin": 0,
-      "pelunasan_utang": 10
-    },
-    "jual": {"deposito": 70},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_kecil", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 20, "tenor": 20, "dihuni": true, "syariah": true}
+  "career": {
+    "apply": [
+      "L2038-1021",
+      "L2038-1023"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
+  },
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "room_ac",
+    "zone": "suburb"
+  },
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
+    "zakat": true,
+    "charity_percent": 1.0
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
+      "bitcoin": 0,
+      "debt_repayment": 10
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {
+      "deposit": 70
+    },
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_small",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 20,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": true
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tiga kali gagal PPDS jalur RS. Anehnya, kali ini aku tidak hancur. Aku sudah berjanji pada diriku sendiri bahwa ini percobaan terakhir di jalur itu, dan aku mau menepatinya. Jalur universitas tetap tidak masuk akal buatku. Hidupku sebenarnya sudah baik: gaji Rp12,8 jt, kekayaan Rp347 jt, sehat, stres rendah, dan ada Rizky. Dia sekarang sudah bekerja dan aku makin yakin padanya, tapi kami baru setahun bersama, jadi aku ingin mengenalnya lebih dalam dulu. Kalau semuanya baik, tahun depan kami menikah sederhana. Sesuai janjiku tahun lalu, aku membeli rumah kecil di pinggiran kota ini dengan DP 20% dan KPR syariah. Marginnya tetap, jadi aku tidak perlu waswas kalau bunga naik. Cicilannya masih aman untuk gajiku, dan aku tetap dekat ayah ibu. Sebagian deposito kucairkan untuk DP, dan dana darurat enam bulan tetap terjaga. Aku melamar lagi Dokter Umum Senior di kota ini dan dokter puskesmas PNS. Tahun lalu aku cuma peringkat 4, jadi waktu untuk jaringan kutambah. Kiriman untuk ayah ibu tetap jalan."
+  "journal": "Three failures at the hospital-track specialist residency (PPDS). Strangely, this time I'm not crushed. I promised myself this would be my last attempt on that track, and I intend to keep it. The university track still doesn't make sense for me. My life is actually already good: a salary of Rp12.8 million, wealth of Rp347 million, good health, low stress, and Rizky. He's working now and I'm more sure of him, but we've only been together a year, so I want to get to know him better first. If all goes well, next year we marry simply. As I promised last year, I bought a small house on the outskirts of this city with a 20% down payment and a sharia mortgage (KPR). The margin is fixed, so I don't need to worry if rates rise. The installment is still safe for my salary, and I stay close to my parents. I cashed out part of my time deposit for the down payment, and the six-month emergency fund is intact. I'm applying again for Senior General Practitioner in this city and civil servant (PNS) community health center (puskesmas) doctor. Last year I ranked only 4th, so I added networking time. The remittance to my parents continues."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku naik jabatan jadi Manager di Big 4, dan gajiku sekarang Rp102 juta. Rasanya lega, karena keluarga kami masih bergantung pada satu gaji. Di sisi lain ekonomi resesi, IHSG jatuh 33%, PHK besar di mana-mana, dan Fajar menganggur lagi. Untung tahun lalu aku sempat mengambil untung saham Rp150 juta, jadi kekayaan kami hanya turun sedikit ke Rp3,59 miliar, dan emas naik 19% sebagai penyeimbang. Seperti 2037, aku tidak melamar ke mana pun tahun ini, termasuk lowongan Finance Manager Jakarta. Pindah kantor di tengah resesi saat baru naik jabatan terlalu berisiko, karena orang baru biasanya yang pertama dipangkas. Jam kerja utama sedikit kutambah supaya kinerjaku di level baru aman. Saham tidak kujual. Porsinya sekarang sekitar 35% aset keuangan, jadi seperti 2042, saham dari tabungan baru kunaikkan ke 35% untuk membeli selagi murah. Dana darurat tetap enam bulan, dan gaya hidup tidak kuubah."
+  "journal": "I was promoted to Manager at Big 4, and my salary is now Rp102 million. It's a relief, because our family still depends on one salary. On the other hand the economy is in recession, the IHSG (Jakarta Composite Index) fell 33%, there are big layoffs everywhere, and Fajar is unemployed again. Luckily last year I took Rp150 million of stock profits, so our wealth only dipped slightly to Rp3.59 billion, and gold rose 19% as a counterweight. Like 2037, I'm not applying anywhere this year, including the Finance Manager opening in Jakarta. Changing offices during a recession right after a promotion is too risky, because newcomers are usually the first to be cut. I'm raising my main working hours slightly to keep my performance safe at the new level. I'm not selling stocks. Their share is now around 35% of financial assets, so like 2042, I'm raising stocks from new savings to 35% to buy while cheap. The emergency fund stays at six months, and I'm not changing our lifestyle."
 }

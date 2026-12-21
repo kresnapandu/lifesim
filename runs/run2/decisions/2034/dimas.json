@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama tinggal di rumah sendiri. Ternyata biaya hidup mandiri hampir dua kali lipat: makan, listrik, dan air semua kutanggung sendiri, dan sekali aku harus menjual aset untuk menutup kas. Tapi rasanya puas punya rumah dengan cicilan cuma Rp1,1 juta dan bunga tetap 5%. Kekayaanku naik ke Rp358 juta walau emas turun 13% dan IHSG datar. Kabar terbaik tahun ini: aku bertemu Dewi, dan aku bahagia. Pertanyaan menikah sudah datang, tapi kami baru kenal kurang dari setahun, dan Dewi belum bekerja. Kalau menikah, aku akan menanggung dua orang dengan satu gaji. Aku ingin mengenalnya lebih dalam dulu, bicara soal rencana keuangan, anak, dan apakah dia ingin bekerja. Jadi tahun ini aku belum menikah. Kalau hubungan kami tetap baik, tahun depan aku siap menikah secara sederhana. Waktu jaringan kukurangi dan waktu untuk keluarga serta Dewi kutambah. Karier tetap di PNS PU, investasi tetap rutin, dan kiriman untuk orang tua tetap jalan."
+  "journal": "The first year living in my own house. It turns out independent living costs almost double: food, electricity, and water are all on me, and once I had to sell assets to cover cash. But it feels satisfying to own a house with an installment of only Rp1.1 million and a fixed 5% interest. My wealth rose to Rp358 million even though gold fell 13% and the IHSG (Jakarta Composite Index) was flat. The best news this year: I met Dewi, and I'm happy. The marriage question has come up, but we've known each other less than a year, and Dewi isn't working yet. If we married, I'd be supporting two people on one salary. I want to get to know her better first, and talk about financial plans, children, and whether she wants to work. So I'm not marrying this year. If our relationship stays good, next year I'm ready to marry simply. I cut networking time and added time for family and Dewi. My career stays with the civil servant (PNS) post at Public Works, investing stays regular, and the remittance to my parents continues."
 }

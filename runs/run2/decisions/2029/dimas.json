@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 5,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Masuk tahun ketiga. IPK-ku stabil di 3,31 dan skill naik ke 40, tapi portofolio dan pengalaman kerjaku masih nol. Itu yang paling membuatku cemas, apalagi perusahaan sedang menahan rekrutmen dan rupiah terus melemah sampai Rp24 ribu per dolar. Lulusan tanpa pengalaman akan sulit bersaing. Karena itu keputusan terbesarku tahun ini adalah ikut magang. Waktu kuliah sedikit kukurangi dan waktu membangun jaringan kutambah, supaya aku kenal orang di kontraktor dan konsultan. Soal uang, kekayaanku naik jadi Rp19,7 juta. Emas naik 28% dan terbukti jadi pelindung yang baik. Saham turun lagi, tapi aku tetap mencicil kecil-kecilan. Dengan BI-Rate 6,75%, kupikir SBN ritel menarik karena aman dan imbalnya terkunci, jadi sebagian porsi deposito kupindahkan ke sana. Gaya hidup tetap hemat. Aku belum butuh lebih, dan aku ingin meringankan orang tua."
+  "journal": "Entering the third year. My GPA is steady at 3.31 and skills rose to 40, but my portfolio and work experience are still zero. That worries me most, especially since companies are holding back on hiring and the rupiah keeps weakening to Rp24 thousand per dollar. Graduates without experience will struggle to compete. So my biggest decision this year is to join an internship. I'm cutting study time slightly and adding time for building a network, so I know people at contractors and consultants. On money, my wealth rose to Rp19.7 million. Gold rose 28% and proved a good protector. Stocks fell again, but I keep buying small amounts in installments. With the BI rate at 6.75%, I think retail government bonds (SBN) are attractive because they're safe and the return is locked in, so I'm moving part of the time deposit share there. My lifestyle stays frugal. I don't need more yet, and I want to ease my parents' load."
 }

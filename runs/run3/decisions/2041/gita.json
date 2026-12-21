@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 12,
-    "bahasa_inggris": 4,
-    "sampingan": 10,
-    "jaringan": 10,
-    "istirahat_keluarga": 24,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 12,
+    "english": 4,
+    "side_work": 10,
+    "networking": 10,
+    "rest_family": 24,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2041-1066"],
+  "career": {
+    "apply": [
+      "L2041-1066"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 15,
-      "sbn": 25,
-      "rdpt": 15,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 15,
+      "bonds": 25,
+      "fixed_income": 15,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir! Rasanya semua ketakutan tahun-tahun lalu terbayar ketika aku menggendongnya. Kariku juga pulih: aku diterima sebagai UI/UX Designer, peringkat satu dari sepuluh, dan gajiku sekarang Rp18,1 juta. Kekayaan kami Rp950 juta. Tapi tahun lalu uang masuk dan pengeluaran hampir impas, dan dengan bayi biaya hidup pasti naik. Jadi aku kembali mengencangkan ikat pinggang: hiburan hemat dan liburan ditunda dulu. Toh dengan bayi kecil kami juga belum bisa ke mana-mana. Waktu untuk keluarga kutambah banyak karena tahun pertama anak tidak akan terulang. Freelance dan jaringan kukurangi supaya aku tidak kelelahan. Tahun ini aku hanya melamar satu posisi, Graphic Designer (+AI) di Jakarta, karena gajinya lebih tinggi. Kalau gagal pun tidak apa-apa; posisiku sekarang jenjangnya jelas menuju Product Designer. Kami belum mau anak kedua dulu. Investasi tetap seimbang, dan SBN serta deposito tetap jadi bantalan."
+  "journal": "Our first child was born! It felt like all the fears of past years were repaid when I held her. My career also recovered: I was accepted as a UI/UX Designer, ranked first of ten, and my salary is now Rp18.1 million. Our wealth is Rp950 million. But last year money in and spending nearly broke even, and with a baby living costs will surely rise. So I'm tightening my belt again: frugal entertainment and vacations postponed for now. With a small baby we can't go anywhere anyway. I added a lot of family time because a child's first year won't come again. I cut freelance and networking so I don't burn out. This year I'm only applying for one position, Graphic Designer (+AI) in Jakarta, because the pay is higher. If it fails, that's fine; my current position has a clear ladder to Product Designer. We don't want a second child yet. Investments stay balanced, and government bonds (SBN) and time deposits remain the cushion."
 }

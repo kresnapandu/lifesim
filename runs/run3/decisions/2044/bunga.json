@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 10,
-    "bahasa_inggris": 6,
-    "sampingan": 2,
-    "jaringan": 4,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 10,
+    "english": 6,
+    "side_work": 2,
+    "networking": 4,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 35
+      "debt_repayment": 35
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 5000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 5000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 35 sekarang, dan tahun ini terasa seperti puncak ketenangan. Si sulung sudah kelas satu SD di sekolah negeri dekat rumah, adiknya lima tahun, dan rumah di pusat kota tidak pernah kebanjiran. Gajiku naik ke Rp30,3 juta, Yoga Rp13,2 juta, dan kekayaan kami Rp1,18 miliar setelah IHSG pulih 40%. Kesehatanku 100, stres 12, kebahagiaan 89. Aku bersyukur dulu tidak panik menjual saham saat pasar turun. Karena hidup kami sudah pas, aku tidak mengubah apa-apa yang penting: tetap di puskesmas, ART tetap ada, dan kiriman Rp5 juta untuk Ayah dan Ibu tetap jalan. Yang kuubah hanya satu hal. BI-Rate turun ke 4,25%, jadi bunga deposito dan SBN makin kecil, sementara margin KPR-ku tetap 9%. Karena itu porsi pelunasan KPR kunaikkan dari 25% menjadi 35% sisa uang, dengan mengurangi deposito dan SBN. Aku ingin rumah ini lunas sebelum anak-anak masuk SMP."
+  "journal": "I'm 35 now, and this year feels like the peak of calm. Our eldest is in first grade at a public school near home, the younger is five, and the house in the city center has never flooded. My salary rose to Rp30.3 million, Yoga's is Rp13.2 million, and our wealth is Rp1.18 billion after the IHSG (Jakarta Composite Index) recovered 40%. My health is 100, stress 12, happiness 89. I'm grateful I didn't panic and sell stocks when the market fell. Because our life is just right, I'm not changing anything important: still at the community health center (puskesmas), the housekeeper (ART) stays, and the Rp5 million remittance for Ayah and Ibu continues. I'm changing just one thing. The BI rate fell to 4.25%, so time deposit and government bond (SBN) interest is shrinking, while my mortgage (KPR) margin stays 9%. So I raised the KPR prepayment share from 25% to 35% of leftover money, by reducing time deposits and SBN. I want this house paid off before the children start junior high."
 }

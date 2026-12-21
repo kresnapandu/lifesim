@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 65,
-    "belajar_skill": 5,
-    "bahasa_inggris": 8,
-    "sampingan": 7,
-    "jaringan": 5,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 65,
+    "skill_study": 5,
+    "english": 8,
+    "side_work": 7,
+    "networking": 5,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Les privat ternyata berhasil. Tahun lalu uang masukku Rp41 juta, pengeluaran Rp34 juta, jadi tabunganku naik jadi hampir Rp17 juta. IPK-ku juga naik ke 3,36, dan itu membuatku lega karena sampingan tidak mengganggu kuliah. Tapi berita ekonominya menakutkan: rupiah ambruk ke Rp27 ribuan per dolar, inflasi hampir 7%, dan IHSG anjlok lagi. Aku khawatir dengan pekerjaan Ayah dan sering menelepon rumah. Pola waktuku tetap sama karena terbukti seimbang. Biaya hidup naik ke Rp2,9 juta, jadi aku tetap hidup hemat. Untuk uang, BI-Rate 8,5% membuat SBN dan deposito menarik untuk melawan inflasi, jadi sebagian alokasi kupindah ke SBN. Saham sedang murah, tapi aku masih mahasiswa dan butuh likuiditas, jadi porsinya kecil saja. Emas sedikit kutambah sebagai pelindung dari pelemahan rupiah."
+  "journal": "The private tutoring worked after all. Last year my income was Rp41 million and spending Rp34 million, so my savings rose to almost Rp17 million. My GPA also rose to 3.36, and that relieves me because the side work didn't interfere with classes. But the economic news is frightening: the rupiah collapsed to around Rp27 thousand per dollar, inflation is almost 7%, and the IHSG (Jakarta Composite Index) crashed again. I'm worried about my father's job and often call home. My time split stays the same because it's proven balanced. My cost of living rose to Rp2.9 million, so I'm still living frugally. On money, the BI rate of 8.5% makes government bonds (SBN) and time deposits attractive against inflation, so I moved part of the allocation into SBN. Stocks are cheap, but I'm still a student and need liquidity, so their share is small. I slightly added gold as a hedge against the weakening rupiah."
 }

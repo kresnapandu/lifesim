@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1038", "L2032-1027", "L2032-1029", "L2032-1028", "L2032-1035"],
+  "career": {
+    "apply": [
+      "L2032-1038",
+      "L2032-1027",
+      "L2032-1029",
+      "L2032-1028",
+      "L2032-1035"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Alhamdulillah, di tengah resesi aku diterima sebagai engineer konsultan di daerah. Gajinya kecil, Rp5 juta, tapi pengalaman setahun ini sangat berharga, dan kekayaanku sudah Rp90 juta. Banyak teman seangkatan masih menganggur, jadi aku bersyukur. Tapi gajiku tertinggal jauh dari inflasi dan rupiah yang terus jatuh. Lowongan sipil tahun ini lebih banyak. Prioritas utamaku CPNS Kementerian PU untuk jalan dan jembatan: gajinya Rp13–17 juta, stabil, dan sesuai bidangku. Persaingannya ketat, tapi layak dicoba. Berikutnya aku melamar site engineer di kontraktor (Jakarta, daerah, kota menengah) yang pelamarnya sedikit dan gajinya jauh lebih tinggi, ditambah satu posisi konsultan di kota menengah supaya lebih dekat ke orang tua. Sampingan les kuhentikan supaya fokus kerja dan belajar software. Makan kunaikkan sedikit demi kesehatan. Kiriman ke orang tua kunaikkan jadi Rp500 ribu. Aku juga mulai membuka diri untuk mencari pasangan."
+  "journal": "Thank God, in the middle of a recession I was accepted as a consulting engineer in the regions. The salary is small, Rp5 million, but this year's experience is very valuable, and my wealth is already Rp90 million. Many batchmates are still unemployed, so I'm grateful. But my salary lags far behind inflation and the ever-falling rupiah. There are more civil engineering openings this year. My top priority is civil-service hiring (CPNS) at the Ministry of Public Works for roads and bridges: the salary is Rp13–17 million, stable, and fits my field. Competition is tight, but it's worth trying. Next I'm applying for site engineer at contractors (Jakarta, the regions, a mid-sized city) with few applicants and a much higher salary, plus one consulting position in a mid-sized city so I'm closer to my parents. I've stopped tutoring on the side to focus on work and learning software. I raised food slightly for health. I raised the remittance to my parents to Rp500 thousand. I'm also starting to open myself to looking for a partner."
 }

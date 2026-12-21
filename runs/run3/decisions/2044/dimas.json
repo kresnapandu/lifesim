@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 54,
-    "belajar_skill": 8,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 54,
+    "skill_study": 8,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kami sudah pindah ke rumah baru di pusat kabupaten. Rumahnya lebih lega, dekat kantor dan sekolah, dan tanpa utang sepeser pun. Rumah FLPP terjual dan KPR-nya lunas. Tapi tahun ini juga mengingatkanku bahwa hidup bisa berubah mendadak: aku sakit berat di bulan kesepuluh. Biayanya Rp239 juta, dan untungnya hampir semuanya ditanggung BPJS, jadi aku cuma membayar Rp10,8 juta. Kesehatanku turun dari 100 ke 82. Karena itu waktu istirahat dan keluarga kutambah, jaringan dan belajar sedikit kukurangi, dan BPJS kunaikkan ke kelas 1. Asuransi swasta tetap kupertahankan. Anak-anak masih kecil, dan aku harus sehat untuk mereka. Karierku tetap di PNS PU yang tenang dan tanpa lembur. Ini bukan saatnya mengejar gaji tambang. IHSG naik 40%, dan saham sekarang jadi porsi terbesar kekayaan kami. Aku tidak menjualnya, tapi uang baru lebih banyak kuarahkan ke SBN dan deposito supaya tetap seimbang. Kekayaan kami sudah Rp2 miliar, dan aku bersyukur."
+  "journal": "We've moved into a new house in the center of the regency. The house is more spacious, near the office and school, and without a rupiah of debt. The FLPP house sold and its mortgage (KPR) is paid off. But this year also reminded me that life can change suddenly: I got seriously ill in the tenth month. The cost was Rp239 million, and fortunately almost all of it was covered by BPJS, so I only paid Rp10.8 million. My health fell from 100 to 82. So I added rest and family time, cut networking and study slightly, and raised BPJS to class 1. I'm keeping private insurance. The kids are still small, and I have to be healthy for them. My career stays in the civil service (PNS) at PU, calm and with no overtime. This isn't the time to chase mining salaries. The IHSG (Jakarta Composite Index) rose 40%, and stocks are now the largest share of our wealth. I'm not selling them, but I'm directing new money more into government bonds (SBN) and time deposits to stay balanced. Our wealth is already Rp2 billion, and I'm grateful."
 }

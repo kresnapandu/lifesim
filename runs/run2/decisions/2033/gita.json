@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 12,
-    "bahasa_inggris": 7,
-    "sampingan": 18,
-    "jaringan": 7,
-    "istirahat_keluarga": 11,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 12,
+    "english": 7,
+    "side_work": 18,
+    "networking": 7,
+    "rest_family": 11,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1092", "L2033-1090", "L2033-1089", "L2033-1085", "L2033-1082"],
+  "career": {
+    "apply": [
+      "L2033-1092",
+      "L2033-1090",
+      "L2033-1089",
+      "L2033-1085",
+      "L2033-1082"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua tahun jadi Junior Designer di kabupaten, gajiku baru Rp4,6 jt. Untungnya hidup hemat dan freelance membuat kekayaanku tembus Rp162 jt. Tahun lalu aku lagi-lagi peringkat 2 untuk UI/UX di kota asal. Rasanya dekat sekali, tapi tetap gagal. Aku sadar masalahnya portofolio: skill-ku sudah 62, tapi portofolioku baru 22. Jadi waktu untuk proyek sampingan dan jaringan kutambah, dan jam kerja utama sedikit kukurangi. Aku melamar lima posisi: Mid Product Designer dan UI/UX di kota asal (bisa tinggal dengan orang tua), UI/UX Jakarta yang punya dua kursi, lalu Graphic Designer di kabupaten ini yang gajinya jauh lebih baik, dan Junior Designer kota menengah sebagai cadangan. Aku juga sedang berpacaran dengan Rizky. Aku sayang dia, tapi kami baru setahun bersama, dia belum bekerja, dan gajiku belum cukup untuk berumah tangga. Menikah kutunda dulu sampai karierku lebih mapan. Ekonomi sudah pulih dan IHSG naik, jadi porsi saham kunaikkan sedikit untuk jangka panjang. Kiriman ke orang tua tetap jalan."
+  "journal": "Two years as a Junior Designer in the regency, my salary is only Rp4.6 mn. Fortunately, living frugally and freelancing pushed my wealth past Rp162 mn. Last year I was once again ranked 2nd for UI/UX in my hometown. It felt so close, but I still failed. I realize the problem is my portfolio: my skill is already 62, but my portfolio is only 22. So I added time for side projects and networking, and cut my main working hours a little. I'm applying for five positions: Mid Product Designer and UI/UX in my hometown (where I can live with my parents), UI/UX in Jakarta with two seats, then Graphic Designer in this regency with much better pay, and Junior Designer in a mid-sized city as a backup. I'm also dating Rizky. I care for him, but we've only been together a year, he isn't working yet, and my salary isn't enough to start a household. I'm postponing marriage until my career is more established. The economy has recovered and the IHSG (Jakarta Composite Index) is up, so I raised the stock share a little for the long term. The remittance to my parents continues."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 12,
-    "bahasa_inggris": 12,
-    "sampingan": 6,
-    "jaringan": 15,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 12,
+    "english": 12,
+    "side_work": 6,
+    "networking": 15,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ketiga. Kekayaanku naik ke Rp23 juta karena aku tetap hidup hemat, dan emas yang naik 28% cukup membantu. Saham masih turun, tapi aku tetap mencicil pelan-pelan. Yang mengganggu: IPK-ku turun sedikit ke 3,07, portofolioku nyaris nol, dan perusahaan masih menahan rekrutmen. Tahun ini aku ambil magang. Menurutku pengalaman kerja nyata dan koneksi akan lebih menentukan nasibku setelah lulus daripada selisih kecil IPK. Waktu untuk jaringan kutambah, sampingan kukurangi sedikit, dan kuliah tetap kujaga supaya IPK tidak turun lagi. BI-Rate 6,75% membuat SBN menarik, jadi porsinya kunaikkan dan kas menganggur kukurangi. Aku juga mulai membuka diri untuk kenal seseorang. Umurku sudah 20, stresku rendah, dan rasanya hidup tidak cuma soal belajar dan menabung."
+  "journal": "Third year. My wealth rose to Rp23 million because I'm still living frugally, and gold, which rose 28%, helped quite a bit. Stocks are still falling, but I keep buying slowly in installments. What bothers me: my GPA dropped a little to 3.07, my portfolio is almost nil, and companies are still holding back on hiring. This year I'm taking an internship. I think real work experience and connections will matter more to my fate after graduating than a small GPA difference. I added time for networking, cut side work a little, and I'm still protecting my studies so my GPA doesn't fall again. The 6.75% BI rate makes government bonds (SBN) attractive, so I raised their share and cut idle cash. I'm also starting to open myself up to getting to know someone. I'm already 20, my stress is low, and it feels like life isn't only about studying and saving."
 }

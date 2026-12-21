@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 12,
-    "bahasa_inggris": 12,
-    "sampingan": 10,
-    "jaringan": 8,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 12,
+    "english": 12,
+    "side_work": 10,
+    "networking": 8,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah lewat dengan cukup baik. IPK 3,11, belum istimewa tapi aman. Les privat ternyata menolong: uang masuk Rp41,8 juta dan pengeluaran Rp32,2 juta, jadi kekayaanku naik ke sekitar Rp19 juta. Saham yang kubeli turun lagi karena IHSG jatuh 36%, tapi porsinya kecil dan aku tidak panik. Aku tidak akan menjual di harga dasar, dan tetap menyisihkan 20% ke saham sedikit demi sedikit karena horizonku masih panjang. Porsi SBN kunaikkan sedikit karena imbal hasilnya lumayan dan aman. Emas naik 10% dan cukup jadi pelindung saat rupiah melemah. Tahun ini aku mau menambah waktu untuk mengasah keterampilan mengajar dan membangun portofolio, misalnya bahan ajar dan pengalaman les. Aku juga ingin aktif di organisasi kampus supaya jaringanku tidak terlalu sempit. Gaya hidup tetap hemat, karena aku merasa cukup bahagia begini."
+  "journal": "My first year of college went fairly well. GPA 3.11, nothing special but safe. Private tutoring turned out to help: income was Rp41.8 million and spending Rp32.2 million, so my wealth rose to about Rp19 million. The stocks I bought fell again because the IHSG (Jakarta Composite Index) dropped 36%, but the share is small and I'm not panicking. I won't sell at the bottom, and I'm still setting aside 20% for stocks bit by bit because my horizon is long. I raised the government bond (SBN) share a little because the return is decent and safe. Gold rose 10% and is enough of a shield while the rupiah weakens. This year I want to add time for sharpening my teaching skills and building a portfolio, such as teaching materials and tutoring experience. I also want to be active in campus organizations so my network isn't too narrow. My lifestyle stays frugal, because I feel happy enough like this."
 }

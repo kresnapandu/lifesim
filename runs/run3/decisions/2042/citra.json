@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 20,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 0,
+    "networking": 20,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1034"],
+  "career": {
+    "apply": [
+      "L2042-1034"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 45,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 45,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 25},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 25
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaanku sekarang hampir Rp1,3 miliar, terutama karena IHSG naik 41%. Sahamku kini Rp447 juta, lebih dari sepertiga asetku, dan itu terlalu berisiko untukku. Jadi aku menjual seperempatnya dan memindahkan uangnya ke SBN dan deposito. Porsi saham untuk uang baru juga kuturunkan ke 15%. Aku tidak mau serakah, karena pasar yang naik setinggi ini bisa turun sama cepatnya. Pekerjaanku di DJP tetap stabil dan stresku rendah. Dengan pengalaman hampir sepuluh tahun, CPA, dan jaringan yang sekarang luas, aku mencoba sekali lagi melamar Finance Manager di Jakarta. Ini tembakan jauh, dan kalau gagal aku tetap tenang di DJP. Big 4 tidak kulamar karena tidak sepadan dengan melepas status PNS. Umurku 33 dan semua temanku sudah berkeluarga. Aku masih ingin punya teman hidup, tapi tidak mau memaksakan diri. Waktu istirahat sedikit kutambah supaya hidupku lebih seimbang. Ayah dan Ibu makin tua, jadi kirimanku kunaikkan ke Rp3 juta."
+  "journal": "My wealth is now almost Rp1.3 billion, mainly because the IHSG (Jakarta Composite Index) rose 41%. My stocks are now Rp447 million, more than a third of my assets, and that's too risky for me. So I sold a quarter of them and moved the money into government bonds (SBN) and time deposits. I also lowered the stock share of new money to 15%. I don't want to be greedy, because a market that rises this high can fall just as fast. My job at DJP is stable and my stress is low. With almost ten years of experience, a CPA, and a network that's now wide, I'm trying once more to apply for Finance Manager in Jakarta. It's a long shot, and if I fail I'm still calm at DJP. I'm not applying to Big 4 because it's not worth giving up civil servant (PNS) status. I'm 33 and all my friends have families. I still want a life partner, but I don't want to force myself. I added a little rest time so my life is more balanced. Dad and Mom are getting older, so I raised my remittance to Rp3 million."
 }

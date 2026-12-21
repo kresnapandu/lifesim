@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 3,
-    "jaringan": 4,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 3,
+    "networking": 4,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun yang tenang. Si sulung sudah sepuluh tahun dan si bungsu mulai masuk SD. Kekayaan kami naik ke Rp1,87 miliar karena IHSG naik 14% dan emas 18%, dan surplus tahun lalu lebih dari Rp100 juta tanpa utang sama sekali. Porsi saham sekitar 26% dan emas 15%, jadi portofolio sudah seimbang dan tahun ini aku tidak menjual apa pun. Kabar AI yang memangkas posisi junior di swasta membuatku makin yakin tetap di PU, jadi aku tidak melamar ke mana pun. Keputusan terbesarku tahun ini justru kecil: hiburan kunaikkan dari hemat ke nyaman. Bertahun-tahun aku menahan diri, dan sekarang anak-anak sedang di usia senang diajak jalan, makan di luar, dan bermain bersama. Uang ditabung untuk hidup yang layak dan bahagia, bukan sekadar menumpuk angka. Selebihnya tetap: dana darurat enam bulan, investasi rutin dengan SBN sebagai jangkar, kiriman Rp4 juta untuk orang tua, dan waktu besar untuk keluarga."
+  "journal": "A calm year. Our eldest is ten and the youngest is starting elementary school. Our wealth rose to Rp1.87 billion because the IHSG (Jakarta Composite Index) rose 14% and gold 18%, and last year's surplus was over Rp100 million with no debt at all. The stock share is about 26% and gold 15%, so the portfolio is balanced and this year I'm not selling anything. News of AI cutting junior positions in the private sector makes me even more sure about staying at Public Works, so I'm not applying anywhere. My biggest decision this year is actually small: I raised entertainment from frugal to comfortable. For years I held back, and now the children are at an age that enjoys outings, eating out, and playing together. Money is saved for a decent and happy life, not just to pile up numbers. Everything else stays: a six-month emergency fund, regular investing with government bonds (SBN) as the anchor, a remittance of Rp4 million for my parents, and plenty of time for family."
 }

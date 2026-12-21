@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1055", "L2033-1056", "L2033-1057"],
+  "career": {
+    "apply": [
+      "L2033-1055",
+      "L2033-1056",
+      "L2033-1057"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 45,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 45,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua tahun di legal in-house, gajiku naik ke Rp14,8 juta. Lamaran ke law firm top-tier gagal tipis: aku peringkat 5 dari 32 untuk 2 kursi. Sayang sekali, tapi itu tanda aku tidak jauh dari level mereka. Lamaran jaksa dan hakim gagal telak. Kos AC membuat hidupku jauh lebih nyaman dan aku lebih bahagia, tapi tabunganku tahun lalu cuma bertambah sedikit karena sewa makan hampir sepertiga gaji. Aku putuskan tetap di kos AC, karena kesehatan dan kenyamanan juga investasi, tapi aku tidak menambah pengeluaran lain. Tahun ini tidak ada lowongan law firm besar, jadi aku mencoba lagi jalur jaksa dan hakim, terutama di kota asal supaya bisa dekat orang tua. Kalau gagal, aku tetap di posisi sekarang. Waktu belajar skill hukum kutambah supaya tahun depan lebih siap bersaing ke law firm top-tier. SBN kunaikkan karena bunganya masih jauh di atas inflasi. Melihat Citra sudah punya rumah, aku sedikit iri, tapi aku belum mau terikat KPR di tengah bunga setinggi ini."
+  "journal": "Two years in in-house legal, my salary has risen to Rp14.8 million. My application to a top-tier law firm narrowly failed: I ranked 5th out of 32 for 2 seats. A pity, but it's a sign I'm not far from their level. My applications for prosecutor and judge failed completely. An air-conditioned boarding room (kos) makes my life much more comfortable and I'm happier, but my savings grew only a little last year because rent and food take almost a third of my salary. I decided to stay in the air-conditioned kos, because health and comfort are also an investment, but I'm not adding any other spending. This year there are no big law firm openings, so I'm trying the prosecutor and judge route again, especially in my hometown so I can be near my parents. If that fails, I'll stay in my current position. I added time for studying legal skills so I'm better prepared to compete for top-tier law firms next year. I raised government bonds (SBN) because the interest is still far above inflation. Seeing Citra already own a house, I'm a bit envious, but I don't want to be tied to a mortgage (KPR) with interest this high."
 }

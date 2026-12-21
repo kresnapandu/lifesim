@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 14,
-    "bahasa_inggris": 8,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 14,
+    "english": 8,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1056", "L2033-1066", "L2033-1065", "L2033-1057", "L2033-1067"],
+  "career": {
+    "apply": [
+      "L2033-1056",
+      "L2033-1066",
+      "L2033-1065",
+      "L2033-1057",
+      "L2033-1067"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaanku sekarang Rp120 juta. Rasanya tidak percaya, padahal dua tahun lalu aku masih menganggur. Tinggal bersama orang tua dan hidup hemat benar-benar membantu, ditambah IHSG naik 18% sehingga sahamku ikut tumbuh. Lamaran tahun lalu gagal semua, tapi untuk Jaksa di kota asal aku peringkat 11 dari 88. Itu sudah dekat. Tahun ini kursinya 6, jadi aku coba lagi. Pengalaman hukumku sudah dua tahun, jadi syarat untuk diangkat advokat terpenuhi, dan itu menambah nilai jualku. Urutan lamaranku: law firm top-tier Jakarta (peluang kecil, tapi gajinya jauh di atas yang lain), Jaksa kota asal, Jaksa Jakarta, legal in-house Jakarta yang pesaingnya sedikit, lalu Calon Hakim. Kalau semuanya gagal, aku tetap di pekerjaan sekarang dan terus menabung. Waktu untuk belajar dan membangun jaringan kutambah sedikit karena jaringanku masih lemah. Porsi saham kunaikkan sedikit untuk jangka panjang. Aku tetap hanya memakai instrumen resmi, pelajaran dari kasus investasi bodong dulu. Kiriman Rp500 ribu untuk orang tua tetap jalan, dan aku masih terbuka kalau bertemu orang yang cocok."
+  "journal": "My wealth is now Rp120 million. I can't believe it, considering two years ago I was still unemployed. Living with my parents and living frugally really helped, plus the IHSG (Jakarta Composite Index) rose 18% so my stocks grew too. Last year's applications all failed, but for Prosecutor in my hometown I ranked 11th of 88. That's already close. This year there are 6 seats, so I'm trying again. My legal experience is now two years, so the requirement to be appointed an advocate is met, and that adds to my market value. My application order: top-tier law firm in Jakarta (small chance, but pay far above the others), Prosecutor in my hometown, Prosecutor in Jakarta, in-house legal in Jakarta with few competitors, then Candidate Judge. If everything fails, I stay in my current job and keep saving. I'm adding a bit of time for study and networking because my network is still weak. I raised the stock share slightly for the long term. I still use only official instruments, a lesson from the earlier fake-investment case. The Rp500 thousand remittance to my parents continues, and I'm still open if I meet someone suitable."
 }

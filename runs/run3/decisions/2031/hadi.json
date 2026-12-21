@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 8,
-    "sampingan": 10,
-    "jaringan": 5,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 8,
+    "side_work": 10,
+    "networking": 5,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "ppg",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "teacher_cert",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus dengan IPK 3,34, tapi tepat di tengah resesi. Hampir semua teman seangkatan menganggur, kecuali Bunga yang sedang koas. Rasanya campur aduk: bangga sudah sarjana, tapi cemas melihat lowongan yang sepi. Aku pulang ke rumah orang tua. Agak canggung, tapi biaya hidup jadi cuma Rp1,7 juta sebulan, dan aku tetap menyumbang Rp300 ribu tiap bulan karena tidak enak menumpang gratis. Keputusan terbesarku adalah ikut seleksi PPG. Gratis kalau lolos, dan sertifikat pendidik membuka tunjangan profesi serta jalan ke PPPK. Daripada jadi honorer di Jakarta dengan gaji Rp1,4 juta, setahun ini lebih baik kupakai untuk menaikkan nilai jualku sambil menunggu ekonomi pulih. Les privat tetap jalan sebagai sampingan. Karena belum punya gaji, dana darurat kunaikkan jadi 6 bulan, dan investasi tidak kusentuh."
+  "journal": "I graduated with a GPA of 3.34, but right in the middle of the recession. Almost all my classmates are unemployed, except Bunga, who is in clinical rotations (koas). It feels mixed: proud to be a graduate, but anxious seeing so few openings. I went home to my parents' house. A bit awkward, but my living costs are only Rp1.7 million a month, and I still contribute Rp300 thousand every month because it doesn't feel right to stay for free. My biggest decision is to take the teacher professional education (PPG) selection. It's free if I pass, and the educator certificate opens professional allowances and the path to PPPK. Rather than be an honorary teacher in Jakarta paid Rp1.4 million, I'd better use this year to raise my market value while waiting for the economy to recover. Private tutoring continues on the side. Since I don't have a salary yet, I raised the emergency fund to 6 months, and I'm not touching my investments."
 }

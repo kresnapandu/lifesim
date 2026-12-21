@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 4,
-    "sampingan": 1,
-    "jaringan": 6,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 4,
+    "side_work": 1,
+    "networking": 6,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.5
+    "charity_percent": 2.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 5
+      "debt_repayment": 5
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setelah delapan tahun gagal, akhirnya aku lolos PPG Dalam Jabatan dan lulus dengan sertifikat pendidik. Tunjangan profesi membuat gajiku jadi Rp20,2 juta, hampir dua kali lipat. Anak kedua kami juga lahir dengan sehat. Rasanya tahun ini Tuhan membayar semua kesabaran. Sekarang kami punya dua anak, dan Nadia serta aku sepakat itu sudah cukup, jadi kami berhenti mencoba punya anak lagi. Kenaikan gaji tidak boleh membuat gaya hidup kami ikut melonjak. Kami tetap hemat, dengan liburan domestik sesekali. Karena ada dua anak yang bergantung pada kami, aku menambah asuransi swasta sebagai perlindungan. Rumah subsidi masih cukup untuk anak-anak yang masih kecil, dan aku tidak mau mengambil KPR besar berbunga mengambang. Soal pindah rumah akan kupikirkan lagi saat anak-anak lebih besar dan tabungan untuk DP sudah kuat. Les privat kuhentikan hampir seluruhnya supaya ada waktu untuk keluarga. Porsi deposito kugeser ke SBN, dan tetap hanya investasi resmi. Kiriman untuk orang tua kunaikkan jadi Rp750 ribu dan sedekah jadi 2,5% sebagai rasa syukur."
+  "journal": "After eight years of failing, I finally passed the in-service teacher professional program (PPG Dalam Jabatan) and graduated with an educator certificate. The professional allowance brought my salary to Rp20.2 million, almost double. Our second child was born healthy too. It feels like God repaid all my patience this year. Now we have two children, and Nadia and I agreed that's enough, so we've stopped trying for more. The pay rise shouldn't make our lifestyle jump too. We stay frugal, with the occasional domestic vacation. Because two children depend on us, I added private insurance for protection. The subsidized house is still enough for the small children, and I don't want to take a large floating-rate mortgage (KPR). I'll think about moving again when the children are older and the down-payment savings are strong. I almost completely stopped private tutoring so there's time for family. I shifted the time deposit share into government bonds (SBN), and still only official investments. I raised the remittance to my parents to Rp750 thousand and charity to 2.5% as gratitude."
 }

@@ -1,71 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2043-1034"],
+  "career": {
+    "apply": [
+      "L2043-1034"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 5
+      "debt_repayment": 5
     },
-    "jual": {
-      "deposito": 200000000,
-      "saham": 150000000
+    "sell": {
+      "deposit": 200000000,
+      "stocks": 150000000
     },
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": true
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": true
   },
-  "jurnal": "Orang tuaku sakit, dan tagihan pengobatannya Rp385,7 juta tidak ditanggung BPJS. Aku tidak ragu sedikit pun untuk membayar. Ayah dan Ibu sudah membiayai kuliahku dulu, dan sekarang giliranku. Untungnya kekayaan kami Rp3,1 miliar, jadi kami sanggup. Aku belajar dari 2034 dan 2039: pengeluaran besar harus disiapkan dalam bentuk tunai dulu supaya aset tidak terjual berkali-kali secara acak. Jadi aku menjual deposito Rp200 juta dan saham Rp150 juta. IHSG naik 42% dan saham sudah sekitar 40% dari aset keuangan, jadi sekalian kuambil untung dan kuseimbangkan lagi. Setelah tagihan dibayar, kas masih kira-kira lima bulan pengeluaran. Kiriman bulanan untuk orang tua kunaikkan ke Rp3 juta karena mereka butuh perawatan. KPR FLPP tinggal Rp13,5 juta dan sebentar lagi lunas, jadi porsi pelunasan utang kukecilkan. Lamaran Finance Manager kemarin peringkat 4 dari 16. Aku melamar lagi, tanpa memaksa. Hidup keluarga kami tetap seimbang."
+  "journal": "My parents are sick, and their medical bill of Rp385.7 million isn't covered by BPJS. I didn't hesitate for a moment to pay. Dad and Mom paid for my college, and now it's my turn. Fortunately our wealth is Rp3.1 billion, so we can afford it. I learned from 2034 and 2039: big expenses should be prepared in cash first so assets aren't sold repeatedly at random. So I sold Rp200 million of time deposits and Rp150 million of stocks. The IHSG (Jakarta Composite Index) rose 42% and stocks are about 40% of financial assets, so I took profit and rebalanced at the same time. After the bill was paid, cash was still roughly five months of spending. I raised the monthly remittance to my parents to Rp3 million because they need care. The FLPP mortgage (KPR) is only Rp13.5 million and will soon be paid off, so I shrank the debt prepayment share. My Finance Manager application last time ranked 4th of 16. I'm applying again, without forcing it. Our family life stays balanced."
 }

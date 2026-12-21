@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 70,
-    "belajar_skill": 4,
-    "bahasa_inggris": 4,
-    "sampingan": 4,
-    "jaringan": 6,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 70,
+    "skill_study": 4,
+    "english": 4,
+    "side_work": 4,
+    "networking": 6,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus S.Ked dan sekarang resmi jadi dokter muda. Koas melelahkan: jaga malam, dimarahi konsulen, stresku naik ke 30. Tapi aku juga bertemu Yoga. Bersamanya aku merasa lebih ringan, dan kebahagiaanku naik lagi. Pertanyaan soal menikah sudah muncul, tapi jawabanku belum. Aku masih koas tanpa gaji, Yoga belum bekerja, dan negara sedang resesi. Semua teman seangkatanku menganggur, dan itu membuatku sadar betapa beruntungnya aku memilih kedokteran. Menikah sekarang hanya akan membebani kami dan orang tua. Aku ingin Yoga mendapat pekerjaan dulu, dan aku ingin menyelesaikan koas, UKMPPD, lalu internsip. Pacaran tetap jalan dengan sederhana. Waktuku kuprioritaskan untuk koas, les privat kukurangi sedikit, dan istirahat kutambah supaya tidak burnout. Keuangan tetap konservatif. Di tengah resesi, kas dan instrumen aman lebih penting."
+  "journal": "I graduated with an S.Ked (bachelor of medicine) and am now officially a junior doctor. The clinical rotation (koas) is exhausting: night shifts, being scolded by attending physicians, my stress rose to 30. But I also met Yoga. With him I feel lighter, and my happiness rose again. The question of marriage has come up, but my answer hasn't. I'm still in koas with no salary, Yoga isn't working yet, and the country is in recession. All my batchmates are unemployed, and that makes me realize how lucky I was to choose medicine. Marrying now would only burden us and our parents. I want Yoga to get a job first, and I want to finish koas, the UKMPPD (national medical licensing exam), and then the internship. The relationship continues simply. I prioritize my time for koas, cut private tutoring a little, and added rest to avoid burnout. Finances stay conservative. In the middle of a recession, cash and safe instruments matter more."
 }

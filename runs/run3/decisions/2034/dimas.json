@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 14,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 14,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama tinggal di rumah sendiri. Rumahnya kecil, tapi pulang kerja ke tempat milik sendiri itu rasanya lain. Cicilannya Rp1,1 juta dengan bunga tetap 5%, ringan sekali dibanding gajiku sekarang, Rp16,3 juta. Kekayaanku naik ke Rp359 juta, sebagian karena emas yang ikut melindungi dari rupiah yang sudah hampir Rp60 ribu per dolar. Grup alumni bikin aku merenung: Bunga, Eka, dan Fajar menganggur, padahal Fajar sudah menikah. Stabilitas PNS ternyata sangat berharga. Karena itu aku tidak melamar ke mana-mana, termasuk lowongan tambang yang gajinya lebih besar tapi tidak pasti. KPR tidak kupercepat, karena bunga 5% masih kalah dari deposito dan SBN. Tahun ini aku mau sedikit lebih menikmati hidup. Hiburan kunaikkan, sesekali liburan domestik, dan waktu bersosialisasi kutambah, supaya kebahagiaanku terjaga dan peluang bertemu pasangan lebih besar. Belajar skill jalan terus, karena sertifikat dan portofolioku masih kosong."
+  "journal": "The first year living in my own house. The house is small, but going home from work to a place of your own feels different. The installment is Rp1.1 million at a fixed 5% interest, very light compared to my salary of Rp16.3 million. My wealth rose to Rp359 million, partly because gold also protects against the rupiah, which is now almost Rp60 thousand per dollar. The alumni group made me reflect: Bunga, Eka, and Fajar are unemployed, even though Fajar is already married. Civil servant (PNS) stability turns out to be very valuable. Because of that I'm not applying anywhere, including mining openings with higher pay but uncertainty. I'm not accelerating the mortgage (KPR), because 5% still loses to time deposits and government bonds (SBN). This year I want to enjoy life a bit more. I raised entertainment, the occasional domestic vacation, and socializing time, so my happiness is protected and my chances of meeting a partner are greater. Skill learning continues, because my certificates and portfolio are still empty."
 }

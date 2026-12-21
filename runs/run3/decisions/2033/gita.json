@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 16,
-    "bahasa_inggris": 8,
-    "sampingan": 14,
-    "jaringan": 12,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 16,
+    "english": 8,
+    "side_work": 14,
+    "networking": 12,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1063", "L2033-1062", "L2033-1060", "L2033-1058"],
+  "career": {
+    "apply": [
+      "L2033-1063",
+      "L2033-1062",
+      "L2033-1060",
+      "L2033-1058"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaran ke Jakarta tahun lalu gagal lagi, peringkat tiga dari sembilan. Kesal, tapi aku sadar kelemahanku jelas: portofolio dan jaringanku masih tipis. Kabar baiknya, gajiku naik ke Rp5,6 juta dan kekayaanku sudah Rp162 juta. Aku juga sekarang berpacaran dengan Yoga. Aku sayang dia, tapi kami baru kenal setahun dan dia belum bekerja, jadi menikah belum waktunya. Tahun ini ada lowongan Graphic Designer (+AI) di daerahku sendiri dengan gaji hampir dua kali lipat. Itu prioritas utamaku karena aku tidak perlu pindah dan biaya hidup tetap murah. Aku juga melamar posisi serupa di kota menengah, Junior Designer di Jakarta, dan Associate startup sebagai cadangan. Waktu belajar skill kufokuskan ke desain berbasis AI, sedangkan proyek sampingan kupakai untuk mengisi portofolio dengan karya yang kuat. Jaringan juga harus kuperluas. Emas sudah naik 47%, jadi aku tidak mau mengejarnya. Uang baru lebih banyak kutaruh di SBN selagi BI-Rate 9,5%, dan saham kucicil karena sedang murah."
+  "journal": "My application to Jakarta last year failed again, ranked third out of nine. Annoying, but I realize my weakness is clear: my portfolio and network are still thin. The good news is my salary rose to Rp5.6 million and my wealth is already Rp162 million. I'm also now dating Yoga. I care for him, but we've only known each other a year and he isn't working yet, so marriage isn't the time. This year there's a Graphic Designer (+AI) opening in my own region with almost double the salary. That's my top priority because I don't need to move and living costs stay cheap. I'm also applying for a similar position in a mid-sized city, Junior Designer in Jakarta, and startup Associate as backups. I'm focusing skill-study time on AI-based design, while using side projects to fill my portfolio with strong work. I also have to widen my network. Gold has risen 47%, so I don't want to chase it. I'm putting more new money into government bonds (SBN) while the BI rate is 9.5%, and buying stocks in installments because they're cheap."
 }

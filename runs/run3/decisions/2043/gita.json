@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 12,
-    "jaringan": 10,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 12,
+    "networking": 10,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2043-1094", "L2043-1095", "L2043-1091"],
+  "career": {
+    "apply": [
+      "L2043-1094",
+      "L2043-1095",
+      "L2043-1091"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 10,
-      "sbn": 20,
-      "rdpt": 15,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 10,
+      "bonds": 20,
+      "fixed_income": 15,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 10
+      "debt_repayment": 10
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir, dan rumah terasa penuh dan hangat. Tapi tahun lalu juga jadi peringatan: pengeluaran Rp432 juta melebihi uang masuk Rp416 juta. Hiburan saja Rp50 juta, ditambah liburan, banjir di akhir tahun, dan kebutuhan dua anak kecil. IHSG turun 28%, jadi kekayaan kami sedikit turun ke Rp1,25 miliar. Untung tahun sebelumnya aku sempat mengambil untung saham. Jadi hiburan kukembalikan ke hemat dan liburan ditunda dulu, toh anak-anak masih kecil. Dua anak sudah cukup bagi kami, jadi kami berhenti mencoba punya anak. Karena saham sedang murah, porsi saham untuk uang baru kunaikkan, sementara deposito dan SBN sedikit kukurangi karena BI-Rate tinggal 5%. Pelunasan KPR tetap jalan karena marginnya 9%, lebih tinggi dari imbal hasil yang aman. Soal karier, aku nyaris diterima sebagai Mid Product Designer (peringkat 2 dari 15), jadi itu prioritas lagi, ditambah Senior Product Designer dan Art Director di Jakarta. Portofolio masih kelemahanku, jadi sampingan sedikit kutambah."
+  "journal": "Our second child was born, and the house feels full and warm. But last year was also a warning: spending of Rp432 million exceeded money in of Rp416 million. Entertainment alone was Rp50 million, plus vacations, a flood at the end of the year, and the needs of two small children. The IHSG (Jakarta Composite Index) fell 28%, so our wealth dipped slightly to Rp1.25 billion. Luckily I took profits on stocks the year before. So I put entertainment back to frugal and postponed vacations for now; the children are still small anyway. Two children are enough for us, so we've stopped trying for more. Because stocks are cheap, I raised the stock share of new money, while slightly cutting time deposits and government bonds (SBN) because the BI rate is down to 5%. Mortgage (KPR) prepayment continues because the 9% margin is higher than any safe return. On my career, I nearly got accepted as a Mid Product Designer (ranked 2nd of 15), so that's the priority again, plus Senior Product Designer and Art Director in Jakarta. My portfolio is still my weakness, so I slightly added side work."
 }

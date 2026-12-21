@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 7,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 9,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 7,
+    "english": 4,
+    "side_work": 0,
+    "networking": 9,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1046"],
+  "career": {
+    "apply": [
+      "L2038-1046"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 25
+      "debt_repayment": 25
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir. Rasanya tidak bisa kugambarkan: lelah, haru, dan bahagia sekaligus. Kebahagiaanku naik ke 74, yang tertinggi sejak aku masuk kuliah. Keuangan juga sehat. Kekayaan bersih Rp527 juta dan dana darurat sudah penuh 9 bulan. Fajar masih menganggur, jadi aku tetap waspada. Tapi kami bisa sedikit lebih longgar. Makan kembali ke nyaman karena Rani menyusui dan kami butuh gizi yang baik. Aku juga menambah asuransi swasta untuk melindungi keluarga kecil ini, dan menambah waktu di rumah untuk si kecil. Untuk sementara cukup satu anak dulu. Kiriman untuk orang tua kunaikkan jadi Rp2 juta. Mereka dulu menanggung biaya sakitku, dan sekarang mereka sudah jadi kakek-nenek. Porsi pelunasan KPR kunaikkan, karena margin 9% lebih tinggi dari imbal hasil deposito. Soal karier, ada lowongan Site Manager di kotaku sendiri dengan gaji jauh di atas gajiku sekarang. Peluangku kecil, tapi tidak ada ruginya mencoba kembali ke dunia sipil tanpa harus pindah kota. Kalau gagal, aku tetap nyaman di posisiku sekarang."
+  "journal": "Our first child was born. I can't describe it: exhausted, moved, and happy all at once. My happiness rose to 74, the highest since I started college. Our finances are also healthy. Net worth is Rp527 million and the emergency fund is fully 9 months. Fajar is still unemployed, so I stay alert. But we can loosen up a little. Food goes back to comfortable because Rani is breastfeeding and we need good nutrition. I also added private insurance to protect this small family, and added time at home for the little one. For now one child is enough. I raised my remittance to my parents to Rp2 million. They once covered my medical bills, and now they're grandparents. I raised the share going to mortgage (KPR) prepayment, because the 9% margin is higher than time deposit yields. On the career side, there's a Site Manager opening in my own city with a salary far above my current one. My chances are small, but there's no harm in trying to return to civil engineering without moving cities. If I fail, I'm still comfortable in my current position."
 }

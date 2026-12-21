@@ -1,68 +1,86 @@
 {
-  "waktu": {
-    "kerja_utama": 20,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 20,
-    "jaringan": 20,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 20,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 20,
+    "networking": 20,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1061", "L2034-1035", "L2034-1023", "L2034-1054", "L2034-1032"],
+  "career": {
+    "apply": [
+      "L2034-1061",
+      "L2034-1035",
+      "L2034-1023",
+      "L2034-1054",
+      "L2034-1032"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [{"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun lalu adalah tahun paling naik-turun dalam hidupku. Aku menikah dengan Nadia secara sederhana, dan itu kebahagiaan yang tidak kusesali. Tapi baru dua bulan bekerja, aku kena PHK. Rasanya seperti jatuh ke lubang yang sama lagi. Untung ada pesangon, tabungan, dan gaji Nadia, jadi kekayaan kami masih naik ke Rp135 juta. Aku tetap malu dan stres. Tahun ini aku fokus mencari kerja di kota kami saja, karena aku tidak mau menjalani pernikahan jarak jauh. Aku melamar ke PNS analis, pemeriksa DJP, KAP, dan BUMN. Waktu untuk sampingan dan jaringan kunaikkan, karena tahun lalu terbukti banyak pintu terbuka lewat kenalan. Setelah berdiskusi dengan Nadia, kami memutuskan membeli rumah subsidi FLPP. Cicilannya dengan bunga tetap 5% lebih murah daripada sewa kontrakan, DP-nya hanya 1%, dan kami memang berencana menetap di sini. Jadi langkah ini justru meringankan arus kas, bukan menambah beban. Kiriman ke orang tua kuturunkan sementara jadi Rp300 ribu sampai aku bekerja lagi."
+  "journal": "Last year was the most up-and-down year of my life. I married Nadia simply, and that's a happiness I don't regret. But after only two months of work, I was laid off. It felt like falling into the same hole again. Luckily there was severance, savings, and Nadia's salary, so our wealth still rose to Rp135 million. I still feel ashamed and stressed. This year I'm focusing on finding work in our city only, because I don't want a long-distance marriage. I'm applying for civil servant (PNS) analyst, DJP examiner, public accounting firm (KAP), and state-owned enterprise (BUMN). I raised side-work and networking time, because last year proved that many doors open through acquaintances. After discussing with Nadia, we decided to buy a subsidized FLPP house. The installment at a fixed 5% interest is cheaper than rent, the down payment is only 1%, and we plan to settle here anyway. So this step actually eases cash flow rather than adding burden. I temporarily cut my remittance to my parents to Rp300 thousand until I'm working again."
 }

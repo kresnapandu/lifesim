@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 12,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 5,
+    "networking": 12,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaanku sekarang Rp26,3 juta. Sampingan mulai menghasilkan dan IHSG naik 14%, jadi saham yang kubeli saat murah mulai terasa hasilnya. Tapi IPK-ku turun ke 3,21. Itu peringatan bahwa aku terlalu menyebar waktu. Sekarang aku sudah tahun ketiga dan boleh magang. Menurutku ini kesempatan terpenting untuk mendapat pengalaman kerja nyata, kenalan, dan portofolio, apalagi pasar kerja tech sempat lesu. Jadi aku ambil magang, mengurangi sampingan, dan menambah waktu jaringan serta istirahat supaya tidak burnout. Ekonomi pulih dan BI-Rate turun, jadi bunga deposito pasti ikut turun. Porsi deposito kugeser sedikit ke SBN dan saham karena horizonku masih panjang. Gaya hidup tetap hemat. Umurku sudah 20 dan aku mulai ingin punya seseorang untuk berbagi cerita, jadi aku membuka diri untuk mencari pasangan, tanpa terburu-buru."
+  "journal": "My wealth is now Rp26.3 million. The side jobs are starting to pay off and the IHSG (Jakarta Composite Index) rose 14%, so the stocks I bought when they were cheap are starting to show results. But my GPA dropped to 3.21. That's a warning that I'm spreading my time too thin. I'm now in my third year and allowed to do an internship. I think this is the most important chance to get real work experience, contacts, and a portfolio, especially since the tech job market has been sluggish. So I took an internship, cut back on side jobs, and added time for networking and rest so I don't burn out. The economy is recovering and the BI rate is falling, so time deposit interest will surely fall too. I shifted a little of my time deposit share into government bonds (SBN) and stocks because my horizon is still long. My lifestyle stays frugal. I'm 20 now and I'm starting to want someone to share stories with, so I'm opening myself up to finding a partner, without rushing."
 }

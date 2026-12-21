@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1079"],
+  "career": {
+    "apply": [
+      "L2035-1079"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama menikah dengan Sari, dan aku bahagia. Kebahagiaanku 78, yang tertinggi sejauh ini. Kami tinggal di rumah subsidi sendiri dengan cicilan hanya Rp1 juta per bulan. Tapi laporan keuangan membuatku kaget: pengeluaran rutin Rp220 juta, hampir sebesar uang masuk, dan makan saja menghabiskan Rp104 juta. Aku dua kali lagi harus menjual aset untuk menutup kas. Ini tidak boleh berlanjut. Makan kuturunkan ke hemat, karena itulah pos terbesar dan kami masih bisa makan layak dengan memasak di rumah. Liburan domestik tetap ada untuk menjaga kebahagiaan. Porsi tunai kunaikkan ke 15% agar kas tidak kurang lagi. Dari sisi karier, tiga tahun di level yang sama sudah cukup, dan Dimas sudah menjadi Key Account Manager. Aku melamar posisi Key Account Manager di kota ini, yang gajinya jauh lebih tinggi, tanpa harus pindah dari Sari. Soal anak, kami ingin menunggu sampai keuangan lebih stabil."
+  "journal": "The first year of marriage with Sari, and I'm happy. My happiness is 78, the highest so far. We live in our own subsidized house with an installment of only Rp1 million a month. But the financial report shocked me: routine spending of Rp220 million, almost as much as income, and food alone cost Rp104 million. Twice more I had to sell assets to cover cash. This can't continue. I'm cutting food to frugal, because it's the biggest item and we can still eat decently by cooking at home. Domestic vacations stay to keep our happiness up. I raised the cash share to 15% so cash doesn't fall short again. On the career side, three years at the same level is enough, and Dimas is already a Key Account Manager. I'm applying for a Key Account Manager position in this city, which pays much more, without having to move away from Sari. On children, we want to wait until our finances are more stable."
 }

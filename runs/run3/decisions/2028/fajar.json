@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 14,
-    "bahasa_inggris": 12,
-    "sampingan": 8,
-    "jaringan": 8,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 14,
+    "english": 12,
+    "side_work": 8,
+    "networking": 8,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 45,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 45,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,09. Lumayan, tapi aku tahu bisa lebih baik. Kekayaanku naik dari Rp10 juta ke Rp18,6 juta, sebagian besar karena sampingan dan hidup hemat, ditambah emas yang ternyata melonjak 55%. Aku senang, tapi aku tidak mau mengejar emas yang sudah naik tinggi, jadi porsinya kuturunkan sedikit dan kupindah ke deposito. Saham tetap 30% karena horizonku masih panjang. Yang lebih membuatku waspada adalah berita AI generatif memangkas posisi administrasi junior. Lulusan manajemen yang cuma bisa pekerjaan rutin bakal tergusur. Karena itu aku menambah waktu belajar skill: analisis data, Excel lanjutan, dan memakai AI sebagai alat kerja, bukan saingan. Bahasa Inggris juga terus kulatih. Kos murah dan makan hemat tetap kujalani. Aku belum butuh kenyamanan lebih, dan setiap rupiah yang kusisihkan sekarang adalah kebebasan nanti."
+  "journal": "The first year of college is done with a GPA of 3.09. Decent, but I know I can do better. My wealth rose from Rp10 million to Rp18.6 million, mostly from side work and frugal living, plus gold, which turned out to surge 55%. I'm happy, but I don't want to chase gold after it has gone up so high, so I lowered its share slightly and moved it to time deposits. Stocks stay at 30% because my horizon is still long. What makes me more wary is the news that generative AI is cutting junior administrative positions. A management graduate who can only do routine work will be displaced. So I'm adding time to learn skills: data analysis, advanced Excel, and using AI as a work tool, not a rival. I keep practicing English too. I'm keeping the cheap boarding room (kos) and frugal food. I don't need more comfort yet, and every rupiah I set aside now is freedom later."
 }

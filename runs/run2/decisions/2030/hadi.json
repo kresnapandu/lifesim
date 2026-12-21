@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 14,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 11,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 14,
+    "english": 10,
+    "side_work": 8,
+    "networking": 11,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun lalu aku magang tiga bulan saat libur semester, pengalaman pertamaku berdiri di depan kelas sungguhan. Rasanya melelahkan tapi menyenangkan. Kekayaanku sekarang Rp45 juta, jumlah yang tidak pernah kubayangkan untuk mahasiswa. Kabar buruknya, Indonesia masuk resesi, PHK terjadi di mana-mana, dan lowongan menyusut. Aku akan lulus tahun depan di tengah pasar kerja yang sepi, jadi dana daruratku kunaikkan dari tiga menjadi enam bulan. Aku juga diam-diam khawatir soal Ayah yang bekerja di swasta. Untungnya Ibu PNS, jadi keluarga masih punya pegangan. Tahun ini aku magang lagi karena portofolioku masih tipis, dan waktu untuk membangun jaringan kutambah: dosen, guru pamong, dan kenalan sekolah bisa membuka jalan saat aku melamar nanti. Bitcoin naik 118%, tapi aku tidak tergoda mengejarnya. Saham tetap kucicil karena harganya sudah jatuh tiga tahun berturut-turut."
+  "journal": "Last year I did a three-month internship during the semester break, my first time standing in front of a real classroom. It was tiring but enjoyable. My wealth is now Rp45 million, an amount I never imagined as a student. The bad news is that Indonesia entered recession, layoffs are happening everywhere, and openings are shrinking. I'll graduate next year into a quiet job market, so I raised my emergency fund from three to six months. I also quietly worry about Dad, who works in the private sector. Fortunately Mom is a civil servant (PNS), so the family still has something to hold on to. This year I'm interning again because my portfolio is still thin, and I'm adding time for building a network: lecturers, mentor teachers, and school contacts can open doors when I apply later. Bitcoin rose 118%, but I'm not tempted to chase it. I keep buying stocks in installments because prices have fallen three years in a row."
 }

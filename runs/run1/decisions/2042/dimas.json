@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 4,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 0,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 0,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 40
+      "debt_repayment": 40
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaan bersih kami akhirnya menembus Rp1 miliar. Aku sempat tertegun mengingat dulu tiga tahun menganggur di rumah orang tua. Sisa KPR tinggal Rp55 juta dan tahun ini kemungkinan bisa lunas. Tapi IHSG jatuh 47% dan nilai sahamku ikut terpangkas. Fajar kembali menganggur, padahal tahun lalu dia sudah bekerja. Itu pengingat betapa rapuhnya pekerjaan. Aku tidak panik. Pengalaman 2027, 2032, dan 2037 mengajarkan bahwa saat pasar jatuh justru waktunya membeli pelan-pelan. Porsi saham kunaikkan ke 35% dan deposito kualihkan ke sana. Pelunasan KPR tetap 40% supaya utang 9% itu tuntas. Dana darurat tetap 9 bulan karena dua anak kecil bergantung pada kami. Lowongan sipil masih menuntut pengalaman lapangan, dan pindah kota dengan anak umur 5 dan 2 tahun tidak masuk akal, jadi aku bertahan di posisiku. Gaya hidup tetap hemat, waktu keluarga tetap banyak, dan kiriman untuk orang tua tetap Rp2 juta."
+  "journal": "Our net worth finally broke through Rp1 billion. I was stunned for a moment remembering the three years I was unemployed at my parents' house. The remaining mortgage (KPR) is only Rp55 million and this year it can probably be paid off. But the IHSG (Jakarta Composite Index) fell 47% and my stock value was cut with it. Fajar is unemployed again, even though he was working last year. That's a reminder of how fragile jobs are. I'm not panicking. The experience of 2027, 2032, and 2037 taught me that when the market falls, it's precisely the time to buy slowly. I raised the stock share to 35% and moved time deposits into it. Mortgage prepayment stays at 40% so that 9% debt is finished. The emergency fund stays at 9 months because two small children depend on us. Civil engineering openings still demand field experience, and moving cities with children aged 5 and 2 makes no sense, so I'm staying in my position. The lifestyle stays frugal, family time stays plentiful, and the remittance to my parents stays at Rp2 million."
 }

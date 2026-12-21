@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 54,
-    "belajar_skill": 8,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 54,
+    "skill_study": 8,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi datang lagi: PDB minus 4,2%, IHSG jatuh 34%, PHK di mana-mana, dan Rani kembali kehilangan pekerjaannya. Rasanya seperti mengulang tiga tahun lalu, tapi kali ini aku jauh lebih tenang. Kami tidak punya utang, rumah sudah milik sendiri, dana darurat sembilan bulan utuh, dan gajiku Rp43,5 juta masih cukup menutup pengeluaran keluarga. Kekayaan kami Rp2,53 miliar, hanya sedikit turun walau pasar saham ambruk, karena porsi saham sudah kukurangi sejak 2045. Di tengah gelombang PHK, kursi PNS PU yang tenang ini kembali terbukti jadi fondasi kami, jadi aku tidak melamar ke mana pun. Aku tidak menjual apa pun. Uang baru lebih banyak kuarahkan ke saham yang sedang murah, karena porsinya kini tinggal sekitar 15%, sementara SBN dan deposito tetap jadi bantalan. Gaya hidup kubiarkan apa adanya karena masih surplus. Kiriman Rp3,2 juta untuk ayah-ibu tetap jalan. Umurku hampir 40, dan aku bersyukur: hidup kami cukup, aman, dan bahagia. Itu yang memang selalu kucari."
+  "journal": "Recession has come again: GDP down 4.2%, the IHSG (Jakarta Composite Index) fell 34%, layoffs everywhere, and Rani lost her job again. It feels like repeating three years ago, but this time I'm much calmer. We have no debt, the house is our own, the nine-month emergency fund is intact, and my salary of Rp43.5 million still covers the family's spending. Our wealth is Rp2.53 billion, only slightly down even though the stock market collapsed, because I've been cutting the stock share since 2045. In the middle of the layoff wave, this quiet Public Works (PU) civil servant (PNS) seat has once again proven to be our foundation, so I'm not applying anywhere. I'm not selling anything. I'm directing more new money into cheap stocks, since their share is now only about 15%, while government bonds (SBN) and time deposits stay as the cushion. I'm leaving our lifestyle as is because there's still a surplus. The Rp3.2 million remittance for Dad and Mom continues. I'm almost 40, and I'm grateful: our life is enough, safe, and happy. That's what I've always been looking for."
 }

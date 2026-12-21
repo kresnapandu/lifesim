@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 10,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 5,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 10,
+    "english": 10,
+    "side_work": 5,
+    "networking": 5,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 40,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 40,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,42. Tidak buruk untuk anatomi dan biokimia yang bikin begadang, tapi aku tahu masih bisa lebih baik. Stresku ternyata terkendali, dan aku senang tubuhku tetap sehat. Soal uang, aku agak was-was: pengeluaranku sedikit lebih besar daripada uang masuk, jadi kekayaanku turun ke Rp9,5 jt. Saham yang kubeli ikut jatuh karena IHSG anjlok lagi, sedangkan emas naik. Porsinya kecil, jadi aku tidak panik dan tidak menjual di harga bawah. Uang itu memang untuk jangka panjang. Tahun ini aku mau coba sampingan kecil, misalnya les privat biologi untuk anak SMA, supaya ada tambahan dan tabunganku tidak terus terkikis. Waktunya kuambil sedikit dari jam belajar dan istirahat, tapi kuliah tetap prioritas utama. Gaya hidup tetap hemat. Aku tidak mau minta tambahan ke ayah ibu di tengah ekonomi yang sedang susah begini."
+  "journal": "My first year of college is done with a GPA of 3.42. Not bad for anatomy and biochemistry that kept me up late, but I know I can do better. My stress turned out to be under control, and I'm glad my body stayed healthy. On money, I'm a bit uneasy: my spending is slightly larger than my income, so my wealth dropped to Rp9.5 mn. The stocks I bought fell too as the IHSG (Jakarta Composite Index) plunged again, while gold rose. The share is small, so I'm not panicking and not selling at the bottom. That money is for the long term anyway. This year I want to try a small side job, like private biology tutoring for high school students, so there's a little extra and my savings don't keep eroding. I'll take the time a little from study and rest hours, but my studies remain the top priority. Lifestyle stays frugal. I don't want to ask Dad and Mom for more in the middle of an economy this hard."
 }

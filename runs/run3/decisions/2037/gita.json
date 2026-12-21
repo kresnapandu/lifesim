@@ -1,68 +1,75 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 15,
-    "bahasa_inggris": 4,
-    "sampingan": 15,
-    "jaringan": 12,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 15,
+    "english": 4,
+    "side_work": 15,
+    "networking": 12,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1094", "L2037-1095", "L2037-1091", "L2037-1093"],
+  "career": {
+    "apply": [
+      "L2037-1094",
+      "L2037-1095",
+      "L2037-1091",
+      "L2037-1093"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 15,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 15,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 20},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 20
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini banyak berubah. Aku pindah ke jalur UI/UX di Jakarta. Gajinya sedikit lebih rendah dari posisi lamaku, tapi jenjangnya lebih jelas menuju Product Designer. Kekayaanku naik ke Rp555 juta, sebagian besar karena saham melonjak. Kabar paling membahagiakan: Yoga akhirnya bekerja. Selama ini syaratku cuma satu, dia punya arah, dan sekarang dia membuktikannya. Kami sudah lima tahun bersama dan aku sudah 28. Jadi aku memutuskan menikah, dengan pesta sederhana karena aku tidak mau menghabiskan tabungan untuk satu hari. Kami akan mengontrak rumah kecil di pinggiran Jakarta dulu dan belum mau punya anak tahun ini. Beli rumah nanti saja, setelah keuangan berdua stabil. IHSG naik 56% dalam setahun, jadi aku mengambil untung 20% saham dan memindahkannya ke instrumen yang lebih aman. Soal karier, aku membidik Mid Product Designer dan mencoba posisi senior. Gelombang AI memangkas posisi junior, jadi aku harus terus naik level."
+  "journal": "A lot changed this year. I moved to the UI/UX track in Jakarta. The salary is slightly lower than my old position, but the path toward Product Designer is clearer. My wealth rose to Rp555 million, mostly because stocks surged. The happiest news: Yoga is finally working. All along my only condition was that he have a direction, and now he's proven it. We've been together five years and I'm 28. So I decided to marry, with a simple party because I don't want to spend my savings on one day. We'll rent a small house on the outskirts of Jakarta first and don't want children this year. Buying a house can wait until our joint finances are stable. The IHSG (Jakarta Composite Index) rose 56% in a year, so I took profit on 20% of my stocks and moved it into safer instruments. On my career, I'm aiming at Mid Product Designer and trying a senior position. The AI wave is cutting junior positions, so I have to keep leveling up."
 }

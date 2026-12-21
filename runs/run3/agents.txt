@@ -1,4 +1,4 @@
-run3 seed 1045. Generasi 1 (mulai 2027):
+run3 seed 1045. Generation 1 (from 2027):
 andi a5a8d0675ba36b2f6
 bunga a75101b405d8755ff
 citra a4108b17d507270f8
@@ -7,8 +7,8 @@ eka a5903adb35a97cf0d
 fajar a3b9b30026efba612
 gita a3d5532fcffeb79d4
 hadi a9cc9f1ee2515303f
-Protokol: tiap tahun SendMessage "Laporan <tahun> sudah ada di C:\dev\lifesim\runs\run3/reports/<tahun>/<id>.md. ..." lalu bash tools/turn.sh runs/run3 setelah 8 file. Respawn tiap ~8 tahun pakai python tools/make_memory.py runs/run3 -> runs/run3/memory/<id>.md
-Generasi 2 (mulai 2033, dari memory):
+Protocol: every year SendMessage "The <year> report is ready at C:\dev\lifesim\runs\run3/reports/<year>/<id>.md. ..." then bash tools/turn.sh runs/run3 after 8 files. Respawn every ~8 years using python tools/make_memory.py runs/run3 -> runs/run3/memory/<id>.md
+Generation 2 (from 2033, from memory):
 andi a8cfba1a557b40dff
 bunga ab2a430e94d362148
 citra ade5fd1884a1ef93b
@@ -17,7 +17,7 @@ eka a33fc3955f5abbaf2
 fajar ad3e5eb50b005ca02
 gita a69a2b45c2313e139
 hadi a9ce68d043788a87b
-Generasi 3 (mulai 2036):
+Generation 3 (from 2036):
 andi a97482bdadc23806c
 bunga a2808256320a99967
 citra a7ac70c0cd954f37d
@@ -26,9 +26,9 @@ eka ab3efb56cbf233bc1
 fajar ad6b80c3d0005d59f
 gita ae4fe50b641756497
 hadi a6aa7bacca899a030
-Catatan: temuan USD drift ~6,5%/thn (params tekanan +15%) -> laporkan ke user, jangan ubah selama run3.
-FIX PPG Dalam Jabatan (engine/sim.py, report.py) 19 Des; run3 di-rebuild s.d. 2038, run3 lama di scratchpad/run3_sebelum_fix_ppg. Hadi 184.6 -> 310.8.
-Generasi 4 (mulai 2039):
+Note: found USD drift ~6.5%/yr (params stress +15%) -> report to the user, do not change during run3.
+FIX in-service PPG (engine/sim.py, report.py) 19 Dec; run3 rebuilt up to 2038, old run3 in scratchpad/run3_before_fix_ppg. Hadi 184.6 -> 310.8.
+Generation 4 (from 2039):
 andi aa2ea1d190a36b6e8
 bunga af39a998f3feda36c
 citra a00131decee68f634
@@ -37,7 +37,7 @@ eka a32309e37a04429fd
 fajar ae2be12940c959b09
 gita a3cb5eb1f1b820fe6
 hadi a0d98b4367cbcc7f2
-Generasi 5 (mulai 2042):
+Generation 5 (from 2042):
 andi a9e095efa7a7b3921
 bunga a6dec8de426348cc9
 citra a5ec298ef92f5a87c
@@ -46,7 +46,7 @@ eka a8a725300d6dac2d3
 fajar a70bbff77ac764e76
 gita a87d8fc80e2621e50
 hadi ad6ea926edf4f6355
-Generasi 6 (mulai 2045):
+Generation 6 (from 2045):
 andi af42782963c07c728
 bunga aedc1a68146046140
 citra a044d574e7d467d61
@@ -55,7 +55,7 @@ eka a8c0afbee619ef2eb
 fajar aec77228ae4c0e0ef
 gita a9eebe69a889013f4
 hadi a5233beb9ace23180
-Generasi 7 (mulai 2048):
+Generation 7 (from 2048):
 andi a697b89418fa26fd9
 bunga a9595854858caeab8
 citra a77d34632af51dc6f

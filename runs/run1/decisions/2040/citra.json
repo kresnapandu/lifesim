@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2040-1040"],
+  "career": {
+    "apply": [
+      "L2040-1040"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 120000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 120000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaan kami tembus Rp2 miliar. Aku hampir tidak percaya, mengingat dulu aku menghitung uang saku Rp2,5 juta. IHSG naik 41%, dan saham sekarang lebih dari setengah aset keuangan kami. Itu terlalu berat sebelah untuk keluarga dengan dua anak kecil. Pelajaran dari 2027 dan 2030 jelas: pasar bisa jatuh 30–40% kapan saja. Karena itu aku menjual sebagian saham, sekitar Rp120 juta, dan mengarahkan tabungan baru lebih banyak ke SBN dan deposito supaya porsinya kembali seimbang. Ini bukan panik, aku hanya mengambil sebagian untung saat harga tinggi. Lamaran Finance Manager gagal lagi, tapi peringkatku naik dari 14 ke 12. Skill dan jaringanku terus tumbuh, jadi aku melamar lagi. Kalau gagal pun, posisiku di Big 4 dan gaji Rp55 juta sudah lebih dari cukup. Hidup kami seimbang: stres rendah, kebahagiaan tinggi, anak-anak sehat. Tidak ada perubahan besar lain; kadang keputusan terbaik adalah tidak mengubah hal yang sudah berjalan baik."
+  "journal": "Our wealth has broken Rp2 billion. I can hardly believe it, considering I once counted a Rp2.5 million allowance. The IHSG (Jakarta Composite Index) rose 41%, and stocks are now more than half of our financial assets. That's too lopsided for a family with two small children. The lesson of 2027 and 2030 is clear: the market can fall 30-40% at any time. So I sold some stocks, about Rp120 million, and I'm directing new savings more into government bonds (SBN) and time deposits so the mix is balanced again. This isn't panic; I'm just taking some profit while prices are high. The Finance Manager application failed again, but my rank rose from 14 to 12. My skills and network keep growing, so I'm applying again. Even if I fail, my position at Big 4 and a salary of Rp55 million are more than enough. Our life is balanced: low stress, high happiness, healthy kids. No other big changes; sometimes the best decision is not to change what's already working well."
 }

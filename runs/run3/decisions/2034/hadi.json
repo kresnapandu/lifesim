@@ -1,70 +1,82 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 14,
-    "bahasa_inggris": 5,
-    "sampingan": 12,
-    "jaringan": 7,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 14,
+    "english": 5,
+    "side_work": 12,
+    "networking": 7,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1071"],
-    "resign": false,
-    "studi_lanjut": "seleksi_pppk",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
-  },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
-  },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
-    "zakat": true,
-    "sedekah_persen": 1.0
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
-      "bitcoin": 0,
-      "pelunasan_utang": 0
-    },
-    "jual": {},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}
+  "career": {
+    "apply": [
+      "L2034-1071"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": "pppk_selection",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
+  },
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
+  },
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
+    "zakat": true,
+    "charity_percent": 1.0
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
+      "bitcoin": 0,
+      "debt_repayment": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama menikah dengan Nadia ternyata membahagiakan. Aku juga pindah ke yayasan baru, dan sekarang gajiku Rp6,3 juta. Sayangnya PPG gagal untuk ketiga kalinya, dan lamaran PNS-ku cuma peringkat 22 dari 71. Aku harus jujur pada diri sendiri: jalur PPG mungkin bukan pintuku, jadi tahun ini kucoba seleksi PPPK sambil tetap melamar guru PNS Jakarta. Keputusan terbesarku soal rumah. Kami membayar sewa Rp3 juta lebih per bulan, padahal penghasilan kami masih masuk syarat FLPP. Rumah subsidi di pinggiran Jakarta harganya sekitar Rp195 juta, DP cuma 1%, bunganya tetap 5%, jadi cicilannya kira-kira Rp1,3 juta per bulan, jauh lebih murah daripada sewa. Kas kami cukup untuk DP dan biaya beli tanpa mengganggu dana darurat. Memang ada risiko banjir dan rumahnya kecil, tapi untuk pasangan muda ini pijakan yang masuk akal. Gaya hidup tetap hemat, dan anak kami tunda dulu sampai rumah dan keuangan stabil."
+  "journal": "The first year of marriage with Nadia turned out happy. I also moved to a new foundation, and my salary is now Rp6.3 million. Unfortunately PPG (teacher professional education) failed for the third time, and my civil servant (PNS) application ranked only 22nd out of 71. I have to be honest with myself: the PPG route may not be my door, so this year I'm trying the PPPK (government contract) selection while still applying for PNS teacher in Jakarta. My biggest decision is about housing. We pay rent of over Rp3 million a month, even though our income still meets the FLPP requirements. A subsidized house on the outskirts of Jakarta costs about Rp195 million, with only 1% down payment and a fixed 5% interest, so the installment is roughly Rp1.3 million a month, far cheaper than rent. Our cash is enough for the down payment and purchase costs without disturbing the emergency fund. There's the flood risk and the house is small, but for a young couple this is a sensible foothold. Lifestyle stays frugal, and we're postponing a child until the house and finances are stable."
 }

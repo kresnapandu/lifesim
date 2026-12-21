@@ -1,67 +1,67 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 15
+      "debt_repayment": 15
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": "menengah",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": "medium",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun terbaik dalam hidupku. Aku naik jabatan menjadi Senior Associate dengan gaji Rp128,5 juta, lebih dari dua kali lipat gaji sebelumnya. Lamaran in-house yang gagal kemarin ternyata tidak penting lagi. Yang paling membahagiakan, aku bertemu Arif. Bersamanya aku merasa tenang dan menjadi diri sendiri, dan setelah setahun aku yakin ingin menikahinya. Kami akan menikah tahun ini dengan pesta menengah: cukup layak untuk keluarga besar, tapi tidak berlebihan, karena uangnya lebih baik untuk masa depan kami. Aku tidak melamar ke mana-mana karena posisiku sekarang sudah jauh lebih baik dari semua lowongan. Waktu untuk bergaul kukurangi dan waktu bersama keluarga kutambah. Soal rumah, apartemen studio kami mungkin akan terasa sempit, tapi aku ingin memutuskannya bersama Arif setelah menikah, bukan sendirian. Kiriman untuk Ayah dan Ibu kunaikkan jadi Rp4 juta. Pelunasan KPR tetap jalan, dan investasi tidak kuubah meski IHSG sedang turun."
+  "journal": "The best year of my life. I was promoted to Senior Associate with a salary of Rp128.5 million, more than double my previous pay. The in-house application that failed last time turned out not to matter anymore. Most happily of all, I met Arif. With him I feel calm and myself, and after a year I'm sure I want to marry him. We'll marry this year with a mid-sized party: decent enough for the extended family, but not excessive, because the money is better spent on our future. I'm not applying anywhere because my current position is already far better than all the openings. I'm cutting socializing time and adding time with family. As for housing, our studio apartment may feel cramped, but I want to decide with Arif after we marry, not alone. I raised my remittance to Dad and Mom to Rp4 million. Mortgage (KPR) prepayment continues, and I'm not changing my investments even though the IHSG (Jakarta Composite Index) is falling."
 }

@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1062", "L2031-1056", "L2031-1057", "L2031-1051", "L2031-1052"],
+  "career": {
+    "apply": [
+      "L2031-1062",
+      "L2031-1056",
+      "L2031-1057",
+      "L2031-1051",
+      "L2031-1052"
+    ],
     "resign": false,
-    "studi_lanjut": "advokat",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "advocate",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku akhirnya lulus S1 Hukum dengan IPK 3,21, tapi lulus di tengah ekonomi yang porak-poranda. Hampir semua teman seangkatanku juga masih menganggur. Lamaran magangku kemarin ditolak, dan sekarang aku pulang ke rumah Ayah dan Ibu. Rasanya campur aduk: lega karena sudah lulus, malu karena belum bekerja, tapi bersyukur masih punya rumah dan tabungan sekitar Rp41 juta. Tahun ini aku melamar lima posisi hukum. Jaksa kutaruh paling atas walau peluangnya tipis, lalu legal staff di Jakarta yang kursinya cukup banyak, legal staff di kota sendiri, dan dua posisi junior associate di law firm dengan pesaing sedikit. Aku juga mengambil PKPA dan ujian advokat sekarang, supaya hitungan dua tahun menuju advokat bisa segera dimulai begitu aku bekerja di bidang hukum. Dana darurat kunaikkan ke 6 bulan karena belum ada penghasilan tetap. Aku menyumbang Rp500 ribu sebulan ke rumah karena tidak enak hanya menumpang, apalagi harga-harga naik gila-gilaan."
+  "journal": "I finally graduated with a bachelor's in Law with a GPA of 3.21, but I graduated into a shattered economy. Almost all my batchmates are still unemployed too. My internship application was rejected the other day, and now I've moved back in with Ayah and Ibu. I feel mixed: relieved to have graduated, ashamed not to have a job yet, but grateful to still have a home and about Rp41 million in savings. This year I'm applying for five legal positions. Prosecutor goes at the top even though the odds are slim, then legal staff in Jakarta, where there are quite a few seats, legal staff in my own city, and two junior associate positions at law firms with few competitors. I'm also taking the advocate training course (PKPA) and the advocate exam now, so the two-year clock toward becoming an advocate can start as soon as I work in the legal field. I'm raising my emergency fund to 6 months because I have no steady income yet. I contribute Rp500 thousand a month to the household because it feels wrong to just live off them, especially with prices rising insanely."
 }

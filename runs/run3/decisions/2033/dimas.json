@@ -1,68 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 14,
-    "bahasa_inggris": 6,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 14,
+    "english": 6,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [{"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "daerah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "regional",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun jadi PNS Kementerian PU di kabupaten, dan rasanya seperti mimpi yang terwujud. Gajiku Rp15,4 juta, kerjaku sesuai bidang, stresku rendah, dan kekayaanku sudah Rp232 juta. Banyak teman masih berjuang, Andi bahkan masih menganggur. Aku tidak mau melepas kursi ini demi lowongan tambang yang belum pasti, jadi tahun ini aku tidak melamar ke mana-mana. Keputusan besarku: membeli rumah subsidi FLPP di sini. Bunganya tetap 5% dan DP-nya cuma 1%, jauh di bawah bunga deposito 9%. Kesempatan ini hilang begitu gajiku melewati batas, padahal sebagai PNS daerah aku memang akan menetap di sini. Cicilannya sekitar Rp1,1 juta sebulan, tidak jauh beda dari kos, tapi jadi milik sendiri. Investasi tetap seimbang, dan emas jadi pelindung dari rupiah yang terus melemah. Waktu belajar skill kutambah, karena portofolio dan sertifikatku masih kosong. Kiriman ke orang tua kunaikkan jadi Rp750 ribu karena inflasi tinggi. Aku tetap membuka hati untuk mencari pasangan."
+  "journal": "A year as a Ministry of Public Works civil servant (PNS) in the regency, and it feels like a dream come true. My salary is Rp15.4 million, the work fits my field, my stress is low, and my wealth is already Rp232 million. Many friends are still struggling, Andi is even still unemployed. I don't want to give up this seat for an uncertain mining opening, so this year I'm not applying anywhere. My big decision: buying a subsidized FLPP house here. The interest is fixed at 5% and the down payment is only 1%, far below the 9% time deposit interest. This chance disappears once my salary passes the limit, and as a regional PNS I'm going to settle here anyway. The installment is about Rp1.1 million a month, not much different from a boarding room (kos), but it becomes my own. Investments stay balanced, and gold is protection from the ever-weakening rupiah. I raised skill-study time, because my portfolio and certificates are still empty. I raised the remittance to my parents to Rp750 thousand because of high inflation. I'm keeping my heart open to finding a partner."
 }

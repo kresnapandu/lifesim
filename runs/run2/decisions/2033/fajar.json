@@ -1,70 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 6,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 6,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku naik jabatan jadi Key Account Manager dengan gaji Rp10,7 juta. Lamaran CPNS memang gagal, tapi peringkat 4 dari 30 membuatku tidak terlalu kecewa, dan sekarang karierku di sini justru sedang naik, jadi aku bertahan. Kekayaanku sudah Rp152 juta. Tahun lalu aku berjanji pada diriku dan Nadia bahwa tahun ini kami akan merencanakan pernikahan dengan matang. Pekerjaan kami berdua sekarang stabil, jadi aku memutuskan menikah dengan pesta sederhana. Aku tidak mau menghabiskan tabungan untuk satu hari saja. Setelah menikah kami tidak bisa terus menumpang di rumah orang tua, jadi aku membeli rumah subsidi FLPP di pinggiran kota sendiri. DP-nya hanya 1%, bunganya tetap 5%, dan cicilannya ringan untuk gaji kami berdua. Ini jauh lebih aman daripada rumah komersial dengan bunga mengambang. Sisa tabungan tetap jadi dana darurat dan investasi. Kiriman untuk orang tua tetap Rp500 ribu. Soal anak, kami tunda dulu setahun sampai kami terbiasa hidup berdua."
+  "journal": "This year I was promoted to Key Account Manager with a salary of Rp10.7 million. My civil-service hiring (CPNS) application failed, but ranking 4th of 30 means I'm not too disappointed, and my career here is actually rising now, so I'm staying. My wealth is already Rp152 million. Last year I promised myself and Nadia that this year we would plan the wedding carefully. Both our jobs are stable now, so I decided to marry with a simple celebration. I don't want to spend my savings on just one day. After marriage we can't keep living at her parents' house, so I bought a subsidized FLPP house on the outskirts of my own city. The down payment is only 1%, the interest is fixed at 5%, and the installment is light for our combined salaries. This is far safer than a commercial house with floating interest. The rest of my savings stays as the emergency fund and investments. The remittance to my parents stays at Rp500 thousand. On children, we're putting it off a year until we're used to living as two."
 }

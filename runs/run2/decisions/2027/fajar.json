@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 12,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 12,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 50,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 50,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku resmi jadi mahasiswa Manajemen Bisnis di Jogja. Bangga, tapi berita ekonomi bikin deg-degan: IHSG anjlok sekitar 40%, rupiah terlemah, PHK di mana-mana. Ayah kerja swasta, jadi aku tidak mau menambah beban orang tua. Uang saku Rp2,5 juta sementara biaya hidup hemat sekitar Rp2,6 juta, jadi aku tetap di kos murah dan hidup sederhana, sisanya kututup dari kerja sampingan kecil. Tahun pertama ini fokusku kuliah, memperbaiki bahasa Inggris, dan mulai kenal orang lewat organisasi. Tabungan Rp10 juta kujaga sebagai dana darurat tiga bulan. Sisanya sebagian besar di deposito, tapi karena saham sedang jatuh dalam dan aku masih muda dengan horizon panjang, aku sisihkan sedikit lebih banyak ke saham dan emas. Kecil saja, sekalian belajar. Aku belum mau pacaran dulu, mau beradaptasi dulu."
+  "journal": "I'm finally an official Business Management student in Jogja. Proud, but the economic news makes me nervous: the IHSG (Jakarta Composite Index) has crashed about 40%, the rupiah is at its weakest, and there are layoffs (PHK) everywhere. My father works in the private sector, so I don't want to add to my parents' burden. My allowance is Rp2.5 million while my frugal cost of living is about Rp2.6 million, so I'm staying in a cheap boarding room (kos) and living simply, covering the rest with a small side job. This first year I'm focusing on classes, improving my English, and starting to meet people through organizations. I'm keeping my Rp10 million savings as a three-month emergency fund. Most of the rest is in time deposits, but because stocks have fallen so deeply and I'm young with a long horizon, I'm setting aside a bit more for stocks and gold. Just a small amount, and a way to learn. I don't want to date yet; I want to adjust first."
 }

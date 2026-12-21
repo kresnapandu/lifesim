@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 3,
-    "jaringan": 4,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 3,
+    "networking": 4,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Resesi datang lagi: PDB minus 2,5%, gelombang PHK besar, lowongan jauh berkurang. Untuk kesekian kalinya aku bersyukur tetap di PU. Gajiku sekarang Rp34,5 juta, Dewi tetap bekerja, dan kekayaan kami Rp1,91 miliar. IHSG turun 8%, tapi emas naik 15% dan menahan portofolio, jadi diversifikasi menolong lagi. Yang perlu kuwaspadai adalah surplus tahun lalu yang menipis jadi sekitar Rp25 juta, karena makan, kebutuhan anak, dan hiburan naik. Tapi kami tanpa utang, dan kas ditambah deposito sekitar Rp340 juta, jauh di atas dana darurat enam bulan. Keputusan terbesarku tahun ini adalah tidak panik dan tidak mengubah apa pun. Aku tidak menjual saham saat harganya turun. Tabungan baru tetap masuk sesuai alokasi, jadi aku ikut mencicil saham yang sedang murah, dengan SBN tetap sebagai jangkar. Lowongan tambang dan site manager tetap tidak kulirik karena anak-anak, yang sekarang 11 dan 7 tahun, masih butuh ayah yang pulang setiap hari. Hiburan tetap nyaman, karena kebersamaan dengan mereka itulah tujuan uang ini. Kiriman Rp4 juta untuk orang tua tetap jalan."
+  "journal": "Recession has come again: GDP down 2.5%, a big wave of layoffs, far fewer openings. For the umpteenth time I'm grateful to still be at Public Works (PU). My salary is now Rp34.5 million, Dewi is still working, and our wealth is Rp1.91 billion. The IHSG (Jakarta Composite Index) fell 8%, but gold rose 15% and held up the portfolio, so diversification helped again. What I need to watch is that last year's surplus thinned to about Rp25 million because food, child needs, and entertainment went up. But we have no debt, and cash plus time deposits are about Rp340 million, far above the six-month emergency fund. My biggest decision this year is to not panic and not change anything. I didn't sell stocks when prices fell. New savings keep going in per the allocation, so I'm also buying cheap stocks in installments, with government bonds (SBN) as the anchor. I still don't look at mining and site manager openings because the kids, now 11 and 7, still need a father who comes home every day. Entertainment stays comfortable, because time together with them is the purpose of this money. The Rp4 million remittance to my parents continues."
 }

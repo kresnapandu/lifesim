@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 8,
-    "jaringan": 7,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 8,
+    "networking": 7,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1002", "L2036-1008", "L2036-1007", "L2036-1009", "L2036-1091"],
+  "career": {
+    "apply": [
+      "L2036-1002",
+      "L2036-1008",
+      "L2036-1007",
+      "L2036-1009",
+      "L2036-1091"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 10
+      "debt_repayment": 10
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir tahun ini. Rasanya hidupku berubah total: lelah, tapi aku belum pernah sebahagia ini. Kebahagiaanku 82, stres 20, dan kekayaan kami Rp532 juta walau baru membayar DP rumah. Yang masih mengganjal adalah karier. Ketiga lamaran mid engineer gagal, dengan peringkat 4, 6, dan 13. Portofolioku cuma 27, dan itu kelemahan nyata. Jadi waktu sampingan kunaikkan untuk proyek yang bisa ditunjukkan, dan belajar skill tetap 15. Aku melamar lagi mid engineer di bank dan startup Jakarta, junior startup yang gajinya lebih tinggi dengan dua kursi, plus senior dan product designer sebagai percobaan. Aku tidak mau pindah kota karena keluarga dan rumah kami di sini. Sekarang ada anak dan KPR, jadi aku mulai ikut asuransi swasta untuk melindungi Sari dan si kecil. Sebagian sisa uang kualihkan untuk melunasi KPR yang marginnya 9%, dan porsi emas sedikit kukurangi. Anak kedua nanti dulu, biar kami fokus membesarkan yang pertama. Kiriman ke ortu kunaikkan jadi Rp1 juta karena mereka makin tua."
+  "journal": "Our first child was born this year. It feels like my life has changed completely: tired, but I've never been this happy. My happiness is 82, stress 20, and our wealth is Rp532 million even though we only just paid the house down payment. What still nags is my career. All three mid engineer applications failed, ranked 4th, 6th, and 13th. My portfolio is only 27, and that's a real weakness. So I raised side-work time for projects I can show, and skill study stays at 15. I'm applying again for mid engineer at a Jakarta bank and startup, junior at a startup with higher pay and two seats, plus senior and product designer as trials. I don't want to move cities because our family and house are here. Now that there's a child and a mortgage (KPR), I've started taking private insurance to protect Sari and the little one. I redirected part of the leftover money to pay off the mortgage with its 9% margin, and cut the gold share a little. A second child can wait, so we focus on raising the first. I raised the remittance to my parents to Rp1 million because they're getting older."
 }

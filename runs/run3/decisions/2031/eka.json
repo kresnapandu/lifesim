@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 10,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1030", "L2031-1028", "L2031-1040", "L2031-1036", "L2031-1037"],
+  "career": {
+    "apply": [
+      "L2031-1030",
+      "L2031-1028",
+      "L2031-1040",
+      "L2031-1036",
+      "L2031-1037"
+    ],
     "resign": false,
-    "studi_lanjut": "advokat",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "advocate",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus S1 Hukum dengan IPK 3,21, tepat saat ekonomi masuk resesi. Hampir semua teman seangkatan menganggur, kecuali Bunga yang sedang koas. Sedih dan agak takut, tapi aku masih punya tabungan Rp41 juta dan bisa tinggal di rumah orang tua dengan biaya kecil. Aku melamar ke lima tempat. Pertama law firm top-tier di Jakarta, walau peluangnya tipis. Lalu law firm kecil di Jakarta yang pelamarnya sedikit, CPNS analis, dan dua posisi sales sebagai cadangan. Sambil menunggu, aku ikut PKPA dan ujian advokat. Sertifikat itu membuatku lebih layak dilirik, dan jalurku jadi advokat bisa mulai berjalan. Aku juga memberi les privat untuk pemasukan kecil. Dana darurat kunaikkan jadi 6 bulan karena belum ada gaji. Porsi SBN sedikit kutambah karena bunganya masih tinggi. Aku menyumbang Rp500 ribu sebulan untuk rumah. Rasanya tidak enak menumpang gratis, apalagi ekonomi sedang sulit untuk Ayah dan Ibu juga."
+  "journal": "I graduated with a bachelor's in Law with a GPA of 3.21, just as the economy entered recession. Almost all my batchmates are unemployed, except Bunga who is in clinical rotation. Sad and a little scared, but I still have Rp41 million in savings and can live at my parents' house at low cost. I'm applying to five places. First a top-tier law firm in Jakarta, though the chance is slim. Then a small law firm in Jakarta with few applicants, civil-service (CPNS) analyst, and two sales positions as backups. While waiting, I'm taking the PKPA (advocate professional education) and the advocate exam. That certificate makes me more worth a look, and my path to becoming an advocate can start. I'm also giving private tutoring for a little income. I raised the emergency fund to 6 months since there's no salary yet. I added a little to the government bond (SBN) share because the interest is still high. I contribute Rp500 thousand a month to the household. It feels bad to stay for free, especially since the economy is hard for Dad and Mom too."
 }

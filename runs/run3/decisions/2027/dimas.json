@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 50,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 50,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya resmi jadi mahasiswa Teknik Sipil di Jogja. Senang, tapi juga deg-degan. Berita ekonomi suram: IHSG anjlok sekitar 40%, rupiah terlemah, PHK di mana-mana, dan BUMN Karya lagi lesu. Justru karena itu aku harus serius. Uang saku Rp2,5 juta sebulan hampir pas dengan biaya hidup hemat Rp2,6 juta, jadi aku tetap di kos murah dan makan hemat. Kekurangannya bisa ditutup dari tabungan. Tahun pertama ini aku mau fokus kuliah supaya IPK bagus. Aku juga mau rajin belajar skill teknis seperti AutoCAD dan dasar pemrograman, plus bahasa Inggris, karena pasar kerja nanti pasti ketat. Aku belum ambil kerja sampingan dulu, biar adaptasi kuliah lancar. Dana darurat tiga bulan tetap dijaga. Sisa tabungan sedikit kutaruh di saham yang lagi murah, untuk jangka panjang dan sekalian belajar, sisanya di deposito dan emas. Aku harus ingat bahwa orang tua juga sedang tertekan ekonominya."
+  "journal": "Finally an official Civil Engineering student in Jogja. Happy, but nervous too. The economic news is grim: the IHSG (Jakarta Composite Index) crashed about 40%, the rupiah is at its weakest, there are layoffs (PHK) everywhere, and the state-owned construction firms (BUMN Karya) are sluggish. Precisely because of that I have to be serious. My Rp2.5 million allowance a month almost exactly covers my frugal cost of living of Rp2.6 million, so I'm staying in a cheap boarding room (kos) and eating frugally. The shortfall can be covered from savings. This first year I want to focus on classes so my GPA is good. I also want to diligently learn technical skills like AutoCAD and programming basics, plus English, because the job market will surely be tight. I haven't taken side work yet, so my adjustment to college goes smoothly. I'm keeping the three-month emergency fund. I'm putting a little of the remaining savings into stocks that are cheap now, for the long term and to learn, and the rest in time deposits and gold. I must remember that my parents are also under economic pressure."
 }

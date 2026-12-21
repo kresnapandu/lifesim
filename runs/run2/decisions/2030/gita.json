@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 38,
-    "belajar_skill": 15,
-    "bahasa_inggris": 8,
-    "sampingan": 17,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 38,
+    "skill_study": 15,
+    "english": 8,
+    "side_work": 17,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaran magangku ditolak, dan rasanya cukup menampar. Ekonomi resmi resesi, PHK di mana-mana, lowongan menyusut. Aku sudah tahun keempat dan sebentar lagi lulus ke pasar kerja yang dingin. Untungnya kekayaanku sudah Rp42 jt dan aku tidak punya utang. Pelajarannya jelas: portofolioku (11) terlalu tipis untuk bersaing. Tahun ini aku mencoba magang lagi, tapi tidak mau bergantung padanya. Waktu untuk proyek sampingan kutambah supaya ada karya klien nyata yang bisa dipamerkan, terutama klien luar negeri, karena dolar sekarang sangat mahal dalam rupiah. Waktu kuliah sedikit kukurangi untuk skripsi saja, karena IPK yang turun ke 3,05 tidak akan banyak menentukan nasibku di DKV. Dana darurat kunaikkan jadi 6 bulan, karena setelah lulus uang saku dari orang tua bisa berhenti dan mencari kerja mungkin lama. Saham turun lagi, tapi aku tetap mencicil sedikit karena harganya sudah sangat murah. Bitcoin naik dua kali lipat, tapi aku tidak ikut-ikutan."
+  "journal": "My internship application was rejected, and it stung quite a bit. The economy is officially in recession, layoffs everywhere, openings shrinking. I'm in my fourth year and about to graduate into a cold job market. Fortunately my wealth is already Rp42 mn and I have no debt. The lesson is clear: my portfolio (11) is too thin to compete. This year I'm trying for an internship again, but I don't want to depend on it. I added time for side projects so there's real client work to show, especially overseas clients, because the dollar is now very expensive in rupiah. I cut my study time a little to just the thesis, because a GPA that dropped to 3.05 won't decide much of my fate in Visual Communication Design (VCD). I raised the emergency fund to 6 months, because after graduating my parents' allowance may stop and job hunting might take long. Stocks fell again, but I'm still buying a little in installments because prices are already very cheap. Bitcoin doubled, but I'm not joining the craze."
 }

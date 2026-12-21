@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 12,
-    "bahasa_inggris": 4,
-    "sampingan": 12,
-    "jaringan": 6,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 12,
+    "english": 4,
+    "side_work": 12,
+    "networking": 6,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1101", "L2036-1106"],
+  "career": {
+    "apply": [
+      "L2036-1101",
+      "L2036-1106"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku kena tipu lagi, rugi Rp32,5 juta. Ini yang kedua kalinya, dan rasanya lebih menyakitkan daripada yang pertama karena aku merasa sudah belajar. Mulai sekarang aturanku mutlak: aku tidak menanggapi tawaran investasi, pinjaman, atau 'peluang' apa pun lewat pesan online. Uangku hanya masuk ke bank, SBN, reksa dana, dan saham lewat sekuritas resmi, dan setiap ada yang mendesak-desak, kuanggap penipuan. Lamaran CPNS-ku juga belum berhasil. Aku di peringkat 8, padahal kursinya 5. Sudah dekat, jadi tahun ini aku mencoba lagi di kotaku sendiri. Waktu belajar materi seleksi dan kompetensi kutambah, sementara les privat sedikit kukurangi. Aku juga melamar posisi wakasek yayasan sebagai jalan untuk naik jenjang, tanpa harus pindah kota. Untungnya saham naik 51%, jadi kekayaan bersih kami tetap tumbuh ke Rp295 juta. Aku dan Sari masih mencoba punya anak, jadi waktu untuk keluarga kutambah sedikit. Gaya hidup tetap hemat, dana darurat tetap enam bulan, dan alokasi investasi tidak berubah. Aku tidak mau serakah atau panik."
+  "journal": "This year I got scammed again, losing Rp32.5 million. This is the second time, and it hurts more than the first because I felt I had already learned. From now on my rule is absolute: I don't respond to any investment offers, loans, or 'opportunities' via online messages. My money goes only into banks, government bonds (SBN), mutual funds, and stocks through official brokers, and anyone who pushes me, I treat as a scam. My civil-service (CPNS) application also didn't succeed. I ranked 8th when there were 5 seats. It's close, so this year I'm trying again in my own city. I added time for studying the selection and competency material, while cutting private tutoring a little. I'm also applying for a foundation vice-principal position as a way to move up without having to leave town. Fortunately stocks rose 51%, so our net worth still grew to Rp295 million. Sari and I are still trying for a child, so I added a little time for family. Lifestyle stays frugal, the emergency fund stays at six months, and the investment allocation is unchanged. I don't want to be greedy or panic."
 }

@@ -1,67 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 14,
-    "jaringan": 10,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 14,
+    "networking": 10,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1003", "L2042-1007"],
+  "career": {
+    "apply": [
+      "L2042-1003",
+      "L2042-1007"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 60,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 60,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 33 dan kekayaanku sudah sekitar Rp2,4 miliar. Menjual seperempat saham tahun lalu ternyata tepat waktu: porsinya sekarang sekitar 44%, jauh lebih seimbang, dan SBN tumbuh jadi bantalan yang tenang. Emas naik 26%, jadi porsi uang baru untuk emas kukurangi dan sebagian kugeser ke saham yang kenaikannya cuma 9%. Lamaran kemarin belum tembus, tapi Senior Engineer bank Jakarta berakhir di peringkat empat dari tiga belas, jadi aku makin dekat. Tahun ini aku melamar lagi ke posisi itu, plus Senior startup sebagai tembakan jauh. Remote Engineer kali ini lokasinya di kota menengah, sedangkan rumah FLPP-ku wajib kutempati, jadi kulewatkan. Waktu sampingan tetap tinggi karena portofolio masih kelemahanku. Aku senang Gita sudah kerja lagi sebagai desainer. Kiriman Rp2 jt ke ibu tetap jalan. Hidupku stabil dan aku bahagia, walau masih berharap bertemu seseorang."
+  "journal": "I'm 33 and my wealth is already around Rp2.4 billion. Selling a quarter of my stocks last year turned out to be well timed: their share is now about 44%, much more balanced, and government bonds (SBN) have grown into a calm cushion. Gold rose 26%, so I cut the share of new money going to gold and shifted some to stocks, which only rose 9%. My applications last time didn't break through, but Senior Engineer at a Jakarta bank ended at 4th out of thirteen, so I'm getting closer. This year I'm applying for that position again, plus Senior at a startup as a long shot. This time the Remote Engineer location is in a mid-sized city, while I must occupy my FLPP house, so I skipped it. Side-work time stays high because my portfolio is still my weakness. I'm glad Gita is working again as a designer. The Rp2 mn remittance to Mom continues. My life is stable and I'm happy, though I'm still hoping to meet someone."
 }

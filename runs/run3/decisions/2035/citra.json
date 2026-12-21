@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 25,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 25,
+    "english": 10,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1031", "L2035-1024", "L2035-1025", "L2035-1081", "L2035-1032"],
+  "career": {
+    "apply": [
+      "L2035-1031",
+      "L2035-1024",
+      "L2035-1025",
+      "L2035-1081",
+      "L2035-1032"
+    ],
     "resign": false,
-    "studi_lanjut": "cpa",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "cpa",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 35,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 35,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lagi-lagi semua lamaranku gagal. Senior Associate Big 4 jelas terlalu jauh, aku peringkat terakhir, tapi di Big 4 Jakarta aku naik ke peringkat 8 dari 22. Pelan-pelan aku membaik. Teman-temanku sekarang hampir semua sudah bekerja, ada yang menikah dan punya rumah. Kadang aku merasa tertinggal, tapi kekayaanku sudah Rp234 juta dan hidupku tenang bersama orang tua. Pengalamanku sekarang 2,7 tahun, jadi akhirnya aku bisa ikut ujian CPA. Menurutku ini kunci untuk membedakan diriku dari pelamar lain, jadi waktu belajar kutambah dan sampingan kuhentikan. Lamaran kali ini kuprioritaskan ke Senior Accountant di kotaku karena pelamarnya cuma enam, lalu Associate Big 4 Jakarta dan kota menengah, analis PNS yang kursinya dua dengan pelamar sedikit, dan Senior Accountant di daerah. Emas turun 32%, tapi aku tidak panik dan alokasiku tetap seimbang. Aku juga masih membuka hati untuk bertemu seseorang."
+  "journal": "Once again all my applications failed. Senior Associate at a Big 4 firm is clearly too far, I ranked last, but at the Big 4 in Jakarta I rose to 8th out of 22. Slowly I'm improving. Almost all my friends now have jobs, some are married with houses. Sometimes I feel left behind, but my wealth is already Rp234 million and my life is calm with my parents. I now have 2.7 years of experience, so I can finally take the CPA exam. I think it's the key to set myself apart from other applicants, so I raised study time and stopped side work. This time I'm prioritizing applications for Senior Accountant in my city because there are only six applicants, then Associate at a Big 4 in Jakarta and a mid-sized city, civil-servant (PNS) analyst with two seats and few applicants, and Senior Accountant in the regions. Gold fell 32%, but I'm not panicking and my allocation stays balanced. I'm still keeping my heart open to meeting someone."
 }

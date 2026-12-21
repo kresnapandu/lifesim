@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 15,
-    "jaringan": 5,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 15,
+    "networking": 5,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1096", "L2031-1095", "L2031-1089", "L2031-1088", "L2031-1090"],
+  "career": {
+    "apply": [
+      "L2031-1096",
+      "L2031-1095",
+      "L2031-1089",
+      "L2031-1088",
+      "L2031-1090"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku lulus, meski IPK-ku cuma 2,98, dan sekarang pulang ke rumah orang tua. Magang tiga bulan kemarin sangat berharga. Hampir semua teman seangkatan juga masih menganggur, jadi aku tidak merasa sendirian, tapi tetap cemas. Kabar baiknya, kekayaanku sudah Rp71 jt dan biaya hidup di rumah cuma sekitar Rp1,5 jt sebulan, jadi aku punya napas panjang. Aku melamar lima posisi desain. Prioritas pertama UI/UX di kota sendiri, karena bisa tetap tinggal bersama orang tua dan menabung banyak. Setelah itu UI/UX Jakarta yang gajinya lebih besar, lalu beberapa posisi junior designer. Sambil menunggu, waktu sampingan kupakai untuk freelance dan membangun portofolio. Rupiah hampir Rp30 ribu per dolar, jadi satu klien luar negeri nilainya besar sekali. Bahasa Inggris dan skill UI/UX terus kulatih. Aku juga mulai memberi orang tua Rp500 ribu sebulan. Aku sudah dewasa, tinggal di rumah mereka, dan ayah juga kerja di swasta di tengah ekonomi yang belum pasti."
+  "journal": "I finally graduated, though my GPA is only 2.98, and now I'm back at my parents' house. The three-month internship the other day was very valuable. Almost all my batchmates are still unemployed too, so I don't feel alone, but I'm still anxious. The good news is that my wealth is already Rp71 million and living costs at home are only about Rp1.5 million a month, so I have a long runway. I'm applying for five design positions. First priority is UI/UX in my own city, because I could keep living with my parents and save a lot. After that UI/UX in Jakarta, which pays more, then a few junior designer positions. While waiting, I'm using my side-work time for freelance and building a portfolio. The rupiah is almost Rp30 thousand per dollar, so one overseas client is worth a great deal. I keep practicing English and UI/UX skills. I've also started giving my parents Rp500 thousand a month. I'm an adult living in their house, and my father works in the private sector in an uncertain economy."
 }

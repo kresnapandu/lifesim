@@ -1,68 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [{"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 10, "tenor": 20, "dihuni": true, "syariah": false}],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 10,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku bertemu Sari, dan hidupku terasa jauh lebih berwarna. Kebahagiaanku naik ke 72. Setelah setahun bersama, aku yakin padanya, jadi kami menikah dengan resepsi sederhana. Aku lebih memilih uangnya dipakai untuk rumah daripada untuk pesta sehari. Karena sudah menikah, kami tidak bisa terus tinggal di rumah orang tua. Rumah subsidi FLPP dengan bunga tetap 5% dan DP 10% adalah tawaran terbaik: cicilannya ringan, tidak terkena bunga mengambang, dan harga rumah pun sedang turun. Pengeluaranku tahun lalu ternyata melonjak ke Rp95 juta, banyak untuk gawai dan nongkrong, dan aku dua kali terpaksa menjual aset karena kas kurang. Itu pelajaran penting. Hiburan kukembalikan ke hemat, dan porsi tunai kunaikkan jadi 10% supaya tidak perlu menjual aset lagi. Lowongan di Jakarta memang menggiurkan, tapi Sari dan keluargaku ada di sini, jadi aku tetap di pekerjaanku. Kiriman untuk orang tua tetap Rp1 juta per bulan."
+  "journal": "This year I met Sari, and my life feels much more colorful. My happiness rose to 72. After a year together, I'm sure of her, so we got married with a simple reception. I'd rather the money go toward a house than a one-day party. Since we're married, we can't keep living at my parents' house. A subsidized FLPP house with a fixed 5% interest and 10% down payment is the best offer: the installments are light, there's no floating interest, and house prices are falling too. My spending last year turned out to have jumped to Rp95 million, a lot of it on gadgets and hanging out, and I was forced to sell assets twice because cash was short. That was an important lesson. I put entertainment back to frugal and raised my cash share to 10% so I never have to sell assets again. The openings in Jakarta are tempting, but Sari and my family are here, so I'm staying in my job. My remittance to my parents stays at Rp1 million per month."
 }

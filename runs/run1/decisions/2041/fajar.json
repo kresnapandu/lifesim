@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 10,
-    "jaringan": 15,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 10,
+    "networking": 15,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2041-1073", "L2041-1076", "L2041-1077", "L2041-1074"],
+  "career": {
+    "apply": [
+      "L2041-1073",
+      "L2041-1076",
+      "L2041-1077",
+      "L2041-1074"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 7300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 7300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setelah tiga tahun menganggur, akhirnya aku bekerja lagi sebagai Staff Accountant di Jakarta. Gajiku Rp23,9 juta dan Sari juga bekerja lagi. Pindah ke Jakarta yang dulu selalu kutolak ternyata jadi jalan keluar, dan aku bersyukur kami melakukannya bersama. Kekayaan kami naik ke Rp766 juta, kas aman, dan rumah di kota asal disewakan. Kabar beratnya, ayah dan ibu sudah pensiun dan butuh sekitar Rp7,3 juta sebulan. Selama ini aku cuma mengirim Rp500 ribu. Mereka yang membiayai kuliahku, jadi sekarang giliranku. Kiriman kunaikkan penuh ke Rp7,3 juta. Surplus kami memang jadi tipis, tapi aset kami cukup kuat. Gaya hidup tetap hemat. Soal karier, aku fokus bekerja dengan baik, tapi tetap mencoba naik ke posisi yang dulu pernah kupegang: Key Account Manager dan Sales Manager di Jakarta dulu supaya Sari tidak perlu pindah, lalu di kota asal, yang dekat dengan orang tua dan rumah kami. Anak kedua kutunda setahun lagi sampai keadaan benar-benar stabil."
+  "journal": "After three years unemployed, I'm finally working again as a Staff Accountant in Jakarta. My salary is Rp23.9 million and Sari is working again too. Moving to Jakarta, which I always refused before, turned out to be the way out, and I'm grateful we did it together. Our wealth rose to Rp766 million, cash is safe, and the house in our hometown is rented out. The hard news is that my father and mother have retired and need about Rp7.3 million a month. All this time I've only been sending Rp500 thousand. They paid for my education, so now it's my turn. I raised the remittance in full to Rp7.3 million. Our surplus does get thin, but our assets are strong enough. The lifestyle stays frugal. On my career, I'm focusing on doing my job well, but still trying to move up to positions I once held: Key Account Manager and Sales Manager, first in Jakarta so Sari doesn't have to move, and then in our hometown, near my parents and our house. We're putting off the second child another year until things are truly stable."
 }

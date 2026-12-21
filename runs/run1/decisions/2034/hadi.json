@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 15,
-    "jaringan": 5,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 15,
+    "networking": 5,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku sudah menikah dengan Sari, dan kami tinggal di rumah kecil kami sendiri. Kebahagiaanku belum pernah setinggi ini. Tapi tidak lama setelah menikah, Sari kehilangan pekerjaan. Sekarang gajiku sebagai guru PPPK, sekitar Rp11 juta, harus menanggung kami berdua, padahal biaya hidup rumah tangga hampir sebesar itu. Aku harus mengencangkan ikat pinggang. Tahun ini tidak ada liburan, kiriman ke orang tua sementara kuturunkan jadi Rp300 ribu, dan aku kembali memperbanyak les privat sepulang mengajar. Untungnya cicilan rumah subsidi cuma Rp1,1 juta dengan bunga tetap. Keputusan tahun lalu itu terasa sangat tepat sekarang. Dana darurat enam bulan tetap kujaga, jadi kami tidak panik. Soal anak kami tunda dulu sampai Sari bekerja lagi. Saham naik 62% tahun lalu. Aku tidak serakah dan tetap pada alokasi yang sama."
+  "journal": "I'm married to Sari, and we live in our own little house. My happiness has never been this high. But not long after the wedding, Sari lost her job. Now my salary as a PPPK teacher, around Rp11 million, has to support the two of us, while our household living costs are almost that much. I have to tighten my belt. This year there are no vacations, I've temporarily cut my remittance to my parents to Rp300 thousand, and I'm taking on more private tutoring again after teaching. Luckily the subsidized house installment is only Rp1.1 million at a fixed rate. Last year's decision feels very right now. I'm keeping the six-month emergency fund, so we aren't panicking. On children, we're putting it off until Sari is working again. Stocks rose 62% last year. I'm not being greedy and I'm sticking to the same allocation."
 }

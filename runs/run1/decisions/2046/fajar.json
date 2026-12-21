@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 0,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 20,
-    "jaringan": 15,
-    "istirahat_keluarga": 35,
-    "lembur": 0
+  "time": {
+    "main_work": 0,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 20,
+    "networking": 15,
+    "rest_family": 35,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2046-1049", "L2046-1048", "L2046-1050", "L2046-1019", "L2046-1046"],
+  "career": {
+    "apply": [
+      "L2046-1049",
+      "L2046-1048",
+      "L2046-1050",
+      "L2046-1019",
+      "L2046-1046"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 25
+      "debt_repayment": 25
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 7300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 7300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Untuk ketiga kalinya aku kena PHK, kali ini di bulan kesebelas saat resesi. Ironisnya, lamaran Sales Manager-ku justru naik ke peringkat 2 dari 13, nyaris berhasil. Anehnya aku tidak hancur. Kebahagiaanku 80 dan stresku 25, karena pesangon Rp262 juta dan JHT membuat kasku Rp732 juta, sementara kekayaan bersih Rp1,64 miliar. Pelajaran dua kali menganggur dulu terbayar. Tahun ini aku memangkas gaya hidup: ART kuhentikan karena sekarang aku sendiri yang bisa mengurus anakku, makan dan hiburan kembali hemat, dan liburan ditiadakan dulu. Kiriman Rp7,3 juta untuk orang tua tetap, karena asetku jauh lebih dari cukup dan mereka bergantung padaku. Di Jakarta tidak ada lowongan sales, jadi aku melamar Sales Manager di kota menengah karena peringkatku sudah dekat, lalu Key Account Manager dan Sales Manager di daerah, Big 4 Jakarta, dan Sales Executive sebagai cadangan. Pindah dekat orang tua pun tidak buruk. IHSG anjlok 33%, jadi aku tidak menjual saham dan tetap membeli lewat alokasi rutin. Waktu luang kupakai untuk belajar, sampingan demi portofolio, dan anakku."
+  "journal": "I was laid off for the third time, this time in the eleventh month during the recession. Ironically, my Sales Manager application rose to rank 2 of 13, a near success. Strangely I'm not devastated. My happiness is 80 and my stress 25, because severance of Rp262 million and JHT old-age savings bring my cash to Rp732 million, while net worth is Rp1.64 billion. The lessons of being unemployed twice before paid off. This year I'm cutting my lifestyle: I stopped the housekeeper (ART) because now I can look after my child myself, food and entertainment go back to frugal, and vacations are suspended for now. The Rp7.3 million remittance to my parents stays, because my assets are far more than enough and they depend on me. There are no sales openings in Jakarta, so I'm applying for Sales Manager in a mid-sized city since my rank is already close, then Key Account Manager and Sales Manager in the regions, Big 4 Jakarta, and Sales Executive as a backup. Moving near my parents wouldn't be bad either. The IHSG (Jakarta Composite Index) plunged 33%, so I'm not selling stocks and keep buying through the routine allocation. I'm using spare time to study, do side work for my portfolio, and be with my child."
 }

@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 67,
-    "belajar_skill": 5,
-    "bahasa_inggris": 6,
-    "sampingan": 6,
-    "jaringan": 6,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 67,
+    "skill_study": 5,
+    "english": 6,
+    "side_work": 6,
+    "networking": 6,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun keempat, tahun skripsi dan tahun terakhir sebelum koas. IPK-ku stabil di 3,34, dan tabunganku sudah Rp25 juta berkat les privat. Aku cukup bangga, walaupun inflasi 7% membuat nilai riilnya tidak sebesar angkanya. Tapi aku sadar kebahagiaanku pelan-pelan turun. Hidupku isinya kuliah, ngajar, dan kos. Umurku 21, dan teman-temanku sudah banyak yang punya pacar. Aku tidak mau buru-buru, tapi aku mau membuka diri untuk mengenal orang, mungkin lewat organisasi atau teman sejawat. Waktu kuliah kutambah sedikit untuk skripsi dan persiapan masuk klinik, waktu sampingan sedikit kukurangi, dan waktu jaringan kutambah karena relasi akan penting saat koas dan internsip. Keuangan tetap konservatif: SBN dan deposito dengan bunga tinggi, emas sebagai pelindung dari rupiah yang terus melemah."
+  "journal": "Fourth year, the thesis year and the last year before the clinical rotation (koas). My GPA is steady at 3.34, and my savings are already Rp25 million thanks to private tutoring. I'm fairly proud, even though 7% inflation means their real value isn't as large as the number. But I realize my happiness is slowly falling. My life is classes, teaching, and my boarding room (kos). I'm 21, and many of my friends already have partners. I don't want to rush, but I want to open myself to getting to know people, maybe through organizations or fellow students. I slightly raised class time for the thesis and preparation for entering the clinic, slightly cut side-work time, and added networking time because connections will matter during the rotation and the internship. Finances stay conservative: high-interest government bonds (SBN) and time deposits, gold as a hedge against the continually weakening rupiah."
 }

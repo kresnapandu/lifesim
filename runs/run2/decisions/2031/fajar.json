@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1079", "L2031-1078", "L2031-1086", "L2031-1080", "L2031-1029"],
+  "career": {
+    "apply": [
+      "L2031-1079",
+      "L2031-1078",
+      "L2031-1086",
+      "L2031-1080",
+      "L2031-1029"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus S1, lebih cepat dari jatah, tapi IPK-ku cuma 2,90 dan dua kali gagal magang. Sekarang aku pulang ke rumah orang tua dan menganggur, sama seperti hampir semua teman seangkatan. Rasanya campur aduk. Di sisi lain aku bertemu Nadia dan bahagia bersamanya, tapi dia baru kehilangan pekerjaan. Kami berdua belum bekerja, jadi menikah tahun ini tidak masuk akal. Kami jalani dulu dan saling menguatkan. Prioritasku sekarang mendapat pekerjaan pertama. Aku melamar sales/marketing di kota menengah supaya bisa tetap tinggal hemat bersama orang tua, juga di Jakarta karena potensi gajinya besar, plus associate startup, posisi di daerah yang pesaingnya sedikit, dan Big 4 sebagai percobaan. Tinggal bersama orang tua membuat biaya hidupku hanya Rp1,5 juta. Tabungan Rp43 juta cukup sebagai bantalan, jadi aku tidak panik. Aku memberi orang tua Rp300 ribu per bulan sebagai tanda terima kasih."
+  "journal": "I graduated with my bachelor's, earlier than scheduled, but my GPA is only 2.90 and I failed internships twice. Now I'm going home to my parents' house, unemployed, like almost all my classmates. It feels mixed. On the other hand I met Nadia and I'm happy with her, but she just lost her job. Neither of us is working, so marrying this year makes no sense. We'll take it as it comes and strengthen each other. My priority now is getting my first job. I'm applying for sales/marketing in a mid-sized city so I can keep living cheaply with my parents, also in Jakarta because the salary potential is large, plus startup associate, regional positions with few competitors, and Big 4 as a trial. Living with my parents keeps my living costs at only Rp1.5 million. My Rp43 million savings are enough as a cushion, so I'm not panicking. I give my parents Rp300 thousand a month as a thank-you."
 }

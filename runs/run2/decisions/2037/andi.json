@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 12,
-    "jaringan": 10,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 12,
+    "networking": 10,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1004", "L2037-1006", "L2037-1007"],
+  "career": {
+    "apply": [
+      "L2037-1004",
+      "L2037-1006",
+      "L2037-1007"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 5,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 40,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 5,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 40,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 10},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 10
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku naik jabatan jadi Ahli Muda dan gajiku sekarang Rp16,6 jt. Lamaran Mid Engineer kemarin nyaris tembus, peringkat dua dari delapan. Rasanya aku makin dekat. IHSG naik 41% dan kekayaanku melonjak ke sekitar Rp586 jt. Aku bersyukur, tapi juga sadar saham kini hampir separuh hartaku. Jadi aku ambil sebagian untung (jual 10%), dan alokasi uang baru kugeser lebih ke SBN dan emas yang sedang turun. Kabar Gita menganggur membuatku sedih sekaligus waspada. AI benar-benar menggerus desain, jadi aku tidak akan kembali ke jalur itu. Tahun ini aku mencoba lompatan: Senior Engineer di bank Jakarta yang pesaingnya cuma delapan, Mid Engineer di startup, dan Senior startup sebagai tembakan jauh. Lowongan remote bergaji besar menggoda, tapi lokasinya di kota menengah, sedangkan rumah FLPP-ku wajib kutempati. Kalau semua gagal, aku tetap nyaman jadi PNS. Aku masih berharap bertemu seseorang."
+  "journal": "I was promoted to Junior Expert (Ahli Muda) and my salary is now Rp16.6 million. My Mid Engineer application the other day nearly broke through, ranked second of eight. It feels like I'm getting closer. The IHSG (Jakarta Composite Index) rose 41% and my wealth jumped to about Rp586 million. I'm grateful, but also aware that stocks are now almost half my wealth. So I took some profit (sold 10%), and shifted the allocation of new money more toward government bonds (SBN) and gold, which is falling. News of Gita being unemployed made me sad and wary at once. AI is truly eroding design, so I won't return to that track. This year I'm trying a leap: Senior Engineer at a Jakarta bank with only eight competitors, Mid Engineer at a startup, and Senior at a startup as a long shot. High-paying remote openings are tempting, but they're in a mid-sized city, while my FLPP house must be occupied. If everything fails, I'm still comfortable as a civil servant (PNS). I'm still hoping to meet someone."
 }

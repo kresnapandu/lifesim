@@ -1,81 +1,83 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 12,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 12,
+    "english": 7,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1020"],
+  "career": {
+    "apply": [
+      "L2035-1020"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
+    "sell": {},
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_kecil",
-        "kota": "kota_menengah",
-        "zona": "pinggiran",
-        "kondisi": "baru",
-        "dp_persen": 20,
+        "kind": "house",
+        "type": "house_small",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 20,
         "tenor": 20,
-        "dihuni": true,
-        "syariah": true
+        "occupy": true,
+        "sharia": true
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun yang luar biasa. Aku diterima jadi dokter umum di RS swasta di kotaku sendiri, dan gajiku sekarang Rp21 juta per bulan. Karena tinggal bersama orang tua, aku bisa menabung banyak, dan kekayaanku melonjak ke Rp234 juta. Dua tahun bersama Bayu membuatku yakin. Kami sepakat menikah tahun ini dengan resepsi sederhana; aku lebih memilih uangnya untuk rumah daripada pesta. Kami akan membeli rumah kecil di pinggiran kota dengan DP 20% dan KPR syariah. Margin tetap 9% terasa jauh lebih aman daripada KPR konvensional yang mengambang 15% setelah tiga tahun. Cicilannya sekitar Rp2,7 juta per bulan, ringan untuk penghasilan berdua. Kiriman ke orang tua kunaikkan jadi Rp1 juta karena aku tidak lagi serumah dengan mereka. Pola makan sedikit kunaikkan dan aku mau liburan domestik sekali. PPDS tetap jadi rencana dalam 1–2 tahun lagi, jadi waktu belajar tetap kujaga. Aku juga mencoba melamar PNS dokter di kotaku karena peluang tugas belajarnya."
+  "journal": "An extraordinary year. I was accepted as a general practitioner at a private hospital in my own city, and my salary is now Rp21 million a month. Because I live with my parents, I can save a lot, and my wealth soared to Rp234 million. Two years with Bayu has made me sure. We agreed to marry this year with a simple reception; I'd rather put the money toward a house than a party. We'll buy a small house on the outskirts of the city with a 20% down payment and a sharia mortgage (KPR). The fixed 9% margin feels much safer than a conventional mortgage that floats at 15% after three years. The installment is about Rp2.7 million a month, light for a two-income household. I raised my remittance to my parents to Rp1 million because I'm no longer living with them. I'm raising my food budget slightly and I want one domestic vacation. A specialist residency (PPDS) remains the plan in 1-2 years, so I'm keeping up my study time. I'm also trying to apply for a civil servant (PNS) doctor post in my city because of the chance at study assignments."
 }

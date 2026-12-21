@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 7,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 10,
+    "networking": 7,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1028", "L2031-1040", "L2031-1029", "L2031-1030", "L2031-1031"],
+  "career": {
+    "apply": [
+      "L2031-1028",
+      "L2031-1040",
+      "L2031-1029",
+      "L2031-1030",
+      "L2031-1031"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku sudah lulus S1 Akuntansi dengan IPK 3,27. Lega, tapi magangku dua kali gagal, dan hampir semua teman seangkatan juga masih menganggur. Sekarang aku pulang ke rumah orang tua. Biayanya cuma Rp1,5 juta sebulan, dan tabungan Rp23,7 juta cukup untuk bertahan lebih dari setahun. Tahun lalu aku bertemu Tomi. Aku sayang dia, tapi menikah sekarang tidak masuk akal karena kami berdua belum bekerja. Prioritasku satu: dapat kerja tetap. Aku melamar ke KAP Big 4 Jakarta dan kota menengah karena karier dan pembelajarannya paling cepat, ke Pemeriksa DJP/BPK karena stabil dan gajinya bagus, serta posisi staff accountant sebagai cadangan. Sambil menunggu, aku memberi les privat akuntansi untuk pemasukan kecil dan terus belajar pajak serta Excel. Dana darurat kunaikkan ke 6 bulan karena aku belum punya penghasilan tetap."
+  "journal": "I've graduated with a bachelor's in Accounting with a GPA of 3.27. Relieved, but my internship failed twice, and almost all my classmates are still unemployed too. Now I'm going home to my parents' house. Costs are only Rp1.5 million a month, and my Rp23.7 million savings are enough to last more than a year. Last year I met Tomi. I love him, but marrying now makes no sense because neither of us has a job yet. My priority is one: get a permanent job. I'm applying to Big 4 public accounting firms (KAP) in Jakarta and mid-sized cities because the career and learning are fastest, to Examiner at DJP/BPK because it's stable and pays well, and to staff accountant positions as a backup. While waiting, I'm giving private accounting tutoring for small income and continuing to study tax and Excel. I raised the emergency fund to 6 months because I don't have a steady income yet."
 }

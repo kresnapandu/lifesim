@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 14,
-    "bahasa_inggris": 4,
-    "sampingan": 6,
-    "jaringan": 7,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 14,
+    "english": 4,
+    "side_work": 6,
+    "networking": 7,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "ppg",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "teacher_cert",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku akhirnya jadi guru PNS di Jakarta, peringkat 3 dari 82 pelamar. Setelah bertahun-tahun gagal PPG, ditolak, dan pindah-pindah, rasanya seperti bisa bernapas lega. Rumah subsidi kami juga terasa tepat: cicilannya cuma Rp1,3 juta, nilainya malah naik, dan kekayaan kami lewat Rp200 juta. PPPK gagal, tapi sekarang tidak terlalu penting lagi. Penghasilan kami berdua hampir Rp20 juta, sementara biaya hidup hemat sekitar Rp10 juta. Karena pijakan sudah ada, Nadia dan aku sepakat mulai mencoba punya anak. BPJS kunaikkan ke kelas 2 untuk persiapan kehamilan dan persalinan. Sekali-sekali kami mau liburan domestik, karena hidup bukan cuma menabung. Kiriman untuk orang tua kunaikkan jadi Rp500 ribu, dan sedekah sedikit kutambah. Waktu les privat kukurangi supaya ada waktu untuk keluarga. Aku tetap mencoba PPG, karena sebagai PNS sertifikat pendidik berarti tunjangan profesi yang besar. Investasi kuseimbangkan lagi, porsi SBN dan saham sedikit lebih besar, tanpa mengejar harga."
+  "journal": "I finally became a civil servant (PNS) teacher in Jakarta, ranked 3rd of 82 applicants. After years of failing the teacher professional program (PPG), being rejected, and moving around, it feels like I can finally breathe. Our subsidized house also feels right: the installment is only Rp1.3 million, its value even rose, and our wealth has passed Rp200 million. The PPPK failed, but that doesn't matter much now. Our combined income is almost Rp20 million, while our frugal cost of living is about Rp10 million. Since the footing is there, Nadia and I agreed to start trying for a child. I raised BPJS health insurance to class 2 to prepare for pregnancy and delivery. Now and then we want a domestic vacation, because life isn't only about saving. I raised the remittance to my parents to Rp500 thousand, and slightly added to charity. I cut private tutoring time so there's time for family. I'm still trying for the PPG, because as a PNS the educator certificate means a large professional allowance. I rebalanced my investments, with slightly larger shares of government bonds (SBN) and stocks, without chasing prices."
 }

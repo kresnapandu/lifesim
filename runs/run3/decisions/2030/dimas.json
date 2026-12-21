@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 13,
-    "bahasa_inggris": 10,
-    "sampingan": 3,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 13,
+    "english": 10,
+    "side_work": 3,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Magang tiga bulan kemarin membuka mataku soal ritme kerja di proyek, dan kekayaanku sudah Rp32 juta. Untuk anak kos, rasanya aman. Tapi ada yang mengganggu: IPK-ku turun tiga tahun berturut-turut, sekarang 3,21. Ini tahun keempat, dan aku harus lulus tepat waktu dengan skripsi yang layak. Menurutku perusahaan masih melihat IPK sebagai saringan awal, apalagi saat pasar kerja sipil sedang ketat. Jadi porsi kuliah kunaikkan lagi dan sampingan hampir kuhentikan. Aku ambil magang sekali lagi, karena portofolioku masih nyaris nol. Jaringan juga kunaikkan: aku mau rajin menghubungi senior dan orang-orang dari tempat magang, sebab dari merekalah biasanya lowongan pertama datang. Rupiah masih melemah dan inflasi 7%, tapi bunga 9% cukup melindungi deposito dan SBN, dan emas tetap jadi lindung nilai. Pacaran nanti dulu. Aku mau lulus dan dapat kerja dulu."
+  "journal": "The three-month internship last year opened my eyes to the work rhythm on a project, and my wealth is already Rp32 million. For a boarding-room (kos) student, it feels safe. But something bothers me: my GPA has dropped three years in a row, now 3.21. This is my fourth year, and I must graduate on time with a decent thesis. I think companies still see GPA as an initial filter, especially when the civil-engineering job market is tight. So I raised my study share again and nearly stopped side work. I'm taking one more internship, because my portfolio is still nearly zero. I also raised networking: I want to diligently contact seniors and people from the internship, since the first openings usually come from them. The rupiah is still weakening and inflation is 7%, but the 9% interest is enough to protect time deposits and government bonds (SBN), and gold remains a hedge. Dating can wait. I want to graduate and get a job first."
 }

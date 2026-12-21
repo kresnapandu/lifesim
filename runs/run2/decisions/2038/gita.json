@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 13,
-    "bahasa_inggris": 3,
-    "sampingan": 18,
-    "jaringan": 10,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 13,
+    "english": 3,
+    "side_work": 18,
+    "networking": 10,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1095", "L2038-1102", "L2038-1097"],
+  "career": {
+    "apply": [
+      "L2038-1095",
+      "L2038-1102",
+      "L2038-1097"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 27,
-      "rdpt": 0,
-      "saham": 22,
-      "emas": 6,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 27,
+      "fixed_income": 0,
+      "stocks": 22,
+      "gold": 6,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir tahun ini, dan rasanya semua ketakutan soal PHK tahun lalu terbayar. Aku juga diterima lagi sebagai UI/UX Designer di Jakarta, sekarang gajiku Rp12,2 jt. Tapi Rizky masih belum bekerja, jadi hanya ada satu gaji untuk tiga orang. Pemasukan setahun cuma sedikit di atas pengeluaran. Untungnya kekayaan kami Rp823 jt, jadi kami aman, asal tetap disiplin. Karena itu aku tetap hidup hemat dan tetap mengontrak. Harga rumah cuma naik 1%, jadi membeli sekarang tidak masuk akal. Untuk sementara kami tidak mencoba anak kedua dulu, karena satu bayi dengan satu gaji sudah cukup menantang. Lamaran tahun lalu yang peringkatnya terakhir mengajariku untuk lebih selektif. Aku hanya melamar posisi yang benar-benar naik level di Jakarta: Graphic Designer (+AI) dulu, lalu dua posisi senior sebagai tembakan jauh. Posisi setara tidak kulamar, supaya masa kerjaku tidak mulai dari nol. Waktu untuk keluarga kutambah karena anakku baru setahun, tapi proyek sampingan dan jaringan tetap jalan, karena portofolio 41 masih jadi kelemahanku. Emas sudah naik 20%, jadi porsinya sedikit kugeser ke SBN. Kiriman ke orang tua tetap jalan."
+  "journal": "Our first child was born this year, and it feels like all the fear of last year's layoff has been repaid. I was also accepted again as UI/UX Designer in Jakarta, and my salary is now Rp12.2 mn. But Rizky still isn't working, so there's only one salary for three people. Income for the year is only slightly above spending. Fortunately our wealth is Rp823 mn, so we're safe as long as we stay disciplined. So I'm still living frugally and still renting. House prices only rose 1%, so buying now makes no sense. For now we're not trying for a second child, because one baby on one salary is challenging enough. Last year's application that ranked last taught me to be more selective. I'm only applying for positions that truly level up in Jakarta: Graphic Designer (+AI) first, then two senior positions as long shots. I'm not applying for equivalent positions, so my tenure doesn't start from zero. I'm adding family time because my child is only one, but side projects and networking continue, because a portfolio of 41 is still my weakness. Gold has risen 20%, so I shifted its share slightly to government bonds (SBN). Remittances to my parents continue."
 }

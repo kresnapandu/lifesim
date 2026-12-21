@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 15,
-    "jaringan": 12,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 15,
+    "networking": 12,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2031-1036", "L2031-1040", "L2031-1035", "L2031-1037", "L2031-1017"],
+  "career": {
+    "apply": [
+      "L2031-1036",
+      "L2031-1040",
+      "L2031-1035",
+      "L2031-1037",
+      "L2031-1017"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lulus dengan IPK 3,19, tapi lulus tepat di tengah resesi. PDB minus, PHK di mana-mana, dan hampir semua teman seangkatanku menganggur, kecuali Bunga yang koas. Magang keduaku juga gagal. Rasanya campur aduk: lega sudah sarjana, tapi malu pulang ke rumah tanpa pekerjaan. Untungnya aku punya tabungan hampir Rp50 juta dan biaya hidup di rumah orang tua cuma Rp1,7 juta sebulan, jadi aku tidak panik. Dana darurat kunaikkan ke enam bulan karena belum ada gaji. Aku melamar lima posisi: sales executive di Jakarta, yang peluangnya paling masuk akal dan penghasilannya bisa naik cepat, lalu PNS analis yang stabil, management trainee BUMN, sales di daerah, dan staf keuangan BUMN. Sambil menunggu, aku memperbanyak sampingan, mengasah skill dan bahasa Inggris, serta aktif membangun jaringan. Aku juga ingin ikut membantu orang tua Rp300 ribu sebulan karena aku tinggal bersama mereka."
+  "journal": "I graduated with a GPA of 3.19, but right in the middle of a recession. GDP is negative, there are layoffs (PHK) everywhere, and almost all my batchmates are unemployed, except Bunga, who is in the clinical rotation (koas). My second internship failed too. It feels mixed: relieved to have a degree, but ashamed to go home without a job. Luckily I have almost Rp50 million in savings and living costs at my parents' house are only Rp1.7 million a month, so I'm not panicking. I raised the emergency fund to six months because there's no salary yet. I'm applying for five positions: sales executive in Jakarta, whose odds are the most reasonable and whose income can rise quickly, then a stable civil servant (PNS) analyst post, a state-owned company (BUMN) management trainee, sales in the regions, and BUMN finance staff. While waiting, I'm doing more side work, sharpening my skills and English, and actively building a network. I also want to help my parents with Rp300 thousand a month because I live with them."
 }

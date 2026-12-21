@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 14,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 14,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 14,
+    "english": 7,
+    "side_work": 0,
+    "networking": 14,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1064", "L2039-1065", "L2039-1058", "L2039-1066"],
+  "career": {
+    "apply": [
+      "L2039-1064",
+      "L2039-1065",
+      "L2039-1058",
+      "L2039-1066"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini lompatan besar. Aku diterima sebagai Legal Officer di perusahaan baru di Jakarta, peringkat satu dari sepuluh, dan gajiku langsung naik dari Rp17 juta ke Rp28 juta, sekarang Rp29,3 juta. Kekayaanku menembus Rp790 juta. Tapi untuk Legal Counsel aku masih di urutan bawah, jadi realistisnya aku perlu satu atau dua tahun lagi membuktikan diri di tempat baru. Tetap kucoba Legal Counsel Jakarta, kota asal, Mid Associate law firm top, dan Legal Counsel daerah, tanpa berharap banyak. Aku sudah 30 tahun dan sebelas tahun tinggal di kos sempit tanpa AC. Dengan gaji sekarang, pindah ke kos AC dengan kamar mandi dalam dan makan lebih layak tidak akan mengganggu tabungan, dan kesehatanku perlu dijaga. Hiburan tetap hemat karena aku tahu itu tidak membuatku lebih bahagia. Kiriman untuk orang tua kunaikkan jadi Rp1 juta. Mereka makin tua, dan aku sekarang mampu. Rumah masih kutunda sampai jelas aku menetap di mana. Investasi tetap seimbang di instrumen resmi."
+  "journal": "A big leap this year. I was accepted as Legal Officer at a new company in Jakarta, ranked first of ten, and my salary jumped from Rp17 million to Rp28 million, now Rp29.3 million. My wealth has broken Rp790 million. But for Legal Counsel I'm still low in the ranking, so realistically I need one or two more years to prove myself at the new place. I'm still trying Legal Counsel in Jakarta, my hometown, Mid Associate at a top law firm, and regional Legal Counsel, without expecting much. I'm 30 and have lived eleven years in cramped boarding rooms (kos) without air conditioning. With my current salary, moving to an air-conditioned kos with a private bathroom and eating more decently won't disturb my savings, and my health needs looking after. Entertainment stays frugal because I know it doesn't make me happier. I raised my remittance to my parents to Rp1 million. They're getting older, and now I can afford it. I'm still postponing a house until it's clear where I'll settle. Investments stay balanced in official instruments."
 }

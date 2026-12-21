@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 13,
-    "bahasa_inggris": 3,
-    "sampingan": 18,
-    "jaringan": 10,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 13,
+    "english": 3,
+    "side_work": 18,
+    "networking": 10,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1092", "L2039-1084"],
+  "career": {
+    "apply": [
+      "L2039-1092",
+      "L2039-1084"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 32,
-      "rdpt": 0,
-      "saham": 22,
-      "emas": 6,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 32,
+      "fixed_income": 0,
+      "stocks": 22,
+      "gold": 6,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini tenang, dan aku bersyukur. Anakku sudah dua tahun dan sehat. Gajiku naik sedikit jadi Rp12,8 jt, dan kekayaan kami Rp877 jt. Tapi Rizky masih belum bekerja, sementara biaya susu dan popok naik, jadi selisih pemasukan dan pengeluaran tipis. Semua lamaranku gagal. Ada satu yang menghibur: untuk Graphic Designer (+AI) aku peringkat 3 dari 12. Sebaliknya, posisi senior jelas masih jauh, aku peringkat terakhir. Jadi tahun ini aku berhenti menembak posisi senior. Aku hanya melamar dua posisi yang realistis dan naik level di Jakarta: Mid Product Designer, lalu Graphic Designer (+AI) lagi. Posisi setara tidak kulamar, supaya masa kerjaku tidak hilang. Proyek sampingan dan jaringan tetap jalan karena portofolioku baru 45. Kami tetap mengontrak, karena harga rumah tidak naik dan sewa jauh lebih murah. Belum ada rencana anak kedua selama kami masih hidup dari satu gaji. Uang baru sedikit kugeser dari deposito ke SBN supaya imbal hasilnya terkunci sebelum suku bunga turun lagi. Kiriman ke orang tua tetap jalan."
+  "journal": "This year is calm, and I'm grateful. My child is two and healthy. My salary rose slightly to Rp12.8 mn, and our wealth is Rp877 mn. But Rizky still isn't working, while formula and diaper costs are rising, so the gap between income and spending is thin. All my applications failed. One was comforting: for Graphic Designer (+AI) I ranked 3rd out of 12. By contrast, senior positions are clearly still far away, I ranked last. So this year I stopped shooting for senior positions. I'm only applying for two realistic, level-up positions in Jakarta: Mid Product Designer, then Graphic Designer (+AI) again. I'm not applying for equivalent positions, so my tenure isn't lost. Side projects and networking continue because my portfolio is only 45. We're still renting, because house prices aren't rising and renting is far cheaper. No plans for a second child while we live on one salary. I shifted a little of the new money from time deposits to government bonds (SBN) so the yield is locked in before interest rates fall again. The remittance to my parents continues."
 }

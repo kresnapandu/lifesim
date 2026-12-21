@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1078"],
+  "career": {
+    "apply": [
+      "L2036-1078"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaran Key Account Manager-ku memang kalah, tapi kantor sendiri justru menaikkan aku jadi Brand/Key Account Manager dengan gaji Rp21,8 juta. Rasanya seperti kerja keras empat tahun akhirnya diakui. Keuangan juga jauh lebih sehat: pengeluaran turun ke Rp182 juta setelah makan kembali hemat, tidak ada lagi jual aset darurat, dan kekayaan bersih kami tembus Rp500 juta berkat IHSG yang naik 51%. Tahun lalu aku dan Sari sepakat menunda anak sampai keuangan stabil. Sekarang rumah sudah ada dengan cicilan ringan, dana darurat cukup, dan penghasilan kami berdua sekitar Rp31 juta sebulan. Jadi kami memutuskan mulai mencoba punya anak. BPJS kunaikkan ke kelas 2 supaya persalinan nanti lebih nyaman. Soal karier, aku hanya melamar Sales/Marketing Manager di kota ini. Kalau belum berhasil tidak apa-apa, karena posisiku sekarang baru. Jakarta tetap bukan pilihan, karena keluarga lebih penting. Alokasi investasi tetap; emas yang turun dan saham yang naik akan seimbang lagi lewat setoran baru. Kiriman untuk orang tua tetap Rp1 juta."
+  "journal": "My Key Account Manager application did lose, but my own office promoted me to Brand/Key Account Manager with a salary of Rp21.8 million. It feels like four years of hard work have finally been recognized. Our finances are also much healthier: spending fell to Rp182 million after food went back to frugal, there are no more emergency asset sales, and our net worth broke Rp500 million thanks to the IHSG (Jakarta Composite Index) rising 51%. Last year Sari and I agreed to postpone a child until our finances were stable. Now we have the house with a light installment, enough emergency funds, and our combined income is about Rp31 million a month. So we decided to start trying for a child. I raised BPJS health insurance to class 2 so the delivery will be more comfortable. For my career, I'm only applying for Sales/Marketing Manager in this city. It's fine if I don't get it yet, since my current position is new. Jakarta is still not an option, because family comes first. The investment allocation stays; the gold that fell and the stocks that rose will rebalance through new deposits. My remittance to my parents stays at Rp1 million."
 }

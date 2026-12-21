@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 12,
-    "sampingan": 5,
-    "jaringan": 15,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 12,
+    "side_work": 5,
+    "networking": 15,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 40,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 40,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaran magangku ditolak. Sakit juga rasanya, apalagi pengalaman kerjaku masih nol dan portofolioku kosong. Tapi aku tidak mau menyerah. Ini tahun terakhir kuliah, jadi aku akan mencoba magang lagi. Waktu belajar skill praktis kutambah, misalnya software akuntansi, Excel, dan perpajakan, supaya punya sesuatu yang bisa ditunjukkan. Waktu untuk jaringan juga kutambah: aku mau rajin ikut career day, seminar KAP, dan mendekati dosen serta alumni, karena ternyata koneksi itu penting. Porsi kuliah sedikit kukurangi, tapi IPK harus tetap di atas 3. Waktu istirahat juga sedikit berkurang, tapi stresku masih rendah, jadi menurutku masih aman. Soal uang, BI-Rate 9% membuat SBN menarik, jadi porsinya kunaikkan. Emas sudah naik banyak, jadi porsi emas untuk uang baru kuturunkan sedikit. Hidup tetap hemat, karena tahun depan aku harus siap mandiri."
+  "journal": "My internship application was rejected. It hurts, especially since my work experience is still zero and my portfolio is empty. But I don't want to give up. This is my final year of college, so I'll try for an internship again. I'm adding time to learn practical skills, such as accounting software, Excel, and taxation, so I have something to show. I'm also adding networking time: I want to diligently attend career days and public accounting firm (KAP) seminars and approach lecturers and alumni, because connections turn out to matter. I'm cutting study time slightly, but my GPA must stay above 3. Rest time is slightly reduced too, but my stress is still low, so I think it's still safe. On money, a 9% BI rate makes government bonds (SBN) attractive, so I raised their share. Gold has already risen a lot, so I lowered the gold share of new money slightly. Life stays frugal, because next year I have to be ready to be independent."
 }

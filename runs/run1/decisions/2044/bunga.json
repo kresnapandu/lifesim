@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 8,
-    "bahasa_inggris": 2,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 27,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 8,
+    "english": 2,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 27,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 20
+      "debt_repayment": 20
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama di rumah baru terasa sangat menyenangkan. Anak-anak punya ruang bermain, stresku turun ke 15, dan kebahagiaanku 95. Tapi angka keuangan membuatku berhenti sejenak. Pengeluaran kami melonjak dari Rp328 juta ke Rp590 juta: ada cicilan KPR Rp7,2 juta, ART Rp7 juta, susu dan popok, plus sekolah si sulung. Sisa uang kami tinggal sekitar Rp60 juta setahun, dan kekayaan bersih praktis tidak bertambah. Ini konsekuensi yang sudah kuduga dari pindah rumah dan punya bayi, jadi aku tidak panik. Si kecil baru 2 tahun dan kami berdua bekerja, jadi ART tetap kupertahankan untuk sementara. Begitu ia masuk PAUD, kami akan menimbang ulang. Gaya hidup lain sudah hemat, jadi tidak banyak yang perlu dipangkas. Yang kuubah adalah porsi pelunasan KPR, naik jadi 20%. Margin 9% tetap lebih tinggi dari imbal hasil SBN atau deposito, dan melunasinya berarti imbal hasil pasti tanpa risiko. Saham tetap kucicil walau IHSG turun 5%."
+  "journal": "The first year in the new house feels wonderful. The kids have room to play, my stress is down to 15, and my happiness is 95. But the financial numbers made me pause. Our spending jumped from Rp328 million to Rp590 million: there's the Rp7.2 million mortgage (KPR) installment, Rp7 million for the housekeeper (ART), formula and diapers, plus the eldest's school. Our leftover money is down to about Rp60 million a year, and net worth has practically not grown. This is a consequence I expected from moving house and having a baby, so I'm not panicking. The little one is only 2 and we both work, so I'm keeping the housekeeper for now. Once he starts preschool (PAUD), we'll reconsider. Our other lifestyle spending is already frugal, so there's not much to cut. What I changed is the mortgage prepayment share, raised to 20%. The 9% margin is still higher than the return on government bonds (SBN) or time deposits, and paying it off means a guaranteed return with no risk. I keep buying stocks in installments even though the IHSG (Jakarta Composite Index) fell 5%."
 }

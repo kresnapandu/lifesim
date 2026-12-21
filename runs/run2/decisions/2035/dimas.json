@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun lagi bersama Dewi, dan hubungan kami makin mantap. Kami sudah bicara serius soal uang, rumah, dan anak. Tahun lalu aku berjanji pada diriku sendiri: kalau hubungan kami tetap baik, aku akan melamarnya. Jadi tahun ini kami menikah secara sederhana. Pestanya tidak perlu besar. Yang penting keluarga hadir dan kami tidak memulai rumah tangga dengan utang. Keuangan mendukung: IHSG naik 33%, kekayaanku hampir Rp470 juta, rumah FLPP sudah ada dengan cicilan ringan, dan gaji PNS-ku stabil. Aku sadar sekarang satu gaji menanggung dua orang, jadi dana darurat enam bulan tetap kujaga dan gaya hidup tidak kunaikkan. BPJS kunaikkan ke kelas 2 supaya kami berdua lebih terlindungi. Soal anak, kami sepakat menunggu dulu satu-dua tahun untuk menikmati masa awal pernikahan dan menata keuangan rumah tangga. Karier tetap di PU dan aku tidak melamar ke mana pun. Kiriman untuk orang tua tetap jalan."
+  "journal": "Another year with Dewi, and our relationship is getting steadier. We've talked seriously about money, a house, and children. Last year I promised myself: if our relationship stayed good, I'd propose. So this year we're marrying simply. The party doesn't need to be big. What matters is that family is there and we don't start our household with debt. Our finances support it: the IHSG (Jakarta Composite Index) rose 33%, my wealth is almost Rp470 million, the FLPP house is already there with a light installment, and my civil servant (PNS) salary is stable. I realize one salary now supports two people, so I'm keeping the six-month emergency fund and not raising our lifestyle. I raised BPJS health insurance to class 2 so both of us are better protected. As for children, we agreed to wait one or two years to enjoy the early marriage and organize our household finances. My career stays at PU and I'm not applying anywhere. My remittance to my parents continues."
 }

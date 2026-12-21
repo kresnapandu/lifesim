@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 12,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 35,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 12,
+    "english": 3,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 35,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 55,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 55,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 25},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 25
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 3500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini hidupku berubah total: aku sudah menikah dengan Yoga dan anak pertama kami lahir. Rasanya lelah tapi sangat bahagia, dan kebahagiaanku belum pernah setinggi ini. Kabar baiknya, Yoga sekarang sudah bekerja dengan gaji Rp9,4 juta, jadi beban rumah tangga tidak lagi kutanggung sendiri. Di DJP aku nyaman sebagai Ahli Madya dengan gaji Rp43 juta. Karena itu tahun ini aku tidak melamar ke mana-mana. Anak kami masih bayi, dan waktuku lebih berharga untuk keluarga daripada untuk mengejar Finance Manager yang selalu gagal itu. Waktu untuk keluarga kutambah, sedangkan belajar dan jaringan sedikit kukurangi. IHSG naik 57%, jadi sahamku membengkak menjadi hampir sepertiga kekayaan. Seperti biasa aku tidak mau serakah, jadi seperempat saham kujual. BI-Rate tinggal 4,25%, jadi deposito kukurangi dan SBN kunaikkan. Umurku 36, dan kami ingin anak kami punya adik selagi masih memungkinkan, jadi kami mencoba lagi. Kiriman untuk Ayah dan Ibu tetap Rp3,5 juta."
+  "journal": "My life changed completely this year: I married Yoga and our first child was born. It feels tiring but very happy, and my happiness has never been this high. The good news is that Yoga is working now with a salary of Rp9.4 million, so I'm no longer carrying the household burden alone. At the DJP I'm comfortable as an Intermediate Expert (Ahli Madya) with a salary of Rp43 million. Because of that I'm not applying anywhere this year. Our child is still a baby, and my time is worth more for family than for chasing the Finance Manager role that always fails. I added family time, while slightly cutting study and networking. The IHSG (Jakarta Composite Index) rose 57%, so my stocks swelled to almost a third of my wealth. As usual I don't want to be greedy, so I sold a quarter of my stocks. The BI rate is down to 4.25%, so I cut time deposits and raised government bonds (SBN). I'm 36, and we'd like our child to have a sibling while it's still possible, so we're trying again. The remittance to Ayah and Ibu stays at Rp3.5 million."
 }

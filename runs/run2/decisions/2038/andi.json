@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 15,
-    "jaringan": 10,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 15,
+    "networking": 10,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1003", "L2038-1006", "L2038-1009"],
+  "career": {
+    "apply": [
+      "L2038-1003",
+      "L2038-1006",
+      "L2038-1009"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 45,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 45,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 29. Tahun lalu semua lamaranku gagal, bahkan peringkat terbawah untuk Senior Engineer. Tamparan yang berguna: lompatan ke senior dan startup ternyata masih terlalu jauh dengan portofolio cuma 32. Gajiku naik ke Rp17,7 jt dan kekayaanku sekitar Rp718 jt, jadi aku tidak perlu terburu-buru. Tahun ini aku kembali realistis: prioritas Mid Engineer di bank Jakarta yang pesaingnya sedikit dan pernah nyaris kutembus, lalu Senior bank dan Mid startup sebagai percobaan. Remote bergaji besar tetap menggoda, tapi aku harus menempati rumah FLPP-ku. Waktu sampingan kunaikkan untuk membangun proyek nyata, karena portofolio adalah kelemahan terbesarku. Emas sudah naik 20%, jadi porsi uang baru untuk emas kukurangi dan deposito kuhentikan karena kas plus deposito sudah jauh melebihi dana darurat; sisanya ke SBN dan saham yang sedang turun. Kiriman ke ibu tetap jalan. Aku senang Gita sudah kerja lagi. Dan aku masih berharap bertemu seseorang."
+  "journal": "I'm 29. Last year all my applications failed, even ranking last for Senior Engineer. A useful slap: the jump to senior and startup is still too far with a portfolio of only 32. My salary rose to Rp17.7 mn and my wealth is about Rp718 mn, so I don't need to rush. This year I'm back to being realistic: priority is Mid Engineer at a Jakarta bank with few competitors that I once nearly made, then Senior bank and Mid startup as trials. High-paying remote work is still tempting, but I have to occupy my FLPP house. I raised side-work time to build real projects, because portfolio is my biggest weakness. Gold has risen 20%, so I cut the share of new money going to gold and stopped time deposits because cash plus deposits are already far above the emergency fund; the rest goes to government bonds (SBN) and stocks, which are falling. The remittance to my mother continues. I'm glad Gita is working again. And I still hope to meet someone."
 }

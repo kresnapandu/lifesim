@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 0,
-    "belajar_skill": 20,
-    "bahasa_inggris": 5,
-    "sampingan": 30,
-    "jaringan": 25,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 0,
+    "skill_study": 20,
+    "english": 5,
+    "side_work": 30,
+    "networking": 25,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1034", "L2042-1076", "L2042-1074", "L2042-1030", "L2042-1080"],
+  "career": {
+    "apply": [
+      "L2042-1034",
+      "L2042-1076",
+      "L2042-1074",
+      "L2042-1030",
+      "L2042-1080"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 5000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 5000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Baru delapan bulan bekerja di Jakarta, aku kena PHK lagi. Rasanya seperti mimpi buruk yang terulang. Lamaran untuk posisi manajer juga hancur: aku peringkat terakhir. Pelajarannya jelas, aku belum cukup kuat untuk level manajer. Untuk Key Account Manager aku dua kali peringkat 3, jadi peluangnya masih ada. Kabar baiknya, kami tidak panik. Sari tetap bekerja, kas dan deposito sekitar Rp400 juta, dan cicilan rumah hanya Rp1 juta. IHSG anjlok 47%, tapi aku tidak akan menjual saham di harga sedalam ini. Tahun ini aku hanya melamar posisi yang realistis di Jakarta: Staff Accountant yang dulu pernah kumenangkan, Key Account Manager, Sales Executive, Big 4, dan Associate startup. Pencarian otomatis juga kuaktifkan. Waktu sampingan kunaikkan untuk memperkuat toko online dan portofolio, yang selalu jadi titik lemahku. Kiriman ke orang tua terpaksa kuturunkan ke Rp5 juta. Berat rasanya, tapi kami harus menjaga napas keuangan sampai aku bekerja lagi."
+  "journal": "After only eight months of working in Jakarta, I was laid off again. It feels like a nightmare repeating. My application for a manager position also crashed: I ranked last. The lesson is clear, I'm not yet strong enough for the manager level. For Key Account Manager I ranked 3rd twice, so there's still a chance. The good news is that we're not panicking. Sari is still working, cash and time deposits are about Rp400 million, and our house installment is only Rp1 million. The IHSG (Jakarta Composite Index) plunged 47%, but I won't sell stocks at prices this deep. This year I'm only applying for realistic positions in Jakarta: Staff Accountant, which I once won before, Key Account Manager, Sales Executive, Big 4, and a startup Associate. I've also turned on automatic search. I raised side-work time to strengthen the online shop and my portfolio, which have always been my weak point. I had to lower my remittance to my parents to Rp5 million. It feels heavy, but we have to protect our financial breathing room until I'm working again."
 }

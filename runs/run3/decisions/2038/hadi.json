@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 4,
-    "sampingan": 3,
-    "jaringan": 6,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 4,
+    "side_work": 3,
+    "networking": 6,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "ppg",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "teacher_cert",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2
+    "charity_percent": 2
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 5
+      "debt_repayment": 5
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 600000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 600000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku naik jabatan jadi Guru Ahli Muda, gajiku sekarang Rp12,5 juta. PPG lagi-lagi gagal, tapi aku sudah berdamai dengan itu dan tetap mencoba karena tidak ada ruginya. Kekayaan kami Rp450 juta, dan penghasilan berdua sekitar Rp24 juta sementara biaya hidup hemat kami sekitar Rp14 juta. Anak kami sudah 3 tahun dan sehat, jadi Nadia dan aku sepakat ini waktu yang pas untuk mencoba anak kedua. Rumah subsidi kami memang kecil, tapi masih cukup untuk dua anak kecil, dan aku tidak mau menambah utang besar sekarang. Bunga turun ke 5,75%, jadi deposito kurang menarik. Porsi deposito dan emas kukurangi sedikit, saham kunaikkan lagi ke 25% karena harganya sedang turun, dan sedikit kusisihkan untuk mencicil KPR lebih cepat. Aku tetap ingat penipuan tahun lalu: hanya investasi resmi. Kiriman untuk orang tua kunaikkan jadi Rp600 ribu karena mereka makin tua, dan sedekah kunaikkan sedikit sebagai rasa syukur."
+  "journal": "I was promoted to Junior Expert Teacher (Guru Ahli Muda), and my salary is now Rp12.5 million. PPG failed yet again, but I've made peace with it and keep trying because there's nothing to lose. Our wealth is Rp450 million, and our combined income is about Rp24 million while frugal living costs are about Rp14 million. Our child is 3 and healthy, so Nadia and I agreed this is the right time to try for a second child. Our subsidized house is small, but still enough for two little ones, and I don't want to add big debt now. Interest fell to 5.75%, so time deposits are less attractive. I cut the time deposit and gold shares slightly, raised stocks again to 25% because prices are falling, and set aside a little to pay the mortgage (KPR) faster. I still remember last year's scam: official investments only. I raised my remittance to my parents to Rp600 thousand because they're getting older, and raised charity slightly out of gratitude."
 }

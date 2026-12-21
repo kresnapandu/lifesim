@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 5,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1023", "L2034-1022", "L2034-1035", "L2034-1027", "L2034-1024"],
+  "career": {
+    "apply": [
+      "L2034-1023",
+      "L2034-1022",
+      "L2034-1035",
+      "L2034-1027",
+      "L2034-1024"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 35,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 35,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini terasa lebih ringan. Gajiku naik ke Rp8,1 juta, stresku rendah, dan aku lebih bahagia. Kekayaanku sudah hampir Rp174 juta. Tapi semua lamaranku gagal. Di DJP aku peringkat 29 dari 45, dan di Big 4 Jakarta peringkat 6 dari 7. Pelajarannya, untuk posisi bergengsi aku masih kalah pengalaman dan jaringan. Jadi aku lebih realistis. Prioritasku sekarang Associate Big 4 di kotaku sendiri karena kursinya dua dan bisa tetap tinggal dengan orang tua, lalu Big 4 Jakarta yang kursinya tiga, DJP di kotaku, dan Senior Accountant di daerah. Senior Associate Big 4 kucoba juga sebagai tembakan jauh. Waktu untuk jaringan kutambah karena nilaiku di situ paling lemah. Pengalamanku belum dua tahun, jadi CPA baru bisa tahun depan. Uang baru lebih banyak kutaruh di SBN karena BI-Rate hampir 10%, sementara saham kupegang dengan sabar. Umurku sudah 25, dan aku mulai ingin punya pasangan, jadi aku mau lebih membuka diri."
+  "journal": "This year feels lighter. My salary rose to Rp8.1 million, my stress is low, and I'm happier. My wealth is almost Rp174 million. But all my applications failed. At DJP I ranked 29th of 45, and at Big 4 Jakarta 6th of 7. The lesson is that for prestigious positions I still lose on experience and network. So I'm more realistic. My priority now is Associate at Big 4 in my own city because there are two seats and I can keep living with my parents, then Big 4 Jakarta with three seats, DJP in my city, and Senior Accountant in the regions. I'm trying Big 4 Senior Associate as a long shot too. I'm adding networking time because that's where my score is weakest. My experience isn't two years yet, so the CPA can only come next year. I'm putting more new money into government bonds (SBN) because the BI rate is almost 10%, while I hold stocks patiently. I'm already 25, and I'm starting to want a partner, so I want to open up more."
 }

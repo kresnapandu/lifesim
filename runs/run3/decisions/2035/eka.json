@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1060", "L2035-1069", "L2035-1055", "L2035-1079", "L2035-1081"],
+  "career": {
+    "apply": [
+      "L2035-1060",
+      "L2035-1069",
+      "L2035-1055",
+      "L2035-1079",
+      "L2035-1081"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini benar-benar naik turun. Awal tahun aku diterima di law firm daerah dengan gaji kecil, lalu kena PHK lagi di bulan keenam. Tapi di bulan kesembilan aku diterima di law firm Jakarta dengan gaji Rp8,6 juta, yang sekarang sudah naik ke Rp9,3 juta. Kekayaanku menembus Rp100 juta untuk pertama kalinya, dan itu membuatku sedikit lebih tenang. Pengalamanku sudah 1,8 tahun, jadi sebentar lagi aku bisa diangkat jadi advokat. Karena itu aku bertahan di sini. Aku tetap melamar ke posisi yang lebih stabil dan bergaji lebih baik: legal in-house Jakarta yang pelamarnya sedikit, jaksa, law firm lain di Jakarta, startup, dan analis PNS di kotaku. Dua kali kena PHK mengajarkanku bahwa stabilitas itu mahal harganya. Emas turun 32%, tapi aku tetap disiplin dengan alokasiku. Tahun ini aku mudik lagi untuk menemui Ayah dan Ibu. Umurku sudah 26, jadi aku mulai membuka diri untuk mencari pasangan. Hidup bukan cuma soal kerja dan tabungan."
+  "journal": "This year was truly up and down. At the start of the year I was accepted at a regional law firm with a small salary, then was laid off (PHK) again in the sixth month. But in the ninth month I was accepted at a Jakarta law firm with a salary of Rp8.6 million, which has now risen to Rp9.3 million. My wealth broke through Rp100 million for the first time, and that calms me a little. I have 1.8 years of experience, so soon I can be appointed an advocate. Because of that I'm staying here. I'm still applying for more stable and better-paid positions: in-house legal in Jakarta with few applicants, prosecutor, other law firms in Jakarta, startups, and a civil servant (PNS) analyst post in my city. Being laid off twice taught me that stability comes at a high price. Gold fell 32%, but I'm staying disciplined with my allocation. This year I went on the homecoming trip (mudik) again to see Ayah and Ibu. I'm 26 now, so I'm starting to open myself to finding a partner. Life isn't only about work and savings."
 }

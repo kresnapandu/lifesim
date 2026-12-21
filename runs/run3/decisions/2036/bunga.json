@@ -1,71 +1,83 @@
 {
-  "waktu": {
-    "kerja_utama": 62,
-    "belajar_skill": 10,
-    "bahasa_inggris": 6,
-    "sampingan": 6,
-    "jaringan": 4,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 62,
+    "skill_study": 10,
+    "english": 6,
+    "side_work": 6,
+    "networking": 4,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1016"],
-    "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
-  },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
-  },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
-    "zakat": true,
-    "sedekah_persen": 1.0
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 15,
-      "bitcoin": 0,
-      "pelunasan_utang": 0
-    },
-    "jual": {},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "kota_menengah", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}
+  "career": {
+    "apply": [
+      "L2036-1016"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
+  },
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "rent_small",
+    "zone": "suburb"
+  },
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
+    "zakat": true,
+    "charity_percent": 1.0
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 15,
+      "bitcoin": 0,
+      "debt_repayment": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama pernikahan ternyata tidak semulus rencanaku. Aku dan Yoga menikah dengan resepsi sederhana, tapi tak lama kemudian Yoga kehilangan pekerjaan. Karena biaya pernikahan dan motor, tiga kali aku harus menjual aset untuk menutup kas. Lamaran PNS puskesmas juga gagal, walaupun peringkatku 13 dari 53. Sekarang praktis hanya gajiku Rp15,2 juta yang menghidupi kami berdua, jadi aku harus kembali disiplin. Makan kuturunkan ke hemat dan liburan tahun ini kulewatkan dulu. Kiriman untuk orang tua tetap jalan karena itu janjiku. Keputusan terbesarku: membeli rumah subsidi FLPP di pinggiran kota. Cicilannya sekitar Rp1,2 juta per bulan dengan bunga tetap 5%, lebih murah daripada sewa kontrakan Rp2 juta, dan DP-nya kecil. Aku tahu rumahnya sederhana dan bisa saja kebanjiran, tapi dengan satu penghasilan, menekan biaya tetap itu penting, dan kami jadi punya rumah sendiri. Aku melamar PNS puskesmas lagi demi stabilitas, dan mengambil sedikit praktik sampingan. PPDS dan anak kutunda sampai Yoga bekerja lagi."
+  "journal": "The first year of marriage didn't go as smoothly as I planned. Yoga and I married with a simple reception, but soon after Yoga lost his job. Because of the wedding and motorbike costs, I had to sell assets three times to cover cash. My application for a civil servant (PNS) community health center (puskesmas) post also failed, even though I ranked 13th of 53. Now practically only my salary of Rp15.2 million supports the two of us, so I have to be disciplined again. I lowered food to frugal and I'm skipping vacation this year. The remittance to my parents continues because that's my promise. My biggest decision: buying a subsidized FLPP house on the outskirts of the city. The installment is about Rp1.2 million a month at a fixed 5% interest, cheaper than the Rp2 million rent, and the down payment is small. I know the house is basic and could flood, but on one income, cutting fixed costs matters, and we'd have our own home. I'm applying for the PNS puskesmas post again for stability, and taking a little side practice. A specialist residency (PPDS) and children are postponed until Yoga works again."
 }

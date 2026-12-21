@@ -1,70 +1,85 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 14,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 14,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 14,
+    "english": 7,
+    "side_work": 0,
+    "networking": 14,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2040-1062", "L2040-1063"],
-    "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
-  },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
-  },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
-    "zakat": true,
-    "sedekah_persen": 1.0
-  },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
-      "bitcoin": 0,
-      "pelunasan_utang": 10
-    },
-    "jual": {"sbn": 30},
-    "beli": [
-      {"jenis": "apartemen", "tipe": "apartemen_2br", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 50, "tenor": 10, "dihuni": true, "syariah": false}
+  "career": {
+    "apply": [
+      "L2040-1062",
+      "L2040-1063"
     ],
-    "pinjam": {
-      "kta": 0
+    "resign": false,
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
+  },
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "suburb"
+  },
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
+    "zakat": true,
+    "charity_percent": 1.0
+  },
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
+      "bitcoin": 0,
+      "debt_repayment": 10
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell": {
+      "bonds": 30
+    },
+    "buy": [
+      {
+        "kind": "apartment",
+        "type": "apartment_2br",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 50,
+        "tenor": 10,
+        "occupy": true,
+        "sharia": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaanku menembus Rp1 miliar. Rasanya sulit dipercaya untuk anak kos yang dulu menganggur di rumah orang tua. Pindah ke kos AC dan makan lebih layak ternyata menaikkan kebahagiaanku dari 66 ke 70, dan tabunganku tetap tumbuh deras. Di law firm top aku peringkat 2 dari 24 untuk Mid Associate, nyaris sekali, tapi tahun ini lowongannya tidak ada. Junior Associate gajinya di bawah gajiku sekarang, jadi kulewati. Aku tetap mencoba Legal Counsel Jakarta dan kota asal. Keputusan terbesarku: setelah enam tahun di Jakarta dan karier yang stabil, aku membeli apartemen 2BR di pinggiran Jakarta dengan DP 50% dan KPR 10 tahun. Cicilannya ringan dibanding gajiku, dan kalaupun nanti aku pindah ke kota asal, apartemen itu bisa disewakan. Aku ingin punya tempat sendiri yang aman dan cukup luas kalau suatu saat berkeluarga. Sebagian SBN kujual untuk DP. Uang baru 10% kuarahkan untuk mempercepat pelunasan."
+  "journal": "My wealth broke through Rp1 billion. Hard to believe for a boarding-room (kos) kid who was once unemployed at her parents' house. Moving to an air-conditioned kos and eating more decently turned out to raise my happiness from 66 to 70, and my savings still grew strongly. At a top law firm I ranked 2nd out of 24 for Mid Associate, very nearly, but this year there's no opening. Junior Associate pays below my current salary, so I skipped it. I'm still trying for Legal Counsel in Jakarta and my hometown. My biggest decision: after six years in Jakarta and a stable career, I bought a 2BR apartment on the outskirts of Jakarta with a 50% down payment and a 10-year mortgage (KPR). The installment is light relative to my salary, and even if I later move back to my hometown, the apartment can be rented out. I want a place of my own that's safe and roomy enough if I ever start a family. I sold some government bonds (SBN) for the down payment. 10% of new money goes to paying it off faster."
 }

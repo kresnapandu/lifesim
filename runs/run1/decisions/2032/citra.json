@@ -1,78 +1,78 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
+    "sell": {},
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_subsidi",
-        "kota": "jakarta",
-        "zona": "pinggiran",
-        "kondisi": "baru",
-        "dp_persen": 1,
-        "dihuni": true
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "occupy": true
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku tidak menyangka diterima sebagai Pemeriksa di DJP/BPK Jakarta, peringkat satu dari 59 pelamar, di saat kebanyakan teman seangkatanku masih menganggur. Gajiku sekarang Rp21,4 juta dan kekayaanku sekitar Rp185 juta. Aku juga bertemu Rizky dan merasa bahagia, tapi kami baru kenal setahun dan dia belum bekerja, jadi aku belum mau menikah tahun ini. Aku ingin mengenalnya lebih dalam dulu. Keputusan terbesarku adalah membeli rumah subsidi FLPP di pinggiran Jakarta dengan DP 1% dan langsung kutempati. Bunganya tetap 5% sepanjang tenor, padahal inflasi dan bunga pasar hampir 20%. Cicilannya kira-kira setara biaya kos, dan hak FLPP akan hilang kalau gajiku naik melewati batas. Kiriman ke orang tua kunaikkan jadi Rp1 juta. Aku juga sedikit melonggarkan diri dengan hiburan yang lebih layak dan liburan domestik, karena bahagia juga penting. Tahun depan aku mulai menyiapkan CPA."
+  "journal": "I didn't expect to be accepted as an Examiner at the DJP/BPK in Jakarta, ranked first of 59 applicants, while most of my batchmates are still unemployed. My salary is now Rp21.4 million and my wealth is around Rp185 million. I also met Rizky and I'm happy, but we've only known each other a year and he doesn't have a job yet, so I don't want to marry this year. I want to get to know him better first. My biggest decision was buying a subsidized FLPP house on the outskirts of Jakarta with a 1% down payment, and I moved in right away. The interest is fixed at 5% for the whole tenor, even though inflation and market rates are almost 20%. The installment is roughly equal to boarding room (kos) costs, and the FLPP entitlement would be lost if my salary rose past the limit. I raised my remittance to my parents to Rp1 million. I also loosened up a bit with better entertainment and domestic vacations, because happiness matters too. Next year I start preparing for the CPA."
 }

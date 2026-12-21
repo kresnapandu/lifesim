@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 3,
-    "jaringan": 4,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 3,
+    "networking": 4,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 20
+      "debt_repayment": 20
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": true
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": true
   },
-  "jurnal": "Ayah dan ibu sekarang sudah pensiun, dan mereka butuh bantuan rutin sekitar Rp3,8 juta sebulan. Dulu mereka membiayai kuliahku dan menopangku saat aku menganggur, jadi sekarang giliranku. Keputusan terbesarku tahun ini adalah menaikkan kiriman jadi Rp4 juta per bulan dan ikut menanggung biaya mereka kalau ada kebutuhan besar seperti berobat. Keuangan kami cukup kuat untuk itu: gajiku Rp30 juta, Dewi tetap bekerja, surplus tahun lalu sekitar Rp78 juta, dan kekayaan kami Rp1,28 miliar. IHSG turun 5%, tapi itu tidak membuatku cemas. Karena BI-Rate turun ke 4%, bunga deposito sekarang lebih rendah dari bunga KPR-ku yang 5%. Jadi sebagian tabungan baru yang biasanya masuk deposito kualihkan untuk mencicil pelunasan KPR lebih cepat, sementara dana darurat enam bulan tetap utuh. Si sulung sudah kelas satu SD dan si bungsu tiga tahun. Karier tetap di PU, waktu untuk keluarga tetap besar, dan gaya hidup tetap hemat."
+  "journal": "Ayah and Ibu have now retired, and they need regular help of about Rp3.8 million a month. They paid for my education and supported me when I was unemployed, so now it's my turn. My biggest decision this year is raising the remittance to Rp4 million a month and helping bear their costs when there's a big need such as medical treatment. Our finances are strong enough for that: my salary is Rp30 million, Dewi is still working, last year's surplus was about Rp78 million, and our wealth is Rp1.28 billion. The IHSG (Jakarta Composite Index) fell 5%, but that doesn't worry me. Because the BI rate fell to 4%, time deposit interest is now lower than my 5% mortgage (KPR) interest. So I redirected part of the new savings that would usually go into time deposits toward paying the KPR off faster, while the six-month emergency fund stays intact. Our eldest is in first grade and the youngest is three. My career stays at Public Works, family time stays large, and the lifestyle stays frugal."
 }

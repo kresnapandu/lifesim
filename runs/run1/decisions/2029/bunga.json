@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 8,
-    "sampingan": 5,
-    "jaringan": 5,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 8,
+    "side_work": 5,
+    "networking": 5,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ketiga. IPK naik sedikit jadi 3,43, dan pelan-pelan aku mulai merasa nyaman dengan ritme kuliah kedokteran. Ekonomi membaik dan IHSG naik 14%, jadi cicilan sahamku yang kubeli waktu harga jatuh mulai terasa hasilnya. Emas turun 6% dan Bitcoin naik 40%, tapi aku nggak mau tergoda spekulasi. Uangku belum banyak, jadi alokasinya tetap seperti sebelumnya. Kekayaanku sekarang sekitar Rp20 juta, dan sebagian besar kudapat dari hidup hemat plus les privat. Magang untuk mahasiswa kedokteran belum terlalu relevan, karena nanti ada koas. Jadi aku tetap fokus ke kuliah dan latihan bahasa Inggris. Satu hal yang berubah: aku mulai membuka diri untuk kenal seseorang. Bukan cari pacar dengan serius, tapi umurku dua puluh dan hidupku jangan cuma buku dan kos. Waktu untuk keluarga dan istirahat tetap kujaga."
+  "journal": "Third year. My GPA rose slightly to 3.43, and I'm slowly starting to feel comfortable with the rhythm of medical school. The economy is improving and the IHSG (Jakarta Composite Index) rose 14%, so the stock installments I bought when prices fell are starting to pay off. Gold fell 6% and Bitcoin rose 40%, but I don't want to be tempted by speculation. I don't have much money yet, so my allocation stays as before. My wealth is now around Rp20 million, and most of it came from frugal living plus private tutoring. Internships aren't very relevant for medical students yet, since clinical rotations (koas) come later. So I keep focusing on my studies and English practice. One thing has changed: I'm starting to open myself up to meeting someone. Not seriously looking for a girlfriend, but I'm twenty and my life shouldn't be only books and a boarding room. I'm still keeping time for family and rest."
 }

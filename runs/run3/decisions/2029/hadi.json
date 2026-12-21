@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 12,
-    "sampingan": 8,
-    "jaringan": 10,
-    "istirahat_keluarga": 7,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 12,
+    "side_work": 8,
+    "networking": 10,
+    "rest_family": 7,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "IPK-ku naik jadi 3,29. Fokus ke kuliah tahun lalu terbayar, dan aku lega. Tapi ekonomi makin kacau: rupiah jatuh ke Rp27 ribuan per dolar, inflasi hampir 7%, IHSG anjlok lagi 36%, dan Bitcoin tinggal sepertiga. Untung aku tidak pernah ikut-ikutan kripto. Ini tahun ketiga, jadi aku ambil magang, mungkin asisten pengajar di sekolah atau lembaga bimbel. Pengalaman nyata akan sangat berguna saat lulus nanti di pasar kerja yang sedang seret. Waktu untuk membangun jaringan juga kutambah, karena dosen dan guru pamong bisa membuka pintu. Bunga sedang tinggi, jadi porsi SBN kunaikkan, dan emas kutambah sedikit sebagai pelindung dari pelemahan rupiah. Saham tetap 20% untuk jangka panjang selagi murah. Aku juga mulai membuka diri untuk kenalan dengan seseorang. Umurku 20, dan hidup bukan cuma soal angka."
+  "journal": "My GPA rose to 3.29. Last year's focus on classes paid off, and I'm relieved. But the economy is getting more chaotic: the rupiah fell to around Rp27 thousand per dollar, inflation is almost 7%, the IHSG (Jakarta Composite Index) crashed another 36%, and Bitcoin is down to a third. Luckily I never jumped on crypto. This is my third year, so I'm taking an internship, maybe as a teaching assistant at a school or a tutoring institution. Real experience will be very useful when I graduate into a stalled job market. I'm also adding time for building a network, because lecturers and mentor teachers can open doors. Interest rates are high, so I raised the government bond (SBN) share, and added a little gold as a hedge against the weakening rupiah. Stocks stay at 20% for the long term while they're cheap. I'm also starting to open myself to getting to know someone. I'm 20, and life isn't only about numbers."
 }

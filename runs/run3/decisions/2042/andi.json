@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 12,
-    "bahasa_inggris": 4,
-    "sampingan": 13,
-    "jaringan": 5,
-    "istirahat_keluarga": 21,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 12,
+    "english": 4,
+    "side_work": 13,
+    "networking": 5,
+    "rest_family": 21,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1006", "L2042-1009"],
+  "career": {
+    "apply": [
+      "L2042-1006",
+      "L2042-1009"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini penuh kejutan. Akhirnya aku diterima sebagai Mid Engineer di startup Jakarta dengan peringkat satu, dan gajiku melonjak ke Rp51 juta. Rumah kami juga sudah lunas, jadi kami benar-benar bebas utang. Kekayaan kami menembus Rp2,1 miliar, terutama karena IHSG naik 41%. Di sisi lain Sari kehilangan pekerjaan. Dia agak sedih, tapi aku bilang tidak apa-apa. Penghasilanku cukup untuk kami berempat, dan dia bisa istirahat atau mencari yang cocok tanpa terburu-buru. Karena KPR sudah lunas, porsi pelunasan utang kualihkan ke SBN dan deposito, sebagai dana pendidikan anak yang aman. Saham sekarang hampir 30% kekayaan setelah naik besar, jadi 15% kujual untuk menyeimbangkan. Di karier, pengalamanku sudah sembilan tahun. Aku mencoba senior engineer bank Jakarta yang pesaingnya cuma sembilan, dan senior startup sebagai percobaan. Kalau gagal pun aku tetap tenang. Gaya hidup tidak kuubah, dan kiriman ke ortu kunaikkan jadi Rp2 juta karena mereka makin tua."
+  "journal": "This year is full of surprises. I was finally accepted as a Mid Engineer at a Jakarta startup, ranked first, and my salary jumped to Rp51 million. Our house is also paid off, so we're truly debt-free. Our wealth broke through Rp2.1 billion, mainly because the IHSG (Jakarta Composite Index) rose 41%. On the other side, Sari lost her job. She's a bit sad, but I told her it's okay. My income is enough for the four of us, and she can rest or look for something suitable without rushing. Because the mortgage (KPR) is paid off, I redirected the debt repayment share to government bonds (SBN) and time deposits, as a safe education fund for the kids. Stocks are now almost 30% of our wealth after a big rise, so I sold 15% to rebalance. In my career, I now have nine years of experience. I'm trying for senior engineer at a Jakarta bank with only nine competitors, and senior at a startup as a trial. Even if it fails I'm calm. I haven't changed our lifestyle, and I raised the remittance to my parents to Rp2 million because they're getting older."
 }

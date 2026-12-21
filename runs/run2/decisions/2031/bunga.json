@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 63,
-    "belajar_skill": 7,
-    "bahasa_inggris": 5,
-    "sampingan": 3,
-    "jaringan": 7,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 63,
+    "skill_study": 7,
+    "english": 5,
+    "side_work": 3,
+    "networking": 7,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku resmi S.Ked dan sekarang jadi dokter muda. Pertama kali memakai jas putih di bangsal rasanya haru sekaligus menakutkan. Di grup alumni, semua temanku dari jurusan lain sedang menganggur dan mencari kerja. Aku sedih untuk mereka, tapi juga bersyukur jalurku masih panjang dan terarah. Koas jauh lebih melelahkan: jaga malam, stase berganti-ganti, dan stresku mulai naik. Karena itu jam les privat kukurangi, hampir semua energi kucurahkan ke stase, dan waktu istirahat kutambah supaya tidak burnout. Kalau pemasukan sampingan berkurang, tabunganku yang Rp25,7 jt cukup untuk menutup kekurangan kecil. Gaya hidup tetap hemat. Kos murah ini sudah seperti rumah kedua, walau panas. Investasi tidak kuubah: dana darurat enam bulan, sisanya tersebar di deposito, SBN, emas, dan sedikit saham. Targetku tahun ini sederhana: lulus semua stase dengan baik dan tetap sehat."
+  "journal": "I'm officially S.Ked (bachelor of medicine) and now a junior doctor. The first time I put on the white coat in the ward felt moving and frightening at once. In the alumni group, all my friends from other majors are unemployed and looking for work. I'm sad for them, but also grateful that my path is still long and clear. The clinical rotation (koas) is far more exhausting: night shifts, rotating stations, and my stress is starting to rise. So I cut my private tutoring hours, pour almost all my energy into the rotations, and added rest time to avoid burnout. If side income shrinks, my Rp25.7 mn savings are enough to cover small shortfalls. Lifestyle stays frugal. This cheap boarding room (kos) is like a second home, even though it's hot. I haven't changed my investments: six-month emergency fund, the rest spread across time deposits, government bonds (SBN), gold, and a little stock. My target this year is simple: pass all the rotations well and stay healthy."
 }

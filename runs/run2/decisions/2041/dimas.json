@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 3,
-    "jaringan": 4,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 3,
+    "networking": 4,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 20},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 20
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir di awal tahun, dan rumah kecil kami sekarang ramai oleh tangis bayi dan tawa si sulung yang sudah lima tahun. Kekayaanku menembus Rp1 miliar, terutama karena IHSG melonjak 78%. Angka itu membuatku bersyukur, tapi juga waspada. Saham sekarang hampir 40% dari kekayaanku, jadi seperti dulu setelah lonjakan besar, 20% saham kujual untuk mengamankan untung dan mengembalikan porsinya ke tempat semula. Lamaran Remote Engineer gagal lagi, kali ini peringkat terakhir. Aku menerima kenyataan: tanpa portofolio aku tidak bersaing di sana, dan gaji PNS Ahli Madya sudah cukup untuk hidup tenang. Apalagi AI sedang memangkas banyak posisi swasta. Jadi tahun ini aku tidak melamar ke mana pun. Waktu sampingan dan bahasa Inggris kukurangi, dan waktu untuk keluarga kutambah karena ada bayi di rumah. Dua anak sudah cukup bagi kami, jadi kami berhenti mencoba punya anak. Orang tuaku makin sepuh, jadi kirimanku naik jadi Rp2 juta. Gaya hidup tetap hemat, dan KPR 5% tidak dipercepat."
+  "journal": "Our second child was born early in the year, and our small house is now busy with the cries of a baby and the laughter of the five-year-old eldest. My wealth has broken Rp1 billion, mainly because the IHSG (Jakarta Composite Index) surged 78%. That number makes me grateful, but wary too. Stocks are now almost 40% of my wealth, so as before after a big surge, I sold 20% of the stocks to secure profits and return the share to where it was. The Remote Engineer application failed again, this time ranking last. I accept reality: without a portfolio I can't compete there, and an Associate Expert (Ahli Madya) civil servant (PNS) salary is enough to live calmly. Besides, AI is cutting many private-sector positions. So this year I'm not applying anywhere. I cut side-work and English time, and added family time because there's a baby at home. Two children are enough for us, so we've stopped trying. My parents are getting very old, so my remittance rose to Rp2 million. Our lifestyle stays frugal, and the 5% mortgage (KPR) isn't accelerated."
 }

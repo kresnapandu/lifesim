@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 12,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 37,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 12,
+    "english": 3,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 37,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 5,
-      "sbn": 55,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 5,
+      "bonds": 55,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"deposito": 100000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "deposit": 100000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 4500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kami sudah tiga tahun dan makin pintar bicara. Rumah kecil kami ramai oleh tawanya. Gajiku naik ke Rp50 juta, Yoga tetap bekerja, stresku hampir nol, dan aku bahagia. IHSG turun 22% dan Bitcoin anjlok 79%. Aku lega dulu menjual sebagian saham dan tidak pernah menyentuh Bitcoin, jadi kekayaan kami tetap naik sedikit menjadi Rp1,79 miliar. Sekarang harga saham sudah jauh lebih murah, jadi porsi saham untuk uang baru kunaikkan ke 25%. Aku tetap tidak menjual dalam kepanikan. BI-Rate naik ke 7,5%, jadi Rp100 juta deposito lagi kupindahkan ke SBN supaya bunganya terkunci. Di kantor aku tidak mengejar apa-apa. Lowongan yang ada tidak sebanding dengan stabilitas DJP, apalagi perusahaan swasta sedang efisiensi. Umurku 38, dan kami masih berharap punya anak kedua. Kalau memang belum rezeki, kami sudah sangat bersyukur. Ayah dan Ibu makin sepuh, jadi kiriman kunaikkan ke Rp4,5 juta."
+  "journal": "Our child is three and getting better at talking. Our little house is lively with the laughter. My salary rose to Rp50 million, Yoga is still working, my stress is almost zero, and I'm happy. The IHSG (Jakarta Composite Index) fell 22% and Bitcoin crashed 79%. I'm relieved I sold some stocks earlier and never touched Bitcoin, so our wealth still rose slightly to Rp1.79 billion. Stock prices are now much cheaper, so I raised the stock share of new money to 25%. I still don't sell in a panic. The BI rate rose to 7.5%, so I moved another Rp100 million of time deposits into government bonds (SBN) to lock in the interest. At the office I'm not chasing anything. The openings out there aren't comparable to the stability of the DJP (tax office), especially while private companies are cutting costs. I'm 38, and we still hope for a second child. If it's not meant to be yet, we're already very grateful. Dad and Mom are getting on in years, so I raised the remittance to Rp4.5 million."
 }

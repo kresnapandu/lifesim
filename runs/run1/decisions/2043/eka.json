@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 19,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 19,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 50,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 50,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 6000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 6000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Keputusanku tahun lalu untuk tidak panik terbayar. IHSG naik 42%, dan kekayaan bersih kami melonjak ke Rp5,47 miliar, sekitar Rp2 miliar dalam rupiah 2027. Lamaran Legal Counsel gagal, peringkat 11 dari 13. Sepertinya jalur in-house memang bukan untukku, dan aku sudah berdamai dengan itu. Gajiku sebagai Senior Associate kini Rp156 juta, lebih tinggi dari semua lowongan yang ada, jadi tahun ini aku tidak melamar ke mana pun. Saham sudah hampir separuh kekayaan kami. Karena BI-Rate naik ke 5,25%, porsi sisa uang untuk SBN kunaikkan dan porsi saham sedikit kuturunkan supaya portofolio lebih seimbang. Yang paling mengganjal adalah anak. Sudah tiga tahun kami berusaha dan belum berhasil. Aku ingin lebih banyak waktu bersama Arif, jadi waktu bergaul kukurangi untuk keluarga. Ayah dan Ibu makin tua, sementara Dimas sekarang menganggur dan mengingatkanku betapa rapuhnya keadaan, jadi kiriman untuk orang tua kunaikkan jadi Rp6 juta sebulan."
+  "journal": "My decision last year not to panic paid off. The IHSG rose 42%, and our net worth jumped to Rp5.47 billion, about Rp2 billion in 2027 rupiah. The Legal Counsel application failed, ranked 11th of 13. It seems the in-house path just isn't for me, and I've made peace with that. My salary as Senior Associate is now Rp156 million, higher than any available opening, so this year I'm not applying anywhere. Stocks are nearly half of our wealth. Because the BI rate rose to 5.25%, I raised the share of leftover money going to government bonds (SBN) and slightly lowered the stock share so the portfolio is more balanced. What bothers me most is children. We've been trying for three years without success. I want more time with Arif, so I reduced socializing time in favor of family. Ayah and Ibu are getting older, and Dimas is now unemployed, reminding me how fragile things are, so I raised the remittance to my parents to Rp6 million a month."
 }

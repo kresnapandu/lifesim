@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 4,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua tahun setelah PHK, aku kembali jadi Key Account Manager dengan gaji Rp29,6 juta, lebih tinggi dari gaji lamaku. Rasanya seperti membuktikan pada diri sendiri bahwa jatuh bukan akhir. Kekayaan bersih kami sekarang Rp1,75 miliar, tanpa utang, dan tahun lalu kami masih menyisihkan lebih dari Rp130 juta. Saham yang kubeli saat pasar jatuh naik 33%, dan sekarang porsinya sudah sekitar sepertiga kekayaan kami. Aku tidak mau serakah, jadi porsi saham untuk uang baru kuturunkan ke 35% dan SBN kunaikkan ke 40%. Emas memang turun 21%, tapi porsinya kecil dan kubiarkan. Lowongan Supervisor Lapangan di kotaku masih ada, tapi pindah sekarang berarti melepas jabatan yang baru kuraih dan mulai lagi sebagai orang baru. Jadi aku tidak melamar ke mana pun. Anak-anak sekarang 8 dan 5 tahun, dan waktu bersama mereka tetap kujaga. Gaya hidup tetap hemat, karena justru itu yang menyelamatkan kami saat PHK. Kiriman untuk orang tua tetap Rp2 juta."
+  "journal": "Two years after the layoff (PHK), I'm a Key Account Manager again with a salary of Rp29.6 million, higher than my old salary. It feels like proving to myself that falling isn't the end. Our net worth is now Rp1.75 billion, with no debt, and last year we still set aside more than Rp130 million. The stocks I bought when the market fell rose 33%, and their share is now about a third of our wealth. I don't want to be greedy, so I lowered the stock share of new money to 35% and raised government bonds (SBN) to 40%. Gold did fall 21%, but its share is small and I'm leaving it. The Field Supervisor opening in my city is still there, but moving now would mean giving up the position I just earned and starting again as a newcomer. So I'm not applying anywhere. The children are now 8 and 5, and I'm still protecting time with them. The lifestyle stays frugal, because that's precisely what saved us during the layoff. The remittance to my parents stays at Rp2 million."
 }

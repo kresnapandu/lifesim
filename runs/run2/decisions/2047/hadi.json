@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 6,
-    "jaringan": 4,
-    "istirahat_keluarga": 21,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 6,
+    "networking": 4,
+    "rest_family": 21,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2800000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2800000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Rumah baru di pusat kota sudah kami tempati, tidak ada lagi air masuk ke kamar anak-anak. Aku naik jabatan jadi Guru Ahli Madya dengan gaji Rp25,5 juta. Tapi tahun lalu juga berat: ekonomi resesi, PHK di mana-mana, dan Lestari kehilangan pekerjaannya. Ayah dan Ibu sekarang pensiun dan butuh sekitar Rp2,8 juta sebulan. Dulu mereka membiayai kuliahku tanpa mengeluh, jadi setelah bicara dengan Lestari, kiriman kunaikkan penuh ke Rp2,8 juta. Gajiku sendiri cukup untuk hidup kami, dan kekayaan kami masih Rp1,77 miliar tanpa utang. Lestari tidak perlu buru-buru mencari kerja di pasar yang sepi; dia bisa menemani anak-anak sambil menunggu kesempatan yang baik. Aku tetap PNS dan tidak melamar ke mana pun. Les sore sedikit kutambah sebagai bantalan. IHSG turun 8%, tapi saham hanya sekitar seperempat kekayaan, jadi alokasi tidak kuubah dan aku tidak menjual di harga turun. Gaya hidup tetap sederhana, liburan domestik tetap, karena kebahagiaan keluarga juga penting."
+  "journal": "We've moved into the new house in the city center, and no more water comes into the children's rooms. I was promoted to Intermediate Expert Teacher (Guru Ahli Madya) with a salary of Rp25.5 million. But last year was hard too: the economy in recession, layoffs (PHK) everywhere, and Lestari lost her job. Ayah and Ibu have now retired and need about Rp2.8 million a month. They paid for my education without complaint, so after talking with Lestari, I raised the remittance in full to Rp2.8 million. My salary alone is enough for us to live on, and our wealth is still Rp1.77 billion with no debt. Lestari doesn't need to hurry to find work in a quiet market; she can be with the children while waiting for a good opportunity. I'm still a civil servant (PNS) and not applying anywhere. I slightly added evening tutoring as a cushion. The IHSG fell 8%, but stocks are only about a quarter of our wealth, so I'm not changing the allocation and I'm not selling at falling prices. The lifestyle stays simple, domestic vacations stay, because family happiness matters too."
 }

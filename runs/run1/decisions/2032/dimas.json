@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 10,
-    "jaringan": 13,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 10,
+    "networking": 13,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1034", "L2032-1028", "L2032-1036", "L2032-1055", "L2032-1056"],
+  "career": {
+    "apply": [
+      "L2032-1034",
+      "L2032-1028",
+      "L2032-1036",
+      "L2032-1055",
+      "L2032-1056"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 40,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 40,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun menganggur. Semua lamaranku gagal, dan di lowongan yang pesaingnya sedikit pun aku sering di urutan bawah. Paling dekat cuma peringkat 2 dari 7. Melihat Citra jadi PNS dan Eka kerja di Jakarta, aku minder dan kebahagiaanku turun. Tapi aku tidak boleh menyerah. Tinggal di rumah, les privat, dan bunga deposito yang tinggi membuat tabunganku naik ke sekitar Rp64 juta. Tahun ini aku lebih realistis: melamar posisi sipil yang kursinya lebih banyak, yaitu konsultan di Jakarta, site engineer di daerah, dan tambang. Sebagai cadangan, aku melamar sales di kota sendiri dan daerah. Pengalaman kerja apa pun lebih baik daripada nol. Waktu untuk jaringan kutambah karena koneksi kakak tingkat mungkin kunci. Inflasi mulai turun dan saham sudah jatuh jauh, jadi porsi saham kunaikkan sedikit untuk jangka panjang. Kiriman untuk orang tua kunaikkan jadi Rp750 ribu. Mereka sudah menanggung biaya sakitku, tapi aku juga harus menjaga tabungan selama belum bergaji."
+  "journal": "A year of unemployment. All my applications failed, and even for openings with few competitors I'm often near the bottom of the ranking. The closest I got was 2nd out of 7. Seeing Citra become a civil servant (PNS) and Eka work in Jakarta, I feel inferior and my happiness has dropped. But I can't give up. Living at home, tutoring, and high time deposit interest pushed my savings up to around Rp64 million. This year I'm being more realistic: applying for civil-engineering positions with more seats, namely a consultant in Jakarta, a site engineer in the regions, and mining. As a backup, I'm applying for sales in my own city and the regions. Any work experience is better than zero. I added time for networking because connections through seniors may be the key. Inflation is starting to fall and stocks have dropped far, so I raised the stock share a little for the long term. I raised my remittance to my parents to Rp750 thousand. They've already borne my medical costs, but I also have to protect my savings while I have no salary."
 }

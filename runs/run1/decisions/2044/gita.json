@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 47,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 10,
-    "jaringan": 12,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 47,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 10,
+    "networking": 12,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2044-1094"],
+  "career": {
+    "apply": [
+      "L2044-1094"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 10,
-      "sbn": 25,
-      "rdpt": 10,
-      "saham": 40,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 10,
+      "bonds": 25,
+      "fixed_income": 10,
+      "stocks": 40,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir di awal tahun. Rumah jadi lebih ramai, dan aku merasa sangat bahagia. Kebahagiaanku sekarang 87, tertinggi selama ini. Tapi saat membaca laporan aku kaget. Pengeluaran kami melonjak ke Rp604 juta, sehingga sisa uang setahun tinggal sekitar Rp77 juta. Sebagian memang wajar karena ada bayi, tapi hiburan saja sudah Rp69 juta. Itu terlalu banyak untuk sesuatu yang tidak terlalu menambah kebahagiaan, jadi hiburan kukembalikan ke hemat. Dua anak sudah cukup buat kami, jadi kami berhenti mencoba punya anak. Andi, yang dulu terlihat paling aman, sekarang menganggur. Itu mengingatkanku pada PHK-ku dua tahun lalu, jadi dana darurat tetap 9 bulan. Di karier aku mencoba sekali lagi posisi Senior Product Designer di Jakarta yang rentang gajinya tinggi, karena dua tahun lalu aku sudah peringkat 3. Kalau tidak dapat, aku nyaman sebagai Art Director. Waktu untuk keluarga kutambah karena ada bayi di rumah."
+  "journal": "Our second child was born early in the year. The house is livelier, and I feel very happy. My happiness is now 87, the highest so far. But when I read the report I was shocked. Our spending jumped to Rp604 million, so what's left over for the year is only about Rp77 million. Some of it is natural because of the baby, but entertainment alone was Rp69 million. That's too much for something that doesn't add much to happiness, so I'm returning entertainment to frugal. Two children are enough for us, so we've stopped trying. Andi, who used to look the safest, is now unemployed. It reminds me of my layoff two years ago, so the emergency fund stays at 9 months. In my career I'm trying once more for the Senior Product Designer position in Jakarta with a high salary range, because two years ago I ranked 3rd. If I don't get it, I'm comfortable as Art Director. I'm adding family time because there's a baby at home."
 }

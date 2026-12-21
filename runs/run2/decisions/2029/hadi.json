@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 14,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 8,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 14,
+    "english": 10,
+    "side_work": 8,
+    "networking": 8,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Sudah tahun ketiga. Kekayaanku naik ke Rp30,5 juta, sebagian karena emas naik 28% dan aku tetap disiplin menabung. Yang membuatku agak cemas, IPK turun ke 3,0 dan portofolioku hampir kosong. Lulusan pendidikan sangat banyak, jadi aku harus punya pembeda. Karena itu tahun ini aku ikut magang, misalnya membantu mengajar di sekolah atau lembaga bimbel, supaya punya pengalaman nyata dan bahan portofolio. Waktu kuliah sedikit kutambah untuk memperbaiki IPK. Les privat kukurangi sedikit karena waktuku terbatas. Ekonomi melambat, rupiah tembus Rp24 ribu per dolar, dan perusahaan menahan rekrutmen. Jadi strategi uangku tetap sama: dana darurat tiga bulan, mayoritas di deposito dan SBN, saham dicicil pelan-pelan di harga murah, dan emas sebagai pelindung. Bitcoin anjlok 54%, untung aku tidak ikut-ikutan. Hidup hemat masih terasa cukup dan aku cukup bahagia."
+  "journal": "It's already the third year. My wealth rose to Rp30.5 million, partly because gold rose 28% and I stayed disciplined about saving. What makes me a bit anxious is that my GPA dropped to 3.0 and my portfolio is almost empty. There are a great many education graduates, so I have to have something that sets me apart. So this year I'm doing an internship, such as helping teach at a school or a tutoring institution, to get real experience and portfolio material. I slightly added class time to improve my GPA. I'm slightly cutting private tutoring because my time is limited. The economy is slowing, the rupiah broke through Rp24 thousand per dollar, and companies are holding back on hiring. So my money strategy stays the same: a three-month emergency fund, the majority in time deposits and government bonds (SBN), stocks bought slowly in installments at cheap prices, and gold as a hedge. Bitcoin plunged 54%, luckily I didn't jump in. Frugal living still feels like enough and I'm fairly happy."
 }

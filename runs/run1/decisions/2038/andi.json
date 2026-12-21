@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 14,
-    "bahasa_inggris": 5,
-    "sampingan": 4,
-    "jaringan": 8,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 14,
+    "english": 5,
+    "side_work": 4,
+    "networking": 8,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1002", "L2038-1005"],
+  "career": {
+    "apply": [
+      "L2038-1002",
+      "L2038-1005"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Penghematan tahun lalu berhasil. Pengeluaran turun ke Rp209 juta, uang masuk Rp301 juta, dan kekayaanku pulih ke Rp414 juta. Pelajaran setelah menikah itu mahal, tapi aku senang bisa memperbaikinya sendiri. Kas Rp97 juta sudah menutup dana darurat enam bulan, jadi uang baru kembali kuarahkan ke SBN dan saham dengan pola lamaku. Hampir semua temanku sudah punya anak, dan Rani dan aku juga ingin. Umurku 29, keuangan sudah stabil, dan biaya hidup hemat memberi ruang. Jadi tahun ini kami mulai mencoba punya anak. Gaya hidup tetap hemat karena anak pasti menambah biaya, dan aku tidak mau mengulang kesalahan dua tahun lalu. Di kantor, lamaranku terus kalah. Kesimpulanku, portofolio dan skill-ku belum cukup kuat, jadi waktu belajar skill kutambah. Aku melamar lagi Mid Engineer korporat Jakarta yang gajinya lebih tinggi, plus Senior Engineer korporat yang pesaingnya sedikit."
+  "journal": "Last year's cost-cutting worked. Spending fell to Rp209 million, income was Rp301 million, and my wealth recovered to Rp414 million. The lesson after marriage was expensive, but I'm glad I could fix it myself. Cash of Rp97 million already covers a six-month emergency fund, so new money goes back to government bonds (SBN) and stocks in my old pattern. Almost all my friends already have children, and Rani and I want one too. I'm 29, our finances are stable, and frugal living costs leave room. So this year we're starting to try for a child. Our lifestyle stays frugal because a child will certainly add costs, and I don't want to repeat the mistake of two years ago. At the office, my applications keep losing. My conclusion is that my portfolio and skills aren't strong enough yet, so I'm adding time to learn skills. I'm applying again for corporate Mid Engineer in Jakarta with higher pay, plus corporate Senior Engineer where there are few competitors."
 }

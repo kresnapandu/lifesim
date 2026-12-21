@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 10,
-    "jaringan": 5,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 10,
+    "networking": 5,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1100"],
+  "career": {
+    "apply": [
+      "L2039-1100"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 30 sekarang. Tahun ini tenang: si kecil sudah dua tahun dan mulai cerewet, Lestari sehat, dan aku masih menikmati mengajar. Gajiku naik ke Rp13,8 juta dan kami menabung sekitar Rp38 juta setahun, jadi kekayaan kami Rp437 juta. Akhirnya ada lagi formasi guru PNS di kotaku sendiri, 2 kursi untuk sekitar 33 pelamar. Aku melamar lagi. Gaji awalnya mungkin tidak lebih tinggi dari PPPK, tapi status PNS dan pensiunnya lebih aman untuk keluarga jangka panjang, dan kalau gagal aku tetap punya posisi sekarang. Aku tidak melamar ke luar kota karena rumah FLPP wajib kami huni dan orang tua dekat. Karena keuangan sudah stabil dan dana darurat aman, tahun ini aku ingin sekali liburan domestik sederhana bersama Lestari dan anak kami. Sudah tiga tahun kami tidak liburan, dan kebahagiaan keluarga juga penting. Anak kedua masih kami tunda, investasi tetap seperti biasa, dan kiriman ke Ibu tetap jalan."
+  "journal": "I'm 30 now. This year is calm: the little one is two and getting chatty, Lestari is healthy, and I still enjoy teaching. My salary rose to Rp13.8 million and we save about Rp38 million a year, so our wealth is Rp437 million. Finally there's a civil servant (PNS) teacher position again in my own city, 2 seats for about 33 applicants. I'm applying again. The starting pay may not be higher than PPPK, but PNS status and pension are safer for the family long term, and if I fail I still have my current position. I'm not applying out of town because we must live in our FLPP house and my parents are close. Since our finances are stable and the emergency fund is safe, this year I really want a simple domestic vacation with Lestari and our child. It's been three years without a vacation, and family happiness matters too. We're still postponing a second child, investing stays as usual, and the remittance to Mom continues."
 }

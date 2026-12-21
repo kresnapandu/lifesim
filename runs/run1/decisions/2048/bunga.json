@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 4,
-    "bahasa_inggris": 2,
-    "sampingan": 0,
-    "jaringan": 4,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 4,
+    "english": 2,
+    "side_work": 0,
+    "networking": 4,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.5
+    "charity_percent": 2.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 30
+      "debt_repayment": 30
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini penuh kejutan baik. Bayu akhirnya bekerja lagi dengan gaji Rp105 juta sebulan, lebih dari dua kali gajiku. Aku bangga sekali padanya setelah dua tahun yang berat. Aku juga menang undian Rp159 juta, rezeki yang sama sekali tidak kuduga. Kekayaan bersih kami naik ke hampir Rp2,5 miliar walau IHSG jatuh 34%. Karena keadaan sudah pulih, aku berhenti praktik sore dan waktu itu kukembalikan untuk anak-anak, yang sekarang berumur 11 dan 6. Liburan domestik kami jalankan lagi, kami mudik menengok keluarga, dan hiburan sedikit kulonggarkan. Kiriman untuk orang tua kunaikkan jadi Rp1,5 juta karena mereka makin sepuh, dan sedekah kunaikkan sebagai rasa syukur. Di keuangan aku tetap disiplin. Saham tetap kucicil saat harga jatuh, seperti yang selalu kulakukan sejak 2027. Porsi emas kukurangi karena harganya sudah tinggi, dan pelunasan KPR kunaikkan lagi ke 30% supaya rumah kami lebih cepat lunas. Menjelang 40, aku merasa hidupku utuh: pekerjaan yang bermakna, keluarga yang hangat, dan rasa aman."
+  "journal": "This year is full of good surprises. Bayu is finally working again with a salary of Rp105 million a month, more than double mine. I'm so proud of him after two hard years. I also won a Rp159 million prize draw, a windfall I never expected. Our net worth rose to almost Rp2.5 billion even though the IHSG (Jakarta Composite Index) fell 34%. Since things have recovered, I stopped my evening practice and gave that time back to the kids, who are now 11 and 6. We resumed domestic vacations, went home on mudik to visit family, and I loosened up a little on entertainment. I raised my remittance to my parents to Rp1.5 million because they're getting very old, and raised charity giving out of gratitude. In finances I stay disciplined. I keep buying stocks in installments when prices fall, as I always have since 2027. I cut the gold share because its price is already high, and raised mortgage (KPR) prepayment again to 30% so our house is paid off sooner. Approaching 40, I feel my life is whole: meaningful work, a warm family, and a sense of security."
 }

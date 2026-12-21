@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 12,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 12,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 12,
+    "english": 10,
+    "side_work": 8,
+    "networking": 12,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat: PDB anjlok 13%, inflasi 42%, rupiah jatuh ke Rp35 ribu per dolar, dan PHK terjadi di mana-mana. Saham terjun lagi 57%. Kekayaanku memang naik ke Rp39 juta, tapi nilai riilnya hampir tidak bertambah. Untungnya aku sempat magang tiga bulan, jadi akhirnya ada pengalaman nyata. Ini tahun terakhir kuliah, dan aku cemas karena lowongan kerja jauh berkurang tepat saat aku akan lulus. Jadi aku ambil magang lagi dan menjaga jaringan tetap tinggi. Aku juga khawatir pekerjaan ayah. Dana darurat kunaikkan ke 6 bulan karena masa transisi lulus ke kerja bisa panjang. Dengan inflasi setinggi ini, menyimpan uang tunai itu merugi, jadi porsi tunai kukurangi. Suku bunga hampir 28%, jadi deposito dan SBN sekarang menarik, dan porsi SBN kunaikkan untuk mengunci imbal hasil tinggi. Saham tetap 35% karena harganya sudah sangat murah dan aku baru butuh uang itu belasan tahun lagi. Gaya hidup tetap hemat."
+  "journal": "This year is frightening. The economy is in severe crisis: GDP plunged 13%, inflation is 42%, the rupiah fell to Rp35 thousand per dollar, and layoffs are happening everywhere. Stocks dropped another 57%. My wealth did rise to Rp39 million, but in real terms it has barely grown. Fortunately I managed a three-month internship, so I finally have real experience. This is my last year of college, and I'm anxious because job openings have shrunk drastically just as I'm about to graduate. So I took another internship and am keeping my network strong. I'm also worried about my father's job. I raised my emergency fund to 6 months because the transition from graduating to working could be long. With inflation this high, holding cash is a losing move, so I cut my cash share. Interest rates are almost 28%, so time deposits and government bonds (SBN) are attractive now, and I raised the SBN share to lock in high yields. Stocks stay at 35% because prices are already very cheap and I won't need that money for another dozen or so years. My lifestyle stays frugal."
 }

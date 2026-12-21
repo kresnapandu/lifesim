@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 26,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 26,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 5,
-      "sbn": 40,
-      "rdpt": 10,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 5,
+      "bonds": 40,
+      "fixed_income": 10,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"emas": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "gold": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Ekonomi resmi resesi lagi: PDB minus 2,5%, PHK besar di banyak sektor, dan IHSG turun 8%. Tapi kekayaan bersih kami tetap naik ke Rp3,42 miliar, terutama karena emas naik 15%. Gajiku sekarang Rp34,9 juta dan Tomi Rp25 juta. Di tengah PHK seperti ini aku makin bersyukur jadi PNS, jadi aku sama sekali tidak melamar ke swasta. Emas sekarang hampir Rp595 juta, sekitar seperlima aset keuangan, padahal tahun lalu sudah kupangkas. Aku menjual 15% lagi untuk mengunci untung. Saham tidak kujual. Belajar dari 2028 dan 2043, aku tidak panik saat pasar turun. Justru porsi saham untuk sisa uang kunaikkan ke 30% supaya aku membeli selagi harganya lebih murah, dan porsi deposito kuturunkan ke 5% karena simpanan deposito kami sudah besar. SBN tetap 40% untuk dana kuliah anak-anak yang mulai dekat. Anak sulung sekarang SMP dan tetap di sekolah negeri. Orang tuaku makin tua dan resesi pasti terasa bagi mereka, jadi kirimannya kunaikkan ke Rp3,5 juta. Selebihnya tetap: hemat, tenang, dan banyak waktu untuk keluarga."
+  "journal": "The economy is officially in recession again: GDP is down 2.5%, big layoffs in many sectors, and the IHSG (Jakarta Composite Index) fell 8%. But our net worth still rose to Rp3.42 billion, mainly because gold rose 15%. My salary is now Rp34.9 million and Tomi's Rp25 million. In the middle of layoffs like this I'm even more grateful to be a civil servant (PNS), so I'm not applying to the private sector at all. Gold is now almost Rp595 million, about a fifth of financial assets, even though I trimmed it last year. I sold another 15% to lock in profit. I'm not selling stocks. Learning from 2028 and 2043, I don't panic when the market falls. In fact I raised the stock share of leftover money to 30% so I buy while prices are cheaper, and cut the time deposit share to 5% because our deposits are already large. Government bonds (SBN) stay at 40% for the kids' college fund, which is getting closer. Our eldest is now in junior high and stays in public school. My parents are getting older and the recession must be felt by them, so I raised their remittance to Rp3.5 million. Everything else stays: frugal, calm, and plenty of time for family."
 }

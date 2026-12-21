@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 35,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 15,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 35,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 15,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1017", "L2032-1020", "L2032-1019", "L2032-1054", "L2032-1021"],
+  "career": {
+    "apply": [
+      "L2032-1017",
+      "L2032-1020",
+      "L2032-1019",
+      "L2032-1054",
+      "L2032-1021"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 40,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 40,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 250000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 250000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun menganggur rasanya berat. Kebahagiaanku turun dan aku mulai minder melihat Dimas, Gita, dan Hadi sudah bekerja. Tapi hasil seleksi memberiku pelajaran: di posisi sales aku hampir selalu di peringkat terbawah, sedangkan di lowongan akuntansi BUMN aku peringkat 6 dari 53. Artinya kekuatanku memang di akuntansi, jadi aku harus fokus ke sana. Tahun ini banyak lowongan akuntansi dengan saingan sedikit. Aku melamar Big 4 di kota menengah sebagai prioritas karena paling baik untuk karier dan jalan ke CPA, lalu staff accountant di kotaku sendiri, di Jakarta, PNS analis, dan di daerah. Sambil menunggu, kerja sampingan pembukuan kutambah supaya portofolio dan pengalamanku bertambah. Aku tinggal gratis di rumah orang tua, dan rasanya tidak enak kalau tidak ikut membantu, jadi aku menyumbang Rp250 ribu per bulan untuk dapur. Tabunganku Rp46 juta, aman. Investasi tidak kuubah."
+  "journal": "A year unemployed feels heavy. My happiness dropped and I'm starting to feel inferior seeing Dimas, Gita, and Hadi already working. But the selection results gave me a lesson: in sales positions I'm almost always ranked at the bottom, while in a state-owned enterprise (BUMN) accounting opening I ranked 6th out of 53. That means my strength really is in accounting, so I have to focus there. This year there are many accounting openings with few competitors. I'm applying to a Big 4 firm in a mid-sized city as my priority because it's best for my career and the road to CPA, then staff accountant in my own city, in Jakarta, civil-servant (PNS) analyst, and in the regions. While waiting, I raised side bookkeeping work so my portfolio and experience grow. I live for free at my parents' house, and it feels bad not to help, so I contribute Rp250 thousand a month to the kitchen. My savings are Rp46 million, safe. I haven't changed my investments."
 }

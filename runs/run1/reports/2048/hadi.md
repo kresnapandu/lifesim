@@ -1,192 +1,192 @@
-# Laporan Tahunan — Hadi — Agustus 2048 (umur 39) — giliran 22/22
+# Annual Report — Hadi — August 2048 (age 39) — turn 22/22
 
-## Berita ekonomi
-Tahun lalu (2047/2048): ekonomi tumbuh normal (PDB +5,4%), inflasi 4,6%, BI-Rate 6,25%. Pasar: IHSG -34%, emas +13%, Bitcoin +54%, harga rumah +5%; rupiah sekarang ±Rp93.012/USD. Pasar keuangan bergejolak; perusahaan menahan rekrutmen dan sebagian melakukan efisiensi. Anggaran infrastruktur pemerintah dipangkas; kontraktor mengurangi proyek dan pegawai.
+## Economic news
+Last year (2047/2048): economy growing normally (GDP +5.4%), inflation 4.6%, BI rate 6.25%. Markets: IHSG (Jakarta Composite Index) -34%, gold +13%, Bitcoin +54%, house prices +5%; rupiah now ±Rp93,012/USD. Financial markets were turbulent; companies held back on hiring and some cut costs. Government infrastructure budgets were cut; contractors reduced projects and staff.
 
-## Keadaanmu
-- Status: **Guru Ahli Madya — Guru PNS (Kota menengah)**
-- Gaji kotor: Rp41,0 jt/bln; sudah 4 thn di level ini, 12 thn di tempat ini
-- Jurusan: Pendidikan (Guru); IPK: 3.04; pengalaman kerja: 16.0 thn; sertifikat: ppg
-- Tinggal di: Kota menengah, rumah/apartemen milik sendiri (zona pinggiran); gaya hidup dasar: hemat
-- Pola pengeluaran: makan nyaman, transport umum, hiburan hemat, liburan domestik, mudik ya, ART ya, asuransi swasta tidak, BPJS mandiri kelas 1, zakat/sedekah 2.0% penghasilan
-- Keluarga: menikah dengan Sari (bekerja, Rp25,2 jt/bln); anak: 12 thn, 9 thn (sekolah negeri)
-- Orang tua butuh bantuan rutin ±Rp4,0 jt/bln (kamu sekarang mengirim Rp4,0 jt/bln)
-- Atribut (0–100): skill bidang 86, jaringan 70, bahasa Inggris 76, portofolio 7, kesehatan 100, stres 11, kebahagiaan 98
+## Your situation
+- Status: **Intermediate Expert Teacher — Civil servant (PNS) teacher (Mid-sized city)**
+- Gross salary: Rp41.0 mn/month; 4 yrs at this level, 12 yrs with this employer
+- Major: Education (Teacher); GPA: 3.04; work experience: 16.0 yrs; certificates: ppg
+- Living in: Mid-sized city, own house/apartment (outskirts zone); base lifestyle: frugal
+- Spending pattern: food comfortable, transport public transit, entertainment frugal, vacation domestic, homecoming trip (mudik) yes, housekeeper (ART) yes, private insurance no, self-paid BPJS class 1, zakat/charity 2.0% of income
+- Family: married to Sari (employed, Rp25.2 mn/month); children: 12 yrs, 9 yrs (public school)
+- Parents need regular support of ±Rp4.0 mn/month (you currently send Rp4.0 mn/month)
+- Attributes (0–100): field skill 86, network 70, English 76, portfolio 7, health 100, stress 11, happiness 98
 
-## Keuangan
-- **Kekayaan bersih: Rp2.005,9 jt** (≈ Rp666,7 jt dalam rupiah 2027)
-- Kas Rp243,2 jt · deposito/RD pasar uang Rp9,7 jt · SBN Rp238,5 jt · RD pendapatan tetap Rp0,0 jt · saham Rp390,3 jt · emas Rp208,8 jt · Bitcoin Rp0,0 jt
-- Properti #1: rumah subsidi FLPP (baru, zona pinggiran) di Kota menengah, dibeli Rp165,6 jt, nilai sekarang Rp222,1 jt — disewakan; sisa KPR Rp45,2 jt, cicilan Rp0,9 jt/bln, bunga 5,00% (tetap), sisa 5 thn
-- Properti #2: rumah tapak kecil (LB ≤60 m²) (baru, zona pinggiran) di Kota menengah, dibeli Rp390,5 jt, nilai sekarang Rp468,2 jt — dihuni
-- Saldo JHT (BPJS, terkunci): Rp270,4 jt
-- Utang total Rp45,2 jt: KPR Rp45,2 jt, kendaraan Rp0,0 jt, KTA Rp0,0 jt, kartu kredit Rp0,0 jt, pinjol Rp0,0 jt; cicilan tetap Rp0,9 jt/bln
-- Tahun lalu: uang masuk Rp695,6 jt, pengeluaran rutin Rp568,6 jt
-- Pengaturan sekarang: dana darurat 6 bulan pengeluaran; alokasi sisa uang: tunai 5%, sbn 40%, saham 45%, emas 10%
+## Finances
+- **Net worth: Rp2,005.9 mn** (≈ Rp666.7 mn in 2027 rupiah)
+- Cash Rp243.2 mn · time deposit/money-market fund Rp9.7 mn · government bonds (SBN) Rp238.5 mn · fixed-income fund Rp0.0 mn · stocks Rp390.3 mn · gold Rp208.8 mn · Bitcoin Rp0.0 mn
+- Property #1: FLPP subsidized house (new, outskirts zone) in Mid-sized city, bought for Rp165.6 mn, current value Rp222.1 mn — rented out; remaining mortgage (KPR) Rp45.2 mn, installment Rp0.9 mn/month, interest 5.00% (fixed), 5 yrs remaining
+- Property #2: small landed house (floor area ≤60 m²) (new, outskirts zone) in Mid-sized city, bought for Rp390.5 mn, current value Rp468.2 mn — occupied
+- JHT old-age savings balance (BPJS, locked): Rp270.4 mn
+- Total debt Rp45.2 mn: mortgage (KPR) Rp45.2 mn, vehicle Rp0.0 mn, personal loan (KTA) Rp0.0 mn, credit card Rp0.0 mn, online lender (pinjol) Rp0.0 mn; fixed installments Rp0.9 mn/month
+- Last year: money in Rp695.6 mn, regular spending Rp568.6 mn
+- Current settings: emergency fund 6 months of expenses; allocation of remaining money: cash 5%, government bonds (SBN) 40%, stocks 45%, gold 10%
 
-### Rincian pengeluaran tahun lalu
-| Pos | Setahun | Per bulan |
+### Breakdown of last year's spending
+| Item | Per year | Per month |
 |---|---|---|
-| makan | Rp207,5 jt | Rp17,3 jt |
-| ART | Rp91,0 jt | Rp7,6 jt |
-| kiriman ke orang tua | Rp48,0 jt | Rp4,0 jt |
-| sekolah anak | Rp42,5 jt | Rp3,5 jt |
-| kebutuhan pribadi & gawai | Rp39,3 jt | Rp3,3 jt |
-| transportasi (+pajak/servis kendaraan) | Rp28,4 jt | Rp2,4 jt |
-| liburan | Rp26,3 jt | Rp2,2 jt |
-| zakat & sedekah | Rp25,7 jt | Rp2,1 jt |
-| listrik, air, gas, internet, pulsa | Rp16,4 jt | Rp1,4 jt |
-| hiburan & nongkrong | Rp16,4 jt | Rp1,4 jt |
-| cicilan KPR/kendaraan/KTA | Rp10,2 jt | Rp0,9 jt |
-| mudik Lebaran | Rp9,1 jt | Rp0,8 jt |
-| perawatan rumah, PBB, IPL | Rp5,3 jt | Rp0,4 jt |
-| kondangan, arisan, sumbangan | Rp2,5 jt | Rp0,2 jt |
+| food | Rp207.5 mn | Rp17.3 mn |
+| Housekeeper (ART) | Rp91.0 mn | Rp7.6 mn |
+| support sent to parents | Rp48.0 mn | Rp4.0 mn |
+| children's schooling | Rp42.5 mn | Rp3.5 mn |
+| personal needs & gadgets | Rp39.3 mn | Rp3.3 mn |
+| transportation (+vehicle tax/service) | Rp28.4 mn | Rp2.4 mn |
+| vacation | Rp26.3 mn | Rp2.2 mn |
+| zakat & charity | Rp25.7 mn | Rp2.1 mn |
+| electricity, water, gas, internet, mobile credit | Rp16.4 mn | Rp1.4 mn |
+| entertainment & hanging out | Rp16.4 mn | Rp1.4 mn |
+| mortgage (KPR)/vehicle/personal loan (KTA) installments | Rp10.2 mn | Rp0.9 mn |
+| Lebaran homecoming trip (mudik) | Rp9.1 mn | Rp0.8 mn |
+| home maintenance, PBB, IPL | Rp5.3 mn | Rp0.4 mn |
+| wedding gifts (kondangan), arisan (rotating savings group), donations | Rp2.5 mn | Rp0.2 mn |
 
-### Perkiraan biaya hidup per bulan tahun ini (kota, hunian & keluarga sekarang; termasuk rata-rata mudik/liburan)
-- preset `hemat` (rumah/apartemen milik sendiri, makan hemat, transport umum, liburan tidak): Rp28,2 jt
-- preset `nyaman` (rumah/apartemen milik sendiri, makan nyaman, transport ojol, liburan domestik): Rp52,4 jt
-- preset `mewah` (rumah/apartemen milik sendiri, makan mewah, transport ojol, liburan asia_tenggara): Rp106,2 jt
-- preset `sangat_mewah` (rumah/apartemen milik sendiri, makan sangat_mewah, transport ojol, liburan jauh): Rp191,2 jt
-- **pilihanmu sekarang: Rp37,9 jt**
+### Estimated monthly cost of living this year (current city, housing & family; includes average homecoming trip (mudik)/vacation)
+- preset `frugal` (own house/apartment, food frugal, transport public transit, vacation none): Rp28.2 mn
+- preset `comfortable` (own house/apartment, food comfortable, transport ride-hailing, vacation domestic): Rp52.4 mn
+- preset `luxury` (own house/apartment, food luxury, transport ride-hailing, vacation Southeast Asia): Rp106.2 mn
+- preset `very_luxury` (own house/apartment, food very luxurious, transport ride-hailing, vacation long-distance): Rp191.2 mn
+- **your current choice: Rp37.9 mn**
 
-## Kabar teman seangkatan (obrolan grup alumni)
-- Andi (Teknik Informatika): Senior Engineer — Software engineer startup/unicorn (Jakarta), sudah menikah, 2 anak, sudah punya rumah
-- Bunga (Kedokteran): Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah), sudah menikah, 2 anak, sudah punya rumah
-- Citra (Akuntansi): Manager — Auditor KAP Big 4 (Jakarta), sudah menikah, 2 anak, sudah punya rumah
-- Dimas (Teknik Sipil): Sales/Marketing Manager — Sales/marketing korporasi (Kota menengah), sudah menikah, 2 anak, sudah punya rumah
-- Eka (Hukum): Partner — Law firm top-tier (Jakarta), sudah menikah, 2 anak, sudah punya rumah
-- Fajar (Manajemen Bisnis): Brand / Key Account Manager — Sales/marketing korporasi (Daerah/kabupaten), 1 anak, sudah punya rumah
-- Gita (Desain Komunikasi Visual): Senior Product Designer — UI/UX designer produk digital (Jakarta), sudah menikah, 2 anak, sudah punya rumah
+## News from your cohort (alumni group chat)
+- Andi (Computer Science): Senior Engineer — Startup/unicorn software engineer (Jakarta), married, 2 child(ren), owns a home
+- Bunga (Medicine): Junior Expert Doctor — Civil-servant (PNS/PPPK) puskesmas general practitioner (Mid-sized city), married, 2 child(ren), owns a home
+- Citra (Accounting): Manager — Big 4 accounting firm auditor (Jakarta), married, 2 child(ren), owns a home
+- Dimas (Civil Engineering): Sales/Marketing Manager — Corporate sales/marketing (Mid-sized city), married, 2 child(ren), owns a home
+- Eka (Law): Partner — Top-tier law firm (Jakarta), married, 2 child(ren), owns a home
+- Fajar (Business Management): Brand / Key Account Manager — Corporate sales/marketing (Rural district), 1 child(ren), owns a home
+- Gita (Visual Communication Design (VCD)): Senior Product Designer — Digital product UI/UX designer (Jakarta), married, 2 child(ren), owns a home
 
-## Lowongan yang bisa kamu lamar (maks. 5, urutkan sesuai prioritas)
-| ID | Jalur | Posisi | Kota | Gaji/bln | Kursi | Pelamar lain |
+## Jobs you can apply for (max 5, in priority order)
+| ID | Track | Position | City | Salary/month | Seats | Other applicants |
 |---|---|---|---|---|---|---|
-| L2048-1084 | Guru sekolah swasta yayasan | Guru Senior / Wakasek | Jakarta | Rp15,7 jt–Rp31,4 jt | 1 | ±6 |
-| L2048-1081 | Guru PNS | Guru Ahli Pertama (IIIa) | Daerah/kabupaten | Rp15,7 jt–Rp27,5 jt | 3 | ±54 |
-| L2048-1082 | Guru sekolah swasta yayasan | Guru Yayasan | Jakarta | Rp7,8 jt–Rp19,6 jt | 1 | ±5 |
-| L2048-1083 | Guru sekolah swasta yayasan | Guru Yayasan | Kota menengah | Rp5,5 jt–Rp13,7 jt | 2 | ±7 |
-| L2048-1078 | Guru honorer sekolah negeri | Guru Honorer | Jakarta | Rp3,9 jt–Rp11,8 jt | 1 | ±2 |
-| L2048-1079 | Guru honorer sekolah negeri | Guru Honorer | Kota menengah | Rp3,9 jt–Rp11,8 jt | 2 | ±5 |
-| L2048-1080 | Guru honorer sekolah negeri | Guru Honorer | Daerah/kabupaten | Rp3,9 jt–Rp11,8 jt | 2 | ±3 |
-| L2048-1009 | Engineer remote untuk perusahaan luar negeri | Remote Engineer | Jakarta | Rp186,9 jt–Rp342,6 jt | 2 | ±65 |
-| L2048-1061 | Sales/marketing korporasi | Sales/Marketing Executive | Jakarta | Rp15,7 jt–Rp58,9 jt | 3 | ±21 |
-| L2048-1070 | Bisnis/ops startup | Associate | Jakarta | Rp23,5 jt–Rp47,1 jt | 1 | ±8 |
-| L2048-1062 | Sales/marketing korporasi | Sales/Marketing Executive | Kota menengah | Rp11,0 jt–Rp41,2 jt | 2 | ±10 |
-| L2048-1001 | Software engineer korporat/bank | Junior Engineer | Jakarta | Rp23,5 jt–Rp39,2 jt | 3 | ±21 |
-| L2048-1010 | PNS pranata komputer | Ahli Pertama (IIIa) | Daerah/kabupaten | Rp23,5 jt–Rp39,2 jt | 5 | ±70 |
-| L2048-1024 | Akuntan/finance perusahaan swasta | Staff Accountant | Jakarta | Rp19,6 jt–Rp39,2 jt | 1 | ±7 |
-| L2048-1007 | IT BUMN | Staf IT | Jakarta | Rp23,5 jt–Rp35,3 jt | 3 | ±94 |
-| L2048-1031 | Akuntan BUMN | Staf Keuangan | Jakarta | Rp23,5 jt–Rp35,3 jt | 3 | ±88 |
-| L2048-1063 | Sales/marketing korporasi | Sales/Marketing Executive | Daerah/kabupaten | Rp9,4 jt–Rp35,3 jt | 2 | ±11 |
-| L2048-1058 | BUMN (management trainee) | Management Trainee / Staf | Jakarta | Rp19,6 jt–Rp31,4 jt | 2 | ±58 |
-| L2048-1025 | Akuntan/finance perusahaan swasta | Staff Accountant | Kota menengah | Rp13,7 jt–Rp27,5 jt | 1 | ±6 |
-| L2048-1008 | IT BUMN | Staf IT | Kota menengah | Rp16,5 jt–Rp24,7 jt | 2 | ±64 |
-| L2048-1032 | Akuntan BUMN | Staf Keuangan | Kota menengah | Rp16,5 jt–Rp24,7 jt | 1 | ±34 |
-| L2048-1002 | Software engineer korporat/bank | Junior Engineer | Daerah/kabupaten | Rp14,1 jt–Rp23,5 jt | 2 | ±13 |
-| L2048-1059 | BUMN (management trainee) | Management Trainee / Staf | Kota menengah | Rp13,7 jt–Rp22,0 jt | 1 | ±33 |
-| L2048-1033 | Akuntan BUMN | Staf Keuangan | Daerah/kabupaten | Rp14,1 jt–Rp21,2 jt | 2 | ±60 |
-| L2048-1060 | BUMN (management trainee) | Management Trainee / Staf | Daerah/kabupaten | Rp11,8 jt–Rp18,8 jt | 1 | ±22 |
+| L2048-1084 | Private foundation-school teacher | Senior Teacher / Vice Principal | Jakarta | Rp15.7 mn–Rp31.4 mn | 1 | ±6 |
+| L2048-1081 | Civil servant (PNS) teacher | First Expert Teacher (IIIa) | Rural district | Rp15.7 mn–Rp27.5 mn | 3 | ±54 |
+| L2048-1082 | Private foundation-school teacher | Foundation-School Teacher | Jakarta | Rp7.8 mn–Rp19.6 mn | 1 | ±5 |
+| L2048-1083 | Private foundation-school teacher | Foundation-School Teacher | Mid-sized city | Rp5.5 mn–Rp13.7 mn | 2 | ±7 |
+| L2048-1078 | Public-school contract teacher (honorer) | Contract Teacher (Honorer) | Jakarta | Rp3.9 mn–Rp11.8 mn | 1 | ±2 |
+| L2048-1079 | Public-school contract teacher (honorer) | Contract Teacher (Honorer) | Mid-sized city | Rp3.9 mn–Rp11.8 mn | 2 | ±5 |
+| L2048-1080 | Public-school contract teacher (honorer) | Contract Teacher (Honorer) | Rural district | Rp3.9 mn–Rp11.8 mn | 2 | ±3 |
+| L2048-1009 | Remote engineer for overseas companies | Remote Engineer | Jakarta | Rp186.9 mn–Rp342.6 mn | 2 | ±65 |
+| L2048-1061 | Corporate sales/marketing | Sales/Marketing Executive | Jakarta | Rp15.7 mn–Rp58.9 mn | 3 | ±21 |
+| L2048-1070 | Startup business/operations | Associate | Jakarta | Rp23.5 mn–Rp47.1 mn | 1 | ±8 |
+| L2048-1062 | Corporate sales/marketing | Sales/Marketing Executive | Mid-sized city | Rp11.0 mn–Rp41.2 mn | 2 | ±10 |
+| L2048-1001 | Corporate/bank software engineer | Junior Engineer | Jakarta | Rp23.5 mn–Rp39.2 mn | 3 | ±21 |
+| L2048-1010 | Civil servant (PNS) computer systems analyst | First Expert (IIIa) | Rural district | Rp23.5 mn–Rp39.2 mn | 5 | ±70 |
+| L2048-1024 | Private-company accountant/finance | Staff Accountant | Jakarta | Rp19.6 mn–Rp39.2 mn | 1 | ±7 |
+| L2048-1007 | State-owned enterprise (BUMN) IT | IT Staff | Jakarta | Rp23.5 mn–Rp35.3 mn | 3 | ±94 |
+| L2048-1031 | State-owned enterprise (BUMN) accountant | Finance Staff | Jakarta | Rp23.5 mn–Rp35.3 mn | 3 | ±88 |
+| L2048-1063 | Corporate sales/marketing | Sales/Marketing Executive | Rural district | Rp9.4 mn–Rp35.3 mn | 2 | ±11 |
+| L2048-1058 | State-owned enterprise (BUMN) management trainee | Management Trainee / Staff | Jakarta | Rp19.6 mn–Rp31.4 mn | 2 | ±58 |
+| L2048-1025 | Private-company accountant/finance | Staff Accountant | Mid-sized city | Rp13.7 mn–Rp27.5 mn | 1 | ±6 |
+| L2048-1008 | State-owned enterprise (BUMN) IT | IT Staff | Mid-sized city | Rp16.5 mn–Rp24.7 mn | 2 | ±64 |
+| L2048-1032 | State-owned enterprise (BUMN) accountant | Finance Staff | Mid-sized city | Rp16.5 mn–Rp24.7 mn | 1 | ±34 |
+| L2048-1002 | Corporate/bank software engineer | Junior Engineer | Rural district | Rp14.1 mn–Rp23.5 mn | 2 | ±13 |
+| L2048-1059 | State-owned enterprise (BUMN) management trainee | Management Trainee / Staff | Mid-sized city | Rp13.7 mn–Rp22.0 mn | 1 | ±33 |
+| L2048-1033 | State-owned enterprise (BUMN) accountant | Finance Staff | Rural district | Rp14.1 mn–Rp21.2 mn | 2 | ±60 |
+| L2048-1060 | State-owned enterprise (BUMN) management trainee | Management Trainee / Staff | Rural district | Rp11.8 mn–Rp18.8 mn | 1 | ±22 |
 
-Kalau belum dapat kerja, `cari_kerja_otomatis: true` akan melamar lowongan baru di pertengahan tahun (juga berlaku kalau kamu kena PHK di tengah tahun). Yang sudah menikah atau menghuni rumah sendiri hanya dilamarkan ke lowongan di kota tempat tinggalnya; lowongan bisa di level lebih rendah.
+If you don't have a job yet, `auto_job_search: true` will apply to new vacancies mid-year (also applies if you are laid off mid-year). If you are married or live in your own home, applications only go to vacancies in the city where you live; vacancies may be at a lower level.
 
-## Opsi `studi_lanjut`
-- `s2` — S2 penuh waktu 2 thn (Rp60–150 jt, atau beasiswa LPDP bila IPK & Inggris tinggi); berhenti kerja
+## `further_study` options
+- `masters` — S2 full-time 2 yrs (Rp60–150 mn, or LPDP scholarship if GPA & English are high); you stop working
 
-## Opsi usaha (`mulai_usaha`)
-- Usaha bermodal: `{"jenis": "usaha", "bidang": <bidang>, "modal": <rupiah>, "penuh_waktu": true/false}`; bidang: software_house, klinik_pratama, jasa_akuntansi_pajak, kontraktor_kecil, firma_hukum, studio_desain, bimbel, dagang_ritel, kuliner, toko_online
-- Praktik/freelance penuh waktu (tanpa modal besar): `{"jenis": "praktik", "tipe": "les_privat"}` — Bimbel/les privat mandiri
+## Business options (`start_business`)
+- Business with capital: `{"kind": "business", "field": <field>, "capital": <rupiah>, "full_time": true/false}`; field: software_house, primary_clinic, accounting_tax_services, small_contractor, law_firm, design_studio, tutoring_center, retail_trade, food_business, online_store
+- Full-time practice/freelance (no large capital): `{"kind": "practice", "type": "private_tutoring"}` — Independent tutoring/private lessons
 
-## Tempat tinggal & properti
-Sewa per bulan di Kota menengah (zona pinggiran; zona pusat ±1,6× tapi tanpa macet/biaya komuter tambahan): `kos_murah` Rp2,0 jt, `kos_ac` Rp4,0 jt, `apartemen_sewa` Rp9,3 jt, `kontrak_kecil` Rp3,7 jt, `kontrak_menengah` Rp6,2 jt, `kontrak_besar` Rp12,4 jt. `dengan_ortu` hanya di kota asal (kota menengah), selama belum menikah.
+## Housing & property
+Monthly rent in Mid-sized city (outskirts zone; central zone ±1.6× but without traffic jams/extra commuting costs): `room_basic` Rp2.0 mn, `room_ac` Rp4.0 mn, `apartment_rent` Rp9.3 mn, `rent_small` Rp3.7 mn, `rent_medium` Rp6.2 mn, `rent_large` Rp12.4 mn. `with_parents` only in your hometown (mid-sized city), while unmarried.
 
-Harga properti sekarang (`beli`: jenis rumah/apartemen, tipe, kota, zona, kondisi):
-| Tipe | jakarta pinggiran | jakarta pusat | kota_menengah pinggiran | kota_menengah pusat | daerah pinggiran | daerah pusat |
+Current property prices (`buy`: kind house/apartment, type, city, zone, condition):
+| Type | jakarta outskirts | jakarta central | kota_menengah outskirts | kota_menengah central | daerah outskirts | daerah central |
 |---|---|---|---|---|---|---|
-| `rumah_subsidi` | Rp247,5 jt | - | Rp222,1 jt | - | Rp222,1 jt | - |
-| `rumah_kecil` | Rp802,6 jt | Rp1.525,0 jt | Rp468,2 jt | Rp749,1 jt | Rp334,4 jt | Rp434,8 jt |
-| `rumah_menengah` | Rp1.872,8 jt | Rp3.558,3 jt | Rp1.471,5 jt | Rp2.354,4 jt | Rp1.070,2 jt | Rp1.391,2 jt |
-| `apartemen_studio` | Rp255,6 jt | Rp562,4 jt | Rp284,0 jt | Rp369,3 jt | Rp255,6 jt | Rp306,8 jt |
-| `apartemen_2br` | Rp473,4 jt | Rp1.041,5 jt | Rp520,7 jt | Rp677,0 jt | Rp473,4 jt | Rp568,1 jt |
+| `house_subsidized` | Rp247.5 mn | - | Rp222.1 mn | - | Rp222.1 mn | - |
+| `house_small` | Rp802.6 mn | Rp1,525.0 mn | Rp468.2 mn | Rp749.1 mn | Rp334.4 mn | Rp434.8 mn |
+| `house_medium` | Rp1,872.8 mn | Rp3,558.3 mn | Rp1,471.5 mn | Rp2,354.4 mn | Rp1,070.2 mn | Rp1,391.2 mn |
+| `apartment_studio` | Rp255.6 mn | Rp562.4 mn | Rp284.0 mn | Rp369.3 mn | Rp255.6 mn | Rp306.8 mn |
+| `apartment_2br` | Rp473.4 mn | Rp1,041.5 mn | Rp520.7 mn | Rp677.0 mn | Rp473.4 mn | Rp568.1 mn |
 
-Contoh: `"beli": [{"jenis": "rumah", "tipe": "rumah_kecil", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 20, "tenor": 20, "dihuni": true, "syariah": false}]` (KPR otomatis untuk sisa harga setelah DP; `dp_persen: 100` = tunai). Properti yang dibeli dengan `dihuni: true` di kota tempat tinggalmu langsung kamu tempati (`hunian` otomatis jadi `rumah_sendiri`).
-- Kondisi: `baru` (siap huni), `inden` (−10%, serah terima 1–2 thn, ada risiko developer mangkrak), `second` (−15%, plus renovasi awal 6%). Biaya beli 5% (BPHTB, notaris), biaya jual 6%.
-- Punya rumah: perawatan + PBB ±1,1%/thn nilai rumah; apartemen ±0,6%/thn + IPL. Rumah tapak bisa kebanjiran (risiko lebih tinggi di pinggiran). Properti yang tidak dihuni otomatis disewakan (rumah ±2,5%/thn, apartemen ±3,5%/thn neto, sudah dikurangi masa kosong ±8%/17%).
-- KPR konvensional: bunga tetap 7% selama 3 thn, lalu mengambang (BI-Rate + 6%, sekarang ±12,2%). KPR syariah (`"syariah": true`): margin tetap 9,0% sepanjang tenor. FLPP (`rumah_subsidi`): 5% tetap, DP 1%, hanya gaji ≤Rp37,3 jt (lajang) / ≤Rp43,5 jt (menikah) & belum punya rumah. DP min 10%, cicilan semua utang maks 35% penghasilan bersih rumah tangga.
-- `refinance_kpr: [id]` = take over ke bunga tetap baru (BI-Rate + 1,0% selama 3 thn, biaya 4% sisa pokok). `renovasi: {"rumah_id": id, "biaya": rupiah}` menambah nilai ±60% biayanya.
-- Kendaraan: motor Rp62,2 jt, mobil Rp823,6 jt (`{"jenis": "motor", "kredit": true}`); pajak+servis+asuransi ±Rp0,3 jt/Rp2,8 jt per bulan.
+Example: `"buy": [{"kind": "house", "type": "house_small", "city": "jakarta", "zone": "suburb", "condition": "new", "down_payment_percent": 20, "tenor": 20, "occupy": true, "sharia": false}]` (a mortgage (KPR) is created automatically for the remaining price after the down payment; `down_payment_percent: 100` = cash). A property bought with `occupy: true` in the city where you live is occupied right away (`dwelling` automatically becomes `own_home`).
+- Condition: `new` (ready to occupy), `off_plan` (−10%, handover in 1–2 yrs, risk of a stalled developer project), `second` (−15%, plus initial renovation 6%). Purchase costs 5% (BPHTB, notary), selling costs 6%.
+- Owning a house: maintenance + PBB (property tax) ±1.1%/yr of house value; apartment ±0.6%/yr + IPL (service fee). Landed houses can flood (higher risk on the outskirts). Properties you don't live in are automatically rented out (houses ±2.5%/yr, apartments ±3.5%/yr net, already after vacancy ±8%/17%).
+- Conventional mortgage (KPR): fixed interest 7% for 3 yrs, then floating (BI rate + 6%, currently ±12.2%). Sharia mortgage (KPR) (`"sharia": true`): fixed margin 9.0% for the whole tenor. FLPP (`house_subsidized`): 5% fixed, down payment 1%, only for salary ≤Rp37.3 mn (single) / ≤Rp43.5 mn (married) & no home owned yet. Min. down payment 10%, installments on all debts max 35% of household net income.
+- `refinance_mortgage: [id]` = take over to a new fixed rate (BI rate + 1.0% for 3 yrs, fee 4% of remaining principal). `renovate: {"house_id": id, "cost": rupiah}` adds value of ±60% of its cost.
+- Vehicles: motorbike Rp62.2 mn, car Rp823.6 mn (`{"kind": "motorcycle", "credit": true}`); tax+service+insurance ±Rp0.3 mn/Rp2.8 mn per month.
 
-Pilihan `pengeluaran`: makan minim/hemat/nyaman/mewah/sangat_mewah (minim merusak kesehatan), transport jalan_kaki/umum/ojol/motor/mobil (motor/mobil harus punya kendaraannya), hiburan hemat/nyaman/mewah/sangat_mewah, liburan tidak/domestik/asia_tenggara/jauh, mudik true/false, art true/false, asuransi_swasta true/false, zakat true/false (2,5% gaji bruto bila ≥ nisab), bpjs_kelas 1/2/3 (dibayar sendiri kalau tidak kerja kantoran), sedekah_persen 0–30. Mengganti `gaya_hidup` mengatur ulang semua pos ke preset-nya.
+Options for `spending`: food minimal/frugal/comfortable/luxury/very_luxury (minimal harms health), transport walk/public/ride_hailing/motorcycle/car (motorcycle/car require owning the vehicle), fun frugal/comfortable/luxury/very_luxury, holiday none/domestic/southeast_asia/long_haul, homecoming true/false, housekeeper true/false, private_insurance true/false, zakat true/false (2.5% of gross salary if ≥ nisab), bpjs_class 1/2/3 (paid by yourself if not in office employment), charity_percent 0–30. Changing `lifestyle` resets all items to its preset.
 
-Catatan `keuangan`: `jual` = jual aset sekarang, misalnya `{"saham": 25}` (≤100 berarti persen kepemilikan) atau `{"emas": 100000000}` (>100 berarti nominal rupiah). `jual_rumah`/`refinance_kpr` memakai nomor properti/KPR seperti di bagian Keuangan (Properti #1 → 1).
+Note on `finance`: `sell` = sell assets now, e.g. `{"stocks": 25}` (≤100 means percentage of holdings) or `{"gold": 100000000}` (>100 means nominal rupiah). `sell_house`/`refinance_mortgage` use the property/mortgage (KPR) numbers shown in the Finances section (Property #1 → 1).
 
-## Format jawaban
-Balas HANYA dengan satu blok JSON seperti ini (nilai sekarang sudah diisikan; ubah yang ingin kamu ubah):
+## Answer format
+Reply ONLY with a single JSON block like this (current values are filled in; change what you want to change):
 ```json
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 2,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 2,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 0,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 0,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "married": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": ""
+  "journal": ""
 }
 ```

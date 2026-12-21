@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 20,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 20,
+    "english": 5,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "ppds_universitas",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": "residency_university",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Untuk kedua kalinya aku tidak lolos PPDS jalur RS. Kursinya memang sangat sedikit, dan aku tidak mau terus menunggu keberuntungan sementara umurku sudah 32. Tahun lalu aku berjanji pada diri sendiri: kalau gagal lagi, aku menimbang jalur universitas. Sekarang aku menimbangnya dengan serius bersama Bayu. Kekayaan bersih kami sekitar Rp1,26 miliar, IHSG naik lagi 19%, dan cicilan KPR syariah hanya Rp1,8 juta. Kalau aku berhenti dari gaji PNS dan membayar Rp46 juta per tahun, keluarga kami akan defisit kira-kira Rp130–150 juta setahun. Selama 4–5 tahun itu berarti sekitar Rp700 juta, berat tapi masih tertutup tanpa menyentuh rumah. Jadi aku mendaftar PPDS universitas. Ini mimpiku sejak kuliah, dan aku tidak mau menyesal. Untuk berjaga-jaga, dana darurat kunaikkan jadi 12 bulan, pelunasan KPR kuhentikan dulu, dan tabungan baru kuarahkan lebih banyak ke SBN dan deposito supaya mudah dicairkan. Anak kedua tetap kami tunda. Waktu untuk anak dan Bayu tetap kujaga."
+  "journal": "For the second time I didn't get into PPDS (specialist residency) through the hospital route. There are very few seats, and I don't want to keep waiting on luck while I'm already 32. Last year I promised myself: if I fail again, I'd consider the university route. Now I'm considering it seriously with Bayu. Our net worth is about Rp1.26 billion, the IHSG (Jakarta Composite Index) rose another 19%, and our Islamic mortgage (KPR syariah) installment is only Rp1.8 million. If I leave my civil-servant (PNS) salary and pay Rp46 million per year, our family will run a deficit of roughly Rp130–150 million a year. Over 4–5 years that's about Rp700 million, heavy but still covered without touching the house. So I'm applying for university PPDS. This has been my dream since college, and I don't want to regret it. As a precaution, I raised the emergency fund to 12 months, paused mortgage prepayment, and am directing new savings more toward government bonds (SBN) and time deposits so they're easy to cash out. We're still postponing the second child. I'm still protecting time for our child and Bayu."
 }

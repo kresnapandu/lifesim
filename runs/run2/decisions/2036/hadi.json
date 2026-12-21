@@ -1,80 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 13,
-    "bahasa_inggris": 5,
-    "sampingan": 6,
-    "jaringan": 8,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 13,
+    "english": 5,
+    "side_work": 6,
+    "networking": 8,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
+    "sell": {},
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_subsidi",
-        "kota": "kota_menengah",
-        "zona": "pinggiran",
-        "kondisi": "baru",
-        "dp_persen": 1,
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
         "tenor": 20,
-        "dihuni": true,
-        "syariah": false
+        "occupy": true,
+        "sharia": false
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": "sederhana",
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": "simple",
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun ini aku bertemu Lestari, dan semakin lama aku semakin yakin dia orang yang ingin kudampingi. Umurku 27, pekerjaanku sebagai guru PPPK stabil dengan gaji Rp9,9 juta, dan tabunganku sudah Rp328 juta. Jadi aku memutuskan melamarnya dan menikah tahun ini, secara sederhana saja. Pesta besar tidak sebanding dengan uangnya, lebih baik uangnya untuk memulai rumah tangga. Karena setelah menikah kami tidak bisa terus tinggal di rumah orang tua, aku membeli rumah subsidi FLPP di pinggiran kotaku. Bunganya tetap 5% dan cicilannya ringan untuk satu gaji, apalagi Lestari belum bekerja. Rumah itu juga masih dekat dengan Ayah dan Ibu, dan kiriman Rp1 juta ke Ibu tetap jalan. Lamaran PNS tahun lalu gagal lagi, meski peringkatku naik ke 16. Tahun ini tidak ada formasi yang cocok, jadi aku fokus mengajar dan menata rumah tangga. Lowongan wakasek gajinya malah lebih rendah dari gajiku sekarang. Investasi tetap seperti biasa: aman, resmi, dan tidak tergoda yang aneh-aneh. Anak nanti dulu, setelah kami mapan di rumah baru."
+  "journal": "This year I met Lestari, and the longer it goes, the more sure I am that she's the person I want to stand beside. I'm 27, my job as a PPPK teacher is stable with a salary of Rp9.9 million, and my savings are already Rp328 million. So I decided to propose and marry this year, simply. A big party isn't worth the money; it's better to use it to start our household. Because after marriage we can't keep living at my parents' house, I bought a subsidized FLPP house on the outskirts of my city. The interest is a fixed 5% and the installment is light for one salary, especially since Lestari isn't working yet. The house is also still near Dad and Mom, and the Rp1 million remittance to Mom continues. My civil servant (PNS) application last year failed again, though my rank rose to 16. This year there are no suitable openings, so I'm focusing on teaching and setting up our household. The vice principal (wakasek) opening pays less than my current salary. Investing stays as usual: safe, official, and not tempted by anything strange. Children later, after we're settled in the new house."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 12,
-    "jaringan": 8,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 12,
+    "networking": 8,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 35,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 35,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama kuliah selesai dengan IPK 3,11. Lumayan, tapi masih bisa lebih baik. Kekayaanku naik jadi Rp17 jt karena hidup hemat dan ada pemasukan dari proyek desain kecil. Yang bikin kepikiran, portofolioku baru nilai 3, padahal di DKV itu modal utama. Jadi tahun ini aku menambah waktu untuk proyek sampingan dan latihan skill. Aku ingin mengerjakan klien UMKM sungguhan supaya ada karya nyata, bukan cuma tugas kuliah. Aku juga mau lebih sering ikut komunitas desain di Jogja. Waktu kuliah sedikit kukurangi, tapi aku tetap jaga nilai. Saham turun lagi 36%. Untung porsiku kecil, jadi kerugiannya tidak terlalu terasa. Aku tidak panik menjual, tapi porsi saham untuk uang baru kukurangi sedikit, lalu kualihkan ke SBN dan emas, karena emas naik dan rupiah terus melemah. Gaya hidup tetap hemat karena aku tidak mau minta tambahan ke orang tua di saat ekonomi seperti ini."
+  "journal": "The first year of college is done with a GPA of 3.11. Decent, but it could be better. My wealth rose to Rp17 million because I live frugally and had income from small design projects. What worries me is that my portfolio is only rated 3, even though in Visual Communication Design (VCD) it's the main asset. So this year I'm adding time for side projects and skill practice. I want to work with real small-business (UMKM) clients so I have actual work, not just class assignments. I also want to join design communities in Jogja more often. I'm cutting class time slightly, but still protecting my grades. Stocks fell another 36%. Luckily my share is small, so the loss isn't felt too much. I'm not panic-selling, but I reduced the stock share of new money slightly and shifted it to government bonds (SBN) and gold, since gold is rising and the rupiah keeps weakening. The lifestyle stays frugal because I don't want to ask my parents for more in an economy like this."
 }

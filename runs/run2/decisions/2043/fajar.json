@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 8,
-    "bahasa_inggris": 2,
-    "sampingan": 2,
-    "jaringan": 7,
-    "istirahat_keluarga": 29,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 8,
+    "english": 2,
+    "side_work": 2,
+    "networking": 7,
+    "rest_family": 29,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun setelah perceraian, hidupku pelan-pelan kembali tenang. Stresku turun ke 17 dan kebahagiaanku naik lagi ke 77. Anak-anak sekarang sembilan dan enam tahun, sehat, dan mulai terbiasa dengan keadaan baru. Kekayaanku naik sedikit ke Rp808 juta walaupun saham turun 5%, karena aku tetap hidup hemat dan gaji PNS-ku stabil. Aku sempat melirik lowongan manajer dengan gaji jauh lebih besar, tapi sekarang aku orang tua tunggal secara finansial dan keamanan kerja lebih penting daripada gaji tinggi yang rapuh. Jadi aku tetap di PNS dan terus mengasah skill. Pengaturan uang tidak kuubah karena dana darurat sembilan bulan sudah terisi dan alokasinya seimbang. Hal yang berbeda tahun ini: aku mulai membuka hati lagi. Aku tidak terburu-buru, tapi aku tidak mau menutup diri selamanya, dan anak-anak juga butuh melihat ayahnya bahagia. Waktu untuk jaringan sedikit kutambah, sisanya tetap untuk anak-anak."
+  "journal": "A year after the divorce, my life is slowly calming again. My stress fell to 17 and my happiness rose again to 77. The kids are now nine and six, healthy, and getting used to the new situation. My wealth rose slightly to Rp808 million even though stocks fell 5%, because I keep living frugally and my civil servant (PNS) salary is stable. I did glance at a manager opening with a much bigger salary, but now I'm effectively a single parent financially and job security matters more than a high but fragile salary. So I'm staying in the PNS and keep sharpening my skills. I'm not changing my money setup because the nine-month emergency fund is full and the allocation is balanced. What's different this year: I'm starting to open my heart again. I'm not in a hurry, but I don't want to close myself off forever, and the kids also need to see their dad happy. I added a little networking time, and the rest stays for the kids."
 }

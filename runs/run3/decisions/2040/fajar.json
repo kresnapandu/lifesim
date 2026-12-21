@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 5,
-    "jaringan": 8,
-    "istirahat_keluarga": 28,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 5,
+    "networking": 8,
+    "rest_family": 28,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 15},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 15
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 4200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku naik jabatan jadi Analis Ahli Muda, dan gajiku sekarang Rp17,7 juta. Rasanya bersyukur, karena kesabaran bertahan di PNS terbayar. Tapi ada kabar yang lebih penting: Ayah dan Ibu sudah pensiun dan butuh bantuan sekitar Rp4,2 juta sebulan. Mereka yang membiayai kuliahku dan menampungku waktu aku menganggur dua tahun, jadi tidak ada keraguan: kiriman kunaikkan penuh ke Rp4,2 juta. Dengan Nadia belum bekerja, arus kas bulanan memang jadi sedikit minus, tapi kekayaan kami sudah Rp1,18 miliar, jadi hasil investasi cukup menutupnya. IHSG naik 34% dan porsi saham sudah lebih dari 40%, terlalu besar untuk keluarga dengan satu penghasilan. Seperti biasa, aku mengambil 15% keuntungannya dan memindahkannya ke SBN yang bunganya masih 7%. Aku tidak melamar ke mana pun karena stabilitas tetap prioritasku. Si kecil sudah tiga tahun, jaraknya sudah cukup, dan kerjaanku aman, jadi aku dan Nadia sepakat mulai mencoba anak kedua. Liburan masih kami tunda dulu."
+  "journal": "This year I was promoted to Junior Expert Analyst (Analis Ahli Muda), and my salary is now Rp17.7 million. I'm grateful, because the patience of staying in the civil service (PNS) paid off. But there's more important news: Ayah and Ibu have retired and need about Rp4.2 million a month in help. They paid for my education and took me in when I was unemployed for two years, so there's no hesitation: I raised the remittance in full to Rp4.2 million. With Nadia not working yet, monthly cash flow is slightly negative, but our wealth is already Rp1.18 billion, so investment returns cover it. The IHSG (Jakarta Composite Index) rose 34% and the stock share is over 40%, too large for a family with one income. As usual, I took 15% of the gains and moved them into government bonds (SBN), whose interest is still 7%. I'm not applying anywhere because stability is still my priority. Our little one is three, the gap is enough, and my job is safe, so Nadia and I agreed to start trying for a second child. We're putting off vacations for now."
 }

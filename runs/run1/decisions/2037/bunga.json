@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 12,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 12,
+    "english": 7,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Alhamdulillah, belajar ekstra tahun lalu terbayar. Aku diterima jadi dokter PNS puskesmas di kotaku sendiri, peringkat 1 dari 20 pelamar, dengan gaji Rp25,7 juta. Kekayaan bersihku naik ke Rp408 juta, stresku turun, dan aku merasa paling bahagia sejak lama. Di luar sana ekonomi resesi dan PHK besar-besaran; Fajar bahkan menganggur. Aku bersyukur punya pekerjaan yang stabil. Karena itu dana darurat kunaikkan jadi 6 bulan, untuk jaga-jaga kalau pekerjaan Bayu terdampak. IHSG turun 31%, tapi justru saat begini aku tetap mencicil saham sesuai alokasi, seperti yang dulu kulakukan di 2027 dan 2030. Jalur spesialisku sekarang lebih jelas, yaitu tugas belajar PPDS lewat PNS setelah beberapa tahun mengabdi. Jadi aku dan Bayu sepakat mulai mencoba punya anak tahun ini. Teman-teman seangkatan sudah banyak yang punya anak, dan umurku 28, jadi waktunya terasa pas. Jam belajar sedikit kukurangi untuk istirahat dan keluarga, tapi tetap kujaga untuk persiapan seleksi PPDS nanti."
+  "journal": "Thank God, the extra studying last year paid off. I was accepted as a civil servant (PNS) doctor at a community health center (puskesmas) in my own city, ranked 1st of 20 applicants, with a salary of Rp25.7 million. My net worth rose to Rp408 million, my stress dropped, and I feel the happiest I have in a long time. Out there the economy is in recession with mass layoffs (PHK); Fajar is even unemployed. I'm grateful to have a stable job. Because of that I raised my emergency fund to 6 months, in case Bayu's job is affected. The IHSG (Jakarta Composite Index) fell 31%, but it's precisely at times like this that I keep buying stocks in installments per my allocation, as I did back in 2027 and 2030. My path to specialist training is now clearer: a study assignment for the specialist residency (PPDS) through the civil service after several years of service. So Bayu and I agreed to start trying for a child this year. Many of our batchmates already have children, and I'm 28, so the timing feels right. I'm cutting study hours slightly for rest and family, but still keeping them for the PPDS selection later."
 }

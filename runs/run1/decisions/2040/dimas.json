@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 7,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 9,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 7,
+    "english": 4,
+    "side_work": 0,
+    "networking": 9,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 25
+      "debt_repayment": 25
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kembali ke pola hemat ternyata tepat. Tahun ini kami menyisihkan sekitar Rp124 juta. Saham yang kubeli waktu pasar jatuh naik 41%, dan kekayaan bersih kami sekarang hampir Rp760 juta. Sisa KPR tinggal Rp164 juta karena pelunasan dipercepat. Anak kami sudah tiga tahun, sehat dan ceria. Aku dan Rani sering membicarakan adik untuknya. Umur kami 31, keuangan kokoh, dan dana darurat 9 bulan sudah penuh. Jadi kami memutuskan mencoba punya anak kedua tahun ini. Aku tahu biaya susu dan popok akan naik lagi, tapi surplus kami lebih dari cukup. Gaya hidup tetap hemat, karena aku sudah dua kali belajar betapa cepatnya pengeluaran membengkak. Soal karier, aku tetap di posisiku. Lowongan sipil masih menuntut pengalaman lapangan yang tidak kupunya, dan Fajar yang masih menganggur jadi pengingat bahwa pekerjaan stabil itu berharga. Setelah IHSG naik tinggi, porsi saham sedikit kukurangi dan SBN kutambah. Pelunasan KPR terus jalan. Kiriman untuk orang tua tetap Rp2 juta."
+  "journal": "Going back to the frugal pattern turned out to be right. This year we set aside about Rp124 million. The stocks I bought when the market fell rose 41%, and our net worth is now almost Rp760 million. The remaining mortgage (KPR) is only Rp164 million because of accelerated repayment. Our child is three, healthy and cheerful. Rani and I often talk about a younger sibling for him. We're 31, our finances are solid, and our 9-month emergency fund is full. So we decided to try for a second child this year. I know formula and diaper costs will rise again, but our surplus is more than enough. Lifestyle stays frugal, because I've learned twice how fast spending can balloon. As for my career, I'm staying in my position. Civil-engineering openings still demand field experience I don't have, and Fajar, who is still unemployed, is a reminder that a stable job is valuable. After the IHSG rose a lot, I cut the stock share a little and added government bonds (SBN). Mortgage prepayment continues. My remittance to my parents stays at Rp2 million."
 }

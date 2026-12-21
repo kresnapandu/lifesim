@@ -1,67 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 42,
-    "belajar_skill": 12,
-    "bahasa_inggris": 8,
-    "sampingan": 13,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 42,
+    "skill_study": 12,
+    "english": 8,
+    "side_work": 13,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2043-1006", "L2043-1013", "L2043-1011"],
+  "career": {
+    "apply": [
+      "L2043-1006",
+      "L2043-1013",
+      "L2043-1011"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 0,
-      "sbn": 55,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 0,
+      "bonds": 55,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 34. Lamaran Senior Engineer bank Jakarta kemarin nyaris tembus lagi, peringkat dua dari lima belas. Sakit rasanya, tapi aku ingat Mid Engineer dulu juga baru tembus setelah peringkat dua. Kekayaanku sekarang sekitar Rp2,6 miliar dan saham sekitar 42%, porsi yang masih nyaman. IHSG turun 5%, jadi alokasi uang baru ke saham kunaikkan sedikit selagi harganya lebih murah. Tahun ini ada lagi lowongan Remote Engineer di Jakarta dengan satu kursi dan pesaing sekitar delapan belas, sehingga aku bisa mencobanya tanpa meninggalkan rumah FLPP-ku. Prioritasku tetap Senior bank Jakarta, lalu remote, lalu Senior startup sebagai tembakan jauh. Gita sekarang Art Director; senang melihat dia bangkit dari masa sulit. Semua temanku sudah berkeluarga. Aku menambah sedikit waktu istirahat dan bertemu orang, karena hidup yang stabil ini terasa lebih lengkap kalau ada seseorang untuk berbagi."
+  "journal": "I'm 34. The Senior Engineer application at a Jakarta bank the other day nearly broke through again, ranked second of fifteen. It hurts, but I remember the Mid Engineer role also only broke through after ranking second. My wealth is now about Rp2.6 billion and stocks are about 42%, a share that's still comfortable. The IHSG (Jakarta Composite Index) fell 5%, so I slightly raised the stock allocation of new money while prices are cheaper. This year there's another Remote Engineer opening in Jakarta with one seat and about eighteen competitors, so I can try it without leaving my FLPP house. My priority remains Senior at a Jakarta bank, then remote, then Senior at a startup as a long shot. Gita is an Art Director now; it's nice to see her rise from the hard times. All my friends already have families. I'm adding a little rest time and time to meet people, because this stable life feels more complete with someone to share it with."
 }

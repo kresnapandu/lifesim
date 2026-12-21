@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 10,
-    "sampingan": 5,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 10,
+    "side_work": 5,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Magang tiga bulan kemarin membuka mataku. Aku melihat langsung pekerjaan lapangan dan mendapat uang tambahan, jadi kekayaanku naik jadi Rp30,8 juta. Tapi kabar ekonomi menakutkan: resesi, gelombang PHK besar, lowongan jauh berkurang, dan IHSG jatuh lagi. Tahun depan aku lulus tepat ke tengah pasar kerja yang buruk. Aku harus siap menganggur beberapa bulan tanpa merepotkan orang tua. Keputusan terbesarku adalah menaikkan dana darurat dari tiga ke enam bulan, sambil mengambil magang lagi supaya pengalaman dan relasiku bertambah sebelum melamar. IPK-ku sedikit turun ke 3,26. Waktu kuliah tetap kujaga untuk skripsi, dan jaringan tetap 15% karena di masa sulit lowongan sering datang lewat kenalan. Porsi SBN kunaikkan dan porsi saham sedikit kukurangi, karena aku makin butuh kepastian menjelang lulus. Aku tetap mencicil saham kecil-kecilan karena harganya sudah sangat murah. Bitcoin naik 118%, tapi aku tidak mau mengejar sesuatu yang tahun lalu turun 54%."
+  "journal": "The three-month internship last year opened my eyes. I saw field work firsthand and earned a little extra, so my wealth rose to Rp30.8 million. But the economic news is frightening: recession, a big wave of layoffs, far fewer openings, and the IHSG (Jakarta Composite Index) fell again. Next year I graduate straight into the middle of a bad job market. I have to be ready to be unemployed for a few months without burdening my parents. My biggest decision is raising the emergency fund from three to six months, while taking another internship so my experience and relationships grow before I apply. My GPA dropped slightly to 3.26. I'm still protecting study time for my thesis, and networking stays at 15% because in hard times openings often come through acquaintances. I raised the government bond (SBN) share and cut the stock share a little, because I need certainty more as graduation approaches. I'm still buying small stock installments because prices are already very cheap. Bitcoin rose 118%, but I don't want to chase something that fell 54% last year."
 }

@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 10,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 10,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2035-1062"],
+  "career": {
+    "apply": [
+      "L2035-1062"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku berhasil! Awal tahun aku diterima sebagai Junior Associate di law firm top-tier, dan gajiku sekarang Rp35,9 juta, lebih dari dua kali lipat gaji lama. Pasar juga sedang bagus, jadi kekayaanku melonjak ke Rp433 juta. Sulit dipercaya, mengingat lima tahun lalu aku menganggur di rumah orang tua. Tahun ini aku mulai menikmati hasilnya, tapi secara terukur. Aku pindah ke kos AC di pusat kota supaya tidak habis waktu di jalan, karena jam kerja law firm panjang dan stresku mulai naik. Aku makan lebih layak, sesekali hiburan, dan liburan ke Asia Tenggara. Aku juga ambil asuransi swasta dan BPJS kelas 1 karena sekarang ada yang perlu dilindungi. Kiriman ke orang tua kunaikkan jadi Rp2 juta. Aku belum mau membeli rumah atau apartemen, karena sewa jauh lebih murah daripada cicilan dan aku belum tahu akan menetap di mana atau dengan siapa. Aku mencoba melamar Mid Associate, dan sisa uang kuarahkan lebih banyak ke saham untuk jangka panjang."
+  "journal": "I did it! At the start of the year I was accepted as a Junior Associate at a top-tier law firm, and my salary is now Rp35.9 million, more than double my old pay. The market is also doing well, so my wealth soared to Rp433 million. Hard to believe, considering that five years ago I was unemployed at my parents' house. This year I'm starting to enjoy the results, but in a measured way. I moved to an air-conditioned boarding room (kos) in the city center so I don't spend all my time on the road, because law firm hours are long and my stress is starting to rise. I eat more decently, have occasional entertainment, and took a vacation in Southeast Asia. I also took out private insurance and BPJS class 1 because now there's something to protect. I raised my remittance to my parents to Rp2 million. I don't want to buy a house or apartment yet, because renting is much cheaper than an installment and I don't know where or with whom I'll settle. I'm trying to apply for Mid Associate, and I'm directing more of the rest into stocks for the long term."
 }

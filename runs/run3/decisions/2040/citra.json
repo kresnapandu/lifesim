@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 22,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 0,
+    "networking": 22,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kabar baik tahun ini: aku naik jabatan menjadi Pemeriksa Ahli Muda di DJP, dan gajiku sekarang Rp28,2 juta. Kedua lamaranku gagal. Untuk Finance Manager aku jelas belum siap, karena peringkatku 11 dari 13. Justru itu membuatku yakin jalurku di DJP sudah benar. Kariernya naik pelan tapi pasti, stresku rendah, dan aku bahagia. Jadi tahun ini aku tidak melamar ke mana-mana. Melepas status PNS untuk Big 4 yang gajinya cuma sedikit lebih tinggi tapi jauh lebih melelahkan tidak sepadan. Kekayaanku sudah Rp853 juta. IHSG naik 34%, jadi sahamku sekarang porsinya cukup besar. Aku tidak mau serakah, jadi porsi saham untuk uang baru kuturunkan ke 20% dan SBN kunaikkan, karena bunganya masih bagus dengan BI-Rate 7%. Aku tidak menjual apa-apa. Sebagai hadiah untuk diriku sendiri, tahun ini aku mau liburan ke Asia Tenggara untuk pertama kalinya. Jaringanku sudah lebih luas, dan aku masih berharap bertemu seseorang yang tepat. Kiriman untuk Ayah dan Ibu tetap Rp2 juta."
+  "journal": "Good news this year: I was promoted to Junior Expert Examiner (Pemeriksa Ahli Muda) at the DJP, and my salary is now Rp28.2 million. Both my applications failed. For Finance Manager I'm clearly not ready, as I ranked 11th of 13. That actually makes me sure my path at the DJP is right. The career is rising slowly but surely, my stress is low, and I'm happy. So this year I'm not applying anywhere. Giving up civil servant (PNS) status for a Big 4 firm that pays only slightly more but is far more exhausting isn't worth it. My wealth is already Rp853 million. The IHSG (Jakarta Composite Index) rose 34%, so my stock share is now fairly large. I don't want to be greedy, so I lowered the stock share of new money to 20% and raised government bonds (SBN), because their interest is still good with the BI rate at 7%. I'm not selling anything. As a gift to myself, this year I want to vacation in Southeast Asia for the first time. My network is wider now, and I'm still hoping to meet the right someone. The remittance to Ayah and Ibu stays at Rp2 million."
 }

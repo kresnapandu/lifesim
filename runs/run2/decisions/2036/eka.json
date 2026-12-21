@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 13,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 13,
+    "english": 7,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1065", "L2036-1066", "L2036-1062", "L2036-1067", "L2036-1059"],
+  "career": {
+    "apply": [
+      "L2036-1065",
+      "L2036-1066",
+      "L2036-1062",
+      "L2036-1067",
+      "L2036-1059"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku naik jabatan jadi Legal Officer, padahal semua lamaran ke luar gagal. Gajiku sekarang Rp15,1 juta dan kekayaanku hampir Rp250 juta. Kembali ke pola hemat terbukti benar: pengeluaran turun dari Rp93 juta ke Rp72 juta, tapi kebahagiaanku tetap terjaga. Tidak ada penipuan tahun ini, jadi aturan mutlakku jalan. Dengan lima tahun pengalaman dan status advokat, sekarang aku bisa melamar Legal Counsel. Urutanku: Legal Counsel Jakarta yang gajinya paling tinggi, Legal Counsel di kota asal supaya bisa tinggal lagi dengan orang tua dan menabung besar, Legal Officer Jakarta yang rentang gajinya di atas gajiku sekarang, Legal Counsel di daerah, lalu Mid Associate law firm top sebagai percobaan terakhir. Aku belum beli rumah. Kalau aku pindah kota, KPR malah jadi beban, jadi kutunggu sampai kariernya jelas. Jaringanku masih lemah, jadi waktunya kutambah. Investasi tidak kuubah. IHSG turun 4%, tapi itu biasa untuk jangka panjang. Aku masih terbuka kalau bertemu orang yang cocok."
+  "journal": "I was finally promoted to Legal Officer, even though all my outside applications failed. My salary is now Rp15.1 million and my wealth is almost Rp250 million. Going back to a frugal pattern proved right: spending fell from Rp93 million to Rp72 million, but my happiness stayed intact. There was no scam this year, so my absolute rule works. With five years of experience and advocate status, I can now apply for Legal Counsel. My order: Legal Counsel in Jakarta, which pays the most; Legal Counsel in my hometown so I can live with my parents again and save big; Legal Officer in Jakarta with a salary range above my current one; Legal Counsel in the regions; then Mid Associate at a top law firm as a last trial. I haven't bought a house. If I move cities, a mortgage (KPR) would become a burden, so I'm waiting until my career is clear. My network is still weak, so I'm adding time for it. I'm not changing investments. The IHSG (Jakarta Composite Index) fell 4%, but that's normal for the long term. I'm still open if I meet someone suitable."
 }

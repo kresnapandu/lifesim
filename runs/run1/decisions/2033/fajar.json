@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [{"jenis": "motor", "kredit": false}],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [
+      {
+        "kind": "motorcycle",
+        "credit": false
+      }
+    ],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku diterima kerja! Jadi Sales/Marketing Executive di kota sendiri, peringkat satu dari sembilan pelamar. Strategi membidik lowongan yang saingannya sedikit terbukti benar. Setahun bekerja, gajiku Rp12,3 juta, dan dengan bonus penjualan uang masukku besar sekali. Kekayaanku sekarang Rp210 juta. Rencana toko online batal karena modalnya di bawah minimum, dan sekarang memang tidak perlu lagi. Aku mau fokus di pekerjaan: sales hidup dari relasi, jadi waktu untuk jaringan tetap tinggi, dan aku berhenti melamar ke tempat lain. Aku membeli motor tunai supaya mobilitas kerjaku lebih baik. Setelah bertahun-tahun hidup sangat hemat, aku mengizinkan diri sedikit lebih nyaman: makan lebih layak, sesekali hiburan, dan liburan domestik, karena kebahagiaan juga penting. Kiriman ke orang tua kunaikkan jadi Rp1 juta per bulan sebagai balas budi, karena aku masih tinggal di rumah mereka. Aku belum membeli rumah karena harga rumah masih turun dan tinggal bersama orang tua sangat menghemat. Sisanya tetap kuinvestasikan secara terdiversifikasi."
+  "journal": "I finally got a job! Sales/Marketing Executive in my own city, ranked first out of nine applicants. The strategy of targeting openings with few competitors proved right. After a year of work, my salary is Rp12.3 million, and with sales bonuses my income is very large. My wealth is now Rp210 million. The online store plan was cancelled because the capital was below the minimum, and now it's not needed anyway. I want to focus on my job: sales lives on relationships, so my networking time stays high, and I stopped applying elsewhere. I bought a motorbike in cash so I can get around better for work. After years of living very frugally, I'm allowing myself a bit more comfort: more decent meals, occasional entertainment, and a domestic vacation, because happiness matters too. I raised my remittance to my parents to Rp1 million a month as a way of repaying them, since I'm still living in their house. I haven't bought a house because house prices are still falling and living with my parents saves a lot. The rest I keep invested in a diversified way."
 }

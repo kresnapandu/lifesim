@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 47,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 12,
-    "jaringan": 10,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 47,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 12,
+    "networking": 10,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2045-1088"],
+  "career": {
+    "apply": [
+      "L2045-1088"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 8,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 5,
-      "sbn": 25,
-      "rdpt": 10,
-      "saham": 40,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 8,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 5,
+      "bonds": 25,
+      "fixed_income": 10,
+      "stocks": 40,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini terasa tenang dan penuh syukur. Arif akhirnya bekerja lagi dengan gaji Rp9,2 juta, dan aku bisa melihat dia kembali percaya diri. Gajiku naik ke Rp64,7 juta, dan kekayaan bersih kami menembus Rp2,5 miliar, terutama karena saham naik 33%. Setelah aku memangkas hiburan, pengeluaran turun jauh ke Rp475 juta, jadi sisa uang kami kembali sehat. Lamaran Senior Product Designer tahun lalu berakhir di peringkat 2 dari 24. Nyaris sekali. Jadi aku mencoba sekali lagi posisi yang sama di Jakarta dengan rentang gaji sampai Rp100 juta. Kalau gagal, aku tetap nyaman sebagai Art Director. Portofolio masih titik terlemahku, jadi waktu sampingan sedikit kutambah. Karena sekarang ada dua penghasilan, dana darurat kuturunkan sedikit ke 8 bulan; kas dan deposito kami sudah menumpuk. Emas turun 21% sementara saham naik tinggi, jadi alokasi emas kunaikkan sedikit untuk menjaga keseimbangan, bukan mengejar harga. Bitcoin tetap tidak kusentuh. Anak-anak, kesehatan, dan Ayah Ibu tetap prioritasku."
+  "journal": "This year feels calm and full of gratitude. Arif is finally working again with a salary of Rp9.2 million, and I can see him regaining his confidence. My salary rose to Rp64.7 million, and our net worth broke through Rp2.5 billion, mainly because stocks rose 33%. After I cut entertainment, spending fell sharply to Rp475 million, so our leftover money is healthy again. Last year's Senior Product Designer application ended at rank 2 of 24. So close. So I'm trying the same position in Jakarta once more, with a salary range up to Rp100 million. If it fails, I'm still comfortable as an Art Director. My portfolio is still my weakest point, so I slightly added side-work time. Since we now have two incomes, I lowered the emergency fund slightly to 8 months; our cash and time deposits have piled up. Gold fell 21% while stocks rose high, so I raised the gold allocation slightly to keep balance, not to chase a price. I'm still not touching Bitcoin. The children, health, and Ayah and Ibu remain my priorities."
 }

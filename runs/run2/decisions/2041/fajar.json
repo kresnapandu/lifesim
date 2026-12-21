@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 10,
-    "bahasa_inggris": 3,
-    "sampingan": 3,
-    "jaringan": 7,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 10,
+    "english": 3,
+    "side_work": 3,
+    "networking": 7,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 20},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 20
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku naik jabatan jadi Ahli Muda dengan gaji Rp15,7 juta, sesuatu yang sudah lama kuincar sejak melihat Dimas. Rumah baru kami tanpa utang terasa lega, anak-anak tumbuh sehat, si sulung tujuh tahun dan adiknya empat. IHSG melonjak 78% dan kekayaan kami menembus Rp1,26 miliar. Senang, tapi aku sadar saham sekarang sekitar 40% dari kekayaan kami, dan pasar yang naik secepat ini bisa turun sama cepatnya; aku masih ingat bertahun-tahun saham jatuh saat kuliah. Jadi aku menjual 20% saham untuk mengunci sebagian keuntungan dan menggeser alokasi tabungan ke SBN, supaya dana pendidikan anak tidak bergantung pada nasib bursa. Bitcoin jatuh 75%, dan aku lega tidak pernah ikut. Soal karier, lowongan manajer di swasta memang menggiurkan, tapi aku pernah kena PHK dan gelombang AI sedang memangkas banyak posisi, jadi aku tetap di PNS. Orang tua makin menua, jadi kirimanku kunaikkan jadi Rp1 juta per bulan, dan sedekah sedikit kutambah sebagai rasa syukur."
+  "journal": "This year I was promoted to Junior Expert (Ahli Muda) with a salary of Rp15.7 million, something I'd long had my eye on since seeing Dimas. Our new house with no debt feels like a relief, the kids are growing up healthy, the eldest is seven and the younger is four. The IHSG (Jakarta Composite Index) surged 78% and our wealth broke through Rp1.26 billion. Happy, but I realize stocks are now about 40% of our wealth, and a market that rises this fast can fall just as fast; I still remember the years stocks fell during college. So I sold 20% of the stocks to lock in part of the gains and shifted the savings allocation to government bonds (SBN), so the children's education fund doesn't depend on the fate of the stock exchange. Bitcoin fell 75%, and I'm relieved I never joined. On career, private-sector manager openings are tempting, but I've been laid off before and the AI wave is cutting many positions, so I'm staying in civil service (PNS). My parents are aging, so I raised my remittance to Rp1 million per month, and added a little charity giving as gratitude."
 }

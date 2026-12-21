@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 50,
-    "belajar_skill": 10,
-    "bahasa_inggris": 15,
-    "sampingan": 5,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 50,
+    "skill_study": 10,
+    "english": 15,
+    "side_work": 5,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 50,
-      "sbn": 0,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 50,
+      "bonds": 0,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku resmi jadi mahasiswa Akuntansi di Jogja. Senang, tapi juga deg-degan. Beritanya suram: IHSG anjlok, rupiah melemah, PHK di mana-mana. Ayah dan Ibu sudah berkorban banyak membayar UKT dan memberiku uang saku Rp2,5 juta, jadi aku tidak mau boros. Biaya hidup hemat ternyata sekitar Rp2,6 juta, sedikit di atas uang saku, jadi kekurangannya kututup dari tabungan sambil tetap ngekos murah di pinggiran. Tahun pertama ini aku fokus ke kuliah supaya IPK bagus, dan aku menambah waktu belajar bahasa Inggris karena itu bekal penting untuk kerja di KAP besar nanti. Aku juga mau mulai ikut organisasi supaya punya teman dan jaringan. Tabungan tetap kusimpan sebagai dana darurat. Sisanya kebanyakan kutaruh di deposito, sebagian di emas karena rupiah lemah, dan sedikit di saham karena harganya sudah turun jauh. Jumlahnya kecil, sekalian untuk belajar."
+  "journal": "I'm finally an official Accounting student in Jogja. Happy, but nervous too. The news is bleak: the IHSG (Jakarta Composite Index) has plunged, the rupiah is weakening, layoffs are everywhere. Dad and Mom have sacrificed a lot paying tuition (UKT) and giving me an allowance of Rp2.5 million, so I don't want to be wasteful. My frugal living cost turns out to be about Rp2.6 million, slightly above the allowance, so I cover the shortfall from savings while still renting a cheap boarding room (kos) on the outskirts. This first year I'm focusing on my studies for a good GPA, and I'm adding English study time because it's an important asset for working at a big accounting firm later. I also want to start joining organizations to have friends and a network. I'm keeping my savings as an emergency fund. Most of the rest I put in time deposits, some in gold because the rupiah is weak, and a little in stocks because their prices have fallen far. The amount is small, also for learning."
 }

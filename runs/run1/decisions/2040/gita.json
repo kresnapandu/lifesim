@@ -1,70 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 48,
-    "belajar_skill": 11,
-    "bahasa_inggris": 6,
-    "sampingan": 11,
-    "jaringan": 11,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 48,
+    "skill_study": 11,
+    "english": 6,
+    "side_work": 11,
+    "networking": 11,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2040-1094"],
+  "career": {
+    "apply": [
+      "L2040-1094"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 40
+      "debt_repayment": 40
     },
-    "jual": {
-      "emas": 100000000
+    "sell": {
+      "gold": 100000000
     },
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun menjadi satu-satunya pencari nafkah ternyata bisa kami jalani. Gajiku naik ke Rp36 juta dan kekayaan bersih kami sekarang sekitar Rp1,27 miliar, berkat saham dan emas yang naik tinggi. Tapi selisih pemasukan dan pengeluaran kami tipis, hanya sekitar Rp58 juta setahun, karena Arif belum bekerja. Aku tidak menyalahkannya. Pasar kerja memang keras, lihat saja Fajar. Lamaran Senior-ku tahun lalu berakhir di peringkat 17 dari 18. Aku sadar kelemahanku masih sama: portofolio. Jadi waktu untuk proyek sampingan kutambah lagi, dan aku tetap mencoba posisi Senior/Art Director di Jakarta. Emas sekarang terlalu besar porsinya setelah naik dua tahun berturut-turut, padahal BI-Rate rendah sehingga bunga deposito kecil. Karena itu aku menjual sebagian emas dan mengarahkan sebagian besar sisa uang untuk melunasi KPR bermargin 9%. Itu imbal hasil pasti, dan cicilan bulanan kami jadi lebih ringan selama Arif belum bekerja."
+  "journal": "A year as the sole breadwinner turned out to be something we could manage. My salary rose to Rp36 million and our net worth is now around Rp1.27 billion, thanks to stocks and gold that rose a lot. But the gap between our income and spending is thin, only about Rp58 million a year, because Arif still isn't working. I don't blame him. The job market is tough, just look at Fajar. My Senior application last year ended at 17th out of 18. I realize my weakness is still the same: portfolio. So I added more time for side projects again, and I'm still trying for Senior/Art Director positions in Jakarta. Gold's share is now too big after rising two years in a row, while the BI rate is low so time deposit interest is small. So I sold some gold and am directing most of the leftover money to pay off the mortgage (KPR) with its 9% margin. That's a guaranteed return, and our monthly installments become lighter while Arif isn't working."
 }

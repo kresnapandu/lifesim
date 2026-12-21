@@ -1,0 +1,9 @@
+rank,major,name,lives,mean_mn,median_mn,p10_mn,p90_mn,chance_1bn_percent,chance_negative_percent,mean_happiness,ever_unemployed_percent,mean_style_run1_mn,mean_style_run2_mn,mean_style_run3_mn
+1,Computer Science,Andi,30000,2812,2607,1488,4392,98,0.0,82.3,24,2464,3439,2534
+2,Accounting,Citra,30000,2453,2319,1199,3824,94,0.0,84.6,35,2204,2294,2861
+3,Law,Eka,30000,2361,2083,1047,4011,91,0.0,82.9,21,2556,2944,1581
+4,Business Management,Fajar,30000,2173,2025,1074,3439,92,0.0,85.7,34,2411,2048,2060
+5,Visual Communication Design,Gita,30000,2111,2022,1142,3158,94,0.0,81.4,12,1845,2180,2307
+6,Medicine,Bunga,30000,1929,1723,867,3238,85,0.1,81.2,1,1860,2179,1748
+7,Civil Engineering,Dimas,30000,1652,1539,775,2659,81,0.1,82.7,31,1772,1644,1540
+8,Education (Teacher),Hadi,30000,1172,1084,428,1998,55,0.6,79.8,1,1260,1199,1058

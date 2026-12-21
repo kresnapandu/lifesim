@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 43,
-    "belajar_skill": 12,
-    "bahasa_inggris": 3,
-    "sampingan": 16,
-    "jaringan": 10,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 43,
+    "skill_study": 12,
+    "english": 3,
+    "side_work": 16,
+    "networking": 10,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2040-1087"],
+  "career": {
+    "apply": [
+      "L2040-1087"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kontrak_kecil",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "rent_small",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 28,
-      "sbn": 32,
-      "rdpt": 0,
-      "saham": 22,
-      "emas": 8,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 28,
+      "bonds": 32,
+      "fixed_income": 0,
+      "stocks": 22,
+      "gold": 8,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": true
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": true
   },
-  "jurnal": "Tahun ini aku akhirnya naik level. Aku diterima sebagai Mid Product Designer di Jakarta, peringkat satu dari 15 pelamar, dan gajiku sekarang Rp20,4 jt. Kerja keras membangun portofolio bertahun-tahun akhirnya terbayar. Kekayaan kami pun tembus Rp1 miliar. Tapi kabar sedihnya, orang tuaku sakit dan ada tagihan pengobatan Rp103,8 jt yang tidak ditanggung BPJS. Aku tidak ragu sedikit pun: tagihan itu kubayar penuh. Untuk inilah aku menabung selama ini, dan mereka sudah membiayaiku kuliah. Kiriman bulanan juga kunaikkan jadi Rp1 jt. Karena gajiku naik jauh dan tabungan kami kuat, aku dan Rizky sepakat mulai mencoba punya anak kedua. Anak pertama sudah tiga tahun, dan satu gaji sekarang cukup untuk empat orang dengan gaya hidup hemat. Kami juga akan liburan domestik sekali, hadiah kecil untuk keluarga. Waktu untuk keluarga kutambah. Kami tetap mengontrak karena harga rumah malah turun. Untuk karier, aku cuma melamar satu posisi Senior/Art Director sebagai tembakan jauh. Emas turun 9%, jadi porsinya sedikit kunaikkan lagi."
+  "journal": "This year I finally moved up a level. I was accepted as a Mid Product Designer in Jakarta, ranked first of 15 applicants, and my salary is now Rp20.4 million. Years of hard work building my portfolio finally paid off. Our wealth also broke through Rp1 billion. But the sad news is that my parents are ill and there's a medical bill of Rp103.8 million that BPJS health insurance doesn't cover. I didn't hesitate at all: I paid the bill in full. This is what I've been saving for, and they paid for my education. I also raised the monthly remittance to Rp1 million. Because my salary rose a lot and our savings are strong, Rizky and I agreed to start trying for a second child. Our first is three, and one salary is now enough for four people on a frugal lifestyle. We'll also take one domestic vacation, a small gift for the family. I'm adding family time. We're still renting because house prices are actually falling. For my career, I'm only applying for one Senior/Art Director position as a long shot. Gold fell 9%, so I slightly raised its share again."
 }

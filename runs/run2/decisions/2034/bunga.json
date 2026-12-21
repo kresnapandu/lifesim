@@ -1,69 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 10,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 10,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1018", "L2034-1023", "L2034-1017", "L2034-1019"],
+  "career": {
+    "apply": [
+      "L2034-1018",
+      "L2034-1023",
+      "L2034-1017",
+      "L2034-1019"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Internsip selesai dan STR-ku sudah keluar. Sekarang aku benar-benar dokter. Bangga, tapi ada ironinya: untuk pertama kalinya statusku menganggur, justru ketika hampir semua teman sudah PNS, menikah, dan punya rumah. Tabunganku Rp28 jt dan biaya hidup hemat Rp3,6 jt sebulan, jadi aku bisa bertahan sekitar setengah tahun tanpa panik. Aku melamar empat posisi dokter. Prioritas pertama klinik swasta di kota menengah karena dekat keluarga, biayanya murah, dan pesaingnya sedikit. Lalu CPNS dokter puskesmas di Jakarta, yang kursinya banyak dan kariernya stabil, RS swasta di Jakarta, dan terakhir klinik di daerah. Pekerjaan di luar kedokteran tidak kulamar, sayang ilmunya. PPDS belum dulu: jalur universitas terlalu mahal, dan aku perlu pengalaman serta tabungan lebih dulu. Sambil menunggu, aku kembali mengajar les privat supaya tabungan tidak terkikis, belajar untuk tetap tajam, dan aktif menghubungi senior. Hidup tetap hemat."
+  "journal": "The internship is done and my STR (medical registration certificate) is out. Now I'm truly a doctor. Proud, but there's an irony: for the first time my status is unemployed, just when almost all my friends are civil servants (PNS), married, and have houses. My savings are Rp28 mn and my frugal living cost is Rp3.6 mn a month, so I can last about half a year without panicking. I'm applying for four doctor positions. First priority is a private clinic in a mid-sized city because it's near family, cheap to live in, and has few competitors. Then a community health center (puskesmas) doctor in Jakarta through civil-service hiring (CPNS), which has many seats and a stable career, a private hospital in Jakarta, and last a clinic in the regions. I'm not applying for work outside medicine, it would waste the knowledge. Specialist residency (PPDS) can wait: the university route is too expensive, and I need experience and savings first. While waiting, I'm going back to private tutoring so my savings don't erode, studying to stay sharp, and actively reaching out to seniors. Life stays frugal."
 }

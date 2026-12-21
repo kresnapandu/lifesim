@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 23,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 23,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2
+    "charity_percent": 2
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Alhamdulillah, aku naik jabatan jadi Ahli Madya dan gajiku sekarang Rp30,5 juta. Si kecil sudah dua tahun dan makin lucu. Stresku rendah, kesehatanku bagus, dan kekayaan kami sudah Rp1,39 miliar. Lowongan Site Manager di Jakarta dan kota menengah memang bergaji lebih tinggi, tapi itu berarti pindah kota, meninggalkan rumah, dan menukar kursi PNS yang baru naik level dengan pekerjaan proyek yang tidak pasti. Untukku, stabilitas dan waktu bersama keluarga lebih berharga, jadi aku tetap di sini. Jarak dengan si kecil sekarang sudah cukup sehat, jadi aku dan Rani sepakat mulai mencoba anak kedua. Asuransi swasta dan BPJS kelas 2 tetap kupertahankan. Rumah FLPP masih cukup untuk sementara, dan KPR 5% tidak kupercepat. IHSG naik 34%, tapi aku tidak mengejar harga. Alokasi tetap seimbang, dan uang baru otomatis mengisi pos yang tertinggal. Kiriman untuk orang tua kunaikkan jadi Rp1,75 juta dan sedekah jadi 2%, karena rezekiku bertambah."
+  "journal": "Thank God, I was promoted to Associate Expert (Ahli Madya) and my salary is now Rp30.5 million. The little one is two and getting cuter. My stress is low, my health is good, and our wealth is already Rp1.39 billion. The Site Manager openings in Jakarta and a mid-sized city pay more, but that would mean moving cities, leaving our house, and trading a civil servant (PNS) seat I just moved up in for uncertain project work. For me, stability and time with family are worth more, so I'm staying here. The gap with the little one is now healthy enough, so Rani and I agreed to start trying for a second child. I'm keeping private insurance and BPJS class 2. The FLPP house is still enough for now, and the 5% mortgage (KPR) isn't accelerated. The IHSG (Jakarta Composite Index) rose 34%, but I'm not chasing prices. The allocation stays balanced, and new money automatically fills the lagging line. I raised my remittance to my parents to Rp1.75 million and charity to 2%, because my fortune has grown."
 }

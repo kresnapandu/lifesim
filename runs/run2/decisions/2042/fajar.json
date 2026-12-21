@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 8,
-    "bahasa_inggris": 2,
-    "sampingan": 2,
-    "jaringan": 6,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 8,
+    "english": 2,
+    "side_work": 2,
+    "networking": 6,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini aku dan Nadia bercerai di bulan kesembilan. Sampai sekarang rasanya masih sulit dipercaya; sembilan tahun menikah, dua anak, rumah yang baru kami beli bersama, lalu semuanya dibagi dua. Kekayaanku turun ke Rp757 juta dan stresku naik, tapi yang paling menyakitkan bukan uangnya, melainkan membayangkan anak-anak yang berumur delapan dan lima tahun harus menjalani ini. Aku tetap menanggung mereka, dan itu prioritasku sekarang. Karena itu aku tidak mengubah hal besar apa pun: tetap di PNS yang aman, tidak melamar ke mana-mana, tidak menjual atau membeli aset dengan terburu-buru. Waktu untuk anak-anak kutambah, belajar dan sampingan sedikit kukurangi. Karena sekarang hanya ada satu penghasilan di rumah, dana darurat kunaikkan jadi sembilan bulan. Aku belum mau mencari pasangan baru; aku perlu pulih dulu dan memastikan anak-anak merasa aman. Kiriman untuk orang tua tetap, karena mereka juga keluargaku yang sedang menua."
+  "journal": "This year Nadia and I divorced in the ninth month. Even now it's still hard to believe; nine years married, two children, a house we had just bought together, then everything split in half. My wealth dropped to Rp757 million and my stress rose, but the most painful part isn't the money, it's imagining our eight- and five-year-old children having to go through this. I'm still supporting them, and that's my priority now. So I'm not changing anything big: staying in my secure civil servant (PNS) job, not applying anywhere, not selling or buying assets in a hurry. I added time for the children and slightly cut study and side work. Since there is now only one income at home, I raised the emergency fund to nine months. I don't want to look for a new partner yet; I need to recover first and make sure the children feel safe. The remittance to my parents stays, because they're also my family and aging."
 }

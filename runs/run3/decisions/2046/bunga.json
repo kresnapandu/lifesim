@@ -1,69 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 10,
-    "bahasa_inggris": 6,
-    "sampingan": 2,
-    "jaringan": 4,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 10,
+    "english": 6,
+    "side_work": 2,
+    "networking": 4,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 60
+      "debt_repayment": 60
     },
-    "jual": {"emas": 50},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "gold": 50
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 5000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 5000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 37. Keputusan tahun lalu untuk mengambil untung saham ternyata tepat: IHSG turun 10%, sementara uang hasil penjualan itu sudah memangkas sisa KPR dari Rp218 juta menjadi Rp132,5 juta. Kekayaan kami sekarang Rp1,54 miliar, gajiku Rp35 juta, Yoga Rp14,3 juta, dan anak-anak sehat di SD negeri. Stres 10, kebahagiaan 89. Berita soal efisiensi perusahaan dan rupiah yang terus melemah kembali membuatku bersyukur jadi dokter PNS. Tahun ini emas naik 25%, jadi aku melakukan hal yang sama seperti tahun lalu: separuh emas kujual, dan porsi pelunasan KPR kunaikkan ke 60% sisa uang. Margin 9% tetap lebih mahal daripada imbal hasil SBN atau deposito, walaupun BI-Rate sudah naik ke 6,5%. Kalau lancar, rumah ini bisa lunas dalam sekitar setahun, dan itu akan jadi rasa aman terbesar bagi keluarga kami. Lowongan Jakarta kembali kulewatkan. Hidup kami sudah pas, dan Ayah Ibu tetap menerima Rp5 juta setiap bulan."
+  "journal": "I'm 37. Last year's decision to take profits on stocks turned out right: the IHSG (Jakarta Composite Index) fell 10%, while the money from that sale has already cut the remaining mortgage (KPR) from Rp218 million to Rp132.5 million. Our wealth is now Rp1.54 billion, my salary is Rp35 million, Yoga's is Rp14.3 million, and the kids are healthy in public elementary school. Stress 10, happiness 89. News about company efficiency cuts and the ever-weakening rupiah once again makes me grateful to be a civil-servant (PNS) doctor. This year gold rose 25%, so I did the same as last year: half the gold sold, and I raised the mortgage prepayment share to 60% of leftover money. The 9% margin is still costlier than the return on government bonds (SBN) or time deposits, even though the BI rate has risen to 6.5%. If all goes well, this house could be paid off in about a year, and that will be the greatest sense of security for our family. I once again passed on the Jakarta openings. Our life is just right, and Dad and Mom still receive Rp5 million every month."
 }

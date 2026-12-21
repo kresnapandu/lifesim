@@ -1,80 +1,82 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 3,
+    "side_work": 0,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
+    "sell": {},
+    "buy": [
       {
-        "jenis": "apartemen",
-        "tipe": "apartemen_2br",
-        "kota": "jakarta",
-        "zona": "pinggiran",
-        "kondisi": "baru",
-        "dp_persen": 30,
+        "kind": "apartment",
+        "type": "apartment_2br",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 30,
         "tenor": 15,
-        "dihuni": true,
-        "syariah": true
+        "occupy": true,
+        "sharia": true
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [1],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [
+      1
+    ],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku naik jabatan menjadi Ahli Madya dengan gaji Rp28 juta. Ternyata keputusan tahun lalu untuk berhenti mengejar swasta dan fokus di DJP serta keluarga adalah keputusan yang tepat. Stresku turun, aku makin bahagia, dan kekayaan bersih kami melonjak ke Rp793 juta karena sekarang Tomi juga bekerja. ART memang mahal, tapi sepadan karena anak-anak terurus dan kami berdua tenang bekerja. Tahun ini aku akhirnya mengambil keputusan yang sudah lama kupikirkan: pindah dari rumah FLPP yang dua kali kebanjiran. Gajiku sudah melewati batas FLPP dan rumah itu tidak boleh disewakan, jadi kami menjualnya dan membeli apartemen 2 kamar di pinggiran Jakarta. Apartemen tidak kebanjiran dan harganya jauh di bawah rumah tapak. Aku memilih KPR syariah dengan margin tetap 9% dan DP 30% supaya cicilannya pasti, tidak ikut naik saat bunga mengambang, sementara dana darurat tetap utuh. Kiriman ke orang tua kunaikkan menjadi Rp1,5 juta karena penghasilanku naik. Selebihnya tetap hemat dan terdiversifikasi."
+  "journal": "I was promoted to Intermediate Expert (Ahli Madya) with a salary of Rp28 million. It turns out last year's decision to stop chasing the private sector and focus on the DJP and family was the right one. My stress dropped, I'm happier, and our net worth jumped to Rp793 million because Tomi is working now too. A housekeeper (ART) is expensive, but worth it because the children are cared for and we can both work with peace of mind. This year I finally made a decision I'd thought about for a long time: moving out of the FLPP house that flooded twice. My salary has passed the FLPP limit and the house can't be rented out, so we sold it and bought a 2-bedroom apartment on the outskirts of Jakarta. The apartment doesn't flood and costs far less than a landed house. I chose a sharia mortgage (KPR) with a fixed 9% margin and a 30% down payment so the installment is certain and doesn't rise when floating rates do, while the emergency fund stays intact. I raised the remittance to my parents to Rp1.5 million because my income rose. Everything else stays frugal and diversified."
 }

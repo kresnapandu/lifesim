@@ -1,54 +1,54 @@
 # LifeSim Indonesia
 
-Simulasi hidup delapan orang dengan kecerdasan sama dari keluarga yang sama, tapi berbeda jurusan, dari umur 18 (2027) sampai 40 (2049). Ekonomi dan pasar kerja memakai data nyata Indonesia (lihat `research/`). Keputusan dibuat setahun sekali oleh subagent Claude, sedangkan **kekayaan dihitung harian** oleh engine Python.
+A life simulation of eight people with the same intelligence from the same family, but with different majors, from age 18 (2027) to age 40 (2049). The economy and job market use real Indonesian data (see `research/`). Decisions are made once a year by Claude subagents, while **wealth is computed daily** by a Python engine.
 
-- `RULES.md`: aturan main lengkap. Setiap angka diberi label [DATA] atau [ASUMSI].
-- `AGENT_BRIEF.md`: brief yang dikirim ke setiap subagent.
-- `engine/`: simulator (Python 3, tanpa dependensi).
-  - `params.py`, `careers.py`: semua angka.
-  - `economy.py`: rezim dan jalur harga harian.
-  - `finance.py`: pajak, utang, dan likuiditas.
-  - `market.py`: pasar kerja bersama.
-  - `sim.py`: giliran tahunan dan loop harian.
-  - `report.py`: laporan untuk agent.
-  - `bot.py`: agent heuristik untuk pengujian.
-  - `summary.py`: ringkasan dan grafik.
-  - `persona.py`: tombol kepribadian bot (porsi saham, biaya hidup, menikah, dst.).
-  - `mc2.py`, `mc2_report.py`: Monte Carlo dunia × kepribadian acak.
-  - `mc_player.py`, `mc_player_report.py`: klon kepribadian tiap agent, diuji di banyak dunia.
-  - `mc_jitter.py`: klon agent dengan keputusan digeser sedikit (variasi) × banyak dunia.
-  - `mc_bulanan.py`: mengulang mc_jitter persis, sambil mencatat kekayaan akhir tiap bulan, lalu merata-ratakannya per jurusan (CSV).
-  - `whatif.py`: bagaimana-kalau per keputusan agent (batal/tunda), undian direkam per jenis kejadian supaya hoki tidak bergeser.
-- `tools/`: `replay.py` (putar ulang run dengan keputusan tercatat), `turn.sh`, `make_memory.py`, `fix_partners.py`.
+- `RULES.md`: the full rulebook. Every number is labeled [DATA] or [ASSUMPTION].
+- `AGENT_BRIEF.md`: the brief sent to each subagent.
+- `engine/`: the simulator (Python 3, no dependencies).
+  - `params.py`, `careers.py`: all the numbers.
+  - `economy.py`: regimes and daily price paths.
+  - `finance.py`: taxes, debt, and liquidity.
+  - `market.py`: the shared job market.
+  - `sim.py`: the yearly turn and the daily loop.
+  - `report.py`: the report for agents.
+  - `bot.py`: a heuristic agent for testing.
+  - `summary.py`: summary and charts.
+  - `persona.py`: bot personality knobs (stock share, cost of living, marriage, etc.).
+  - `mc2.py`, `mc2_report.py`: Monte Carlo of world × random personality.
+  - `mc_player.py`, `mc_player_report.py`: personality clones of each agent, tested across many worlds.
+  - `mc_jitter.py`: agent clones with slightly shifted decisions (variants) × many worlds.
+  - `mc_monthly.py`: replays mc_jitter exactly, recording end-of-month wealth along the way, then averages it per major (CSV).
+  - `whatif.py`: per-decision what-if for agents (cancel/postpone), with draws recorded per event type so luck does not shift.
+- `tools/`: `replay.py` (replay a run with the recorded decisions), `turn.sh`, `make_memory.py`, `fix_partners.py`.
 
-## Perintah
+## Commands
 
 ```powershell
-python -m engine new runs/run1 --seed 42      # dunia baru + laporan 2027 di runs/run1/reports/2027/
-python -m engine step runs/run1               # 1 tahun: baca runs/run1/decisions/<tahun>/*.json, simulasi harian
-python -m engine step runs/run1 --bot-missing # sama, tapi orang yang tidak punya keputusan diisi bot
-python -m engine summary runs/run1            # summary.md + kekayaan_harian.html
-python -m engine bot runs/bot1 --seed 42      # 22 tahun penuh dengan bot (cek engine, tanpa LLM)
-python -m engine montecarlo --seeds 60        # sebaran kekayaan umur 40 per jurusan, kebijakan bot
-python -m engine compare runs/run1 --seeds 60  # pembanding bot (seed sama + 60 seed) di kekayaan_harian.html
-python -m engine mc2 --worlds 60 --personas 30  # Monte Carlo dua lapis: dunia × kepribadian acak → runs/mc2/laporan.md
-python -m engine mc2 --report-only --compare-run runs/run1,runs/run2  # tulis ulang laporan; bagian 4+ = agent tiap run
-python -m engine.mc_player --worlds 200         # klon agent run1/run2 di 200 dunia → runs/mc_player/laporan.md
-python -m engine.mc_jitter --variants 50 --worlds 200  # 50 variasi keputusan per klon × 200 dunia (±2,5 jam, bisa dilanjutkan)
-python -m engine.mc_bulanan                           # kekayaan per bulan per jurusan, rata-rata 30.000 hidup (±3 jam) → runs/mc_bulanan/
-python -m engine.whatif                          # bagaimana-kalau: nilai tiap keputusan besar agent → runs/whatif/laporan.md
-python tools/replay.py runs/run1 runs/replay_run1  # putar ulang run1 dengan aturan/parameter sekarang, keputusan sama
-python tools/compare_runs.py                    # laporan perbandingan semua run agent → runs/banding_run.md
-bash tools/turn.sh runs/run1                    # jalankan satu tahun kalau 8 keputusan sudah lengkap
+python -m engine new runs/run1 --seed 42      # new world + the 2027 report in runs/run1/reports/2027/
+python -m engine step runs/run1               # 1 year: read runs/run1/decisions/<year>/*.json, run the daily simulation
+python -m engine step runs/run1 --bot-missing # same, but people without a decision are filled in by the bot
+python -m engine summary runs/run1            # summary.md + daily_wealth.html
+python -m engine bot runs/bot1 --seed 42      # a full 22 years with the bot (engine check, no LLM)
+python -m engine montecarlo --seeds 60        # distribution of age-40 wealth per major, bot policy
+python -m engine compare runs/run1 --seeds 60  # bot benchmark (same seed + 60 seeds) in daily_wealth.html
+python -m engine mc2 --worlds 60 --personas 30  # two-layer Monte Carlo: world × random personality → runs/mc2/report.md
+python -m engine mc2 --report-only --compare-run runs/run1,runs/run2  # rewrite the report; section 4+ = the agents of each run
+python -m engine.mc_player --worlds 200         # clone the run1/run2 agents across 200 worlds → runs/mc_player/report.md
+python -m engine.mc_jitter --variants 50 --worlds 200  # 50 decision variants per clone × 200 worlds (~2.5 hours, resumable)
+python -m engine.mc_monthly                           # wealth per month per major, average of 30,000 lives (~3 hours) → runs/mc_monthly/
+python -m engine.whatif                          # what-if: the value of each of the agent's big decisions → runs/whatif/report.md
+python tools/replay.py runs/run1 runs/replay_run1  # replay run1 with the current rules/parameters, same decisions
+python tools/compare_runs.py                    # comparison report of all agent runs → runs/run_comparison.md
+bash tools/turn.sh runs/run1                    # run one year once all 8 decisions are in
 ```
 
-## Protokol run dengan subagent (satu subagent = satu orang)
+## Run protocol with subagents (one subagent = one person)
 
 1. `python -m engine new runs/<run>`
-2. **Tahun 2027:** pengatur membuat 8 subagent. Masing-masing diberi brief dari `AGENT_BRIEF.md` (dengan nama, id, dan jurusannya) dan diminta membaca `reports/2027/<id>.md`, lalu menulis `decisions/2027/<id>.json`.
-3. Setelah 8 file keputusan lengkap, jalankan `python -m engine step runs/<run>`.
-4. **Tahun berikutnya:** pengatur melanjutkan subagent yang sama lewat SendMessage ("laporan <tahun> sudah ada di …"). Subagent membawa ingatan percakapannya sendiri.
-5. Ulangi sampai 22 tahun. Setiap ±8 tahun, kalau konteks subagent terlalu panjang, subagent baru dibuat dan diberi brief + jurnal pribadinya (`state.json → people.<id>.journal`) sebagai "ingatan".
-6. `summary.md` dan `kekayaan_harian.html` dibuat otomatis setelah tahun terakhir.
+2. **Year 2027:** the coordinator creates 8 subagents. Each is given the brief from `AGENT_BRIEF.md` (with its name, id, and major) and asked to read `reports/2027/<id>.md`, then write `decisions/2027/<id>.json`.
+3. Once all 8 decision files are in, run `python -m engine step runs/<run>`.
+4. **Following years:** the coordinator continues the same subagents via SendMessage ("the <year> report is ready at …"). The subagent carries its own conversation memory.
+5. Repeat for 22 years. Every ~8 years, if a subagent's context gets too long, a new subagent is created and given the brief + its personal journal (`state.json → people.<id>.journal`) as "memory".
+6. `summary.md` and `daily_wealth.html` are generated automatically after the last year.
 
-Perkiraan biaya: 8 × 22 = 176 giliran subagent per run. Satu run menghasilkan satu *cerita*. Untuk memisahkan efek jurusan dan keputusan dari hoki, pakai `mc2`, `engine.mc_player`, dan `engine.mc_jitter`. Folder `runs/mc_*/` di-ignore git kecuali `laporan.md`, `config.json`, dan file setelan (di-add dengan `git add -f`).
+Estimated cost: 8 × 22 = 176 subagent turns per run. One run produces one *story*. To separate the effects of major and decisions from luck, use `mc2`, `engine.mc_player`, and `engine.mc_jitter`. The `runs/mc_*/` folders are git-ignored except `report.md`, `config.json`, and settings files (added with `git add -f`).

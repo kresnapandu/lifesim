@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 12,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 0,
+    "networking": 12,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku diterima kerja, meskipun sebagai sales dan bukan insinyur. Dari 16 pelamar, aku peringkat satu. Ternyata aku cukup pandai meyakinkan orang. Gaji Rp12,9 juta sambil tinggal di rumah membuat tabunganku melonjak, dan saham juga naik 62%. Kekayaanku sekarang hampir Rp243 juta. Yang paling membahagiakan, aku bertemu Rani. Dia baik, bekerja, dan membuatku merasa hidup lagi. Tapi kami baru setahun bersama, jadi aku belum mau menikah. Aku ingin lebih mengenalnya dan menabung dulu untuk pernikahan dan rumah, mungkin rumah subsidi FLPP nanti. Tahun ini aku fokus menekuni karier sales dan tidak melamar ke tempat lain. Gajinya tidak kalah dari site engineer dan potensinya lebih tinggi. Kiriman untuk orang tua kunaikkan jadi Rp1,5 juta. Aku juga sedikit melonggarkan hiburan dan liburan domestik bersama Rani. Dana darurat kunaikkan jadi 6 bulan, dan portofolio investasiku tetap seimbang."
+  "journal": "I finally got a job, even though it's as a salesperson and not an engineer. Out of 16 applicants, I ranked first. It turns out I'm quite good at persuading people. A salary of Rp12.9 million while living at home makes my savings soar, and stocks also rose 62%. My wealth is now almost Rp243 million. Most happily of all, I met Rani. She's kind, she works, and she makes me feel alive again. But we've only been together a year, so I don't want to marry yet. I want to get to know her better and save first for the wedding and a house, maybe a subsidized FLPP house later. This year I'm focusing on my sales career and not applying elsewhere. The pay is no less than a site engineer's and the potential is higher. I raised my remittance to my parents to Rp1.5 million. I'm also loosening up a bit on entertainment and domestic vacations with Rani. I raised my emergency fund to 6 months, and my investment portfolio stays balanced."
 }

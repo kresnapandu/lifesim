@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 5,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 5,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 0,
-      "deposito": 10,
-      "sbn": 40,
-      "rdpt": 5,
-      "saham": 40,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 0,
+      "deposit": 10,
+      "bonds": 40,
+      "fixed_income": 5,
+      "stocks": 40,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"emas": 10},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "gold": 10
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Negara masuk resesi lagi. PDB minus 2,5%, PHK besar di mana-mana, dan lowongan menyusut. Rasanya seperti mengulang 2030, waktu aku masih mahasiswa dan diam-diam mencemaskan kantor ayah. Bedanya, sekarang akulah yang menjadi sandaran keluarga, dan aku bersyukur posisiku dokter PNS puskesmas. Gajiku naik ke Rp28 jt, kekayaan kami Rp1,64 miliar, aku sehat, stres cuma 8, dan kebahagiaanku 89. Si sulung sudah tujuh tahun, adiknya empat. Lowongan swasta di Jakarta tidak kulirik: di masa resesi, stabilitas jauh lebih berharga daripada gaji sedikit lebih tinggi, dan aku tidak mau menjauh dari ayah ibu. Emas naik 15% lagi, jadi seperti biasa aku menjual 10% emas untuk menjaga keseimbangan. Saham justru turun 8%, jadi porsi saham untuk sisa uang kunaikkan ke 40% dan SBN kukurangi ke 40%. Membeli saat harga murah selalu menolongku dalam jangka panjang. Dana darurat enam bulan tetap terjaga. ART, asuransi, dan kiriman Rp3 jt untuk ayah ibu tetap jalan. Waktu untuk keluarga tidak kukurangi."
+  "journal": "The country is in recession again. GDP is down 2.5%, there are big layoffs (PHK) everywhere, and openings are shrinking. It feels like a repeat of 2030, when I was still a student quietly worrying about my father's office. The difference is that now I'm the one the family leans on, and I'm grateful to be a civil servant (PNS) doctor at a community health center (puskesmas). My salary rose to Rp28 million, our wealth is Rp1.64 billion, I'm healthy, my stress is only 8, and my happiness is 89. Our eldest is seven and the younger is four. I'm not looking at private openings in Jakarta: in a recession, stability is worth far more than a slightly higher salary, and I don't want to move away from my parents. Gold rose another 15%, so as usual I sold 10% of my gold to keep balance. Stocks fell 8%, so I raised the stock share of leftover money to 40% and cut government bonds (SBN) to 40%. Buying when prices are cheap has always helped me in the long run. The six-month emergency fund stays intact. The housekeeper (ART), insurance, and Rp3 million remittance for my parents continue. I'm not cutting family time."
 }

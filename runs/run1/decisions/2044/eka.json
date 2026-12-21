@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2044-1065"],
+  "career": {
+    "apply": [
+      "L2044-1065"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 50,
-      "emas": 0,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 50,
+      "gold": 0,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 6000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 6000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami akhirnya lahir. Setelah bertahun-tahun menunggu, rasanya seperti mimpi. Aku belum pernah sebahagia ini, dan menggendongnya membuat semua jam kerja panjang terasa punya arti. Kekayaan bersih kami Rp6,4 miliar dan kami tanpa utang, jadi keuangan bukan masalah. Masalahnya waktu. Aku dan Arif sama-sama bekerja, jadi kami mempekerjakan ART supaya ada yang membantu mengurus bayi dan rumah. Waktu bergaul dan belajar kukurangi supaya lebih banyak waktu untuk keluarga. Liburan tahun ini cukup domestik saja, karena bepergian jauh dengan bayi melelahkan. Aku mencoba sekali lagi melamar Legal Counsel in-house di Jakarta. Gajinya bisa lebih tinggi, dan jam kerja yang lebih manusiawi sangat berarti sekarang. Kalau gagal pun aku tetap bersyukur dengan posisiku. Untuk sementara kami tidak mencoba anak kedua dulu, karena ingin fokus membesarkan si kecil. Alokasi investasi tidak kuubah. Kiriman untuk Ayah dan Ibu, yang sekarang sudah jadi kakek dan nenek, tetap Rp6 juta sebulan."
+  "journal": "Our first child was finally born. After years of waiting, it feels like a dream. I've never been this happy, and holding him makes all the long working hours feel meaningful. Our net worth is Rp6.4 billion and we're debt-free, so finances aren't a problem. The problem is time. Arif and I both work, so we hired a housekeeper (ART) so someone can help take care of the baby and the house. I cut socializing and study time so there's more time for family. This year's vacation will be domestic only, because traveling far with a baby is exhausting. I'm trying once more to apply for in-house Legal Counsel in Jakarta. The pay could be higher, and more humane working hours mean a lot now. Even if it fails, I'm still grateful for my position. For the time being we're not trying for a second child, because we want to focus on raising the little one. I haven't changed my investment allocation. The remittance for Dad and Mom, who are now grandparents, stays at Rp6 million a month."
 }

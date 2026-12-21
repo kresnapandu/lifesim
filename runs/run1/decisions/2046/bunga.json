@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 5,
-    "bahasa_inggris": 2,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 5,
+    "english": 2,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 10,
-      "sbn": 15,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 10,
+      "bonds": 15,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 25
+      "debt_repayment": 25
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini resesi datang lagi, dan kali ini menyentuh rumah kami: Bayu kena PHK. Dia sempat terpukul, jadi aku berusaha menenangkannya. Kami tidak dalam bahaya, karena gaji PNS-ku tetap Rp43,7 juta, kas dan deposito kami sekitar Rp456 juta (jauh di atas dana darurat 6 bulan), dan cicilan KPR syariah cuma Rp6,7 juta. Inilah gunanya dulu aku memilih pekerjaan yang stabil. Penyesuaian terbesar adalah memberhentikan ART. Bayu sekarang di rumah, si kecil sudah 4 tahun dan bisa masuk PAUD, jadi pengeluaran kami turun sekitar Rp7 juta sebulan. Rasanya berat berpisah dengan ART yang sudah membantu kami, tapi keputusan ini masuk akal. Bayu kudorong mencari kerja lagi tanpa terburu-buru. IHSG jatuh 33%, dan seperti setiap krisis sebelumnya aku tetap mencicil saham. Porsi pelunasan KPR sedikit kuturunkan, dan porsi tunai serta deposito kunaikkan supaya lebih likuid selama hanya aku yang bergaji. Waktu untuk keluarga kutambah, karena Bayu butuh dukungan."
+  "journal": "The recession has come again this year, and this time it reached our home: Bayu was laid off (PHK). He was hit hard for a while, so I tried to reassure him. We aren't in danger, because my civil servant (PNS) salary is still Rp43.7 million, our cash and time deposits are about Rp456 million (far above a 6-month emergency fund), and the sharia mortgage (KPR) installment is only Rp6.7 million. This is why I chose a stable job back then. The biggest adjustment was letting the housekeeper (ART) go. Bayu is home now, and our little one is 4 and can go to preschool (PAUD), so our spending fell by about Rp7 million a month. It was hard to part with the housekeeper who had helped us, but the decision makes sense. I'm encouraging Bayu to look for work again without rushing. The IHSG (Jakarta Composite Index) fell 33%, and like every previous crisis I'm still buying stocks in installments. I slightly lowered the mortgage prepayment share, and raised the cash and time deposit share so it's more liquid while only I draw a salary. I added family time, because Bayu needs support."
 }

@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 0,
-    "belajar_skill": 20,
-    "bahasa_inggris": 10,
-    "sampingan": 15,
-    "jaringan": 25,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 0,
+    "skill_study": 20,
+    "english": 10,
+    "side_work": 15,
+    "networking": 25,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1041", "L2037-1039", "L2037-1023"],
+  "career": {
+    "apply": [
+      "L2037-1041",
+      "L2037-1039",
+      "L2037-1023"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 12,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 12,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini anak pertama kami lahir, dan menggendongnya adalah kebahagiaan terbesar dalam hidupku. Tapi di akhir tahun aku kena PHK karena resesi, IHSG anjlok 31%, dan lamaran Sales/Marketing Manager-ku juga gagal. Takut, tentu saja, apalagi sekarang ada bayi. Untungnya kebiasaan hemat bertahun-tahun menyelamatkan kami. Pesangon Rp109 juta dan JHT membuat kas kami Rp257 juta, cicilan rumah cuma Rp1 juta, dan Sari masih bekerja. Kami bisa bertahan bertahun-tahun tanpa panik. Dana darurat kunaikkan ke 12 bulan, liburan kuhentikan dulu, dan rencana anak kedua ditunda. Aku tidak mau pindah ke Jakarta meninggalkan Sari dan bayi kami. Jadi aku kembali ke strategi lama: melamar lowongan lokal yang saingannya sedikit, yaitu Sales Executive di kota ini (hanya 4 pelamar lain). Turun level tidak apa-apa, yang penting kembali bekerja. MT BUMN dan PNS kujadikan cadangan, dan pencarian otomatis kuaktifkan. Waktu luang kupakai untuk memperluas jaringan, belajar, sampingan, dan menemani anak. Saham sedang murah, jadi porsinya tetap 30%."
+  "journal": "This year our first child was born, and holding the baby is the greatest happiness of my life. But at the end of the year I was laid off because of the recession, the IHSG (Jakarta Composite Index) plunged 31%, and my Sales/Marketing Manager application also failed. Scared, of course, especially now that there's a baby. Fortunately years of frugal habits saved us. Severance of Rp109 million and JHT old-age savings bring our cash to Rp257 million, the house installment is only Rp1 million, and Sari is still working. We can hold out for years without panicking. I raised the emergency fund to 12 months, stopped vacations for now, and postponed the second-child plan. I don't want to move to Jakarta and leave Sari and our baby. So I'm going back to my old strategy: applying for local openings with few competitors, namely Sales Executive in this city (only 4 other applicants). Stepping down a level is fine; the important thing is to work again. I'm keeping state-owned enterprise (BUMN) management trainee and civil servant (PNS) posts as backups, and I turned on automatic job search. I'm using spare time to widen my network, study, do side work, and be with our child. Stocks are cheap, so their share stays at 30%."
 }

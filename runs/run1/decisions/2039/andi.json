@@ -1,68 +1,72 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 13,
-    "bahasa_inggris": 4,
-    "sampingan": 3,
-    "jaringan": 7,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 13,
+    "english": 4,
+    "side_work": 3,
+    "networking": 7,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2039-1003", "L2039-1009", "L2039-1005"],
+  "career": {
+    "apply": [
+      "L2039-1003",
+      "L2039-1009",
+      "L2039-1005"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak pertama kami lahir tahun lalu. Rasanya sulit dijelaskan, campuran bahagia, lelah, dan rasa tanggung jawab yang tiba-tiba berat. Kekayaanku naik ke Rp508 juta, dan walau ada biaya susu dan popok, kami tetap surplus sekitar Rp74 juta karena hidup hemat. Sekarang aku satu-satunya pencari nafkah untuk istri dan anak. Kalau aku sakit atau celaka, mereka tidak punya pegangan. Karena itu tahun ini aku mengambil asuransi swasta sebagai perlindungan keluarga. Waktu untuk keluarga kutambah karena anakku masih bayi dan Rani butuh bantuan. Anak kedua belum dulu. Soal karier, aku sudah tujuh tahun di kantor yang sama dan empat tahun mentok di level Mid. Lamaranku makin mendekat (peringkat 5), jadi aku mencoba lagi Mid Engineer korporat Jakarta, Mid di startup, dan Senior korporat. Investasi tetap disiplin dengan pola yang sama, dan aku tidak panik walau IHSG turun 11%."
+  "journal": "Our first child was born last year. It's hard to describe, a mix of happiness, tiredness, and a sudden heavy sense of responsibility. My wealth rose to Rp508 million, and even with the cost of formula and diapers we still ran a surplus of about Rp74 million because we live frugally. Now I'm the sole breadwinner for my wife and child. If I get sick or have an accident, they'd have nothing to hold onto. So this year I took out private insurance to protect the family. I added family time because my child is still a baby and Rani needs help. No second child yet. On my career, I've been seven years at the same office and stuck four years at the Mid level. My applications are getting closer (ranked 5th), so I'm trying again for corporate Mid Engineer in Jakarta, Mid at startups, and corporate Senior. I'm staying disciplined with investing on the same pattern, and I'm not panicking even though the IHSG fell 11%."
 }

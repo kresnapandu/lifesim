@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 8,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 8,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1023", "L2037-1027"],
+  "career": {
+    "apply": [
+      "L2037-1023",
+      "L2037-1027"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua lamaranku gagal lagi. Untuk Finance Manager aku peringkat terakhir, jadi jelas posisi itu masih terlalu tinggi untukku. Di Senior Associate Big 4 aku peringkat 3 dari 11, sudah dekat. Karena itu tahun ini aku melamar lagi ke Senior Associate Big 4 Jakarta, ditambah Senior Accountant Jakarta yang lebih realistis. Kalau tidak diterima, aku tetap di DJP. Gajiku naik ke Rp22,3 juta, dan itu juga baik. Kabar keuangan bagus: saham naik 41% dan kekayaan bersih kami Rp456 juta. Surplus tahun lalu sekitar Rp65 juta, padahal Tomi tidak bekerja. Anak kami sudah dua tahun dan sehat, arus kas kuat, dana darurat penuh, jadi Tomi dan aku sepakat mencoba punya anak kedua. Jarak usianya akan pas. Waktu untuk jaringan kunaikkan karena relasiku masih lemah dan itu mungkin yang membuatku kalah. Gaya hidup tetap hemat, alokasi investasi tetap, dan kiriman ke orang tua jalan terus."
+  "journal": "Two of my applications failed again. For Finance Manager I ranked last, so clearly that position is still too high for me. For Big 4 Senior Associate I ranked 3rd of 11, already close. So this year I'm applying again for Big 4 Senior Associate in Jakarta, plus the more realistic Senior Accountant in Jakarta. If I'm not accepted, I stay at DJP. My salary rose to Rp22.3 million, and that's good too. The financial news is good: stocks rose 41% and our net worth is Rp456 million. Last year's surplus was about Rp65 million, even though Tomi isn't working. Our child is two and healthy, cash flow is strong, the emergency fund is full, so Tomi and I agreed to try for a second child. The age gap will be right. I raised networking time because my connections are still weak and that may be what makes me lose. Our lifestyle stays frugal, the investment allocation stays, and remittances to my parents continue."
 }

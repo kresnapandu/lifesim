@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 10,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 16,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 10,
+    "english": 4,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 16,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1033", "L2036-1027"],
+  "career": {
+    "apply": [
+      "L2036-1033",
+      "L2036-1027"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini mungkin tahun terbaik dalam hidupku. Anak pertama kami lahir dengan sehat, dan beberapa bulan kemudian aku lulus CPA setelah tiga tahun belajar di sela kerja. Gajiku naik ke Rp20 juta dan kekayaan bersih kami Rp330 juta. Tahun lalu aku kalah telak saat melamar ke swasta, dan aku menyimpulkan penyebabnya karena aku belum bersertifikat. Sekarang sertifikat itu sudah ada, jadi aku mencoba lagi: Finance Manager di Jakarta dan Senior Associate Big 4 Jakarta. Keduanya di kota tempat rumah kami, jadi kami tidak perlu pindah. Kalau gagal, aku tetap aman di DJP. Tomi belum bekerja, jadi menambah penghasilan sangat berarti. Anak kedua belum dulu, karena bayi kami masih kecil. Aku menambah waktu untuk keluarga dan sedikit untuk jaringan karena relasiku masih lemah. Gaya hidup tetap hemat, dana darurat tetap 6 bulan, dan kiriman ke orang tua tetap jalan."
+  "journal": "This may be the best year of my life. Our first child was born healthy, and a few months later I passed the CPA after three years of studying alongside work. My salary rose to Rp20 million and our net worth is Rp330 million. Last year I lost badly when applying to the private sector, and I concluded the cause was that I wasn't certified yet. Now I have the certificate, so I'm trying again: Finance Manager in Jakarta and Senior Associate at a Big 4 firm in Jakarta. Both are in the city where our house is, so we don't have to move. If it fails, I'm still safe at the DJP. Tomi isn't working yet, so extra income would mean a lot. No second child yet, because our baby is still small. I'm adding time for family and a little for networking because my connections are still weak. The lifestyle stays frugal, the emergency fund stays at 6 months, and the remittance to my parents continues."
 }

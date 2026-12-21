@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 14,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 14,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 14,
+    "english": 7,
+    "side_work": 0,
+    "networking": 14,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2038-1074", "L2038-1075", "L2038-1071", "L2038-1077", "L2038-1076"],
+  "career": {
+    "apply": [
+      "L2038-1074",
+      "L2038-1075",
+      "L2038-1071",
+      "L2038-1077",
+      "L2038-1076"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaanku sekarang Rp531 juta, padahal IHSG turun 5%. Emas yang naik 20% menahan portofolioku, dan aku senang pembagian aset yang seimbang ternyata bekerja. Gajiku naik ke Rp17 juta, tapi semua lamaran gagal lagi. Yang paling menyakitkan, untuk Jaksa kota asal aku peringkat 9 dari 145 padahal kursinya 6. Nyaris lagi, seperti dulu. Sekarang aku sudah dua tahun di level Legal Officer dan tujuh tahun bekerja, jadi menurutku sudah waktunya mencoba Legal Counsel lagi. Urutanku: Legal Counsel Jakarta yang pesaingnya cuma sembilan, Legal Counsel kota asal, Legal Officer Jakarta dengan rentang gaji di atasku, Jaksa kota asal sekali lagi karena aku sudah dekat, lalu Legal Counsel daerah. Kalau gagal, aku tetap di sini dan terus menabung. Alokasi investasi tidak kuubah. Aku masih menunda beli rumah karena kota tinggalku belum pasti. Satu hal kecil kuubah: tahun ini aku mau liburan domestik sekali. Sudah bertahun-tahun aku tidak liburan, dan aku butuh jeda tanpa harus kembali boros."
+  "journal": "My wealth is now Rp531 million, even though the IHSG (Jakarta Composite Index) fell 5%. Gold, up 20%, cushioned my portfolio, and I'm glad the balanced asset allocation actually works. My salary rose to Rp17 million, but all my applications failed again. The most painful: for Prosecutor in my hometown I ranked 9th of 145 with 6 seats. Close again, like before. I've now been two years at the Legal Officer level and seven years working, so I think it's time to try for Legal Counsel again. My order: Legal Counsel in Jakarta with only nine competitors, Legal Counsel in my hometown, Legal Officer in Jakarta with a salary range above mine, Prosecutor in my hometown one more time since I'm close, then Legal Counsel in the regions. If they fail, I'm staying here and continuing to save. My investment allocation isn't changing. I'm still putting off buying a house because the city I live in is uncertain. One small thing I'm changing: this year I want one domestic vacation. I haven't had a vacation in years, and I need a break without going back to wasteful spending."
 }

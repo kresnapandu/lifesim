@@ -1,70 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 15,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 15,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 35,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 35,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
-      {"jenis": "rumah", "tipe": "rumah_subsidi", "kota": "jakarta", "zona": "pinggiran", "kondisi": "baru", "dp_persen": 1, "tenor": 20, "dihuni": true, "syariah": false}
+    "sell": {},
+    "buy": [
+      {
+        "kind": "house",
+        "type": "house_subsidized",
+        "city": "jakarta",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 1,
+        "tenor": 20,
+        "occupy": true,
+        "sharia": false
+      }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Akhirnya aku jadi jaksa. Diterima sebagai Ajun Jaksa Madya di Jakarta dan disumpah sebagai advokat di tahun yang sama. Rasanya seperti semua tahun menganggur dan dua kali PHK itu terbayar. Gajiku sekarang Rp13,3 juta, dan kekayaanku sudah Rp188 juta. Tahun ini aku tidak melamar ke mana-mana. Legal in-house memang menggiurkan, tapi aku sudah belajar mahal bahwa stabilitas itu berharga, dan menjadi jaksa adalah karier yang dulu kuimpikan. Keputusan terbesarku adalah membeli rumah subsidi di pinggiran Jakarta lewat FLPP. Bunganya tetap 5% dan DP-nya cuma 1%, jadi cicilannya kira-kira sama dengan sewa kos. Bedanya, uang itu sekarang jadi milikku sendiri. Aku tahu ada risiko banjir dan rumahnya kecil, tapi untuk lajang itu cukup. Alokasi investasi tetap disiplin, walaupun IHSG naik 46%. Aku juga mulai sedikit memanjakan diri: hiburan sedikit lebih longgar dan sesekali liburan domestik, karena hidup bukan cuma menabung. Kiriman untuk Ayah dan Ibu kunaikkan jadi Rp1 juta. Mereka sudah sabar menungguku berdiri. Waktu istirahat kutambah, dan aku masih membuka hati untuk bertemu pasangan."
+  "journal": "I finally became a prosecutor. Accepted as Associate Junior Prosecutor (Ajun Jaksa Madya) in Jakarta and sworn in as an advocate in the same year. It feels like all those unemployed years and two layoffs paid off. My salary is now Rp13.3 million, and my wealth is already Rp188 million. This year I'm not applying anywhere. In-house legal is tempting, but I learned the expensive way that stability is valuable, and being a prosecutor is the career I once dreamed of. My biggest decision is buying a subsidized house on the outskirts of Jakarta through FLPP. The interest is a fixed 5% and the down payment only 1%, so the installment is about the same as boarding rent. The difference is that the money now becomes mine. I know there's flood risk and the house is small, but for a single person it's enough. The investment allocation stays disciplined, even though the IHSG (Jakarta Composite Index) rose 46%. I'm also starting to treat myself a little: entertainment slightly looser and the occasional domestic vacation, because life isn't only saving. I raised my remittance to Dad and Mom to Rp1 million. They patiently waited for me to stand on my feet. I added rest time, and I'm still opening my heart to meeting a partner."
 }

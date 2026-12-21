@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 7,
-    "istirahat_keluarga": 26,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 0,
+    "networking": 7,
+    "rest_family": 26,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Gajiku naik ke Rp33,6 juta, kekayaan kami Rp1,8 miliar, kesehatanku 99, stresku 9, dan kebahagiaanku 91. Si sulung sudah empat tahun dan adiknya dua tahun. Rumah memang ramai dan riuh, tapi hangat. IHSG naik 41% sehingga saham kami sekarang porsi terbesar. Aku tidak menjualnya, tapi uang baru lebih banyak kuarahkan ke deposito dan SBN supaya portofolio tetap seimbang dan tidak terlalu bergantung pada satu pasar. Bitcoin jatuh lagi 57%, dan lagi-lagi aku lega tidak pernah ikut. Lowongan Senior Engineer tambang dan Site Manager tetap menggoda, tapi dengan dua balita, aku tidak mau menukar kursi PNS yang stabil, dekat rumah, dan bebas lembur dengan proyek yang jauh dan tidak pasti. Rumah FLPP masih cukup untuk sekarang. Tahun depan atau setelahnya aku dan Rani akan mulai serius mencari rumah yang lebih besar di sini, jadi kas dan deposito sengaja kujaga. Waktu untuk keluarga sedikit kutambah. Orang tua makin sepuh, jadi kiriman untuk mereka kunaikkan jadi Rp2 juta."
+  "journal": "My salary rose to Rp33.6 million, our wealth is Rp1.8 billion, my health is 99, my stress is 9, and my happiness is 91. The eldest is four and the younger two. The house is busy and noisy, but warm. The IHSG (Jakarta Composite Index) rose 41% so stocks are now our largest share. I'm not selling them, but I'm directing more new money to time deposits and government bonds (SBN) so the portfolio stays balanced and not too dependent on one market. Bitcoin fell another 57%, and once again I'm relieved I never joined. The mining Senior Engineer and Site Manager openings are still tempting, but with two toddlers, I don't want to trade a stable civil servant (PNS) seat, near home and free of overtime, for a distant, uncertain project. The FLPP house is still enough for now. Next year or the year after, Rani and I will start seriously looking for a bigger house here, so I'm deliberately keeping cash and time deposits. I added a little family time. My parents are getting on in years, so I raised their remittance to Rp2 million."
 }

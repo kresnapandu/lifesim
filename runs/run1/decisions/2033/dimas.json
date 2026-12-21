@@ -1,68 +1,74 @@
 {
-  "waktu": {
-    "kerja_utama": 35,
-    "belajar_skill": 18,
-    "bahasa_inggris": 10,
-    "sampingan": 12,
-    "jaringan": 13,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 35,
+    "skill_study": 18,
+    "english": 10,
+    "side_work": 12,
+    "networking": 13,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2033-1034", "L2033-1038", "L2033-1039", "L2033-1061", "L2033-1060"],
+  "career": {
+    "apply": [
+      "L2033-1034",
+      "L2033-1038",
+      "L2033-1039",
+      "L2033-1061",
+      "L2033-1060"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 40,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 40,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 750000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 750000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua tahun menganggur. Sekarang semua temanku sudah bekerja, bahkan Citra sudah punya rumah. Hanya aku yang masih di rumah orang tua. Rasanya malu dan sedih, dan kebahagiaanku terus turun. Tahun lalu yang paling dekat adalah site engineer di daerah: peringkat 4 dari 15 untuk 2 kursi. Pemerintah memangkas anggaran infrastruktur lagi, jadi aku harus cerdik memilih. Tahun ini aku melamar posisi dengan rasio kursi dan pelamar terbaik: site engineer dan konsultan di kota sendiri, konsultan di daerah, lalu sales sebagai cadangan. PNS PU terlalu ramai. S2 terlalu mahal dan IPK-ku tidak cukup untuk LPDP, jadi itu bukan jalan keluar. Waktu belajar skill dan sampingan kutambah, supaya ada proyek kecil seperti gambar kerja atau RAB untuk portofolio. Keuanganku masih aman, sekitar Rp83 juta, jadi aku tetap mengirim Rp750 ribu per bulan untuk orang tua."
+  "journal": "Two years unemployed. Now all my friends have jobs, and even Citra already owns a house. Only I am still at my parents' house. I feel ashamed and sad, and my happiness keeps falling. Last year the closest I got was a site engineer role in the regions: ranked 4th of 15 for 2 seats. The government cut the infrastructure budget again, so I have to choose cleverly. This year I'm applying for the positions with the best seat-to-applicant ratio: site engineer and consultant in my own city, consultant in the regions, then sales as a backup. Civil servant (PNS) positions at Public Works are too crowded. A master's is too expensive and my GPA isn't enough for the LPDP scholarship, so that's not a way out. I'm adding time for skill learning and side work, so there are small projects like working drawings or bills of quantities (RAB) for my portfolio. My finances are still safe, around Rp83 million, so I'm still sending Rp750 thousand a month to my parents."
 }

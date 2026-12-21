@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 52,
-    "belajar_skill": 13,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 9,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 52,
+    "skill_study": 13,
+    "english": 10,
+    "side_work": 8,
+    "networking": 9,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "room_ac",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku berhasil! Aku diterima sebagai UI/UX Designer di Jakarta, peringkat 2 dari 40 pelamar. Gajiku sekarang Rp16 juta, lebih dari dua kali gaji pertamaku. Tapi Jakarta mahal. Pengeluaranku melonjak ke Rp146 juta setahun, dan hiburan serta nongkrong saja sudah Rp17 juta. Itu terlalu boros untuk sesuatu yang tidak terlalu membuatku bahagia. Aku tergoda melamar kerja di kota asal supaya bisa tinggal dengan orang tua dan menabung banyak, tapi menurutku dua-tiga tahun pengalaman UI/UX di Jakarta jauh lebih berharga untuk karier jangka panjang. Jadi aku bertahan dulu. Aku pindah ke kos ber-AC supaya tidur dan kesehatanku terjaga di Jakarta yang panas, dan biayanya kututup dengan memangkas anggaran nongkrong. Kiriman ke orang tua kunaikkan jadi Rp1,5 juta. Rupiah terus melemah, jadi porsi emas kutambah. Bahasa Inggris juga terus kulatih, karena kemampuan bekerja dengan klien luar negeri makin berharga. Beli rumah belum dulu, karena bunga KPR mengambang masih sangat tinggi."
+  "journal": "I did it! I was accepted as a UI/UX Designer in Jakarta, ranked 2nd of 40 applicants. My salary is now Rp16 million, more than double my first salary. But Jakarta is expensive. My spending shot up to Rp146 million a year, and entertainment and hanging out alone come to Rp17 million. That's too wasteful for something that doesn't really make me happy. I'm tempted to apply for work in my hometown so I could live with my parents and save a lot, but I think two or three years of UI/UX experience in Jakarta is far more valuable for my long-term career. So I'm staying for now. I moved to an air-conditioned boarding room (kos) so my sleep and health hold up in hot Jakarta, and I'm covering the cost by cutting my hanging-out budget. I raised my remittance to my parents to Rp1.5 million. The rupiah keeps weakening, so I added to my gold share. I'm also continuing to practice my English, because the ability to work with overseas clients is increasingly valuable. No house purchase yet, because floating mortgage (KPR) rates are still very high."
 }

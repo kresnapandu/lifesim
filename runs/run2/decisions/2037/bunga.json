@@ -1,69 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 15,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 15,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1014"],
+  "career": {
+    "apply": [
+      "L2037-1014"
+    ],
     "resign": false,
-    "studi_lanjut": "ppds_rs",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true,
-    "internsip_lokasi": "jawa"
+    "further_study": "residency_hospital",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "kos_ac",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "room_ac",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 20,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 20,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Dua kali gagal PPDS jalur RS. Kali ini kecewanya lebih dalam, tapi aku tidak mau larut. Hidupku sebenarnya baik: gaji naik ke Rp12,1 jt, kekayaanku Rp285 jt, aku sehat, stres rendah, dan kebahagiaanku malah naik. Aku memutuskan mencoba PPDS jalur RS sekali lagi, dan anggap ini percobaan terakhir di jalur itu. Jalur universitas tidak kuambil karena biayanya Rp46 jt per tahun ditambah 4–6 tahun tanpa gaji, dan itu akan menghabiskan hampir semua tabunganku. Sambil menunggu, aku melamar posisi Dokter Umum Senior di kota ini. Kursinya cuma satu, tapi pelamarnya sedikit dan pengalamanku sudah empat tahun. Kalau diterima, gajiku naik dan aku tetap dekat ayah ibu. Saham naik 41% dan emas turun 13%, jadi alokasi baru kugeser sedikit dari saham ke emas tanpa menjual apa pun. Rumah belum dulu, sampai jelas aku akan menetap di mana. Kalau tahun depan PPDS gagal lagi, aku akan serius membeli rumah di sini dan membangun hidup sebagai dokter umum yang mapan."
+  "journal": "Failed specialist residency (PPDS) through the hospital route twice. This time the disappointment runs deeper, but I don't want to wallow in it. My life is actually good: my salary rose to Rp12.1 mn, my wealth is Rp285 mn, I'm healthy, my stress is low, and my happiness has even risen. I decided to try the hospital-route PPDS one more time, and consider it the last attempt on that route. I'm not taking the university route because it costs Rp46 mn a year plus 4–6 years without a salary, and that would consume almost all my savings. While waiting, I'm applying for Senior General Practitioner in this city. There's only one seat, but few applicants and I already have four years of experience. If accepted, my pay rises and I stay near Dad and Mom. Stocks rose 41% and gold fell 13%, so I shifted new allocation slightly from stocks to gold without selling anything. No house yet, until it's clear where I'll settle. If PPDS fails again next year, I'll seriously buy a house here and build a life as an established general practitioner."
 }

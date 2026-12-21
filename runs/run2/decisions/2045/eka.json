@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "asia_tenggara",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "southeast_asia",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 20},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 20
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun terbaik dalam hidupku. Aku menikah dengan Arif, akhirnya diterima sebagai Legal Counsel di Jakarta dengan peringkat satu, dan gajiku melonjak ke Rp89,6 juta. Di akhir tahun anak pertama kami lahir. Kebahagiaanku naik ke 86, dan kekayaan kami Rp3,7 miliar. IHSG naik 36%, jadi saham sekarang lebih dari separuh portofolio. Pelajaran lama: jangan serakah setelah pasar naik tinggi, apalagi ekonomi melambat dan perusahaan mulai efisiensi. Jadi aku jual 20% saham dan uang baru lebih banyak ke SBN dan deposito. Dengan bayi dan kami berdua bekerja, aku memakai ART supaya anak terurus dan aku tidak kelelahan. Biayanya kecil dibanding gajiku. Waktu untuk keluarga kutambah banyak, dan aku tidak melamar ke mana-mana karena baru setahun di posisi ini. Kami masih ingin anak kedua selagi umurku memungkinkan. Apartemen 2BR masih cukup, jadi rumah tapak kutunda. Kiriman untuk orang tua kunaikkan ke Rp3 juta."
+  "journal": "The best year of my life. I married Arif, was finally accepted as Legal Counsel in Jakarta ranked first, and my salary jumped to Rp89.6 million. At the end of the year our first child was born. My happiness rose to 86, and our wealth is Rp3.7 billion. The IHSG (Jakarta Composite Index) rose 36%, so stocks are now more than half the portfolio. An old lesson: don't be greedy after the market rises high, especially with the economy slowing and companies starting to cut costs. So I sold 20% of stocks and put more new money into government bonds (SBN) and time deposits. With a baby and both of us working, I'm using a housekeeper (ART) so the baby is looked after and I'm not exhausted. The cost is small compared to my salary. I added a lot of family time, and I'm not applying anywhere because I've only been a year in this position. We still want a second child while my age allows. The 2-bedroom apartment is still enough, so a landed house is postponed. I raised my remittance to my parents to Rp3 million."
 }

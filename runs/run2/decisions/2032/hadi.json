@@ -1,68 +1,76 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 5,
-    "sampingan": 13,
-    "jaringan": 7,
-    "istirahat_keluarga": 8,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 5,
+    "side_work": 13,
+    "networking": 7,
+    "rest_family": 8,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2032-1098", "L2032-1097", "L2032-1099", "L2032-1095", "L2032-1096"],
+  "career": {
+    "apply": [
+      "L2032-1098",
+      "L2032-1097",
+      "L2032-1099",
+      "L2032-1095",
+      "L2032-1096"
+    ],
     "resign": false,
-    "studi_lanjut": "seleksi_pppk",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": "pppk_selection",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "dengan_ortu",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "with_parents",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 20,
-      "deposito": 35,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 20,
+      "deposit": 35,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"deposito": 6000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "deposit": 6000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 300000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 300000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku lolos PPG dan sekarang punya sertifikat pendidik. Itu kabar yang paling membanggakan tahun ini. Tapi lamaran kerjaku belum ada yang tembus, sementara hampir semua teman sudah bekerja. Citra dan Dimas bahkan sudah jadi PNS. Jujur, aku minder. Tabunganku turun dari Rp62,9 juta ke Rp51,3 juta karena pemasukan tahun lalu hanya Rp11 juta dan kas tinggal Rp0,8 juta, jadi aku mencairkan Rp6 juta deposito supaya tetap ada uang pegangan. Tahun ini aku all-in di jalur guru dengan sertifikat PPG: ikut seleksi PPPK, melamar guru PNS di kabupaten (pesaingnya lebih sedikit, dan aku siap pindah) maupun di kotaku, plus guru yayasan dan honorer sebagai pijakan pengalaman. Les privat kutambah untuk menutup biaya hidup. Kiriman ke Ibu tetap jalan karena aku masih tinggal di rumah. Porsi saham di tabungan baru sedikit kukurangi sampai aku punya gaji tetap."
+  "journal": "I passed the teacher professional program (PPG) and now hold an educator certificate. That's the proudest news this year. But none of my job applications have broken through, while almost all my friends are working. Citra and Dimas are even civil servants (PNS) already. Honestly, I feel inferior. My savings fell from Rp62.9 million to Rp51.3 million because last year's income was only Rp11 million and cash was down to Rp0.8 million, so I cashed out Rp6 million of time deposits to keep some money on hand. This year I'm going all in on the teacher track with the PPG certificate: taking the PPPK selection, applying for PNS teacher posts in the districts (fewer competitors, and I'm ready to move) as well as in my city, plus foundation-school and contract teacher (honorer) posts as stepping stones for experience. I'm adding private tutoring to cover living costs. The remittance to Ibu continues because I'm still living at home. I slightly reduced the stock share of new savings until I have a steady salary."
 }

@@ -1,8 +1,8 @@
-"""Monte Carlo dua lapis: acak dunia (seed ekonomi) × acak keputusan (kepribadian bot).
+"""Two-layer Monte Carlo: random worlds (economic seed) × random decisions (bot personalities).
 
-Desain silang penuh: setiap set kepribadian k dipakai di semua dunia, sehingga pengaruh dunia dan keputusan
-bisa dipisahkan (ANOVA dua arah per jurusan). Dunia pertama selalu seed run1 (2027) agar agent run1 bisa
-dibandingkan dengan semua kepribadian di dunia yang sama persis.
+Full crossed design: every personality set k is used in every world, so the effects of world and decisions can be
+separated (two-way ANOVA per major). The first world is always run1's seed (2027) so the run1 agents can be
+compared with every personality in exactly the same world.
 """
 import csv
 import json
@@ -15,12 +15,13 @@ from . import sim
 from . import bot
 from .persona import DEFAULT, KNOBS, KNOB_LABEL, sample
 
-FIELDS = ["world", "persona", "pid", "major", "kekayaan_riil", "bahagia", "sehat", "tahun_nganggur", "menikah", "anak",
-          "kota", "punya_rumah", "pekerjaan"] + list(KNOBS)
+# NOTE: "married" appears twice (outcome and knob), as in the original CSV layout; DictWriter writes the knob value.
+FIELDS = ["world", "persona", "pid", "major", "real_wealth_mn", "happiness", "health", "unemployed_years", "married",
+          "children", "city", "owns_house", "job"] + list(KNOBS)
 
 
 def personas_for(k):
-    """Set kepribadian ke-k untuk 8 orang. k = -1 berarti bot default."""
+    """Personality set k for the 8 people. k = -1 means the default bot."""
     return {pid: (DEFAULT if k < 0 else sample(f"{k}-{pid}")) for pid, _, _ in P.PEOPLE}
 
 
@@ -38,11 +39,11 @@ def run_one(args):
         h = p["history"][-1]
         q = st["bot_persona"][pid]
         rows.append({"world": world, "persona": k, "pid": pid, "major": p["major"],
-                     "kekayaan_riil": round(h["kekayaan_riil_2027"] / 1e6, 1),
-                     "bahagia": round(h["atribut"]["kebahagiaan"], 1), "sehat": round(h["atribut"]["kesehatan"], 1),
-                     "tahun_nganggur": p["unemployed_years"], "menikah": int(h["keluarga"]["menikah"]),
-                     "anak": h["keluarga"]["anak"], "kota": p["city"], "punya_rumah": int(bool(p["fin"]["rumah"])),
-                     "pekerjaan": h["pekerjaan"].split(" · ")[0][:60],
+                     "real_wealth_mn": round(h["real_wealth_2027"] / 1e6, 1),
+                     "happiness": round(h["attributes"]["happiness"], 1), "health": round(h["attributes"]["health"], 1),
+                     "unemployed_years": p["unemployed_years"], "married": int(h["family"]["married"]),
+                     "children": h["family"]["children"], "city": p["city"], "owns_house": int(bool(p["fin"]["houses"])),
+                     "job": h["job"].split(" · ")[0][:60],
                      **{kn: round(fn(q), 3) for kn, fn in KNOBS.items()}})
     return rows
 
@@ -60,7 +61,7 @@ def run(out_dir, worlds=60, personas=30, jobs=None, rules=None, base_world=2027)
             wr.writerows(rows)
             done += 1
             if done % 100 == 0:
-                print(f"  {done}/{len(tasks)} run", flush=True)
+                print(f"  {done}/{len(tasks)} runs", flush=True)
     with open(os.path.join(out_dir, "config.json"), "w", encoding="utf-8") as fh:
         json.dump({"worlds": wl, "personas": personas, "rules": rules}, fh)
     return path

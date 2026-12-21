@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 48,
-    "belajar_skill": 12,
-    "bahasa_inggris": 10,
-    "sampingan": 8,
-    "jaringan": 12,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 48,
+    "skill_study": 12,
+    "english": 10,
+    "side_work": 8,
+    "networking": 12,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 45,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 45,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini menakutkan. Ekonomi krisis berat, PDB minus 13%, inflasi 42%, rupiah tembus Rp35 ribu per dolar. Sahamku hancur lagi, dan lamaran magangku ditolak karena kontraktor memangkas proyek. Nominal kekayaanku naik ke Rp25 juta, tapi nilai riilnya turun. Aku khawatir pada Ayah yang kerja di swasta, karena PHK ada di mana-mana. Untung Ibu PNS. Biaya hidup hemat sekarang Rp3,9 juta per bulan, jadi aku harus makin disiplin. Dengan BI-Rate hampir 28%, deposito dan SBN jadi tempat paling masuk akal untuk melindungi uangku dari inflasi. Porsi saham kukurangi, karena tahun depan aku lulus di tengah pasar kerja yang buruk dan butuh uang yang aman dan likuid. Aku akan mencoba magang lagi, menambah sampingan les supaya tidak terlalu membebani orang tua, dan terus mengasah skill teknis serta bahasa Inggris. Mungkin peluang ada di luar konstruksi pemerintah."
+  "journal": "This year is frightening. The economy is in severe crisis, GDP is down 13%, inflation is 42%, and the rupiah has broken through Rp35 thousand per dollar. My stocks got wiped out again, and my internship application was rejected because contractors cut back on projects. My wealth rose in nominal terms to Rp25 million, but its real value fell. I'm worried about Ayah, who works in the private sector, because layoffs (PHK) are everywhere. Luckily Ibu is a civil servant (PNS). My frugal cost of living is now Rp3.9 million a month, so I have to be even more disciplined. With the BI rate near 28%, time deposits and government bonds (SBN) are the most sensible places to protect my money from inflation. I'm cutting my stock share, because I graduate next year into a bad job market and need money that is safe and liquid. I'll try for an internship again, add more tutoring on the side so I don't burden my parents too much, and keep sharpening my technical skills and English. Maybe the opportunities are outside government construction."
 }

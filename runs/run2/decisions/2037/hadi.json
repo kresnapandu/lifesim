@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 10,
-    "jaringan": 7,
-    "istirahat_keluarga": 13,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 10,
+    "networking": 7,
+    "rest_family": 13,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2037-1089"],
+  "career": {
+    "apply": [
+      "L2037-1089"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 15,
-      "deposito": 30,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 15,
+      "deposit": 30,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun pertama menikah dengan Lestari membuatku bahagia. Rumah kecil kami di pinggiran memang sederhana, tapi milik sendiri, dengan cicilan hanya Rp1,3 juta dan bunga tetap. Gajiku juga naik ke Rp12,7 juta. Yang membuatku kaget, pengeluaran rutin tahun lalu Rp165,8 juta, lebih besar dari uang masuk, sampai aku harus menjual aset sebelas kali untuk menutup kas. Hidup berdua dengan satu penghasilan ternyata jauh berbeda dari hidup numpang di rumah orang tua. Karena itu tahun ini aku berhemat: hiburan kukurangi, liburan ditunda dulu, dan aku menambah les privat sore hari. Porsi tunai sedikit kunaikkan supaya tidak perlu menjual aset terus. Kiriman ke Ibu tetap jalan karena itu janjiku. Aku mencoba lagi seleksi guru PNS di kotaku. Tahun lalu peringkatku sudah 16, dan status PNS dengan pensiunnya lebih aman untuk keluarga. Lestari dan aku juga sepakat mulai mencoba punya anak. Umur kami sudah pas, dan rumahnya sudah ada."
+  "journal": "The first year of marriage with Lestari has made me happy. Our little house on the outskirts is simple, but our own, with an installment of only Rp1.3 million and a fixed rate. My salary also rose to Rp12.7 million. What shocked me is that routine spending last year was Rp165.8 million, more than income, to the point that I had to sell assets eleven times to cover cash. Living as two on one income turns out to be very different from living at my parents' house. So this year I'm economizing: I cut entertainment, postponed vacations, and added evening private tutoring. I raised the cash share a little so I don't have to keep selling assets. The remittance to Mom continues because that's my promise. I'm trying the civil-servant (PNS) teacher selection in my city again. Last year I ranked 16th, and PNS status with its pension is safer for the family. Lestari and I also agreed to start trying for a child. Our ages are right, and the house is already there."
 }

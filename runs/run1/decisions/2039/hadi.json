@@ -1,80 +1,80 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 8,
-    "bahasa_inggris": 4,
-    "sampingan": 5,
-    "jaringan": 6,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 8,
+    "english": 4,
+    "side_work": 5,
+    "networking": 6,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 35,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 35,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [
+    "sell": {},
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_kecil",
-        "kota": "kota_menengah",
-        "zona": "pinggiran",
-        "kondisi": "baru",
-        "dp_persen": 60,
+        "kind": "house",
+        "type": "house_small",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 60,
         "tenor": 10,
-        "dihuni": true,
-        "syariah": true
+        "occupy": true,
+        "sharia": true
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": true,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": true,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku sekarang 30. Anak kami sudah tiga tahun, sehat, dan makin aktif. Kebahagiaanku 87, dan kekayaan bersih kami Rp743 juta. Anak kedua belum datang, tapi kami tetap mencoba dengan santai. Rumah subsidi kami makin sesak untuk anak yang sedang tumbuh, dan risiko banjirnya selalu membuatku waswas. Tahun lalu aku menunda keputusan ini. Sekarang setelah kuhitung ulang, kami sanggup membeli rumah kecil yang baru di kota yang sama dengan DP 60%, dan masih menyisakan dana darurat enam bulan. Aku memilih KPR syariah dengan margin tetap 9% selama 10 tahun, karena aku tidak mau cicilan kami ikut naik-turun dengan suku bunga. Cicilannya sekitar Rp2 juta sebulan, kecil dibanding penghasilan kami berdua. Rumah subsidi yang lama tidak kujual. Bunga KPR-nya 5% tetap dan murah, jadi rumah itu kami sewakan sebagai aset kecil. IHSG turun 11% dan Bitcoin anjlok 73%. Aku lega tidak pernah ikut-ikutan Bitcoin. Saham tetap kucicil dengan alokasi yang sama."
+  "journal": "I'm now 30. Our child is three, healthy, and getting more active. My happiness is 87, and our net worth is Rp743 million. A second child hasn't come yet, but we keep trying in a relaxed way. Our subsidized house is getting more cramped for a growing child, and its flood risk always makes me uneasy. Last year I postponed this decision. Now that I've recalculated, we can afford to buy a new small house in the same city with a 60% down payment and still keep a six-month emergency fund. I chose a sharia mortgage (KPR) with a fixed 9% margin for 10 years, because I don't want our installment to rise and fall with interest rates. The installment is about Rp2 million a month, small compared to our combined income. I'm not selling the old subsidized house. Its mortgage interest is a cheap fixed 5%, so we're renting it out as a small asset. The IHSG (Jakarta Composite Index) fell 11% and Bitcoin plunged 73%. I'm relieved I never jumped on Bitcoin. I keep buying stocks in installments at the same allocation."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 47,
-    "belajar_skill": 15,
-    "bahasa_inggris": 12,
-    "sampingan": 6,
-    "jaringan": 10,
-    "istirahat_keluarga": 10,
-    "lembur": 0
+  "time": {
+    "main_work": 47,
+    "skill_study": 15,
+    "english": 12,
+    "side_work": 6,
+    "networking": 10,
+    "rest_family": 10,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": true,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": true,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": null,
-    "hunian": "kos_murah",
-    "zona": "pinggiran"
+  "residence": {
+    "city": null,
+    "dwelling": "room_basic",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 3,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 10,
-      "emas": 25,
+  "finance": {
+    "emergency_fund_months": 3,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 10,
+      "gold": 25,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 0,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 0,
+    "pay_parent_bill": false
   },
-  "jurnal": "Sampingan les privat ternyata menolong. Untuk pertama kalinya uangku surplus, dan kekayaanku naik ke Rp17,7 juta. Tapi beritanya menakutkan. Rupiah jatuh ke Rp27 ribu per dolar, inflasi hampir 7%, BI-Rate 8,5%, IHSG anjlok lagi, dan yang paling kena ke aku: anggaran infrastruktur dipangkas, kontraktor mengurangi pegawai. Aku khawatir soal lapangan kerja sipil saat lulus nanti. IPK-ku juga turun sedikit ke 3,32. Sekarang aku tahun ketiga dan sudah boleh magang. Aku ambil magang untuk dapat pengalaman nyata, portofolio, dan kenalan di industri. Jaringanku masih sangat lemah, jadi porsinya kutambah. Bahasa Inggris juga kutambah, supaya punya pilihan kerja di perusahaan asing atau proyek berdana luar negeri. Sampingan kukurangi sedikit agar kuliah tidak keteteran. Dengan bunga setinggi ini, uang baru kuarahkan ke SBN dan deposito. Emas kutambah sebagai pelindung dari rupiah yang terus melemah. Porsi saham kukecilkan."
+  "journal": "Private tutoring on the side turned out to help. For the first time I'm in surplus, and my wealth rose to Rp17.7 million. But the news is frightening. The rupiah fell to Rp27 thousand per dollar, inflation is almost 7%, the BI rate is 8.5%, the IHSG (Jakarta Composite Index) crashed again, and what hits me most: the infrastructure budget was cut, contractors are laying off staff. I worry about civil engineering jobs when I graduate. My GPA also dipped slightly to 3.32. Now I'm in my third year and allowed to intern. I'm taking an internship for real experience, a portfolio, and industry contacts. My network is still very weak, so I'm adding to it. I'm adding English too, so I have work options at foreign companies or foreign-funded projects. I'm cutting side work slightly so my studies don't fall behind. With interest this high, new money goes into government bonds (SBN) and time deposits. I'm adding gold as protection against the continually weakening rupiah. I'm shrinking the stock share."
 }

@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 11,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 11,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2044-1031"],
+  "career": {
+    "apply": [
+      "L2044-1031"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tagihan pengobatan orang tua sudah lunas, dan aku lega bisa membalas sedikit kebaikan mereka. KPR rumah FLPP juga sudah lunas, jadi sekarang kami bebas utang. Tapi tahun ini Rizky kehilangan pekerjaan, dan untuk pertama kalinya sejak menikah keluarga kami hidup dari satu gaji. Gajiku Rp80 juta, dan pengeluaran tahun lalu sekitar Rp59 juta sebulan, jadi masih surplus, tapi tipis. Karena Rizky sekarang di rumah, ART kami hentikan dulu. Itu menghemat sekitar Rp9 juta sebulan, dan menurutku lebih bijak daripada menggerus tabungan. Dana darurat tetap enam bulan, dan porsi tunai dari tabungan baru kunaikkan sedikit karena sekarang penghasilan hanya dari aku. Pelunasan utang tidak perlu lagi, jadi porsinya kupindah ke tunai. Investasi lain tetap seimbang. Lamaran Finance Manager kemarin turun ke peringkat 7, tapi jaringanku sekarang 82, jadi aku mencoba sekali lagi. Aku ingin Rizky tahu ini bukan masalah. Kami tim, dan kami sudah siap untuk masa seperti ini."
+  "journal": "My parents' medical bills are paid off, and I'm relieved to repay a little of their kindness. The FLPP house mortgage (KPR) is also paid off, so we're now debt-free. But this year Rizky lost his job, and for the first time since we married our family lives on one salary. My salary is Rp80 million, and last year's spending was about Rp59 million a month, so there's still a surplus, but a thin one. Since Rizky is home now, we've stopped the housekeeper (ART) for the time being. That saves about Rp9 million a month, and I think it's wiser than eating into our savings. The emergency fund stays at six months, and I slightly raised the cash share of new savings because income now comes only from me. Debt prepayment is no longer needed, so I moved that share to cash. Other investments stay balanced. My Finance Manager application the other day fell to rank 7, but my network is now 82, so I'm trying once more. I want Rizky to know this isn't a problem. We're a team, and we're ready for times like this."
 }

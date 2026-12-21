@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaan bersih kami menembus Rp1 miliar untuk pertama kalinya. Aku sampai membaca angkanya dua kali. Dulu tahun 2032 aku menganggur dengan tabungan Rp37 juta. Kebahagiaanku 88, stres cuma 6, dan renovasi tahun lalu membuat rumah kecil kami lebih lega untuk anak-anak yang sekarang 5 dan 3 tahun. IHSG naik 40%, dan aku senang tidak menjual waktu harganya jatuh. Pemasukan Rp531 juta jauh di atas pengeluaran Rp296 juta, jadi tahun ini aku sedikit melonggarkan diri dengan cara yang berarti. Makan keluarga kunaikkan ke nyaman, karena anak-anak sedang tumbuh dan gizi mereka penting. BPJS kunaikkan ke kelas 1 supaya perawatan lebih tenang. Selebihnya tetap hemat. Aku tetap di kejaksaan dan tidak melamar ke mana-mana. Rumah tetap yang ini, karena cicilan FLPP 5% masih terlalu menguntungkan. Alokasi investasi tetap disiplin, dan aku tidak tergoda Bitcoin. Kiriman Rp2 juta untuk Ayah dan Ibu tetap jalan."
+  "journal": "Our net worth broke through Rp1 billion for the first time. I read the number twice. Back in 2032 I was unemployed with Rp37 million in savings. My happiness is 88, stress only 6, and last year's renovation made our small house roomier for the children, now 5 and 3. The IHSG (Jakarta Composite Index) rose 40%, and I'm glad I didn't sell when prices fell. Income of Rp531 million is far above spending of Rp296 million, so this year I'm loosening up a little in ways that matter. I raised family food to comfortable, because the children are growing and their nutrition matters. I raised BPJS health insurance to class 1 for calmer care. Everything else stays frugal. I'm staying at the prosecutor's office and not applying anywhere. The house stays this one, because the 5% FLPP installment is still too advantageous. The investment allocation stays disciplined, and I'm not tempted by Bitcoin. The Rp2 million remittance for Ayah and Ibu continues."
 }

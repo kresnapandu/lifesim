@@ -1,69 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 15,
-    "bahasa_inggris": 7,
-    "sampingan": 0,
-    "jaringan": 4,
-    "istirahat_keluarga": 14,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 15,
+    "english": 7,
+    "side_work": 0,
+    "networking": 4,
+    "rest_family": 14,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2036-1019"],
+  "career": {
+    "apply": [
+      "L2036-1019"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 4,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 4,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Setahun pertama jadi istri Bayu dan tinggal di rumah kecil kami sendiri. Rasanya hangat dan aku bahagia. Keuangan tetap sehat walau tahun lalu berat: biaya nikah dan DP rumah membuatku beberapa kali harus menjual aset. Sekarang kekayaan bersihku hampir Rp297 juta dan cicilan KPR syariah 9% tetap terasa ringan. Lamaran PNS-ku gagal, peringkat 31 dari 43, jadi aku perlu belajar lebih serius. Tahun ini aku melamar lagi ke puskesmas di kotaku, karena jalur PNS membuka peluang tugas belajar PPDS. Jam belajar kutambah. Kalau tetap gagal, tahun depan aku siap mendaftar PPDS sendiri. Tabungan di SBN akan jadi bekal biaya PPDS, karena selama pendidikan nanti kami hidup dari gaji Bayu. Soal anak, aku dan Bayu sepakat menunda setahun lagi sampai jalur spesialisku jelas. IHSG naik 51% dan emas turun, tapi aku tidak mau mengejar harga. Porsi deposito kugeser ke SBN karena bunga sudah turun, dan saham kunaikkan sedikit karena jangka waktuku panjang. Kiriman Rp1 juta untuk orang tua tetap jalan."
+  "journal": "My first year as Bayu's wife, living in our own little house. It feels warm and I'm happy. Our finances stay healthy even though last year was heavy: wedding costs and the house down payment forced me to sell assets several times. My net worth is now almost Rp297 million and the 9% Islamic mortgage (KPR syariah) installments still feel light. My civil servant (PNS) application failed, ranking 31 out of 43, so I need to study more seriously. This year I'm applying again to a community health center (puskesmas) in my city, because the PNS route opens the chance of a study assignment for specialist residency (PPDS). I added study hours. If it still fails, next year I'm ready to apply for PPDS on my own. My savings in government bonds (SBN) will be the fund for PPDS costs, because during the training we'll live on Bayu's salary. As for children, Bayu and I agreed to postpone for one more year until my specialist path is clear. The IHSG (Jakarta Composite Index) rose 51% and gold fell, but I don't want to chase prices. I shifted my time deposit share into SBN because rates have fallen, and raised stocks a little because my horizon is long. The Rp1 million remittance for my parents continues."
 }

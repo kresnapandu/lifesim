@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 4,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 40,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 40,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kali ini PHK tidak lama. Awal tahun aku langsung diterima sebagai Sales Executive di kota ini, peringkat satu dari dua belas pelamar. Gajiku sekarang Rp24,5 juta, sedikit di bawah gaji lama, tapi aku lega. Tagihan pengobatan orang tua sudah lunas dan mereka pulih. Kekayaan bersih kami Rp1,44 miliar, hanya turun sedikit walaupun ada PHK dan biaya besar itu. Disiplin selama bertahun-tahun benar-benar terbayar. Lamaran ke Supervisor Lapangan nyaris berhasil di peringkat 2, tapi tahun ini posisi itu tidak ada di kotaku. Site Manager dan konsultan senior masih jauh dari jangkauanku, dan aku tidak mau pindah kota. Jadi aku fokus membangun karier lagi di perusahaan baru supaya naik jabatan, sementara waktu sampingan kukembalikan ke pekerjaan utama. Pencarian otomatis tetap kuaktifkan sebagai jaga-jaga. Saham sedikit turun, jadi porsinya kunaikkan ke 40% untuk jangka panjang, dan emas yang sudah naik kukurangi. Andi sekarang menganggur, pengingat bahwa dana darurat 9 bulan harus tetap ada. Gaya hidup tetap hemat dan kiriman untuk orang tua tetap Rp2 juta."
+  "journal": "This time the layoff didn't last long. At the start of the year I was immediately accepted as Sales Executive in this city, ranked first of twelve applicants. My salary is now Rp24.5 million, a bit below my old one, but I'm relieved. My parents' medical bill is paid and they've recovered. Our net worth is Rp1.44 billion, down only slightly despite the layoff and that big expense. Years of discipline truly paid off. My application for Field Supervisor nearly succeeded at rank 2, but this year that position doesn't exist in my city. Site Manager and senior consultant are still out of my reach, and I don't want to move cities. So I'm focusing on building my career again at the new company to get promoted, while returning my side-work time to my main job. I'm keeping automatic search on, just in case. Stocks dipped slightly, so I raised their share to 40% for the long term, and cut the gold that has already gone up. Andi is now unemployed, a reminder that the 9-month emergency fund must stay. Our lifestyle stays frugal and my remittance to my parents stays at Rp2 million."
 }

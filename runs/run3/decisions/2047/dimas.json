@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 54,
-    "belajar_skill": 8,
-    "bahasa_inggris": 3,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 30,
-    "lembur": 0
+  "time": {
+    "main_work": 54,
+    "skill_study": 8,
+    "english": 3,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 30,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "daerah",
-    "hunian": "rumah_sendiri",
-    "zona": "pusat"
+  "residence": {
+    "city": "regional",
+    "dwelling": "own_home",
+    "zone": "center"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 3200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 3200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kabar terbaik tahun ini: Rani sudah bekerja lagi dengan gaji Rp10,1 juta, jadi rumah tangga kami kembali punya dua penghasilan. Gajiku juga naik ke Rp41,7 juta, kesehatanku pulih ke 90, dan stresku hanya 5. Kekayaan kami sedikit turun ke Rp2,58 miliar karena IHSG jatuh 22%. Tapi aku tidak panik: saham yang seperempatnya kujual dua tahun lalu sekarang tinggal sekitar seperlima kekayaan kami. Bitcoin anjlok 79%, dan lagi-lagi aku lega tidak pernah ikut. Karena harga saham sedang murah dan BI-Rate 7,5% membuat SBN menarik, uang baru kuarahkan lebih banyak ke saham dan tetap besar ke SBN, sementara deposito sedikit dikurangi. Biaya sekolah anak naik, tapi masih terjangkau. Inflasi 4,3%, jadi kiriman untuk orang tua kunaikkan jadi Rp3,2 juta. Lowongan Senior Engineer tambang bergaji tinggi, tapi aku tetap memilih kursi PNS yang tenang dan dekat keluarga. Hidup kami sudah cukup, dan itu yang ingin kujaga."
+  "journal": "The best news this year: Rani is working again with a salary of Rp10.1 million, so our household has two incomes again. My salary also rose to Rp41.7 million, my health recovered to 90, and my stress is only 5. Our wealth dipped slightly to Rp2.58 billion because the IHSG (Jakarta Composite Index) fell 22%. But I'm not panicking: the stocks, a quarter of which I sold two years ago, are now only about a fifth of our wealth. Bitcoin plunged 79%, and again I'm relieved I never joined. Since stock prices are cheap and a BI rate of 7.5% makes government bonds (SBN) attractive, I'm directing new money more into stocks while keeping SBN large, and cutting time deposits slightly. School costs for the kids rose, but they're still affordable. Inflation is 4.3%, so I raised my remittance to my parents to Rp3.2 million. There's a high-paying Senior Engineer opening in mining, but I'm still choosing the calm civil servant (PNS) seat near family. Our life is already enough, and that's what I want to protect."
 }

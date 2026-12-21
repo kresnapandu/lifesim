@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 40,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 22,
-    "istirahat_keluarga": 18,
-    "lembur": 0
+  "time": {
+    "main_work": 40,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 0,
+    "networking": 22,
+    "rest_family": 18,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 25,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 25,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": true,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": true,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Kekayaanku menembus Rp1 miliar. Rasanya tidak percaya, mengingat sepuluh tahun lalu aku menganggur dan minder di rumah orang tua. Gajiku Rp29,8 juta, stresku rendah, dan aku bahagia. Liburan ke Asia Tenggara tahun lalu menyenangkan, tapi biayanya Rp14 juta, jadi tahun ini cukup liburan domestik saja. Bitcoin anjlok 62%, dan aku lega tidak pernah ikut-ikutan membelinya. Kalau dipikir-pikir, tidak ada lowongan yang lebih baik daripada posisiku di DJP, jadi aku bertahan dan fokus menunggu promosi berikutnya. Karena umurku bertambah dan asetku makin besar, aku mulai ambil asuransi kesehatan swasta sebagai perlindungan. Ayah dan Ibu makin tua, jadi kirimanku kunaikkan ke Rp2,5 juta. Jaringanku sudah luas, tapi aku masih lajang. Aku tetap membuka hati dan tidak memaksakan diri. Alokasi investasi tidak kuubah karena sudah seimbang."
+  "journal": "My wealth broke through Rp1 billion. I can't believe it, considering ten years ago I was unemployed and feeling inferior at my parents' house. My salary is Rp29.8 million, my stress is low, and I'm happy. The vacation to Southeast Asia last year was lovely, but it cost Rp14 million, so this year a domestic vacation is enough. Bitcoin crashed 62%, and I'm relieved I never bought it. Come to think of it, there's no opening better than my position at the DJP (tax office), so I'm staying and focusing on waiting for the next promotion. As I get older and my assets grow, I've started taking private health insurance as protection. Dad and Mom are getting older, so I raised my remittance to Rp2.5 million. My network is wide, but I'm still single. I'm keeping my heart open and not forcing myself. I haven't changed the investment allocation because it's already balanced."
 }

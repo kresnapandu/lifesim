@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
-# cadangan versi lama run1 dan uji bot (bisa dibuat ulang)
+# backups of old run1 versions and bot test (can be regenerated)
 runs/run1_old/
 runs/run1_v2/
 runs/run1_v3/

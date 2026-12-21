@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 44,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 7,
-    "jaringan": 8,
-    "istirahat_keluarga": 29,
-    "lembur": 0
+  "time": {
+    "main_work": 44,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 7,
+    "networking": 8,
+    "rest_family": 29,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 20,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 20,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Rumah kami resmi lunas. Tidak ada utang sama sekali, dan kekayaan kami sudah Rp3 miliar walaupun IHSG turun 22%. Gajiku sebagai Senior Product Designer naik ke Rp65,8 juta. Pasar masih bergejolak dan perusahaan menahan rekrutmen, jadi aku tidak melamar ke mana pun. Posisiku sekarang adalah puncak yang dulu kukejar. Karena KPR sudah lunas, porsi pelunasan utang kupindahkan ke investasi. BI-Rate 7,5% membuat SBN sangat menarik, dan saham yang turun 22% kucicil lebih banyak untuk jangka panjang. Aku tidak mau panik menjual, karena pengalaman dulu mengajarkan saham selalu naik-turun tajam. Uang masuk kami jauh di atas pengeluaran, jadi aku sedikit melonggarkan diri: hiburan jadi nyaman dan aku mengambil asuransi swasta untuk melindungi keluarga. Anak-anak sudah tujuh dan lima tahun. Waktu bersama mereka kutambah dan freelance kukurangi; aku tidak perlu lagi mengejar uang tambahan."
+  "journal": "Our house is officially paid off. No debt at all, and our wealth is already Rp3 billion even though the IHSG (Jakarta Composite Index) fell 22%. My salary as Senior Product Designer rose to Rp65.8 million. The market is still volatile and companies are holding back on hiring, so I'm not applying anywhere. My current position is the peak I once chased. Since the mortgage (KPR) is paid off, I moved the debt prepayment share into investments. A BI rate of 7.5% makes government bonds (SBN) very attractive, and with stocks down 22% I'm buying more in installments for the long term. I don't want to panic and sell, because past experience taught me that stocks always swing sharply. Our income is far above spending, so I'm loosening up a bit: entertainment is comfortable and I took private insurance to protect the family. The kids are seven and five. I added time with them and cut freelance; I no longer need to chase extra money."
 }

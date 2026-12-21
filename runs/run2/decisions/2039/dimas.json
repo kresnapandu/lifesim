@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 12,
-    "bahasa_inggris": 5,
-    "sampingan": 5,
-    "jaringan": 3,
-    "istirahat_keluarga": 20,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 12,
+    "english": 5,
+    "side_work": 5,
+    "networking": 3,
+    "rest_family": 20,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "motor",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "motorcycle",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 30,
-      "sbn": 25,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 30,
+      "bonds": 25,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Lamaran Remote Engineer tahun lalu gagal telak: aku peringkat 59 dari 60 pelamar. Awalnya malu, tapi pelajarannya jelas. Skill dan bahasa Inggris saja tidak cukup kalau portofolioku masih nol. Perusahaan luar negeri ingin melihat bukti karya, bukan sekadar jabatan PNS. Jadi tahun ini aku tidak melamar ke mana pun. Sebagian kecil waktu belajar kualihkan ke proyek sampingan supaya pelan-pelan aku punya portofolio nyata, tanpa mengorbankan waktu dengan Dewi dan anak kami yang sekarang tiga tahun. Keuangan stabil: kekayaanku Rp625 juta. Tapi surplus tahun lalu tipis, hanya sekitar Rp10 juta, karena asuransi dan makan naik. Asuransi tetap kupertahankan, karena aku satu-satunya pencari nafkah dan ketenangan itu sepadan harganya. Kas menganggur kukurangi dan porsi SBN kutambah, karena dana daruratku sudah lebih dari cukup. Gaya hidup tetap hemat, KPR 5% tidak dipercepat, dan kiriman untuk orang tua tetap jalan. Hidupku tenang dan bahagia, dan itu yang terpenting."
+  "journal": "My Remote Engineer application last year failed completely: I ranked 59th out of 60 applicants. At first I was ashamed, but the lesson is clear. Skill and English alone aren't enough if my portfolio is still zero. Overseas companies want to see proof of work, not just a civil-servant (PNS) title. So this year I'm not applying anywhere. I diverted a small part of my study time to side projects so I slowly build a real portfolio, without sacrificing time with Dewi and our child, who is now three. Finances are stable: my wealth is Rp625 million. But last year's surplus was thin, only about Rp10 million, because insurance and food went up. I'm keeping the insurance, because I'm the sole breadwinner and that peace of mind is worth the price. I cut idle cash and added to the government bond (SBN) share, because my emergency fund is already more than enough. Lifestyle stays frugal, the 5% mortgage (KPR) isn't accelerated, and the remittance to my parents continues. My life is calm and happy, and that's what matters most."
 }

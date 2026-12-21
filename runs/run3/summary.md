@@ -1,273 +1,273 @@
-# Ringkasan LifeSim — seed 1045, sampai 2049
+# LifeSim summary — seed 1045, up to 2049
 
-## Ekonomi per tahun
-| Tahun | Rezim | Inflasi | BI-Rate | IHSG | Emas | BTC | Rumah |
+## Economy by year
+| Year | Regime | Inflation | BI rate | IHSG | Gold | BTC | Houses |
 |---|---|---|---|---|---|---|---|
-| 2027 | Tekanan finansial | 4.6% | 6.00% | +4% | +55% | +38% | +1% |
-| 2028 | Tekanan finansial | 6.8% | 8.50% | -36% | +5% | -70% | -1% |
+| 2027 | Financial stress | 4.6% | 6.00% | +4% | +55% | +38% | +1% |
+| 2028 | Financial stress | 6.8% | 8.50% | -36% | +5% | -70% | -1% |
 | 2029 | Normal | 7.1% | 9.00% | -5% | +15% | -29% | +3% |
-| 2030 | Resesi | 4.6% | 7.50% | -20% | +6% | -49% | +2% |
-| 2031 | Tekanan finansial | 5.5% | 8.50% | -8% | +40% | -41% | -2% |
-| 2032 | Tekanan finansial | 6.6% | 9.50% | -17% | +47% | +24% | +0% |
-| 2033 | Tekanan finansial | 5.8% | 9.75% | -12% | +5% | -18% | +2% |
+| 2030 | Recession | 4.6% | 7.50% | -20% | +6% | -49% | +2% |
+| 2031 | Financial stress | 5.5% | 8.50% | -8% | +40% | -41% | -2% |
+| 2032 | Financial stress | 6.6% | 9.50% | -17% | +47% | +24% | +0% |
+| 2033 | Financial stress | 5.8% | 9.75% | -12% | +5% | -18% | +2% |
 | 2034 | Normal | 4.4% | 8.25% | +32% | -32% | -6% | +8% |
 | 2035 | Normal | 4.8% | 7.75% | +46% | +6% | +6% | -2% |
 | 2036 | Normal | 4.2% | 7.25% | +56% | -3% | +107% | +6% |
 | 2037 | Normal | 1.8% | 5.75% | -6% | -24% | -64% | +5% |
-| 2038 | Tekanan finansial | 4.3% | 7.00% | +24% | +15% | +98% | -3% |
+| 2038 | Financial stress | 4.3% | 7.00% | +24% | +15% | +98% | -3% |
 | 2039 | Normal | 4.3% | 7.00% | +34% | -6% | +73% | -1% |
-| 2040 | Tekanan finansial | 4.1% | 7.50% | +8% | -5% | -62% | +0% |
+| 2040 | Financial stress | 4.1% | 7.50% | +8% | -5% | -62% | +0% |
 | 2041 | Normal | 3.7% | 6.75% | +41% | +7% | -57% | +5% |
 | 2042 | Normal | 0.5% | 5.00% | -28% | -5% | +200% | +7% |
 | 2043 | Normal | 1.0% | 4.25% | +40% | +6% | +28% | +6% |
 | 2044 | Normal | 1.7% | 4.25% | +57% | -7% | -33% | +3% |
-| 2045 | Tekanan finansial | 4.5% | 6.50% | -10% | +25% | +57% | -0% |
-| 2046 | Tekanan finansial | 4.3% | 7.50% | -22% | +2% | -79% | +1% |
-| 2047 | Resesi | 2.9% | 6.00% | -34% | -3% | -55% | -2% |
+| 2045 | Financial stress | 4.5% | 6.50% | -10% | +25% | +57% | -0% |
+| 2046 | Financial stress | 4.3% | 7.50% | -22% | +2% | -79% | +1% |
+| 2047 | Recession | 2.9% | 6.00% | -34% | -3% | -55% | -2% |
 | 2048 | Normal | 3.2% | 5.75% | +24% | -10% | -2% | +5% |
 
-## Hasil akhir (rupiah harga 2027)
-| Nama | Jurusan | Kekayaan riil | Pekerjaan terakhir | Keluarga | Bahagia | Sehat | Thn menganggur | Biaya kuliah dari ortu |
+## Final results (2027 rupiah)
+| Name | Major | Real net worth | Last job | Family | Happiness | Health | Yrs unemployed | Tuition paid by parents |
 |---|---|---|---|---|---|---|---|---|
-| Gita | Desain Komunikasi Visual | Rp1,530 jt | Senior Product Designer — UI/UX designer produk digital (Jakarta) | menikah, 2 anak | 88 | 100 | 0 | Rp55 jt |
-| Andi | Teknik Informatika | Rp1,346 jt | Ahli Pertama (IIIa) — PNS pranata komputer (Jakarta) | lajang, 2 anak | 84 | 100 | 2 | Rp55 jt |
-| Dimas | Teknik Sipil | Rp1,082 jt | Ahli Madya — PNS Kementerian PU (Daerah/kabupaten) | menikah, 2 anak | 88 | 94 | 0 | Rp55 jt |
-| Fajar | Manajemen Bisnis | Rp959 jt | Ahli Madya — PNS administrasi/analis (umum) (Kota menengah) | menikah, 2 anak | 90 | 100 | 1 | Rp41 jt |
-| Eka | Hukum | Rp892 jt | Jaksa Madya — Jaksa (PNS) (Jakarta) | menikah, 2 anak | 89 | 100 | 1 | Rp41 jt |
-| Citra | Akuntansi | Rp843 jt | Ahli Madya — PNS DJP/BPK (Jakarta) | menikah, 1 anak | 90 | 100 | 1 | Rp41 jt |
-| Bunga | Kedokteran | Rp806 jt | Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah) | menikah, 2 anak | 89 | 100 | 0 | Rp201 jt |
-| Hadi | Pendidikan (Guru) | Rp563 jt | Guru Ahli Madya — Guru PNS (Jakarta) | menikah, 2 anak | 85 | 100 | 0 | Rp27 jt |
+| Gita | Visual Communication Design | Rp1,530 mn | Senior Product Designer — UI/UX designer for digital products (Jakarta) | married, 2 children | 88 | 100 | 0 | Rp55 mn |
+| Andi | Computer Science | Rp1,346 mn | First Expert (IIIa) — Civil servant (PNS), computer specialist (Jakarta) | single, 2 children | 84 | 100 | 2 | Rp55 mn |
+| Dimas | Civil Engineering | Rp1,082 mn | Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town) | married, 2 children | 88 | 94 | 0 | Rp55 mn |
+| Fajar | Business Management | Rp959 mn | Mid Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city) | married, 2 children | 90 | 100 | 1 | Rp41 mn |
+| Eka | Law | Rp892 mn | Mid Prosecutor — Prosecutor (civil servant) (Jakarta) | married, 2 children | 89 | 100 | 1 | Rp41 mn |
+| Citra | Accounting | Rp843 mn | Mid Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta) | married, 1 child | 90 | 100 | 1 | Rp41 mn |
+| Bunga | Medicine | Rp806 mn | Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city) | married, 2 children | 89 | 100 | 0 | Rp201 mn |
+| Hadi | Education (Teacher) | Rp563 mn | Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta) | married, 2 children | 85 | 100 | 0 | Rp27 mn |
 
-## Andi — Teknik Informatika
-- **2027 (umur 18)** Rp15 jt riil — Mahasiswa Teknik Informatika tahun ke-2
-- **2028 (umur 19)** Rp20 jt riil — Mahasiswa Teknik Informatika tahun ke-3
-- **2029 (umur 20)** Rp27 jt riil — Mahasiswa Teknik Informatika tahun ke-4
-- **2030 (umur 21)** Rp44 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.15. Untuk sementara pulang ke rumah orang tua.
-- **2031 (umur 22)** Rp69 jt riil — Menganggur / mencari kerja
-- **2032 (umur 23)** Rp88 jt riil — Menganggur / mencari kerja
-- **2033 (umur 24)** Rp190 jt riil — Sales/Marketing Executive — Sales/marketing korporasi (Jakarta): DITERIMA KERJA (awal tahun): Sales/Marketing Executive di Sales/marketing korporasi, Jakarta, gaji Rp12,6 jt/bln.
-- **2034 (umur 25)** Rp270 jt riil — Junior Engineer — Software engineer korporat/bank (Jakarta): MENIKAH dengan Sari (resepsi sederhana, total Rp69,3 jt, bagianmu Rp34,6 jt). · DITERIMA KERJA (awal tahun): Junior Engineer di Software engineer korporat/bank, Jakarta, gaji Rp16,7 jt/bln.
-- **2035 (umur 26)** Rp327 jt riil — Junior Engineer — Software engineer korporat/bank (Jakarta): Membeli rumah tapak kecil (LB ≤60 m²) (baru, pinggiran) di Jakarta seharga Rp682,0 jt (DP 30%, cicilan Rp4,8 jt/bln, KPR syariah). · Anak ke-1 lahir (bulan ke-8); biaya persalinan Rp7,8 jt.
-- **2036 (umur 27)** Rp427 jt riil — Junior Engineer — Software engineer korporat/bank (Jakarta)
-- **2037 (umur 28)** Rp504 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta): NAIK JABATAN menjadi Mid Engineer.
-- **2038 (umur 29)** Rp606 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta): Anak ke-2 lahir (bulan ke-11); biaya persalinan Rp0,9 jt.
-- **2039 (umur 30)** Rp697 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta)
-- **2040 (umur 31)** Rp760 jt riil — Mid Engineer — Software engineer korporat/bank (Jakarta)
-- **2041 (umur 32)** Rp1,041 jt riil — Mid Engineer — Software engineer startup/unicorn (Jakarta): DITERIMA KERJA (awal tahun): Mid Engineer di Software engineer startup/unicorn, Jakarta, gaji Rp48,3 jt/bln.
-- **2042 (umur 33)** Rp1,042 jt riil — Mid Engineer — Software engineer startup/unicorn (Jakarta)
-- **2043 (umur 34)** Rp1,293 jt riil — Mid Engineer — Software engineer startup/unicorn (Jakarta): DITERIMA KERJA (awal tahun): Mid Engineer di Software engineer startup/unicorn, Jakarta, gaji Rp65,6 jt/bln.
-- **2044 (umur 35)** Rp1,678 jt riil — Mid Engineer — Software engineer startup/unicorn (Jakarta)
-- **2045 (umur 36)** Rp991 jt riil — Mid Engineer — Software engineer startup/unicorn (Jakarta): BERCERAI (bulan ke-9); harta bersama dibagi dua. Anak tetap ditanggung.
-- **2046 (umur 37)** Rp1,109 jt riil — Mid Engineer — Software engineer startup/unicorn (Jakarta)
-- **2047 (umur 38)** Rp1,259 jt riil — Senior Engineer — Software engineer korporat/bank (Jakarta): DITERIMA KERJA (awal tahun): Senior Engineer di Software engineer korporat/bank, Jakarta, gaji Rp99,9 jt/bln.
-- **2048 (umur 39)** Rp1,346 jt riil — Ahli Pertama (IIIa) — PNS pranata komputer (Jakarta): DITERIMA KERJA (awal tahun): Remote Engineer di Engineer remote untuk perusahaan luar negeri, Jakarta, gaji Rp192,0 jt/bln. · Berhenti dari pekerjaan (PHK). · KENA PHK (bulan ke-3) dari Engineer remote untuk perusahaan luar negeri; pesangon Rp0,0 jt. · DITERIMA KERJA (bulan ke-5): Ahli Pertama (IIIa) di PNS pranata komputer, Jakarta, gaji Rp27,7 jt/bln.
+## Andi — Computer Science
+- **2027 (age 18)** Rp15 mn real — Computer Science student, year 2
+- **2028 (age 19)** Rp20 mn real — Computer Science student, year 3
+- **2029 (age 20)** Rp27 mn real — Computer Science student, year 4
+- **2030 (age 21)** Rp44 mn real — Unemployed / job hunting: GRADUATED with a bachelor's degree, GPA 3.15. Moving back to your parents' home for now.
+- **2031 (age 22)** Rp69 mn real — Unemployed / job hunting
+- **2032 (age 23)** Rp88 mn real — Unemployed / job hunting
+- **2033 (age 24)** Rp190 mn real — Sales/Marketing Executive — Corporate sales/marketing (Jakarta): HIRED (start of year): Sales/Marketing Executive at Corporate sales/marketing, Jakarta, salary Rp12.6 mn/month.
+- **2034 (age 25)** Rp270 mn real — Junior Engineer — Software engineer at a corporation/bank (Jakarta): MARRIED Sari (simple reception, total Rp69.3 mn, your share Rp34.6 mn). · HIRED (start of year): Junior Engineer at Software engineer at a corporation/bank, Jakarta, salary Rp16.7 mn/month.
+- **2035 (age 26)** Rp327 mn real — Junior Engineer — Software engineer at a corporation/bank (Jakarta): Bought a small landed house (floor area ≤60 m²) (new, suburb) in Jakarta for Rp682.0 mn (down payment 30%, installment Rp4.8 mn/month, sharia mortgage). · Child #1 born (month 8); delivery cost Rp7.8 mn.
+- **2036 (age 27)** Rp427 mn real — Junior Engineer — Software engineer at a corporation/bank (Jakarta)
+- **2037 (age 28)** Rp504 mn real — Mid Engineer — Software engineer at a corporation/bank (Jakarta): PROMOTED to Mid Engineer.
+- **2038 (age 29)** Rp606 mn real — Mid Engineer — Software engineer at a corporation/bank (Jakarta): Child #2 born (month 11); delivery cost Rp0.9 mn.
+- **2039 (age 30)** Rp697 mn real — Mid Engineer — Software engineer at a corporation/bank (Jakarta)
+- **2040 (age 31)** Rp760 mn real — Mid Engineer — Software engineer at a corporation/bank (Jakarta)
+- **2041 (age 32)** Rp1,041 mn real — Mid Engineer — Software engineer at a startup/unicorn (Jakarta): HIRED (start of year): Mid Engineer at Software engineer at a startup/unicorn, Jakarta, salary Rp48.3 mn/month.
+- **2042 (age 33)** Rp1,042 mn real — Mid Engineer — Software engineer at a startup/unicorn (Jakarta)
+- **2043 (age 34)** Rp1,293 mn real — Mid Engineer — Software engineer at a startup/unicorn (Jakarta): HIRED (start of year): Mid Engineer at Software engineer at a startup/unicorn, Jakarta, salary Rp65.6 mn/month.
+- **2044 (age 35)** Rp1,678 mn real — Mid Engineer — Software engineer at a startup/unicorn (Jakarta)
+- **2045 (age 36)** Rp991 mn real — Mid Engineer — Software engineer at a startup/unicorn (Jakarta): DIVORCED (month 9); joint assets split in half. Children remain your responsibility.
+- **2046 (age 37)** Rp1,109 mn real — Mid Engineer — Software engineer at a startup/unicorn (Jakarta)
+- **2047 (age 38)** Rp1,259 mn real — Senior Engineer — Software engineer at a corporation/bank (Jakarta): HIRED (start of year): Senior Engineer at Software engineer at a corporation/bank, Jakarta, salary Rp99.9 mn/month.
+- **2048 (age 39)** Rp1,346 mn real — First Expert (IIIa) — Civil servant (PNS), computer specialist (Jakarta): HIRED (start of year): Remote Engineer at Remote engineer for a foreign company, Jakarta, salary Rp192.0 mn/month. · LAID OFF (month 3) from Remote engineer for a foreign company; severance Rp0.0 mn. · HIRED (month 5): First Expert (IIIa) at Civil servant (PNS), computer specialist, Jakarta, salary Rp27.7 mn/month.
 
-Kutipan jurnal:
-> (2046) Tahun ini hidupku retak. Aku dan Sari bercerai di bulan kesembilan, dan harta yang kami bangun bersama dibagi dua. Kekayaanku turun ke Rp2,17 miliar, tapi yang paling sakit bukan uangnya. Rumah yang dulu ramai kini terasa sepi, dan aku terus memikirkan anak-anak, yang sulung sebelas tahun dan adiknya delapan. Kebahagiaanku turun ke 80, stres naik. Aku tidak mau mengambil keputusan besar sambil ter
-> (2047) Setahun setelah perceraian, hidupku mulai stabil lagi. Stresku turun ke 25, kebahagiaanku naik ke 83, dan anak-anak baik-baik saja. Yang sulung sudah dua belas tahun dan adiknya sembilan. Gajiku naik ke Rp82,8 juta dan kekayaanku pulih ke Rp2,5 miliar walau IHSG jatuh 22%. Lamaran senior startup kemarin cuma peringkat 7. Tahun ini aku melamar senior engineer bank Jakarta, tempat aku pernah peringk
-> (2048) Akhirnya aku jadi Senior Engineer di bank Jakarta, peringkat satu dari lima belas, dengan gaji Rp101 juta. Setelah bertahun-tahun mengejar posisi ini, rasanya tenang, bukan euforia. Kekayaanku hampir Rp3 miliar walau resesi datang lagi, IHSG jatuh 34%, dan PHK di mana-mana. Pelajaran dari 2031 masih menempel: di masa resesi, pekerjaan yang stabil itu emas. Jadi aku tidak akan resign. Aku hanya men
+Journal excerpts:
+> (2046) This year my life cracked. Sari and I divorced in the ninth month, and the assets we built together were split in half. My wealth dropped to Rp2.17 billion, but the most painful part isn't the money. The once-lively house now feels empty, and I keep thinking about the children, the eldest eleven and the younger eight. My happiness fell to 80 and stress rose. I don't want to make big decisions whil
+> (2047) A year after the divorce, my life is stabilizing again. My stress fell to 25, my happiness rose to 83, and the kids are fine. The elder is twelve and the younger nine. My salary rose to Rp82.8 million and my wealth recovered to Rp2.5 billion even though the IHSG (Jakarta Composite Index) fell 22%. Last time's senior startup application only ranked 7th. This year I'm applying for senior engineer at
+> (2048) Finally I became a Senior Engineer at a Jakarta bank, ranked first out of fifteen, with a salary of Rp101 million. After years of chasing this position, it feels calm, not euphoric. My wealth is almost Rp3 billion even though recession has come again, the IHSG (Jakarta Composite Index) fell 34%, and there are layoffs everywhere. The lesson from 2031 still sticks: in a recession, a stable job is go
 
-## Bunga — Kedokteran
-- **2027 (umur 18)** Rp10 jt riil — Mahasiswa Kedokteran tahun ke-2
-- **2028 (umur 19)** Rp15 jt riil — Mahasiswa Kedokteran tahun ke-3
-- **2029 (umur 20)** Rp21 jt riil — Mahasiswa Kedokteran tahun ke-4
-- **2030 (umur 21)** Rp26 jt riil — Dokter muda (koas)
-- **2031 (umur 22)** Rp26 jt riil — Dokter muda (koas)
-- **2032 (umur 23)** Rp27 jt riil — Dokter internsip
-- **2033 (umur 24)** Rp19 jt riil — Menganggur / mencari kerja: Internsip selesai: resmi menjadi dokter (STR). Bisa melamar kerja/praktik/PPDS.
-- **2034 (umur 25)** Rp145 jt riil — Dokter Umum — Dokter umum klinik/RS swasta (Kota menengah): DITERIMA KERJA (awal tahun): Dokter Umum di Dokter umum klinik/RS swasta, Kota menengah, gaji Rp13,4 jt/bln.
-- **2035 (umur 26)** Rp173 jt riil — Dokter Umum — Dokter umum klinik/RS swasta (Kota menengah): MENIKAH dengan Yoga (resepsi sederhana, total Rp72,3 jt, bagianmu Rp36,2 jt).
-- **2036 (umur 27)** Rp262 jt riil — Dokter Ahli Pertama — Dokter umum PNS/PPPK puskesmas (Kota menengah): Membeli rumah subsidi FLPP (baru, pinggiran) di Kota menengah seharga Rp185,1 jt (DP 1%, cicilan Rp1,2 jt/bln). · DITERIMA KERJA (awal tahun): Dokter Ahli Pertama di Dokter umum PNS/PPPK puskesmas, Kota menengah, gaji Rp17,5 jt/bln.
-- **2037 (umur 28)** Rp304 jt riil — Dokter Ahli Pertama — Dokter umum PNS/PPPK puskesmas (Kota menengah): Anak ke-1 lahir (bulan ke-5); biaya persalinan Rp12,0 jt.
-- **2038 (umur 29)** Rp362 jt riil — Dokter Ahli Pertama — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2039 (umur 30)** Rp394 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah): Anak ke-2 lahir (bulan ke-1); biaya persalinan Rp0,4 jt. · NAIK JABATAN menjadi Dokter Ahli Muda.
-- **2040 (umur 31)** Rp417 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2041 (umur 32)** Rp477 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2042 (umur 33)** Rp488 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah): Membeli rumah tapak kecil (LB ≤60 m²) (baru, pusat) di Kota menengah seharga Rp705,9 jt (DP 60%, cicilan Rp2,9 jt/bln, KPR syariah).
-- **2043 (umur 34)** Rp574 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2044 (umur 35)** Rp679 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2045 (umur 36)** Rp702 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2046 (umur 37)** Rp713 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2047 (umur 38)** Rp719 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
-- **2048 (umur 39)** Rp806 jt riil — Dokter Ahli Muda — Dokter umum PNS/PPPK puskesmas (Kota menengah)
+## Bunga — Medicine
+- **2027 (age 18)** Rp10 mn real — Medicine student, year 2
+- **2028 (age 19)** Rp15 mn real — Medicine student, year 3
+- **2029 (age 20)** Rp21 mn real — Medicine student, year 4
+- **2030 (age 21)** Rp26 mn real — Junior doctor (clinical rotation, koas)
+- **2031 (age 22)** Rp26 mn real — Junior doctor (clinical rotation, koas)
+- **2032 (age 23)** Rp27 mn real — Intern doctor
+- **2033 (age 24)** Rp19 mn real — Unemployed / job hunting: Internship finished: officially a doctor (STR registration). You can apply for jobs/practice/PPDS.
+- **2034 (age 25)** Rp145 mn real — General Practitioner — General practitioner at a private clinic/hospital (Mid-sized city): HIRED (start of year): General Practitioner at General practitioner at a private clinic/hospital, Mid-sized city, salary Rp13.4 mn/month.
+- **2035 (age 26)** Rp173 mn real — General Practitioner — General practitioner at a private clinic/hospital (Mid-sized city): MARRIED Yoga (simple reception, total Rp72.3 mn, your share Rp36.2 mn).
+- **2036 (age 27)** Rp262 mn real — First Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city): Bought a subsidized FLPP house (new, suburb) in Mid-sized city for Rp185.1 mn (down payment 1%, installment Rp1.2 mn/month). · HIRED (start of year): First Expert Doctor at Civil-servant (PNS/PPPK) GP at a community health centre, Mid-sized city, salary Rp17.5 mn/month.
+- **2037 (age 28)** Rp304 mn real — First Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city): Child #1 born (month 5); delivery cost Rp12.0 mn.
+- **2038 (age 29)** Rp362 mn real — First Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2039 (age 30)** Rp394 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city): Child #2 born (month 1); delivery cost Rp0.4 mn. · PROMOTED to Junior Expert Doctor.
+- **2040 (age 31)** Rp417 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2041 (age 32)** Rp477 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2042 (age 33)** Rp488 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city): Bought a small landed house (floor area ≤60 m²) (new, center) in Mid-sized city for Rp705.9 mn (down payment 60%, installment Rp2.9 mn/month, sharia mortgage).
+- **2043 (age 34)** Rp574 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2044 (age 35)** Rp679 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2045 (age 36)** Rp702 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2046 (age 37)** Rp713 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2047 (age 38)** Rp719 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
+- **2048 (age 39)** Rp806 mn real — Junior Expert Doctor — Civil-servant (PNS/PPPK) GP at a community health centre (Mid-sized city)
 
-Kutipan jurnal:
-> (2046) Umurku 37. Keputusan tahun lalu untuk mengambil untung saham ternyata tepat: IHSG turun 10%, sementara uang hasil penjualan itu sudah memangkas sisa KPR dari Rp218 juta menjadi Rp132,5 juta. Kekayaan kami sekarang Rp1,54 miliar, gajiku Rp35 juta, Yoga Rp14,3 juta, dan anak-anak sehat di SD negeri. Stres 10, kebahagiaan 89. Berita soal efisiensi perusahaan dan rupiah yang terus melemah kembali memb
-> (2047) Umurku 38. Sisa KPR kami tinggal Rp17,8 juta, dari Rp218 juta dua tahun lalu. Rasanya luar biasa: rumah di pusat kota ini hampir sepenuhnya milik kami. Menjual separuh emas tahun lalu juga tepat, karena sesudahnya emas hanya naik 2%, sementara IHSG anjlok 22%. Gajiku Rp36,6 juta, Yoga Rp15,1 juta, kekayaan kami Rp1,63 miliar, dan anak-anak sudah 10 dan 8 tahun. Stres 10, kebahagiaan 89. Karena uta
-> (2048) Umurku 39. Rumah di pusat kota ini akhirnya lunas, tanpa utang sepeser pun, dan itu rasa aman yang dulu hanya bisa kubayangkan saat masih tinggal di kos murah. Tapi tahun lalu dunia kembali goyah: resesi, PHK besar di mana-mana, dan IHSG anjlok 34%, menggerus sahamku. Kekayaan kami tetap naik sedikit ke Rp1,69 miliar karena gajiku Rp37,8 juta dan Yoga Rp15,6 juta terus menabung. Aku sudah berkali-
+Journal excerpts:
+> (2046) I'm 37. Last year's decision to take profits on stocks turned out right: the IHSG (Jakarta Composite Index) fell 10%, while the money from that sale has already cut the remaining mortgage (KPR) from Rp218 million to Rp132.5 million. Our wealth is now Rp1.54 billion, my salary is Rp35 million, Yoga's is Rp14.3 million, and the kids are healthy in public elementary school. Stress 10, happiness 89. N
+> (2047) I'm 38. Our remaining mortgage (KPR) is only Rp17.8 million, down from Rp218 million two years ago. It feels extraordinary: this house in the city center is almost entirely ours. Selling half the gold last year was also right, because afterward gold rose only 2%, while the IHSG (Jakarta Composite Index) plunged 22%. My salary is Rp36.6 million, Yoga's is Rp15.1 million, our wealth is Rp1.63 billio
+> (2048) I'm 39. This house in the city center is finally paid off, without a rupiah of debt, and that's a sense of security I could only imagine when I lived in a cheap boarding room (kos). But last year the world wobbled again: recession, big layoffs everywhere, and the IHSG (Jakarta Composite Index) plunged 34%, eroding my stocks. Our wealth still rose slightly to Rp1.69 billion because my salary of Rp3
 
-## Citra — Akuntansi
-- **2027 (umur 18)** Rp15 jt riil — Mahasiswa Akuntansi tahun ke-2
-- **2028 (umur 19)** Rp18 jt riil — Mahasiswa Akuntansi tahun ke-3
-- **2029 (umur 20)** Rp20 jt riil — Mahasiswa Akuntansi tahun ke-4
-- **2030 (umur 21)** Rp25 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.03. Untuk sementara pulang ke rumah orang tua.
-- **2031 (umur 22)** Rp35 jt riil — Menganggur / mencari kerja
-- **2032 (umur 23)** Rp82 jt riil — Staff Accountant — Akuntan/finance perusahaan swasta (Kota menengah): DITERIMA KERJA (bulan ke-5): Staff Accountant di Akuntan/finance perusahaan swasta, Kota menengah, gaji Rp6,8 jt/bln.
-- **2033 (umur 24)** Rp117 jt riil — Staff Accountant — Akuntan/finance perusahaan swasta (Kota menengah)
-- **2034 (umur 25)** Rp151 jt riil — Staff Accountant — Akuntan/finance perusahaan swasta (Kota menengah)
-- **2035 (umur 26)** Rp198 jt riil — Associate — Auditor KAP Big 4 (Kota menengah): Mendaftar ujian sertifikasi CPA. · DITERIMA KERJA (awal tahun): Associate di Auditor KAP Big 4, Kota menengah, gaji Rp11,1 jt/bln. · LULUS sertifikasi CPA.
-- **2036 (umur 27)** Rp285 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta): DITERIMA KERJA (awal tahun): Pemeriksa Ahli Pertama di PNS DJP/BPK, Jakarta, gaji Rp19,8 jt/bln.
-- **2037 (umur 28)** Rp334 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta): Membeli rumah subsidi FLPP (baru, pinggiran) di Jakarta seharga Rp218,7 jt (DP 1%, cicilan Rp1,4 jt/bln).
-- **2038 (umur 29)** Rp387 jt riil — Pemeriksa Ahli Pertama — PNS DJP/BPK (Jakarta)
-- **2039 (umur 30)** Rp454 jt riil — Ahli Muda — PNS DJP/BPK (Jakarta): NAIK JABATAN menjadi Ahli Muda.
-- **2040 (umur 31)** Rp518 jt riil — Ahli Muda — PNS DJP/BPK (Jakarta)
-- **2041 (umur 32)** Rp640 jt riil — Ahli Muda — PNS DJP/BPK (Jakarta)
-- **2042 (umur 33)** Rp661 jt riil — Ahli Muda — PNS DJP/BPK (Jakarta)
-- **2043 (umur 34)** Rp732 jt riil — Ahli Madya — PNS DJP/BPK (Jakarta): NAIK JABATAN menjadi Ahli Madya.
-- **2044 (umur 35)** Rp797 jt riil — Ahli Madya — PNS DJP/BPK (Jakarta): MENIKAH dengan Yoga (resepsi sederhana, total Rp95,9 jt, bagianmu Rp47,9 jt). · Anak ke-1 lahir (bulan ke-5); biaya persalinan Rp12,9 jt.
-- **2045 (umur 36)** Rp805 jt riil — Ahli Madya — PNS DJP/BPK (Jakarta)
-- **2046 (umur 37)** Rp785 jt riil — Ahli Madya — PNS DJP/BPK (Jakarta)
-- **2047 (umur 38)** Rp770 jt riil — Ahli Madya — PNS DJP/BPK (Jakarta)
-- **2048 (umur 39)** Rp843 jt riil — Ahli Madya — PNS DJP/BPK (Jakarta)
+## Citra — Accounting
+- **2027 (age 18)** Rp15 mn real — Accounting student, year 2
+- **2028 (age 19)** Rp18 mn real — Accounting student, year 3
+- **2029 (age 20)** Rp20 mn real — Accounting student, year 4
+- **2030 (age 21)** Rp25 mn real — Unemployed / job hunting: GRADUATED with a bachelor's degree, GPA 3.03. Moving back to your parents' home for now.
+- **2031 (age 22)** Rp35 mn real — Unemployed / job hunting
+- **2032 (age 23)** Rp82 mn real — Staff Accountant — Accountant/finance at a private company (Mid-sized city): HIRED (month 5): Staff Accountant at Accountant/finance at a private company, Mid-sized city, salary Rp6.8 mn/month.
+- **2033 (age 24)** Rp117 mn real — Staff Accountant — Accountant/finance at a private company (Mid-sized city)
+- **2034 (age 25)** Rp151 mn real — Staff Accountant — Accountant/finance at a private company (Mid-sized city)
+- **2035 (age 26)** Rp198 mn real — Associate — Big 4 audit firm (KAP) auditor (Mid-sized city): Registered for the CPA certification exam. · HIRED (start of year): Associate at Big 4 audit firm (KAP) auditor, Mid-sized city, salary Rp11.1 mn/month. · PASSED the CPA certification.
+- **2036 (age 27)** Rp285 mn real — First Expert Auditor — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta): HIRED (start of year): First Expert Auditor at Civil servant (PNS) at the tax office/audit board (DJP/BPK), Jakarta, salary Rp19.8 mn/month.
+- **2037 (age 28)** Rp334 mn real — First Expert Auditor — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta): Bought a subsidized FLPP house (new, suburb) in Jakarta for Rp218.7 mn (down payment 1%, installment Rp1.4 mn/month).
+- **2038 (age 29)** Rp387 mn real — First Expert Auditor — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
+- **2039 (age 30)** Rp454 mn real — Junior Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta): PROMOTED to Junior Expert.
+- **2040 (age 31)** Rp518 mn real — Junior Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
+- **2041 (age 32)** Rp640 mn real — Junior Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
+- **2042 (age 33)** Rp661 mn real — Junior Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
+- **2043 (age 34)** Rp732 mn real — Mid Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta): PROMOTED to Mid Expert.
+- **2044 (age 35)** Rp797 mn real — Mid Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta): MARRIED Yoga (simple reception, total Rp95.9 mn, your share Rp47.9 mn). · Child #1 born (month 5); delivery cost Rp12.9 mn.
+- **2045 (age 36)** Rp805 mn real — Mid Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
+- **2046 (age 37)** Rp785 mn real — Mid Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
+- **2047 (age 38)** Rp770 mn real — Mid Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
+- **2048 (age 39)** Rp843 mn real — Mid Expert — Civil servant (PNS) at the tax office/audit board (DJP/BPK) (Jakarta)
 
-Kutipan jurnal:
-> (2046) Tahun ini tenang dan hangat. Anak kami sudah dua tahun dan mulai lincah. Yoga tetap bekerja, gajiku naik ke Rp47,9 juta, stresku hampir nol, dan aku bahagia. Kekayaan kami sekarang Rp1,76 miliar. Untung tahun lalu aku menjual seperempat saham sebelum IHSG turun 10%. Emas naik 25%, tapi aku tidak mau mengejarnya. Kami belum dikaruniai anak kedua. Umurku 37 dan waktunya makin sempit, jadi kami masih
-> (2047) Anak kami sudah tiga tahun dan makin pintar bicara. Rumah kecil kami ramai oleh tawanya. Gajiku naik ke Rp50 juta, Yoga tetap bekerja, stresku hampir nol, dan aku bahagia. IHSG turun 22% dan Bitcoin anjlok 79%. Aku lega dulu menjual sebagian saham dan tidak pernah menyentuh Bitcoin, jadi kekayaan kami tetap naik sedikit menjadi Rp1,79 miliar. Sekarang harga saham sudah jauh lebih murah, jadi porsi
-> (2048) Resesi lagi. PDB turun 4,2%, IHSG anjlok 34%, dan PHK besar terjadi di mana-mana. Sahamku menyusut, tapi kekayaan kami masih naik tipis menjadi Rp1,81 miliar karena dulu aku rajin menjual saat harga tinggi. Aku bersyukur sekali menjadi PNS di DJP. Gajiku sekarang Rp51,8 juta dan pekerjaanku aman di tengah badai ini. Jadi aku tidak melamar ke mana-mana, apalagi swasta sedang memangkas pegawai. Anak
+Journal excerpts:
+> (2046) This year is calm and warm. Our child is two and getting lively. Yoga is still working, my salary rose to Rp47.9 million, my stress is almost zero, and I'm happy. Our wealth is now Rp1.76 billion. Luckily last year I sold a quarter of the stocks before the IHSG (Jakarta Composite Index) fell 10%. Gold rose 25%, but I don't want to chase it. We haven't been blessed with a second child. I'm 37 and t
+> (2047) Our child is three and getting better at talking. Our little house is lively with the laughter. My salary rose to Rp50 million, Yoga is still working, my stress is almost zero, and I'm happy. The IHSG (Jakarta Composite Index) fell 22% and Bitcoin crashed 79%. I'm relieved I sold some stocks earlier and never touched Bitcoin, so our wealth still rose slightly to Rp1.79 billion. Stock prices are no
+> (2048) Recession again. GDP fell 4.2%, the IHSG (Jakarta Composite Index) plunged 34%, and big layoffs (PHK) are happening everywhere. My stocks shrank, but our wealth still rose slightly to Rp1.81 billion because I was diligent about selling when prices were high. I'm so grateful to be a civil servant (PNS) at the DJP. My salary is now Rp51.8 million and my job is safe in the middle of this storm. So I'
 
-## Dimas — Teknik Sipil
-- **2027 (umur 18)** Rp10 jt riil — Mahasiswa Teknik Sipil tahun ke-2
-- **2028 (umur 19)** Rp16 jt riil — Mahasiswa Teknik Sipil tahun ke-3
-- **2029 (umur 20)** Rp27 jt riil — Mahasiswa Teknik Sipil tahun ke-4
-- **2030 (umur 21)** Rp35 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.23. Untuk sementara pulang ke rumah orang tua.
-- **2031 (umur 22)** Rp68 jt riil — Engineer Konsultan — Konsultan perencana/pengawas (Daerah/kabupaten): DITERIMA KERJA (awal tahun): Engineer Konsultan di Konsultan perencana/pengawas, Daerah/kabupaten, gaji Rp4,7 jt/bln.
-- **2032 (umur 23)** Rp165 jt riil — Teknik Jalan & Jembatan Ahli Pertama — PNS Kementerian PU (Daerah/kabupaten): DITERIMA KERJA (awal tahun): Teknik Jalan & Jembatan Ahli Pertama di PNS Kementerian PU, Daerah/kabupaten, gaji Rp14,3 jt/bln.
-- **2033 (umur 24)** Rp241 jt riil — Teknik Jalan & Jembatan Ahli Pertama — PNS Kementerian PU (Daerah/kabupaten): Membeli rumah subsidi FLPP (baru, pinggiran) di Daerah/kabupaten seharga Rp171,1 jt (DP 1%, cicilan Rp1,1 jt/bln).
-- **2034 (umur 25)** Rp296 jt riil — Teknik Jalan & Jembatan Ahli Pertama — PNS Kementerian PU (Daerah/kabupaten)
-- **2035 (umur 26)** Rp375 jt riil — Ahli Muda — PNS Kementerian PU (Daerah/kabupaten): NAIK JABATAN menjadi Ahli Muda.
-- **2036 (umur 27)** Rp500 jt riil — Ahli Muda — PNS Kementerian PU (Daerah/kabupaten)
-- **2037 (umur 28)** Rp561 jt riil — Ahli Muda — PNS Kementerian PU (Daerah/kabupaten): MENIKAH dengan Rani (resepsi sederhana, total Rp79,0 jt, bagianmu Rp39,5 jt).
-- **2038 (umur 29)** Rp650 jt riil — Ahli Muda — PNS Kementerian PU (Daerah/kabupaten): Anak ke-1 lahir (bulan ke-2); biaya persalinan Rp3,4 jt.
-- **2039 (umur 30)** Rp739 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten): NAIK JABATAN menjadi Ahli Madya.
-- **2040 (umur 31)** Rp775 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten): Anak ke-2 lahir (bulan ke-1); biaya persalinan Rp2,7 jt.
-- **2041 (umur 32)** Rp893 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten)
-- **2042 (umur 33)** Rp857 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten)
-- **2043 (umur 34)** Rp1,006 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten): Membeli rumah tapak kecil (LB ≤60 m²) (baru, pusat) di Daerah/kabupaten seharga Rp436,6 jt (DP 100%, cicilan Rp0,0 jt/bln). · Sakit berat (bulan ke-10); biaya total Rp239,1 jt, ditanggung sendiri Rp10,8 jt (sisanya BPJS).
-- **2044 (umur 35)** Rp1,224 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten)
-- **2045 (umur 36)** Rp1,208 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten)
-- **2046 (umur 37)** Rp1,128 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten)
-- **2047 (umur 38)** Rp1,076 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten)
-- **2048 (umur 39)** Rp1,082 jt riil — Ahli Madya — PNS Kementerian PU (Daerah/kabupaten)
+## Dimas — Civil Engineering
+- **2027 (age 18)** Rp10 mn real — Civil Engineering student, year 2
+- **2028 (age 19)** Rp16 mn real — Civil Engineering student, year 3
+- **2029 (age 20)** Rp27 mn real — Civil Engineering student, year 4
+- **2030 (age 21)** Rp35 mn real — Unemployed / job hunting: GRADUATED with a bachelor's degree, GPA 3.23. Moving back to your parents' home for now.
+- **2031 (age 22)** Rp68 mn real — Consulting Engineer — Design/supervision consultant (Regional town): HIRED (start of year): Consulting Engineer at Design/supervision consultant, Regional town, salary Rp4.7 mn/month.
+- **2032 (age 23)** Rp165 mn real — First Expert Roads & Bridges Engineer — Civil servant (PNS) at the Ministry of Public Works (Regional town): HIRED (start of year): First Expert Roads & Bridges Engineer at Civil servant (PNS) at the Ministry of Public Works, Regional town, salary Rp14.3 mn/month.
+- **2033 (age 24)** Rp241 mn real — First Expert Roads & Bridges Engineer — Civil servant (PNS) at the Ministry of Public Works (Regional town): Bought a subsidized FLPP house (new, suburb) in Regional town for Rp171.1 mn (down payment 1%, installment Rp1.1 mn/month).
+- **2034 (age 25)** Rp296 mn real — First Expert Roads & Bridges Engineer — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2035 (age 26)** Rp375 mn real — Junior Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town): PROMOTED to Junior Expert.
+- **2036 (age 27)** Rp500 mn real — Junior Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2037 (age 28)** Rp561 mn real — Junior Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town): MARRIED Rani (simple reception, total Rp79.0 mn, your share Rp39.5 mn).
+- **2038 (age 29)** Rp650 mn real — Junior Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town): Child #1 born (month 2); delivery cost Rp3.4 mn.
+- **2039 (age 30)** Rp739 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town): PROMOTED to Mid Expert.
+- **2040 (age 31)** Rp775 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town): Child #2 born (month 1); delivery cost Rp2.7 mn.
+- **2041 (age 32)** Rp893 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2042 (age 33)** Rp857 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2043 (age 34)** Rp1,006 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town): Bought a small landed house (floor area ≤60 m²) (new, center) in Regional town for Rp436.6 mn (down payment 100%, installment Rp0.0 mn/month). · Serious illness (month 10); total cost Rp239.1 mn, paid yourself Rp10.8 mn (the rest by BPJS).
+- **2044 (age 35)** Rp1,224 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2045 (age 36)** Rp1,208 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2046 (age 37)** Rp1,128 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2047 (age 38)** Rp1,076 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
+- **2048 (age 39)** Rp1,082 mn real — Mid Expert — Civil servant (PNS) at the Ministry of Public Works (Regional town)
 
-Kutipan jurnal:
-> (2046) Setahun hidup dengan satu penghasilan ternyata baik-baik saja. Gajiku naik ke Rp39,9 juta, kami masih surplus walau tipis, dan kekayaan kami Rp2,65 miliar. Berhenti memakai ART juga tidak terasa berat karena Rani di rumah dan anak-anak sudah sekolah. Penjualan seperempat saham tahun lalu ternyata tepat waktu: IHSG kemudian turun 10%, sementara emas naik 25%. Portofolio kami sekarang cukup seimbang
-> (2047) Kabar terbaik tahun ini: Rani sudah bekerja lagi dengan gaji Rp10,1 juta, jadi rumah tangga kami kembali punya dua penghasilan. Gajiku juga naik ke Rp41,7 juta, kesehatanku pulih ke 90, dan stresku hanya 5. Kekayaan kami sedikit turun ke Rp2,58 miliar karena IHSG jatuh 22%. Tapi aku tidak panik: saham yang seperempatnya kujual dua tahun lalu sekarang tinggal sekitar seperlima kekayaan kami. Bitcoi
-> (2048) Resesi datang lagi: PDB minus 4,2%, IHSG jatuh 34%, PHK di mana-mana, dan Rani kembali kehilangan pekerjaannya. Rasanya seperti mengulang tiga tahun lalu, tapi kali ini aku jauh lebih tenang. Kami tidak punya utang, rumah sudah milik sendiri, dana darurat sembilan bulan utuh, dan gajiku Rp43,5 juta masih cukup menutup pengeluaran keluarga. Kekayaan kami Rp2,53 miliar, hanya sedikit turun walau pas
+Journal excerpts:
+> (2046) A year living on one income turned out to be fine. My salary rose to Rp39.9 million, we still run a surplus, though thin, and our wealth is Rp2.65 billion. Stopping the housekeeper (ART) didn't feel hard either, because Rani is home and the children are in school. Selling a quarter of the stocks last year turned out to be well timed: the IHSG (Jakarta Composite Index) then fell 10%, while gold ros
+> (2047) The best news this year: Rani is working again with a salary of Rp10.1 million, so our household has two incomes again. My salary also rose to Rp41.7 million, my health recovered to 90, and my stress is only 5. Our wealth dipped slightly to Rp2.58 billion because the IHSG (Jakarta Composite Index) fell 22%. But I'm not panicking: the stocks, a quarter of which I sold two years ago, are now only ab
+> (2048) Recession has come again: GDP down 4.2%, the IHSG (Jakarta Composite Index) fell 34%, layoffs everywhere, and Rani lost her job again. It feels like repeating three years ago, but this time I'm much calmer. We have no debt, the house is our own, the nine-month emergency fund is intact, and my salary of Rp43.5 million still covers the family's spending. Our wealth is Rp2.53 billion, only slightly d
 
-## Eka — Hukum
-- **2027 (umur 18)** Rp15 jt riil — Mahasiswa Hukum tahun ke-2
-- **2028 (umur 19)** Rp18 jt riil — Mahasiswa Hukum tahun ke-3
-- **2029 (umur 20)** Rp26 jt riil — Mahasiswa Hukum tahun ke-4
-- **2030 (umur 21)** Rp33 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.21. Untuk sementara pulang ke rumah orang tua.
-- **2031 (umur 22)** Rp28 jt riil — Menganggur / mencari kerja
-- **2032 (umur 23)** Rp35 jt riil — Junior Associate — Law firm kecil/menengah (Jakarta): DITERIMA KERJA (awal tahun): Junior Associate di Law firm kecil/menengah, Jakarta, gaji Rp5,8 jt/bln. · LULUS Ujian Profesi Advokat (UPA).
-- **2033 (umur 24)** Rp40 jt riil — Menganggur / mencari kerja: Berhenti dari pekerjaan (PHK). · KENA PHK (bulan ke-9) dari Law firm kecil/menengah; pesangon Rp12,9 jt.
-- **2034 (umur 25)** Rp68 jt riil — Junior Associate — Law firm kecil/menengah (Jakarta): DITERIMA KERJA (awal tahun): Junior Associate di Law firm kecil/menengah, Daerah/kabupaten, gaji Rp4,8 jt/bln. · Berhenti dari pekerjaan (PHK). · KENA PHK (bulan ke-6) dari Law firm kecil/menengah; pesangon Rp4,8 jt. · DITERIMA KERJA (bulan ke-9): Junior Associate di Law firm kecil/menengah, Jakarta, gaji Rp8,6 jt/bln.
-- **2035 (umur 26)** Rp115 jt riil — Ajun Jaksa Madya — Jaksa (PNS) (Jakarta): DITERIMA KERJA (awal tahun): Ajun Jaksa Madya di Jaksa (PNS), Jakarta, gaji Rp12,4 jt/bln. · Disumpah menjadi ADVOKAT.
-- **2036 (umur 27)** Rp138 jt riil — Ajun Jaksa Madya — Jaksa (PNS) (Jakarta): Membeli rumah subsidi FLPP (baru, pinggiran) di Jakarta seharga Rp206,2 jt (DP 1%, cicilan Rp1,3 jt/bln).
-- **2037 (umur 28)** Rp180 jt riil — Ajun Jaksa Madya — Jaksa (PNS) (Jakarta)
-- **2038 (umur 29)** Rp167 jt riil — Jaksa Pratama — Jaksa (PNS) (Jakarta): MENIKAH dengan Rizky (resepsi sederhana, total Rp80,4 jt, bagianmu Rp40,2 jt). · NAIK JABATAN menjadi Jaksa Pratama.
-- **2039 (umur 30)** Rp196 jt riil — Jaksa Pratama — Jaksa (PNS) (Jakarta): Anak ke-1 lahir (bulan ke-10); biaya persalinan Rp1,9 jt.
-- **2040 (umur 31)** Rp216 jt riil — Jaksa Pratama — Jaksa (PNS) (Jakarta)
-- **2041 (umur 32)** Rp296 jt riil — Jaksa Pratama — Jaksa (PNS) (Jakarta): Anak ke-2 lahir (bulan ke-3); biaya persalinan Rp1,2 jt.
-- **2042 (umur 33)** Rp365 jt riil — Jaksa Madya — Jaksa (PNS) (Jakarta): NAIK JABATAN menjadi Jaksa Madya.
-- **2043 (umur 34)** Rp513 jt riil — Jaksa Madya — Jaksa (PNS) (Jakarta)
-- **2044 (umur 35)** Rp663 jt riil — Jaksa Madya — Jaksa (PNS) (Jakarta)
-- **2045 (umur 36)** Rp730 jt riil — Jaksa Madya — Jaksa (PNS) (Jakarta)
-- **2046 (umur 37)** Rp771 jt riil — Jaksa Madya — Jaksa (PNS) (Jakarta)
-- **2047 (umur 38)** Rp795 jt riil — Jaksa Madya — Jaksa (PNS) (Jakarta)
-- **2048 (umur 39)** Rp892 jt riil — Jaksa Madya — Jaksa (PNS) (Jakarta)
+## Eka — Law
+- **2027 (age 18)** Rp15 mn real — Law student, year 2
+- **2028 (age 19)** Rp18 mn real — Law student, year 3
+- **2029 (age 20)** Rp26 mn real — Law student, year 4
+- **2030 (age 21)** Rp33 mn real — Unemployed / job hunting: GRADUATED with a bachelor's degree, GPA 3.21. Moving back to your parents' home for now.
+- **2031 (age 22)** Rp28 mn real — Unemployed / job hunting
+- **2032 (age 23)** Rp35 mn real — Junior Associate — Small/mid-size law firm (Jakarta): HIRED (start of year): Junior Associate at Small/mid-size law firm, Jakarta, salary Rp5.8 mn/month. · PASSED the Advocate Professional Exam (UPA).
+- **2033 (age 24)** Rp40 mn real — Unemployed / job hunting: LAID OFF (month 9) from Small/mid-size law firm; severance Rp12.9 mn.
+- **2034 (age 25)** Rp68 mn real — Junior Associate — Small/mid-size law firm (Jakarta): HIRED (start of year): Junior Associate at Small/mid-size law firm, Regional town, salary Rp4.8 mn/month. · LAID OFF (month 6) from Small/mid-size law firm; severance Rp4.8 mn. · HIRED (month 9): Junior Associate at Small/mid-size law firm, Jakarta, salary Rp8.6 mn/month.
+- **2035 (age 26)** Rp115 mn real — Junior Associate Prosecutor — Prosecutor (civil servant) (Jakarta): HIRED (start of year): Junior Associate Prosecutor at Prosecutor (civil servant), Jakarta, salary Rp12.4 mn/month. · Sworn in as an ADVOCATE.
+- **2036 (age 27)** Rp138 mn real — Junior Associate Prosecutor — Prosecutor (civil servant) (Jakarta): Bought a subsidized FLPP house (new, suburb) in Jakarta for Rp206.2 mn (down payment 1%, installment Rp1.3 mn/month).
+- **2037 (age 28)** Rp180 mn real — Junior Associate Prosecutor — Prosecutor (civil servant) (Jakarta)
+- **2038 (age 29)** Rp167 mn real — First Prosecutor — Prosecutor (civil servant) (Jakarta): MARRIED Rizky (simple reception, total Rp80.4 mn, your share Rp40.2 mn). · PROMOTED to First Prosecutor.
+- **2039 (age 30)** Rp196 mn real — First Prosecutor — Prosecutor (civil servant) (Jakarta): Child #1 born (month 10); delivery cost Rp1.9 mn.
+- **2040 (age 31)** Rp216 mn real — First Prosecutor — Prosecutor (civil servant) (Jakarta)
+- **2041 (age 32)** Rp296 mn real — First Prosecutor — Prosecutor (civil servant) (Jakarta): Child #2 born (month 3); delivery cost Rp1.2 mn.
+- **2042 (age 33)** Rp365 mn real — Mid Prosecutor — Prosecutor (civil servant) (Jakarta): PROMOTED to Mid Prosecutor.
+- **2043 (age 34)** Rp513 mn real — Mid Prosecutor — Prosecutor (civil servant) (Jakarta)
+- **2044 (age 35)** Rp663 mn real — Mid Prosecutor — Prosecutor (civil servant) (Jakarta)
+- **2045 (age 36)** Rp730 mn real — Mid Prosecutor — Prosecutor (civil servant) (Jakarta)
+- **2046 (age 37)** Rp771 mn real — Mid Prosecutor — Prosecutor (civil servant) (Jakarta)
+- **2047 (age 38)** Rp795 mn real — Mid Prosecutor — Prosecutor (civil servant) (Jakarta)
+- **2048 (age 39)** Rp892 mn real — Mid Prosecutor — Prosecutor (civil servant) (Jakarta)
 
-Kutipan jurnal:
-> (2046) Tahun ini tenang. Kekayaan bersih kami naik ke Rp1,6 miliar, kebahagiaanku tetap 89, dan stres cuma 5. Anak-anak sekarang 7 dan 5 tahun, dua-duanya di sekolah negeri, dan biaya sekolah sudah mulai terasa di pengeluaran. Tahun lalu aku sempat mengambil untung saham sebelum IHSG turun 10%. Aku lega, tapi tidak mau sok pintar membaca pasar, jadi alokasi kukembalikan seperti biasa. Saham tetap kubeli 
-> (2047) IHSG jatuh 22% dan Bitcoin anjlok 79%, tapi kekayaan bersih kami tetap naik ke Rp1,76 miliar. Itu berkat gaji yang stabil dan porsi besar di deposito serta SBN. Kebahagiaanku masih 89 dan stres cuma 5. Anak-anak sekarang 8 dan 6 tahun, sehat, dan dua-duanya sekolah di negeri. Aku bersyukur dulu tidak pernah menyentuh Bitcoin. Seperti tahun 2043, aku tidak panik waktu saham jatuh. Justru porsi saha
-> (2048) Resesi lagi: PDB minus 4,2%, IHSG jatuh 34%, dan PHK besar di mana-mana. Tapi kekayaan bersih kami tetap naik ke Rp1,87 miliar, kebahagiaanku 89, dan stres cuma 5. Gaji Jaksa Madya Rp42,2 juta dan Rizky naik ke Rp15,6 juta. Anak-anak sekarang 9 dan 7 tahun, sehat dan sekolah di negeri. Melihat berita PHK, aku makin bersyukur dulu memilih kejaksaan, jadi tahun ini pun aku tidak melamar ke mana-mana
+Journal excerpts:
+> (2046) This year is calm. Our net worth rose to Rp1.6 billion, my happiness stays at 89, and stress is just 5. The kids are now 7 and 5, both in public school, and school costs are starting to show in spending. Last year I took profits on stocks before the IHSG (Jakarta Composite Index) fell 10%. I'm relieved, but I don't want to act like a clever market reader, so I returned the allocation to normal. I 
+> (2047) The IHSG (Jakarta Composite Index) fell 22% and Bitcoin plunged 79%, but our net worth still rose to Rp1.76 billion. That's thanks to a stable salary and a large share in time deposits and government bonds (SBN). My happiness is still 89 and stress is only 5. The children are now 8 and 6, healthy, and both attend public school. I'm grateful I never touched Bitcoin. As in 2043, I didn't panic when 
+> (2048) Recession again: GDP is down 4.2%, the IHSG (Jakarta Composite Index) fell 34%, and there are big layoffs everywhere. But our net worth still rose to Rp1.87 billion, my happiness is 89, and stress only 5. Associate Prosecutor (Jaksa Madya) salary is Rp42.2 million and Rizky's rose to Rp15.6 million. The kids are now 9 and 7, healthy and in public school. Seeing the layoff news, I'm even more grate
 
-## Fajar — Manajemen Bisnis
-- **2027 (umur 18)** Rp18 jt riil — Mahasiswa Manajemen Bisnis tahun ke-2
-- **2028 (umur 19)** Rp23 jt riil — Mahasiswa Manajemen Bisnis tahun ke-3
-- **2029 (umur 20)** Rp36 jt riil — Mahasiswa Manajemen Bisnis tahun ke-4
-- **2030 (umur 21)** Rp39 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.19. Untuk sementara pulang ke rumah orang tua.
-- **2031 (umur 22)** Rp48 jt riil — Menganggur / mencari kerja
-- **2032 (umur 23)** Rp78 jt riil — Sales/Marketing Executive — Sales/marketing korporasi (Kota menengah): DITERIMA KERJA (bulan ke-9): Sales/Marketing Executive di Sales/marketing korporasi, Kota menengah, gaji Rp7,9 jt/bln.
-- **2033 (umur 24)** Rp91 jt riil — Menganggur / mencari kerja: MENIKAH dengan Nadia (resepsi sederhana, total Rp65,5 jt, bagianmu Rp32,7 jt). · Berhenti dari pekerjaan (PHK). · KENA PHK (bulan ke-2) dari Sales/marketing korporasi; pesangon Rp17,1 jt.
-- **2034 (umur 25)** Rp167 jt riil — Junior Engineer — Software engineer korporat/bank (Kota menengah): DITERIMA KERJA (bulan ke-5): Junior Engineer di Software engineer korporat/bank, Kota menengah, gaji Rp9,6 jt/bln.
-- **2035 (umur 26)** Rp277 jt riil — Junior Engineer — Software engineer korporat/bank (Kota menengah): Membeli rumah subsidi FLPP (baru, pinggiran) di Kota menengah seharga Rp188,7 jt (DP 1%, cicilan Rp1,2 jt/bln).
-- **2036 (umur 27)** Rp435 jt riil — Analis Ahli Pertama (IIIa) — PNS administrasi/analis (umum) (Kota menengah): DITERIMA KERJA (awal tahun): Analis Ahli Pertama (IIIa) di PNS administrasi/analis (umum), Kota menengah, gaji Rp13,2 jt/bln.
-- **2037 (umur 28)** Rp505 jt riil — Analis Ahli Pertama (IIIa) — PNS administrasi/analis (umum) (Kota menengah): Anak ke-1 lahir (bulan ke-10); biaya persalinan Rp2,6 jt.
-- **2038 (umur 29)** Rp594 jt riil — Analis Ahli Pertama (IIIa) — PNS administrasi/analis (umum) (Kota menengah)
-- **2039 (umur 30)** Rp630 jt riil — Ahli Muda — PNS administrasi/analis (umum) (Kota menengah): NAIK JABATAN menjadi Ahli Muda.
-- **2040 (umur 31)** Rp610 jt riil — Ahli Muda — PNS administrasi/analis (umum) (Kota menengah): Anak ke-2 lahir (bulan ke-5); biaya persalinan Rp3,4 jt.
-- **2041 (umur 32)** Rp661 jt riil — Ahli Muda — PNS administrasi/analis (umum) (Kota menengah)
-- **2042 (umur 33)** Rp544 jt riil — Ahli Muda — PNS administrasi/analis (umum) (Kota menengah)
-- **2043 (umur 34)** Rp666 jt riil — Ahli Madya — PNS administrasi/analis (umum) (Kota menengah): NAIK JABATAN menjadi Ahli Madya.
-- **2044 (umur 35)** Rp869 jt riil — Ahli Madya — PNS administrasi/analis (umum) (Kota menengah)
-- **2045 (umur 36)** Rp851 jt riil — Ahli Madya — PNS administrasi/analis (umum) (Kota menengah): Membeli rumah tapak kecil (LB ≤60 m²) (baru, pusat) di Kota menengah seharga Rp823,1 jt (DP 70%, cicilan Rp3,1 jt/bln, KPR syariah).
-- **2046 (umur 37)** Rp759 jt riil — Ahli Madya — PNS administrasi/analis (umum) (Kota menengah)
-- **2047 (umur 38)** Rp774 jt riil — Ahli Madya — PNS administrasi/analis (umum) (Kota menengah)
-- **2048 (umur 39)** Rp959 jt riil — Ahli Madya — PNS administrasi/analis (umum) (Kota menengah)
+## Fajar — Business Management
+- **2027 (age 18)** Rp18 mn real — Business Management student, year 2
+- **2028 (age 19)** Rp23 mn real — Business Management student, year 3
+- **2029 (age 20)** Rp36 mn real — Business Management student, year 4
+- **2030 (age 21)** Rp39 mn real — Unemployed / job hunting: GRADUATED with a bachelor's degree, GPA 3.19. Moving back to your parents' home for now.
+- **2031 (age 22)** Rp48 mn real — Unemployed / job hunting
+- **2032 (age 23)** Rp78 mn real — Sales/Marketing Executive — Corporate sales/marketing (Mid-sized city): HIRED (month 9): Sales/Marketing Executive at Corporate sales/marketing, Mid-sized city, salary Rp7.9 mn/month.
+- **2033 (age 24)** Rp91 mn real — Unemployed / job hunting: MARRIED Nadia (simple reception, total Rp65.5 mn, your share Rp32.7 mn). · LAID OFF (month 2) from Corporate sales/marketing; severance Rp17.1 mn.
+- **2034 (age 25)** Rp167 mn real — Junior Engineer — Software engineer at a corporation/bank (Mid-sized city): HIRED (month 5): Junior Engineer at Software engineer at a corporation/bank, Mid-sized city, salary Rp9.6 mn/month.
+- **2035 (age 26)** Rp277 mn real — Junior Engineer — Software engineer at a corporation/bank (Mid-sized city): Bought a subsidized FLPP house (new, suburb) in Mid-sized city for Rp188.7 mn (down payment 1%, installment Rp1.2 mn/month).
+- **2036 (age 27)** Rp435 mn real — First Expert Analyst (IIIa) — Civil servant (PNS), administration/analyst (general) (Mid-sized city): HIRED (start of year): First Expert Analyst (IIIa) at Civil servant (PNS), administration/analyst (general), Mid-sized city, salary Rp13.2 mn/month.
+- **2037 (age 28)** Rp505 mn real — First Expert Analyst (IIIa) — Civil servant (PNS), administration/analyst (general) (Mid-sized city): Child #1 born (month 10); delivery cost Rp2.6 mn.
+- **2038 (age 29)** Rp594 mn real — First Expert Analyst (IIIa) — Civil servant (PNS), administration/analyst (general) (Mid-sized city)
+- **2039 (age 30)** Rp630 mn real — Junior Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city): PROMOTED to Junior Expert.
+- **2040 (age 31)** Rp610 mn real — Junior Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city): Child #2 born (month 5); delivery cost Rp3.4 mn.
+- **2041 (age 32)** Rp661 mn real — Junior Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city)
+- **2042 (age 33)** Rp544 mn real — Junior Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city)
+- **2043 (age 34)** Rp666 mn real — Mid Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city): PROMOTED to Mid Expert.
+- **2044 (age 35)** Rp869 mn real — Mid Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city)
+- **2045 (age 36)** Rp851 mn real — Mid Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city): Bought a small landed house (floor area ≤60 m²) (new, center) in Mid-sized city for Rp823.1 mn (down payment 70%, installment Rp3.1 mn/month, sharia mortgage).
+- **2046 (age 37)** Rp759 mn real — Mid Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city)
+- **2047 (age 38)** Rp774 mn real — Mid Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city)
+- **2048 (age 39)** Rp959 mn real — Mid Expert — Civil servant (PNS), administration/analyst (general) (Mid-sized city)
 
-Kutipan jurnal:
-> (2046) Kami sudah pindah ke rumah kecil di zona pusat. Anak-anak senang punya kamar lebih lega, dan aku tidak lagi cemas tiap musim hujan. Tapi Nadia kehilangan pekerjaan lagi, jadi sekarang gajiku Rp29 juta satu-satunya penghasilan kami. Aku tidak panik. Kekayaan kami Rp1,86 miliar, dan gajiku masih cukup menutup biaya hidup sekitar Rp21 juta sebulan plus kiriman untuk orang tua. Utang yang tersisa adal
-> (2047) Tahun lalu cukup berat. Dengan Nadia tidak bekerja, pengeluaran kami lebih besar sekitar Rp40 juta daripada pemasukan, dan IHSG jatuh 22%, jadi kekayaan kami turun ke Rp1,73 miliar. Tapi kabar baiknya, Nadia sekarang bekerja lagi dengan gaji Rp29,2 juta, hampir sama dengan gajiku. Dengan dua penghasilan, arus kas kami akan surplus besar lagi. Sisa KPR tinggal Rp140 juta. Separuh surplus tahun lalu
-> (2048) Resesi datang lagi. PDB minus 4,2%, IHSG jatuh 34%, dan PHK besar di mana-mana. Ini mengingatkanku pada tahun aku lulus dan menganggur dua tahun. Bedanya, sekarang aku PNS Ahli Madya dengan gaji Rp31,3 juta, Nadia masih bekerja, dan kekayaan kami tetap Rp1,82 miliar. Tahun lalu kami surplus hampir Rp270 juta, dan sisa KPR tinggal Rp30,6 juta, jadi sebentar lagi rumah ini sepenuhnya milik kami. Por
+Journal excerpts:
+> (2046) We've moved into a small house in the central zone. The kids are happy to have a roomier bedroom, and I'm no longer anxious every rainy season. But Nadia lost her job again, so now my salary of Rp29 million is our only income. I'm not panicking. Our wealth is Rp1.86 billion, and my salary still covers living costs of about Rp21 million a month plus the remittance to my parents. The remaining debt 
+> (2047) Last year was fairly heavy. With Nadia not working, our spending was about Rp40 million more than income, and the IHSG (Jakarta Composite Index) fell 22%, so our wealth dropped to Rp1.73 billion. But the good news is Nadia is working again with a salary of Rp29.2 million, almost the same as mine. With two incomes, our cash flow will be in big surplus again. The remaining mortgage (KPR) is only Rp1
+> (2048) The recession has come again. GDP is down 4.2%, the IHSG (Jakarta Composite Index) fell 34%, and there are big layoffs (PHK) everywhere. It reminds me of the year I graduated and was unemployed for two years. The difference is that now I'm a civil servant (PNS) Intermediate Expert (Ahli Madya) with a salary of Rp31.3 million, Nadia is still working, and our wealth stays at Rp1.82 billion. Last yea
 
-## Gita — Desain Komunikasi Visual
-- **2027 (umur 18)** Rp15 jt riil — Mahasiswa Desain Komunikasi Visual tahun ke-2
-- **2028 (umur 19)** Rp24 jt riil — Mahasiswa Desain Komunikasi Visual tahun ke-3
-- **2029 (umur 20)** Rp39 jt riil — Mahasiswa Desain Komunikasi Visual tahun ke-4
-- **2030 (umur 21)** Rp50 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 2.95. Untuk sementara pulang ke rumah orang tua.
-- **2031 (umur 22)** Rp82 jt riil — Junior Designer — Desainer agency/in-house (Daerah/kabupaten): DITERIMA KERJA (bulan ke-5): Junior Designer di Desainer agency/in-house, Daerah/kabupaten, gaji Rp4,7 jt/bln.
-- **2032 (umur 23)** Rp115 jt riil — Junior Designer — Desainer agency/in-house (Daerah/kabupaten)
-- **2033 (umur 24)** Rp148 jt riil — Junior Designer — Desainer agency/in-house (Daerah/kabupaten)
-- **2034 (umur 25)** Rp196 jt riil — Junior Designer — Desainer agency/in-house (Jakarta): DITERIMA KERJA (awal tahun): Junior Designer di Desainer agency/in-house, Jakarta, gaji Rp9,0 jt/bln.
-- **2035 (umur 26)** Rp264 jt riil — Graphic Designer (+AI) — Desainer agency/in-house (Jakarta): NAIK JABATAN menjadi Graphic Designer (+AI).
-- **2036 (umur 27)** Rp326 jt riil — UI/UX Designer — UI/UX designer produk digital (Jakarta): DITERIMA KERJA (awal tahun): UI/UX Designer di UI/UX designer produk digital, Jakarta, gaji Rp11,9 jt/bln.
-- **2037 (umur 28)** Rp356 jt riil — Mid Product Designer — UI/UX designer produk digital (Jakarta): MENIKAH dengan Yoga (resepsi sederhana, total Rp79,0 jt, bagianmu Rp39,5 jt). · DITERIMA KERJA (awal tahun): Mid Product Designer di UI/UX designer produk digital, Jakarta, gaji Rp22,2 jt/bln.
-- **2038 (umur 29)** Rp391 jt riil — Menganggur / mencari kerja: Membeli rumah tapak kecil (LB ≤60 m²) (baru, pinggiran) di Jakarta seharga Rp742,7 jt (DP 25%, cicilan Rp5,0 jt/bln, KPR syariah). · Berhenti dari pekerjaan (PHK). · KENA PHK (bulan ke-10) dari UI/UX designer produk digital; pesangon Rp45,8 jt.
-- **2039 (umur 30)** Rp480 jt riil — Junior Designer — Desainer agency/in-house (Jakarta): DITERIMA KERJA (awal tahun): Junior Designer di Desainer agency/in-house, Jakarta, gaji Rp11,7 jt/bln.
-- **2040 (umur 31)** Rp485 jt riil — UI/UX Designer — UI/UX designer produk digital (Jakarta): DITERIMA KERJA (awal tahun): UI/UX Designer di UI/UX designer produk digital, Jakarta, gaji Rp17,0 jt/bln. · Anak ke-1 lahir (bulan ke-11); biaya persalinan Rp1,0 jt.
-- **2041 (umur 32)** Rp641 jt riil — Graphic Designer (+AI) — Desainer agency/in-house (Jakarta): DITERIMA KERJA (awal tahun): Graphic Designer (+AI) di Desainer agency/in-house, Jakarta, gaji Rp23,6 jt/bln.
-- **2042 (umur 33)** Rp610 jt riil — Graphic Designer (+AI) — Desainer agency/in-house (Jakarta): Anak ke-2 lahir (bulan ke-4); biaya persalinan Rp2,0 jt.
-- **2043 (umur 34)** Rp828 jt riil — Mid Product Designer — UI/UX designer produk digital (Jakarta): DITERIMA KERJA (awal tahun): Mid Product Designer di UI/UX designer produk digital, Jakarta, gaji Rp31,9 jt/bln.
-- **2044 (umur 35)** Rp1,075 jt riil — Mid Product Designer — UI/UX designer produk digital (Jakarta)
-- **2045 (umur 36)** Rp1,244 jt riil — Senior Product Designer — UI/UX designer produk digital (Jakarta): DITERIMA KERJA (awal tahun): Senior Product Designer di UI/UX designer produk digital, Jakarta, gaji Rp58,2 jt/bln.
-- **2046 (umur 37)** Rp1,340 jt riil — Senior Product Designer — UI/UX designer produk digital (Jakarta)
-- **2047 (umur 38)** Rp1,332 jt riil — Senior Product Designer — UI/UX designer produk digital (Jakarta)
-- **2048 (umur 39)** Rp1,530 jt riil — Senior Product Designer — UI/UX designer produk digital (Jakarta)
+## Gita — Visual Communication Design
+- **2027 (age 18)** Rp15 mn real — Visual Communication Design student, year 2
+- **2028 (age 19)** Rp24 mn real — Visual Communication Design student, year 3
+- **2029 (age 20)** Rp39 mn real — Visual Communication Design student, year 4
+- **2030 (age 21)** Rp50 mn real — Unemployed / job hunting: GRADUATED with a bachelor's degree, GPA 2.95. Moving back to your parents' home for now.
+- **2031 (age 22)** Rp82 mn real — Junior Designer — Agency/in-house designer (Regional town): HIRED (month 5): Junior Designer at Agency/in-house designer, Regional town, salary Rp4.7 mn/month.
+- **2032 (age 23)** Rp115 mn real — Junior Designer — Agency/in-house designer (Regional town)
+- **2033 (age 24)** Rp148 mn real — Junior Designer — Agency/in-house designer (Regional town)
+- **2034 (age 25)** Rp196 mn real — Junior Designer — Agency/in-house designer (Jakarta): HIRED (start of year): Junior Designer at Agency/in-house designer, Jakarta, salary Rp9.0 mn/month.
+- **2035 (age 26)** Rp264 mn real — Graphic Designer (+AI) — Agency/in-house designer (Jakarta): PROMOTED to Graphic Designer (+AI).
+- **2036 (age 27)** Rp326 mn real — UI/UX Designer — UI/UX designer for digital products (Jakarta): HIRED (start of year): UI/UX Designer at UI/UX designer for digital products, Jakarta, salary Rp11.9 mn/month.
+- **2037 (age 28)** Rp356 mn real — Mid Product Designer — UI/UX designer for digital products (Jakarta): MARRIED Yoga (simple reception, total Rp79.0 mn, your share Rp39.5 mn). · HIRED (start of year): Mid Product Designer at UI/UX designer for digital products, Jakarta, salary Rp22.2 mn/month.
+- **2038 (age 29)** Rp391 mn real — Unemployed / job hunting: Bought a small landed house (floor area ≤60 m²) (new, suburb) in Jakarta for Rp742.7 mn (down payment 25%, installment Rp5.0 mn/month, sharia mortgage). · LAID OFF (month 10) from UI/UX designer for digital products; severance Rp45.8 mn.
+- **2039 (age 30)** Rp480 mn real — Junior Designer — Agency/in-house designer (Jakarta): HIRED (start of year): Junior Designer at Agency/in-house designer, Jakarta, salary Rp11.7 mn/month.
+- **2040 (age 31)** Rp485 mn real — UI/UX Designer — UI/UX designer for digital products (Jakarta): HIRED (start of year): UI/UX Designer at UI/UX designer for digital products, Jakarta, salary Rp17.0 mn/month. · Child #1 born (month 11); delivery cost Rp1.0 mn.
+- **2041 (age 32)** Rp641 mn real — Graphic Designer (+AI) — Agency/in-house designer (Jakarta): HIRED (start of year): Graphic Designer (+AI) at Agency/in-house designer, Jakarta, salary Rp23.6 mn/month.
+- **2042 (age 33)** Rp610 mn real — Graphic Designer (+AI) — Agency/in-house designer (Jakarta): Child #2 born (month 4); delivery cost Rp2.0 mn.
+- **2043 (age 34)** Rp828 mn real — Mid Product Designer — UI/UX designer for digital products (Jakarta): HIRED (start of year): Mid Product Designer at UI/UX designer for digital products, Jakarta, salary Rp31.9 mn/month.
+- **2044 (age 35)** Rp1,075 mn real — Mid Product Designer — UI/UX designer for digital products (Jakarta)
+- **2045 (age 36)** Rp1,244 mn real — Senior Product Designer — UI/UX designer for digital products (Jakarta): HIRED (start of year): Senior Product Designer at UI/UX designer for digital products, Jakarta, salary Rp58.2 mn/month.
+- **2046 (age 37)** Rp1,340 mn real — Senior Product Designer — UI/UX designer for digital products (Jakarta)
+- **2047 (age 38)** Rp1,332 mn real — Senior Product Designer — UI/UX designer for digital products (Jakarta)
+- **2048 (age 39)** Rp1,530 mn real — Senior Product Designer — UI/UX designer for digital products (Jakarta)
 
-Kutipan jurnal:
-> (2046) Aku diterima sebagai Senior Product Designer, peringkat satu dari 17. Gajiku sekarang Rp62,2 juta, hampir dua kali lipat. Kalau ingat aku pernah kena PHK tujuh tahun lalu, rasanya seperti mimpi. KPR tinggal Rp28 juta, jadi tahun ini rumah kami lunas. Kekayaan kami Rp2,7 miliar. Tahun ini aku tidak melamar ke mana pun. Pasar sedang bergejolak, perusahaan menahan rekrutmen, dan posisiku sekarang ada
-> (2047) Rumah kami resmi lunas. Tidak ada utang sama sekali, dan kekayaan kami sudah Rp3 miliar walaupun IHSG turun 22%. Gajiku sebagai Senior Product Designer naik ke Rp65,8 juta. Pasar masih bergejolak dan perusahaan menahan rekrutmen, jadi aku tidak melamar ke mana pun. Posisiku sekarang adalah puncak yang dulu kukejar. Karena KPR sudah lunas, porsi pelunasan utang kupindahkan ke investasi. BI-Rate 7,5
-> (2048) Resesi lagi. PDB minus 4,2%, IHSG anjlok 34%, dan gelombang PHK besar di mana-mana. Aku teringat 2031 dan 2039, dua kali hidupku goyah karena keadaan seperti ini. Tapi sekarang aku berdiri di tempat yang jauh lebih kokoh: rumah lunas tanpa utang, kekayaan Rp3,1 miliar, gaji Senior Product Designer Rp66,7 juta, dan Yoga tetap bekerja. Aku tidak melamar ke mana pun; berpindah kerja saat resesi justr
+Journal excerpts:
+> (2046) I was accepted as Senior Product Designer, ranked first out of 17. My salary is now Rp62.2 million, almost double. When I remember I was laid off seven years ago, it feels like a dream. The mortgage (KPR) is down to Rp28 million, so this year our house will be paid off. Our wealth is Rp2.7 billion. This year I'm not applying anywhere. The market is volatile, companies are holding back on hiring, a
+> (2047) Our house is officially paid off. No debt at all, and our wealth is already Rp3 billion even though the IHSG (Jakarta Composite Index) fell 22%. My salary as Senior Product Designer rose to Rp65.8 million. The market is still volatile and companies are holding back on hiring, so I'm not applying anywhere. My current position is the peak I once chased. Since the mortgage (KPR) is paid off, I moved 
+> (2048) Recession again. GDP down 4.2%, the IHSG (Jakarta Composite Index) plunged 34%, and a big wave of layoffs everywhere. I remember 2031 and 2039, two times my life wobbled because of conditions like this. But now I stand in a much sturdier place: a paid-off house with no debt, wealth of Rp3.1 billion, a Senior Product Designer salary of Rp66.7 million, and Yoga is still working. I'm not applying any
 
-## Hadi — Pendidikan (Guru)
-- **2027 (umur 18)** Rp20 jt riil — Mahasiswa Pendidikan (Guru) tahun ke-2
-- **2028 (umur 19)** Rp25 jt riil — Mahasiswa Pendidikan (Guru) tahun ke-3
-- **2029 (umur 20)** Rp38 jt riil — Mahasiswa Pendidikan (Guru) tahun ke-4
-- **2030 (umur 21)** Rp43 jt riil — Menganggur / mencari kerja: LULUS S1 dengan IPK 3.34. Untuk sementara pulang ke rumah orang tua.
-- **2031 (umur 22)** Rp47 jt riil — Guru Yayasan — Guru sekolah swasta yayasan (Jakarta): DITERIMA KERJA (bulan ke-5): Guru Yayasan di Guru sekolah swasta yayasan, Jakarta, gaji Rp4,0 jt/bln.
-- **2032 (umur 23)** Rp57 jt riil — Guru Yayasan — Guru sekolah swasta yayasan (Jakarta)
-- **2033 (umur 24)** Rp63 jt riil — Guru Yayasan — Guru sekolah swasta yayasan (Jakarta): MENIKAH dengan Nadia (resepsi sederhana, total Rp65,5 jt, bagianmu Rp32,7 jt). · DITERIMA KERJA (awal tahun): Guru Yayasan di Guru sekolah swasta yayasan, Jakarta, gaji Rp5,7 jt/bln.
-- **2034 (umur 25)** Rp133 jt riil — Guru Ahli Pertama (IIIa) — Guru PNS (Jakarta): Membeli rumah subsidi FLPP (baru, pinggiran) di Jakarta seharga Rp195,4 jt (DP 1%, cicilan Rp1,3 jt/bln). · Mendaftar seleksi PPPK guru. · DITERIMA KERJA (awal tahun): Guru Ahli Pertama (IIIa) di Guru PNS, Jakarta, gaji Rp9,1 jt/bln. · Tidak lolos seleksi PPPK tahun ini.
-- **2035 (umur 26)** Rp183 jt riil — Guru Ahli Pertama (IIIa) — Guru PNS (Jakarta): Anak ke-1 lahir (bulan ke-2); biaya persalinan Rp1,6 jt.
-- **2036 (umur 27)** Rp221 jt riil — Guru Ahli Pertama (IIIa) — Guru PNS (Jakarta): Tertipu investasi bodong/penipuan online (bulan ke-8); rugi Rp46,6 jt.
-- **2037 (umur 28)** Rp261 jt riil — Guru Ahli Muda — Guru PNS (Jakarta): NAIK JABATAN menjadi Guru Ahli Muda.
-- **2038 (umur 29)** Rp311 jt riil — Guru Ahli Muda — Guru PNS (Jakarta): Anak ke-2 lahir (bulan ke-7); biaya persalinan Rp15,0 jt.
-- **2039 (umur 30)** Rp208 jt riil — Guru Ahli Muda — Guru PNS (Jakarta): BERCERAI (bulan ke-7); harta bersama dibagi dua. Anak tetap ditanggung.
-- **2040 (umur 31)** Rp232 jt riil — Guru Ahli Muda — Guru PNS (Jakarta)
-- **2041 (umur 32)** Rp283 jt riil — Guru Ahli Madya — Guru PNS (Jakarta): NAIK JABATAN menjadi Guru Ahli Madya.
-- **2042 (umur 33)** Rp321 jt riil — Guru Ahli Madya — Guru PNS (Jakarta)
-- **2043 (umur 34)** Rp417 jt riil — Guru Ahli Madya — Guru PNS (Jakarta)
-- **2044 (umur 35)** Rp511 jt riil — Guru Ahli Madya — Guru PNS (Jakarta): MENIKAH dengan Sari (resepsi sederhana, total Rp95,9 jt, bagianmu Rp47,9 jt).
-- **2045 (umur 36)** Rp500 jt riil — Guru Ahli Madya — Guru PNS (Jakarta): Membeli rumah tapak kecil (LB ≤60 m²) (baru, pinggiran) di Jakarta seharga Rp881,9 jt (DP 40%, cicilan Rp5,4 jt/bln, KPR syariah).
-- **2046 (umur 37)** Rp505 jt riil — Guru Ahli Madya — Guru PNS (Jakarta)
-- **2047 (umur 38)** Rp498 jt riil — Guru Ahli Madya — Guru PNS (Jakarta)
-- **2048 (umur 39)** Rp563 jt riil — Guru Ahli Madya — Guru PNS (Jakarta)
+## Hadi — Education (Teacher)
+- **2027 (age 18)** Rp20 mn real — Education (Teacher) student, year 2
+- **2028 (age 19)** Rp25 mn real — Education (Teacher) student, year 3
+- **2029 (age 20)** Rp38 mn real — Education (Teacher) student, year 4
+- **2030 (age 21)** Rp43 mn real — Unemployed / job hunting: GRADUATED with a bachelor's degree, GPA 3.34. Moving back to your parents' home for now.
+- **2031 (age 22)** Rp47 mn real — Foundation Teacher — Teacher at a private foundation school (Jakarta): HIRED (month 5): Foundation Teacher at Teacher at a private foundation school, Jakarta, salary Rp4.0 mn/month.
+- **2032 (age 23)** Rp57 mn real — Foundation Teacher — Teacher at a private foundation school (Jakarta)
+- **2033 (age 24)** Rp63 mn real — Foundation Teacher — Teacher at a private foundation school (Jakarta): MARRIED Nadia (simple reception, total Rp65.5 mn, your share Rp32.7 mn). · HIRED (start of year): Foundation Teacher at Teacher at a private foundation school, Jakarta, salary Rp5.7 mn/month.
+- **2034 (age 25)** Rp133 mn real — First Expert Teacher (IIIa) — Civil-servant (PNS) teacher (Jakarta): Bought a subsidized FLPP house (new, suburb) in Jakarta for Rp195.4 mn (down payment 1%, installment Rp1.3 mn/month). · Registered for the PPPK teacher selection. · HIRED (start of year): First Expert Teacher (IIIa) at Civil-servant (PNS) teacher, Jakarta, salary Rp9.1 mn/month. · Did not pass the PPPK selection this year.
+- **2035 (age 26)** Rp183 mn real — First Expert Teacher (IIIa) — Civil-servant (PNS) teacher (Jakarta): Child #1 born (month 2); delivery cost Rp1.6 mn.
+- **2036 (age 27)** Rp221 mn real — First Expert Teacher (IIIa) — Civil-servant (PNS) teacher (Jakarta): Scammed by a fake investment/online fraud (month 8); lost Rp46.6 mn.
+- **2037 (age 28)** Rp261 mn real — Junior Expert Teacher — Civil-servant (PNS) teacher (Jakarta): PROMOTED to Junior Expert Teacher.
+- **2038 (age 29)** Rp311 mn real — Junior Expert Teacher — Civil-servant (PNS) teacher (Jakarta): Child #2 born (month 7); delivery cost Rp15.0 mn.
+- **2039 (age 30)** Rp208 mn real — Junior Expert Teacher — Civil-servant (PNS) teacher (Jakarta): DIVORCED (month 7); joint assets split in half. Children remain your responsibility.
+- **2040 (age 31)** Rp232 mn real — Junior Expert Teacher — Civil-servant (PNS) teacher (Jakarta)
+- **2041 (age 32)** Rp283 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta): PROMOTED to Mid Expert Teacher.
+- **2042 (age 33)** Rp321 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta)
+- **2043 (age 34)** Rp417 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta)
+- **2044 (age 35)** Rp511 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta): MARRIED Sari (simple reception, total Rp95.9 mn, your share Rp47.9 mn).
+- **2045 (age 36)** Rp500 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta): Bought a small landed house (floor area ≤60 m²) (new, suburb) in Jakarta for Rp881.9 mn (down payment 40%, installment Rp5.4 mn/month, sharia mortgage).
+- **2046 (age 37)** Rp505 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta)
+- **2047 (age 38)** Rp498 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta)
+- **2048 (age 39)** Rp563 mn real — Mid Expert Teacher — Civil-servant (PNS) teacher (Jakarta)
 
-Kutipan jurnal:
-> (2046) Setahun di rumah baru, dan rasanya keputusan itu benar. Anak-anak, sekarang 11 dan 8 tahun, akhirnya punya ruang sendiri, dan Sari makin nyaman sebagai ibu mereka. Kekayaan kami tetap sekitar Rp1,1 miliar walau IHSG turun 10%. Cicilan KPR syariah Rp5,4 juta terasa ringan dibanding penghasilan kami berdua. Tahun ini tidak ada keputusan besar, dan itu disengaja. Tahun lalu aku menurunkan dana darura
-> (2047) Tahun yang tenang lagi. Tidak ada kejadian besar, gajiku naik ke Rp34,2 juta, dan kekayaan kami tumbuh ke sekitar Rp1,15 miliar meski IHSG turun 22%. Anak-anak sekarang 12 dan 9 tahun. Yang sulung sebentar lagi SMP, dan aku makin sadar biaya pendidikan mereka akan naik beberapa tahun lagi. Sari dan aku tetap kompak soal uang. Bitcoin jatuh 79%, dan sekali lagi aku bersyukur tidak pernah ikut. Kare
-> (2048) Resesi lagi. PDB minus 4,2 persen, IHSG jatuh 34 persen, dan PHK besar terjadi di mana-mana. Tapi di rumah kami semuanya tenang. Gajiku naik ke Rp36 juta, Sari tetap bekerja, dan anak-anak sehat. Yang sulung sudah 13 tahun dan masuk SMP, adiknya 10. Kekayaan kami masih sekitar Rp1,17 miliar. Di saat seperti ini aku makin bersyukur memilih jalur PNS sejak awal: aman dan pasti untuk keluarga. Jadi a
+Journal excerpts:
+> (2046) A year in the new house, and it feels like the decision was right. The children, now 11 and 8, finally have their own space, and Sari is more and more comfortable as their mother. Our wealth is still about Rp1.1 billion even though the IHSG (Jakarta Composite Index) fell 10%. The sharia mortgage (KPR) installment of Rp5.4 million feels light compared to our combined income. This year there are no 
+> (2047) Another calm year. No big events, my salary rose to Rp34.2 million, and our wealth grew to about Rp1.15 billion even though the IHSG (Jakarta Composite Index) fell 22%. The children are now 12 and 9. The eldest starts junior high soon, and I'm increasingly aware their education costs will rise in a few years. Sari and I are still united on money. Bitcoin fell 79%, and once again I'm grateful I nev
+> (2048) Recession again. GDP is down 4.2 percent, the IHSG (Jakarta Composite Index) fell 34 percent, and big layoffs are happening everywhere. But at our house everything is calm. My salary rose to Rp36 million, Sari is still working, and the kids are healthy. The eldest is 13 and starting junior high, the younger 10. Our wealth is still around Rp1.17 billion. In times like this I'm even more grateful I 
 
-> Satu run = satu cerita. Bandingkan dengan `python -m engine montecarlo` untuk memisahkan efek jurusan dari hoki.
+> One run = one story. Compare with `python -m engine montecarlo` to separate the effect of the major from luck.

@@ -1,68 +1,70 @@
 {
-  "waktu": {
-    "kerja_utama": 57,
-    "belajar_skill": 9,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 10,
-    "istirahat_keluarga": 19,
-    "lembur": 0
+  "time": {
+    "main_work": 57,
+    "skill_study": 9,
+    "english": 5,
+    "side_work": 0,
+    "networking": 10,
+    "rest_family": 19,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2047-1032"],
+  "career": {
+    "apply": [
+      "L2047-1032"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "nyaman",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": true,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "comfortable",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": true,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 15,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 15,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Rizky sudah bekerja lagi dengan gaji Rp44,5 juta, dan aku senang sekali melihatnya kembali percaya diri. Masa satu gaji kami lewati tanpa menyentuh tabungan. Ekonomi pulih, uang masuk hampir Rp1 miliar, dan kekayaan kami sekarang hampir Rp4 miliar. Saham sekitar 35% aset keuangan, jadi sudah seimbang. Karena itu porsi saham dari tabungan baru kukembalikan ke 30%, dan sisanya lebih banyak ke SBN. Ekonomi sudah stabil dan jaringanku 98, jadi aku melamar lagi Finance Manager Jakarta. Kalau gagal, posisi Manager di Big 4 sudah sangat baik. Anak-anak sekarang 12 dan 10 tahun, dan masa bersama mereka di rumah tinggal beberapa tahun lagi. Hiburan kunaikkan sedikit ke nyaman supaya kami lebih sering berkegiatan bersama, dan waktu keluarga sedikit kutambah. ART tetap tidak perlu karena anak-anak sudah besar. Kiriman untuk Ayah dan Ibu kunaikkan ke Rp4 juta karena mereka makin tua."
+  "journal": "Rizky is working again with a salary of Rp44.5 million, and I'm so happy to see him confident again. We got through the one-salary period without touching savings. The economy has recovered, income is almost Rp1 billion, and our wealth is now almost Rp4 billion. Stocks are about 35% of financial assets, so it's balanced. So I returned the stock share of new savings to 30%, with more of the rest going to government bonds (SBN). The economy has stabilized and my network is 98, so I'm applying again for Finance Manager in Jakarta. If it fails, the Manager position at a Big 4 firm is already very good. The kids are now 12 and 10, and only a few more years of having them at home remain. I raised entertainment a little to comfortable so we do more activities together, and added a bit of family time. We still don't need a housekeeper (ART) because the kids are bigger. I raised the remittance for Dad and Mom to Rp4 million because they're getting older."
 }

@@ -1,19 +1,19 @@
-"""Studi "bagaimana kalau": nilai tiap keputusan besar agent, satu per satu, di dunia yang sama.
+"""What-if study: the value of each major agent decision, one at a time, in the same world.
 
-Untuk setiap orang dan setiap tahun, keputusan besar yang benar-benar diambil (melamar kerja, resign, studi lanjut,
-usaha, beli/jual properti, KTA, menikah, program anak, bayar biaya ortu) dibatalkan atau ditunda
-setahun. Run lalu diputar ulang dari awal tahun itu sampai 2048 dengan engine sekarang, seed dan aturan run asli,
-dan keputusan lain yang tercatat tidak diubah. Nilai keputusan = kekayaan riil umur 40 (putar ulang asli) dikurangi
-kekayaan kalau keputusan itu tidak diambil.
+For every person and every year, each major decision actually taken (applying for jobs, resigning, further study,
+business, buying/selling property, personal loan (KTA), marrying, trying for a child, paying parents' bills) is
+cancelled or delayed by a year. The run is then replayed from the start of that year to 2048 with the current engine,
+the original seed and run rules, and all other recorded decisions unchanged. Decision value = real wealth at age 40
+(replay as taken) minus wealth if the decision had not been taken.
 
-Putar ulang dasar memakai undian engine seperti biasa (cerita asli) sambil merekam setiap undian per orang, per tahun,
-per jenis kejadian (PHK, sakit, jodoh, anak, cerai, banjir, karier, ...). Skenario memakai ulang undian rekaman jenis
-yang sama (sim.TAPE), jadi membatalkan satu keputusan tidak menggeser hoki yang lain: jodoh yang ditemui, PHK, sakit,
-dan sebagainya tetap sama kecuali peluangnya memang berubah karena keputusan itu.
-Batasan: keputusan tahun-tahun sesudahnya tidak bereaksi ulang (agent tidak tahu keputusannya dibatalkan), jadi
-membatalkan pernikahan atau rumah berarti "tidak pernah", kecuali varian "tunda".
+The base replay uses the engine's draws as usual (the original story) while recording every draw per person, per year,
+per kind of event (layoff, illness, partner, child, divorce, flood, career, ...). Scenarios reuse the recorded draws of
+the same kind (sim.TAPE), so cancelling one decision does not shift other luck: the partner met, layoffs, illness and
+so on stay the same unless their odds actually change because of that decision.
+Limitation: decisions in later years do not react (the agent does not know its decision was cancelled), so cancelling
+a marriage or a house means "never", except for the "delay" variant.
 
-Pakai:  python -m engine.whatif [runs/run1 runs/run2 ...] --out runs/whatif
+Usage:  python -m engine.whatif [runs/run1 runs/run2 ...] --out runs/whatif
 """
 import argparse
 import copy
@@ -33,7 +33,7 @@ _CACHE = {}
 
 
 def base_replay(run_dir):
-    """Putar ulang run dengan engine sekarang; simpan snapshot state di awal setiap tahun."""
+    """Replay a run with the current engine; keep a state snapshot at the start of every year."""
     if run_dir in _CACHE:
         return _CACHE[run_dir]
     orig = sim.load_state(run_dir)
@@ -62,7 +62,7 @@ def outcome(st):
     out = {}
     for pid, p in st["people"].items():
         h = p["history"][-1]
-        out[pid] = {"w": h["kekayaan_riil_2027"] / 1e6, "b": h["atribut"]["kebahagiaan"], "err": st["_err"][pid]}
+        out[pid] = {"w": h["real_wealth_2027"] / 1e6, "b": h["attributes"]["happiness"], "err": st["_err"][pid]}
     return out
 
 
@@ -81,19 +81,19 @@ def _set(d, keys, val):
 
 
 def variants(decs, pid):
-    """[(turn, jenis, label, fn(decs_copy))] untuk keputusan besar yang benar-benar diambil orang ini."""
+    """[(turn, kind, label, fn(decs_copy))] for the major decisions this person actually took."""
     out = []
     n = len(decs)
     for t in range(n):
         d = decs[t].get(pid) or {}
         yr = P.START_YEAR + t
 
-        def batal(keys, val, t=t):
+        def cancel(keys, val, t=t):
             def f(ds):
                 _set(ds[t][pid], keys, val)
             return f
 
-        def tunda(keys, empty, t=t):
+        def delay(keys, empty, t=t):
             def f(ds):
                 v = copy.deepcopy(_g(ds[t][pid], *keys))
                 _set(ds[t][pid], keys, copy.deepcopy(empty))
@@ -101,50 +101,52 @@ def variants(decs, pid):
                     _set(ds[t + 1].setdefault(pid, {}), keys, v)
             return f
 
-        if _g(d, "karier", "lamar"):
-            out.append((t, "lamar", f"{yr}: melamar kerja ({len(d['karier']['lamar'])} lamaran) | batal",
-                        batal(("karier", "lamar"), [])))
-        if _g(d, "karier", "resign"):
-            out.append((t, "resign", f"{yr}: resign | batal", batal(("karier", "resign"), False)))
-        if _g(d, "karier", "studi_lanjut"):
-            s = d["karier"]["studi_lanjut"]
+        if _g(d, "career", "apply"):
+            out.append((t, "apply", f"{yr}: applied for jobs ({len(d['career']['apply'])} applications) | cancel",
+                        cancel(("career", "apply"), [])))
+        if _g(d, "career", "resign"):
+            out.append((t, "resign", f"{yr}: resigned | cancel", cancel(("career", "resign"), False)))
+        if _g(d, "career", "further_study"):
+            s = d["career"]["further_study"]
             s = s if isinstance(s, str) else json.dumps(s, ensure_ascii=False)
-            out.append((t, "studi", f"{yr}: studi lanjut ({s}) | batal", batal(("karier", "studi_lanjut"), None)))
-            out.append((t, "studi", f"{yr}: studi lanjut ({s}) | tunda", tunda(("karier", "studi_lanjut"), None)))
-        if _g(d, "karier", "mulai_usaha"):
-            out.append((t, "usaha", f"{yr}: mulai usaha | batal", batal(("karier", "mulai_usaha"), None)))
-        if _g(d, "karier", "tutup_usaha"):
-            out.append((t, "usaha", f"{yr}: tutup usaha | batal", batal(("karier", "tutup_usaha"), False)))
-        # pindah kota tidak diuji: kota mengikuti pekerjaan, kolom kota hanya berlaku saat tidak bekerja (selalu 0)
-        beli = _g(d, "keuangan", "beli")
-        if beli:
-            what = ", ".join(b.get("tipe") or b.get("jenis", "?") for b in beli if isinstance(b, dict))
-            out.append((t, "beli", f"{yr}: beli ({what}) | batal", batal(("keuangan", "beli"), [])))
-            out.append((t, "beli", f"{yr}: beli ({what}) | tunda", tunda(("keuangan", "beli"), [])))
-        jual = _g(d, "keuangan", "jual")
-        if jual:
-            out.append((t, "jual", f"{yr}: jual investasi ({', '.join(jual)}) | batal", batal(("keuangan", "jual"), {})))
-        if (_g(d, "keuangan", "pinjam", "kta") or 0) > 0:
-            out.append((t, "kta", f"{yr}: ambil KTA | batal", batal(("keuangan", "pinjam", "kta"), 0)))
-        if _g(d, "keuangan", "jual_rumah"):
-            out.append((t, "jual_rumah", f"{yr}: jual rumah | batal", batal(("keuangan", "jual_rumah"), [])))
-        if _g(d, "keuangan", "refinance_kpr"):
-            out.append((t, "refinance", f"{yr}: refinance KPR | batal", batal(("keuangan", "refinance_kpr"), [])))
-        if _g(d, "keuangan", "renovasi"):
-            out.append((t, "renovasi", f"{yr}: renovasi | batal", batal(("keuangan", "renovasi"), None)))
-        if _g(d, "hidup", "menikah"):
-            out.append((t, "menikah", f"{yr}: menikah (resepsi {d['hidup']['menikah']}) | batal", batal(("hidup", "menikah"), None)))
-            out.append((t, "menikah", f"{yr}: menikah (resepsi {d['hidup']['menikah']}) | tunda", tunda(("hidup", "menikah"), None)))
-        prev_anak = _g(decs[t - 1].get(pid) or {}, "hidup", "coba_anak") if t else False
-        if _g(d, "hidup", "coba_anak") and not prev_anak:
-            def tanpa(ds, t=t):
+            out.append((t, "study", f"{yr}: further study ({s}) | cancel", cancel(("career", "further_study"), None)))
+            out.append((t, "study", f"{yr}: further study ({s}) | delay", delay(("career", "further_study"), None)))
+        if _g(d, "career", "start_business"):
+            out.append((t, "business", f"{yr}: started a business | cancel", cancel(("career", "start_business"), None)))
+        if _g(d, "career", "close_business"):
+            out.append((t, "business", f"{yr}: closed the business | cancel", cancel(("career", "close_business"), False)))
+        # moving city is not tested: the city follows the job, the city field only applies when not working (always 0)
+        buy = _g(d, "finance", "buy")
+        if buy:
+            what = ", ".join(b.get("type") or b.get("kind", "?") for b in buy if isinstance(b, dict))
+            out.append((t, "buy", f"{yr}: bought ({what}) | cancel", cancel(("finance", "buy"), [])))
+            out.append((t, "buy", f"{yr}: bought ({what}) | delay", delay(("finance", "buy"), [])))
+        sell = _g(d, "finance", "sell")
+        if sell:
+            out.append((t, "sell", f"{yr}: sold investments ({', '.join(sell)}) | cancel", cancel(("finance", "sell"), {})))
+        if (_g(d, "finance", "borrow", "personal_loan") or 0) > 0:
+            out.append((t, "personal_loan", f"{yr}: took a personal loan (KTA) | cancel",
+                        cancel(("finance", "borrow", "personal_loan"), 0)))
+        if _g(d, "finance", "sell_house"):
+            out.append((t, "sell_house", f"{yr}: sold a house | cancel", cancel(("finance", "sell_house"), [])))
+        if _g(d, "finance", "refinance_mortgage"):
+            out.append((t, "refinance", f"{yr}: refinanced the mortgage | cancel",
+                        cancel(("finance", "refinance_mortgage"), [])))
+        if _g(d, "finance", "renovate"):
+            out.append((t, "renovate", f"{yr}: renovated | cancel", cancel(("finance", "renovate"), None)))
+        if _g(d, "life", "marry"):
+            out.append((t, "marry", f"{yr}: married ({d['life']['marry']} reception) | cancel", cancel(("life", "marry"), None)))
+            out.append((t, "marry", f"{yr}: married ({d['life']['marry']} reception) | delay", delay(("life", "marry"), None)))
+        prev_child = _g(decs[t - 1].get(pid) or {}, "life", "try_for_child") if t else False
+        if _g(d, "life", "try_for_child") and not prev_child:
+            def never(ds, t=t):
                 for u in range(t, n):
-                    if ds[u].get(pid) and _g(ds[u][pid], "hidup", "coba_anak"):
-                        ds[u][pid]["hidup"]["coba_anak"] = False
-            out.append((t, "anak", f"{yr}: mulai program anak | tunda", batal(("hidup", "coba_anak"), False)))
-            out.append((t, "anak", f"{yr}: mulai program anak | batal (tidak menambah anak lagi)", tanpa))
-        if _g(d, "hidup", "bayar_biaya_ortu"):
-            out.append((t, "ortu", f"{yr}: menanggung biaya ortu | batal", batal(("hidup", "bayar_biaya_ortu"), False)))
+                    if ds[u].get(pid) and _g(ds[u][pid], "life", "try_for_child"):
+                        ds[u][pid]["life"]["try_for_child"] = False
+            out.append((t, "child", f"{yr}: started trying for a child | delay", cancel(("life", "try_for_child"), False)))
+            out.append((t, "child", f"{yr}: started trying for a child | cancel (no more children)", never))
+        if _g(d, "life", "pay_parent_bill"):
+            out.append((t, "parents", f"{yr}: paid parents' medical bill | cancel", cancel(("life", "pay_parent_bill"), False)))
     return out
 
 
@@ -174,35 +176,36 @@ def run_base(run_dir):
 
 
 def fmt(x, sign=False):
-    s = f"{abs(x):,.0f}".replace(",", ".")
+    s = f"{abs(x):,.0f}"
     return (("+" if x >= 0 else "−") + s) if sign else s
 
 
 def report(out, runs, base, rows, official):
-    L = ["# Bagaimana kalau: nilai tiap keputusan besar agent", "",
-         "Setiap keputusan besar yang benar-benar diambil agent (melamar kerja, resign, studi lanjut, usaha, pindah "
-         "kota, beli/jual properti, KTA, menikah, program anak, menanggung biaya ortu) dibatalkan atau ditunda "
-         "setahun, lalu run diputar ulang sampai umur 40 di dunia yang sama (seed dan aturan run asli, engine sekarang). "
-         "Keputusan lain yang tercatat tidak diubah.", "",
-         "**Nilai keputusan** = kekayaan riil umur 40 kalau keputusan diambil seperti aslinya (putar ulang) − kalau "
-         "keputusan itu dibatalkan (atau ditunda setahun), dalam juta rupiah 2027. Positif = keputusan asli menambah "
-         "kekayaan; negatif = keputusan asli mengurangi kekayaan. Kolom bahagia = selisih skor kebahagiaan umur 40 "
-         "dengan cara yang sama.", "",
-         "**Batasan:** keputusan tahun-tahun berikutnya tidak bereaksi ulang. Membatalkan pernikahan atau rumah berarti "
-         "\"tidak pernah\", kecuali varian \"tunda\"; keputusan lanjutan yang merujuk rumah yang tidak jadi dibeli "
-         "ditolak engine (kolom err). Hoki tiap jenis kejadian dipakai ulang dari cerita asli, tapi undian dalam satu bagian yang sama (misalnya hasil lamaran kerja) "
-         "masih bisa bergeser kalau jumlah undiannya berubah.", ""]
-    L += ["## 0. Putar ulang dengan engine sekarang", "",
+    L = ["# What if: the value of each major agent decision", "",
+         "Every major decision an agent actually took (applying for jobs, resigning, further study, business, moving "
+         "city, buying/selling property, personal loan (KTA), marrying, trying for a child, paying parents' bills) is "
+         "cancelled or delayed by a year, then the run is replayed to age 40 in the same world (original seed and run "
+         "rules, current engine). All other recorded decisions stay unchanged.", "",
+         "**Decision value** = real wealth at age 40 if the decision is taken as originally (replay) − if that decision "
+         "is cancelled (or delayed a year), in million 2027 rupiah. Positive = the original decision added wealth; "
+         "negative = the original decision reduced wealth. The happiness column = the difference in the age-40 "
+         "happiness score, computed the same way.", "",
+         "**Limitation:** decisions in later years do not react. Cancelling a marriage or a house means \"never\", "
+         "except for the \"delay\" variant; later decisions that refer to a house that was never bought are rejected "
+         "by the engine (err column). Luck for each kind of event is reused from the original story, but draws within "
+         "the same section (for example the outcome of job applications) can still shift if the number of draws "
+         "changes.", ""]
+    L += ["## 0. Replay with the current engine", "",
           "| Run | " + " | ".join(NAMES[p] for p, _, _ in P.PEOPLE) + " |", "|---|" + "---|" * len(P.PEOPLE)]
     for r in runs:
         name = os.path.basename(r)
         L.append(f"| {name} | " + " | ".join(
             f"{fmt(base[r][p]['w'])}" + ("" if abs(base[r][p]['w'] - official[r][p]) < 1 else f" ({fmt(official[r][p])})")
             for p, _, _ in P.PEOPLE) + " |")
-    L += ["", "Angka dalam kurung = hasil resmi run (beda karena koreksi engine sesudah run itu dijalankan). "
-          "Semua nilai keputusan di bawah dihitung terhadap putar ulang, bukan hasil resmi.", ""]
+    L += ["", "Numbers in brackets = the run's official result (different because of engine corrections made after "
+          "that run). All decision values below are computed against the replay, not the official result.", ""]
 
-    # nilai per baris
+    # value per row
     val = []
     for r, pid, t, kind, label, oc in rows:
         b = base[r]
@@ -210,18 +213,19 @@ def report(out, runs, base, rows, official):
                     "v": b[pid]["w"] - oc[pid]["w"], "hb": b[pid]["b"] - oc[pid]["b"],
                     "others": sum(b[q]["w"] - oc[q]["w"] for q in b if q != pid),
                     "err": oc[pid]["err"] - b[pid]["err"]})
-    L += ["## 1. Keputusan paling menentukan, semua run", "",
-          "| # | Run | Orang | Keputusan | Diuji dengan | Nilai | Bahagia | Efek ke 7 orang lain |", "|---|---|---|---|---|---|---|---|"]
+    L += ["## 1. The most decisive decisions, all runs", "",
+          "| # | Run | Person | Decision | Tested by | Value | Happiness | Effect on the other 7 |",
+          "|---|---|---|---|---|---|---|---|"]
     top = sorted(val, key=lambda x: -abs(x["v"]))[:25]
     for i, x in enumerate(top, 1):
         dec, mode = x["label"].split(" | ")
         L.append(f"| {i} | {x['run']} | {NAMES[x['pid']]} | {dec} | {mode} | **{fmt(x['v'], True)}** | "
                  f"{x['hb']:+.0f} | {fmt(x['others'], True)} |")
-    L += ["", "Efek ke orang lain berasal dari pasar kerja bersama (lowongan yang diambil atau dilepas).", ""]
+    L += ["", "The effect on others comes from the shared job market (openings taken or left).", ""]
 
-    # per jenis keputusan
-    L += ["## 2. Rata-rata nilai per jenis keputusan", "",
-          "| Keputusan | Diuji dengan | Jumlah | Median nilai | Menambah kekayaan | Median bahagia |", "|---|---|---|---|---|---|"]
+    # per decision kind
+    L += ["## 2. Average value per kind of decision", "",
+          "| Decision | Tested by | Count | Median value | Adds wealth | Median happiness |", "|---|---|---|---|---|---|"]
     kinds = {}
     for x in val:
         dec, mode = x["label"].split(": ", 1)[1].split(" | ")
@@ -233,26 +237,26 @@ def report(out, runs, base, rows, official):
                  f"{hs[len(hs) // 2]:+.1f} |")
     L.append("")
 
-    # per run per orang
+    # per run per person
     for r in runs:
         name = os.path.basename(r)
-        L += [f"## {name}: tiga keputusan terbaik dan terburuk tiap orang", "",
-              "| Orang | Paling menguntungkan | Paling merugikan |", "|---|---|---|"]
+        L += [f"## {name}: each person's three best and worst decisions", "",
+              "| Person | Most beneficial | Most harmful |", "|---|---|---|"]
         for pid, _, _ in P.PEOPLE:
             xs = [x for x in val if x["run"] == name and x["pid"] == pid]
             good = sorted([x for x in xs if x["v"] > 1], key=lambda x: -x["v"])[:3]
             bad = sorted([x for x in xs if x["v"] < -1], key=lambda x: x["v"])[:3]
-            f = lambda ys: "<br>".join(f"{y['label'].replace(' | ', ' — diuji ')} **{fmt(y['v'], True)}**" + (f" (err +{y['err']})" if y["err"] > 0 else "")
+            f = lambda ys: "<br>".join(f"{y['label'].replace(' | ', ' — tested by ')} **{fmt(y['v'], True)}**" + (f" (err +{y['err']})" if y["err"] > 0 else "")
                                        for y in ys) or "-"
             L.append(f"| {NAMES[pid]} | {f(good)} | {f(bad)} |")
         L.append("")
-    path = os.path.join(out, "laporan.md")
+    path = os.path.join(out, "report.md")
     open(path, "w", encoding="utf-8").write("\n".join(L) + "\n")
     return path
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description="What-if study: value of each major agent decision.")
     ap.add_argument("runs", nargs="*")
     ap.add_argument("--out", default="runs/whatif")
     ap.add_argument("--jobs", type=int, default=None)
@@ -261,7 +265,7 @@ def main():
                             key=lambda d: int(os.path.basename(d)[3:]))
     runs = [r for r in runs if sim.load_state(r)["turn"] >= P.N_TURNS]
     os.makedirs(a.out, exist_ok=True)
-    official = {r: {pid: p["history"][-1]["kekayaan_riil_2027"] / 1e6 for pid, p in sim.load_state(r)["people"].items()}
+    official = {r: {pid: p["history"][-1]["real_wealth_2027"] / 1e6 for pid, p in sim.load_state(r)["people"].items()}
                 for r in runs}
     tasks = []
     for r in runs:
@@ -269,7 +273,7 @@ def main():
         for pid in decs[0] or sim.load_state(r)["people"]:
             tasks += [(r, pid, i) for i in range(len(variants(decs, pid)))]
     _CACHE.clear()
-    print(f"{len(runs)} run, {len(tasks)} skenario", flush=True)
+    print(f"{len(runs)} runs, {len(tasks)} scenarios", flush=True)
     rows = []
     with ProcessPoolExecutor(max_workers=a.jobs) as ex:
         base = dict(ex.map(run_base, runs))
@@ -279,13 +283,13 @@ def main():
                 print(f"  {i}/{len(tasks)}", flush=True)
     with open(os.path.join(a.out, "results.csv"), "w", newline="", encoding="utf-8") as fh:
         wr = csv.writer(fh)
-        wr.writerow(["run", "pid", "tahun", "jenis", "label", "kekayaan_dasar", "kekayaan_tanpa", "nilai",
-                     "bahagia_dasar", "bahagia_tanpa"])
+        wr.writerow(["run", "pid", "year", "kind", "label", "base_wealth_mn", "wealth_without_mn", "value_mn",
+                     "base_happiness", "happiness_without"])
         for r, pid, t, kind, label, oc in rows:
             b = base[r][pid]
             wr.writerow([os.path.basename(r), pid, P.START_YEAR + t, kind, label, round(b["w"], 1),
                          round(oc[pid]["w"], 1), round(b["w"] - oc[pid]["w"], 1), round(b["b"], 1), round(oc[pid]["b"], 1)])
-    print("Laporan:", report(a.out, runs, base, rows, official))
+    print("Report:", report(a.out, runs, base, rows, official))
 
 
 if __name__ == "__main__":

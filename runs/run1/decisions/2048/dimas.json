@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 4,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 35,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 35,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 9000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 9000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini penuh kejutan. Aku naik jabatan jadi Sales/Marketing Manager dengan gaji Rp64,7 juta, dua kali lipat gaji lamaku. Anak Teknik Sipil yang dulu tiga tahun menganggur sekarang memimpin tim penjualan. Tapi laporan keuangan kembali menamparku. Pengeluaran melonjak ke Rp478 juta, hampir sama dengan pemasukan. Kebutuhan pribadi, hiburan, dan tagihan rumah membengkak diam-diam. Ini pelajaran 2035 dan 2039 yang ketiga kalinya, jadi hiburan kukembalikan ke hemat. IHSG juga jatuh 34%, dan sahamku ikut terpangkas. Seperti biasa aku tidak panik dan tetap membeli dengan porsi 45%. Kabar terpenting, Ayah dan Ibu sudah pensiun dan butuh sekitar Rp8,6 juta per bulan. Tanpa ragu kirimanku kunaikkan ke Rp9 juta. Dulu mereka membiayai kuliahku dan biaya sakitku, dan gaji baruku cukup untuk menanggungnya sambil tetap menabung. Aku tidak melamar ke mana pun karena jabatan ini adalah puncak yang kubangun selama empat belas tahun. Dana darurat tetap 9 bulan, waktu untuk anak-anak tetap terjaga. Hidupku layak, aman, dan bahagia, persis yang kuinginkan waktu umur 18."
+  "journal": "This year is full of surprises. I was promoted to Sales/Marketing Manager with a salary of Rp64.7 million, double my old salary. The Civil Engineering graduate who was once unemployed for three years now leads a sales team. But the financial report slapped me again. Spending shot up to Rp478 million, almost equal to income. Personal needs, entertainment, and household bills quietly ballooned. This is the lesson of 2035 and 2039 for the third time, so I'm putting entertainment back to frugal. The IHSG (Jakarta Composite Index) also fell 34%, and my stocks were cut with it. As usual I'm not panicking and I'm still buying at a 45% share. The most important news: Ayah and Ibu have retired and need about Rp8.6 million a month. Without hesitation I raised my remittance to Rp9 million. They once paid for my education and my medical bills, and my new salary is enough to support them while still saving. I'm not applying anywhere because this position is the peak I've built over fourteen years. The emergency fund stays at 9 months, and time for the children stays protected. My life is decent, secure, and happy, exactly what I wanted at 18."
 }

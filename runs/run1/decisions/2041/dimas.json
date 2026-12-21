@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 6,
-    "bahasa_inggris": 4,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 22,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 6,
+    "english": 4,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 22,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 9,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 5,
-      "sbn": 20,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 9,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 5,
+      "bonds": 20,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 40
+      "debt_repayment": 40
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir di awal tahun. Sekarang rumah kecil kami ramai oleh kakak yang berumur empat tahun dan adiknya yang baru satu tahun. Kebahagiaanku 80, tertinggi sepanjang hidupku. Kekayaan bersih kami hampir Rp935 juta dan tahun lalu kami masih menyisihkan lebih dari Rp120 juta walaupun ada biaya persalinan. Aku dan Rani sepakat dua anak sudah cukup, jadi kami berhenti mencoba. Fokus kami sekarang membesarkan mereka dengan baik. Gaya hidup tetap hemat, karena pelajaran 2035 dan 2039 masih kuingat. Waktu untuk keluarga sedikit kutambah. BI-Rate sekarang cuma 3,75%, sedangkan margin KPR-ku 9% tetap. Melunasi utang jadi 'investasi' paling pasti, jadi porsi pelunasan kunaikkan ke 40% dan porsi SBN serta deposito kukurangi. Dana darurat tetap 9 bulan. Lowongan sipil bergaji tinggi masih menuntut pengalaman lapangan yang tidak kupunya, dan pindah kota dengan dua balita tidak masuk akal. Jadi aku tetap di posisiku. Kiriman untuk orang tua tetap Rp2 juta."
+  "journal": "Our second child was born early in the year. Now our small house is lively with a four-year-old big sibling and a one-year-old younger one. My happiness is 80, the highest of my life. Our net worth is almost Rp935 million and last year we still set aside more than Rp120 million despite the delivery costs. Rani and I agreed two children are enough, so we've stopped trying. Our focus now is raising them well. Our lifestyle stays frugal, because I still remember the lessons of 2035 and 2039. I added a bit more family time. The BI rate is now only 3.75%, while my mortgage (KPR) margin is a fixed 9%. Paying off debt becomes the surest \"investment\", so I raised the prepayment share to 40% and cut the government bond (SBN) and time deposit share. The emergency fund stays at 9 months. High-paying civil engineering openings still demand field experience I don't have, and moving cities with two toddlers makes no sense. So I'm staying in my position. My remittance to my parents stays at Rp2 million."
 }

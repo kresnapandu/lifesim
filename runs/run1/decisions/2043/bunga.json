@@ -1,84 +1,86 @@
 {
-  "waktu": {
-    "kerja_utama": 58,
-    "belajar_skill": 8,
-    "bahasa_inggris": 2,
-    "sampingan": 0,
-    "jaringan": 5,
-    "istirahat_keluarga": 27,
-    "lembur": 0
+  "time": {
+    "main_work": 58,
+    "skill_study": 8,
+    "english": 2,
+    "side_work": 0,
+    "networking": 5,
+    "rest_family": 27,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 10
+      "debt_repayment": 10
     },
-    "jual": {
-      "sbn": 150000000,
-      "saham": 20
+    "sell": {
+      "bonds": 150000000,
+      "stocks": 20
     },
-    "beli": [
+    "buy": [
       {
-        "jenis": "rumah",
-        "tipe": "rumah_menengah",
-        "kota": "kota_menengah",
-        "zona": "pinggiran",
-        "kondisi": "baru",
-        "dp_persen": 50,
+        "kind": "house",
+        "type": "house_medium",
+        "city": "mid_city",
+        "zone": "suburb",
+        "condition": "new",
+        "down_payment_percent": 50,
         "tenor": 15,
-        "dihuni": true,
-        "syariah": true
+        "occupy": true,
+        "sharia": true
       }
     ],
-    "pinjam": {
-      "kta": 0
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [1],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [
+      1
+    ],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Anak kedua kami lahir tahun lalu, dan kebahagiaanku naik ke 94, angka tertinggi dalam hidupku. Melepas PPDS ternyata keputusan yang tepat. Aku punya waktu untuk dua anak, Bayu, dan pekerjaan yang kucintai di puskesmas. Keluarga kami sudah lengkap, jadi kami berhenti mencoba punya anak. Tapi rumah kecil kami di bawah 60 m² sekarang terasa sesak untuk empat orang, apalagi si sulung sudah 6 tahun. Kekayaan kami hampir Rp1,9 miliar berkat IHSG yang naik 42%, dan penghasilan berdua sekitar Rp60 juta sebulan. Karena itu kami memutuskan pindah ke rumah menengah di pinggiran kota. Rumah lama kami jual untuk melunasi KPR-nya, lalu rumah baru kami beli dengan DP 50% dan KPR syariah 9% tetap selama 15 tahun, supaya cicilannya tetap ringan. Untuk menambah dana, sebagian SBN kujual, dan saham kuambil 20% sekalian merebalans setelah kenaikan besar. Kami juga mulai memakai ART supaya bayi terurus selama kami berdua bekerja. Kiriman ke orang tua tetap jalan."
+  "journal": "Our second child was born last year, and my happiness rose to 94, the highest of my life. Giving up the specialist residency (PPDS) turned out to be the right decision. I have time for two children, Bayu, and the job I love at the community health center (puskesmas). Our family is complete, so we've stopped trying for more children. But our small house of under 60 square meters now feels cramped for four people, especially since the eldest is already 6. Our wealth is almost Rp1.9 billion thanks to the IHSG rising 42%, and our combined income is about Rp60 million a month. So we decided to move to a mid-sized house on the outskirts of the city. We sold our old house to pay off its mortgage (KPR), then bought the new one with a 50% down payment and a fixed 9% sharia mortgage over 15 years, so the installment stays light. To add funds, I sold part of my government bonds (SBN), and I took stocks to 20% while rebalancing after the big rise. We also started using a housekeeper (ART) so the baby is looked after while we both work. The remittance to my parents continues."
 }

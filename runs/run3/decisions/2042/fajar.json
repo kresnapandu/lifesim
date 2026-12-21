@@ -1,68 +1,73 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 5,
-    "jaringan": 7,
-    "istirahat_keluarga": 31,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 5,
+    "networking": 7,
+    "rest_family": 31,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2042-1039"],
+  "career": {
+    "apply": [
+      "L2042-1039"
+    ],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "tidak",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 2,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "none",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 2,
     "zakat": true,
-    "sedekah_persen": 1.5
+    "charity_percent": 1.5
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 15,
-      "sbn": 60,
-      "rdpt": 0,
-      "saham": 15,
-      "emas": 5,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 15,
+      "bonds": 60,
+      "fixed_income": 0,
+      "stocks": 15,
+      "gold": 5,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {"saham": 15, "deposito": 100000000},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {
+      "stocks": 15,
+      "deposit": 100000000
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
+    },
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4200000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4200000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Tahun ini IHSG naik 41% lagi, dan kekayaan kami naik ke Rp1,34 miliar walaupun pengeluaran rutin lebih besar sekitar Rp77 juta daripada pemasukan. Kiriman Rp4,2 juta untuk Ayah dan Ibu, susu dan popok si bungsu, dan Nadia yang belum bekerja membuat arus kas kami minus. Aku tidak menyesal, karena tabungan memang untuk masa seperti ini. Tapi porsi saham sudah sekitar 43%, terlalu besar untuk keluarga dengan satu penghasilan. Seperti biasa, 15% saham kujual. Deposito Rp415 juta juga terlalu gemuk, jadi Rp100 juta kupindah ke SBN untuk mengunci imbal hasil selagi BI-Rate masih 6,75%. Aku tetap PNS. Satu-satunya lamaranku adalah pemeriksa DJP di kota ini, yang kursinya enam dan gajinya lebih tinggi. Kalau gagal, aku tidak rugi apa-apa. Si sulung sudah lima tahun dan sebentar lagi masuk SD negeri. Waktu untuk keluarga tetap kujaga, dan liburan masih kami tunda."
+  "journal": "This year the IHSG (Jakarta Composite Index) rose 41% again, and our wealth rose to Rp1.34 billion even though routine spending was about Rp77 million more than income. The Rp4.2 million remittance to Dad and Mom, formula and diapers for the youngest, and Nadia not yet working put our cash flow in the red. I don't regret it, because savings exist for times like this. But the stock share is about 43%, too big for a one-income family. As usual, I sold 15% of the stocks. The Rp415 million in time deposits is also too fat, so I moved Rp100 million into government bonds (SBN) to lock in yield while the BI rate is still 6.75%. I'm staying a civil servant (PNS). My only application is DJP examiner in this city, with six seats and higher pay. If I fail, I lose nothing. The eldest is five and will soon enter public elementary school. I'm keeping family time, and we're still postponing a vacation."
 }

@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 55,
-    "belajar_skill": 9,
-    "bahasa_inggris": 3,
-    "sampingan": 2,
-    "jaringan": 6,
-    "istirahat_keluarga": 25,
-    "lembur": 0
+  "time": {
+    "main_work": 55,
+    "skill_study": 9,
+    "english": 3,
+    "side_work": 2,
+    "networking": 6,
+    "rest_family": 25,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": true,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": true,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 0,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 45,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 0,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 45,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 4000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 4000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Ayah dan Ibu sudah pensiun, dan mereka butuh bantuan rutin sekitar Rp4 juta sebulan. Dulu waktu aku kuliah dan menganggur, mereka yang menopangku. Sekarang giliranku, jadi kirimanku kunaikkan dari Rp2 juta ke Rp4 juta tanpa ragu. Penghasilan kami berdua lebih dari Rp60 juta sebulan, dan setahun kami masih bisa menabung hampir Rp150 juta, jadi tambahan Rp24 juta setahun tidak mengganggu fondasi keluarga. Ekonomi sudah pulih, dan PDB tumbuh 5%. IHSG masih turun 8%, tapi kekayaan bersih kami naik ke Rp1,96 miliar. Aku tidak panik dan tetap pada alokasi yang sama: saham 45%, SBN 40%, emas 10%, dan tunai 5%. Kebahagiaanku 96, anak-anak sudah sebelas dan delapan tahun, dan semuanya sehat. Aku tetap guru PNS di kotaku dan tidak melamar ke mana pun. Dana darurat enam bulan, gaya hidup, dan aturan anti-penipuanku tetap berlaku."
+  "journal": "Dad and Mom have retired, and they need regular help of about Rp4 million a month. Back when I was in college and unemployed, they were the ones who supported me. Now it's my turn, so I raised my remittance from Rp2 million to Rp4 million without hesitation. Our combined income is more than Rp60 million a month, and in a year we can still save almost Rp150 million, so the extra Rp24 million a year doesn't disturb our family's foundation. The economy has recovered, and GDP grew 5%. The IHSG (Jakarta Composite Index) still fell 8%, but our net worth rose to Rp1.96 billion. I'm not panicking and I'm staying with the same allocation: stocks 45%, government bonds (SBN) 40%, gold 10%, and cash 5%. My happiness is 96, the kids are eleven and eight, and everyone is healthy. I'm still a civil servant (PNS) teacher in my city and I'm not applying anywhere. The six-month emergency fund, my lifestyle, and my anti-scam rule all stay in force."
 }

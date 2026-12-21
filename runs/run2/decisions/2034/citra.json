@@ -1,68 +1,71 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 15,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 12,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 15,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 12,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": ["L2034-1034", "L2034-1030"],
+  "career": {
+    "apply": [
+      "L2034-1034",
+      "L2034-1030"
+    ],
     "resign": false,
-    "studi_lanjut": "cpa",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false
+    "further_study": "cpa",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "hemat",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 3,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "frugal",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 3,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 10,
-      "deposito": 25,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 20,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 10,
+      "deposit": 25,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 20,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Aku resmi menikah dengan Tomi. Resepsinya sederhana tapi hangat, dan aku bahagia. Sayangnya angka tahun ini jadi peringatan. Pengeluaran naik ke Rp161 juta, hampir sama dengan uang masuk, dan aku sempat harus menjual aset untuk menutup kas. Kekayaan bersihku turun ke Rp214 juta. Pos terbesar adalah makan, Rp6,4 juta sebulan untuk berdua, jadi aku menurunkannya ke hemat. Kami bisa lebih sering masak di rumah. Karena Tomi belum bekerja, satu gaji harus menopang dua orang, dan aku perlu penghasilan yang lebih tinggi. Aku melamar posisi Senior Accountant di Jakarta karena gajinya bisa jauh di atas gajiku sekarang dan pelamarnya sedikit. Aku juga mencoba Senior Associate di KAP Big 4. Kalau tidak diterima, aku tetap aman di DJP. Persiapan CPA kulanjutkan dengan menambah jam belajar. Anak belum dulu sampai arus kas kami sehat. Porsi aset aman sedikit kunaikkan."
+  "journal": "I'm officially married to Tomi. The reception was simple but warm, and I'm happy. Unfortunately this year's numbers are a warning. Spending rose to Rp161 million, almost the same as income, and I had to sell assets to cover cash. My net worth fell to Rp214 million. The biggest line item is food, Rp6.4 million a month for the two of us, so I'm lowering it to frugal. We can cook at home more often. Because Tomi isn't working yet, one salary has to support two people, and I need a higher income. I'm applying for Senior Accountant in Jakarta because the pay can be far above my current salary and there are few applicants. I'm also trying Senior Associate at a Big 4 public accounting firm (KAP). If I'm not accepted, I'm still safe at DJP. I'm continuing CPA preparation by adding study hours. No children yet until our cash flow is healthy. I raised the share of safe assets slightly."
 }

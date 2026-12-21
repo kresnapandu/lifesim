@@ -1,68 +1,68 @@
 {
-  "waktu": {
-    "kerja_utama": 45,
-    "belajar_skill": 10,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 8,
-    "istirahat_keluarga": 32,
-    "lembur": 0
+  "time": {
+    "main_work": 45,
+    "skill_study": 10,
+    "english": 5,
+    "side_work": 0,
+    "networking": 8,
+    "rest_family": 32,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": null,
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": true
+    "further_study": null,
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": true
   },
-  "tempat_tinggal": {
-    "kota": "jakarta",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "jakarta",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": true,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": true,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 2.0
+    "charity_percent": 2.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 20,
-      "sbn": 40,
-      "rdpt": 0,
-      "saham": 25,
-      "emas": 10,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 20,
+      "bonds": 40,
+      "fixed_income": 0,
+      "stocks": 25,
+      "gold": 10,
       "bitcoin": 0,
-      "pelunasan_utang": 0
+      "debt_repayment": 0
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 2500000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 2500000,
+    "pay_parent_bill": false
   },
-  "jurnal": "IHSG jatuh 22% dan Bitcoin anjlok 79%, tapi kekayaan bersih kami tetap naik ke Rp1,76 miliar. Itu berkat gaji yang stabil dan porsi besar di deposito serta SBN. Kebahagiaanku masih 89 dan stres cuma 5. Anak-anak sekarang 8 dan 6 tahun, sehat, dan dua-duanya sekolah di negeri. Aku bersyukur dulu tidak pernah menyentuh Bitcoin. Seperti tahun 2043, aku tidak panik waktu saham jatuh. Justru porsi saham di alokasi sisa kunaikkan sedikit ke 25% dan deposito kuturunkan ke 20%, karena horizon anak-anak masih panjang dan harga sedang murah. Pasar kerja sedang lesu dan banyak efisiensi, jadi aku tetap di kejaksaan tanpa melamar ke mana-mana. Rumah tetap yang ini, karena cicilan FLPP 5% tinggal sembilan tahun. Gaya hidup tetap hemat dengan makan nyaman. Sedekah 2% dan kiriman Rp2,5 juta untuk Ayah dan Ibu tetap jalan."
+  "journal": "The IHSG (Jakarta Composite Index) fell 22% and Bitcoin plunged 79%, but our net worth still rose to Rp1.76 billion. That's thanks to a stable salary and a large share in time deposits and government bonds (SBN). My happiness is still 89 and stress is only 5. The children are now 8 and 6, healthy, and both attend public school. I'm grateful I never touched Bitcoin. As in 2043, I didn't panic when stocks fell. In fact I slightly raised the stock share of the leftover allocation to 25% and cut time deposits to 20%, because the children's horizon is still long and prices are cheap. The job market is sluggish with a lot of cost-cutting, so I'm staying at the prosecutor's office without applying anywhere. The house stays this one, because the 5% FLPP installment has nine years left. The lifestyle stays frugal with comfortable food. Charity at 2% and the Rp2.5 million remittance for Ayah and Ibu continue."
 }

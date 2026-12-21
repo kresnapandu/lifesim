@@ -1,69 +1,69 @@
 {
-  "waktu": {
-    "kerja_utama": 60,
-    "belajar_skill": 14,
-    "bahasa_inggris": 5,
-    "sampingan": 0,
-    "jaringan": 4,
-    "istirahat_keluarga": 17,
-    "lembur": 0
+  "time": {
+    "main_work": 60,
+    "skill_study": 14,
+    "english": 5,
+    "side_work": 0,
+    "networking": 4,
+    "rest_family": 17,
+    "overtime": 0
   },
-  "karier": {
-    "lamar": [],
+  "career": {
+    "apply": [],
     "resign": false,
-    "studi_lanjut": "ppds_rs",
-    "magang": false,
-    "mulai_usaha": null,
-    "tutup_usaha": false,
-    "cari_kerja_otomatis": false,
-    "internsip_lokasi": "jawa"
+    "further_study": "residency_hospital",
+    "internship": false,
+    "start_business": null,
+    "close_business": false,
+    "auto_job_search": false,
+    "internship_location": "java"
   },
-  "tempat_tinggal": {
-    "kota": "kota_menengah",
-    "hunian": "rumah_sendiri",
-    "zona": "pinggiran"
+  "residence": {
+    "city": "mid_city",
+    "dwelling": "own_home",
+    "zone": "suburb"
   },
-  "gaya_hidup": "hemat",
-  "pengeluaran": {
-    "makan": "nyaman",
-    "transport": "umum",
-    "hiburan": "hemat",
-    "liburan": "domestik",
-    "mudik": false,
-    "art": false,
-    "asuransi_swasta": false,
-    "bpjs_kelas": 1,
+  "lifestyle": "frugal",
+  "spending": {
+    "food": "comfortable",
+    "transport": "public",
+    "fun": "frugal",
+    "holiday": "domestic",
+    "homecoming": false,
+    "housekeeper": false,
+    "private_insurance": false,
+    "bpjs_class": 1,
     "zakat": true,
-    "sedekah_persen": 1.0
+    "charity_percent": 1.0
   },
-  "keuangan": {
-    "dana_darurat_bulan": 6,
-    "alokasi_sisa": {
-      "tunai": 5,
-      "deposito": 10,
-      "sbn": 30,
-      "rdpt": 0,
-      "saham": 30,
-      "emas": 15,
+  "finance": {
+    "emergency_fund_months": 6,
+    "surplus_allocation": {
+      "cash": 5,
+      "deposit": 10,
+      "bonds": 30,
+      "fixed_income": 0,
+      "stocks": 30,
+      "gold": 15,
       "bitcoin": 0,
-      "pelunasan_utang": 10
+      "debt_repayment": 10
     },
-    "jual": {},
-    "beli": [],
-    "pinjam": {
-      "kta": 0
+    "sell": {},
+    "buy": [],
+    "borrow": {
+      "personal_loan": 0
     },
-    "jual_rumah": [],
-    "refinance_kpr": [],
-    "renovasi": null
+    "sell_house": [],
+    "refinance_mortgage": [],
+    "renovate": null
   },
-  "hidup": {
-    "cari_pasangan": false,
-    "menikah": null,
-    "coba_anak": false,
-    "sekolah_anak": "negeri",
-    "bantu_ortu_per_bulan": 1000000,
-    "bayar_biaya_ortu": false
+  "life": {
+    "seek_partner": false,
+    "marry": null,
+    "try_for_child": false,
+    "children_school": "public",
+    "parent_support_per_month": 1000000,
+    "pay_parent_bill": false
   },
-  "jurnal": "Umurku 30. Hidupku sedang baik: anak kami sudah 2 tahun, kebahagiaanku 88, stres rendah, dan kekayaan bersih kami Rp690 juta. Tahun lalu kami menyisihkan hampir Rp150 juta, dan sisa KPR turun ke Rp230 juta. Tapi sejak kuliah aku selalu bermimpi jadi dokter spesialis, dan kalau terus menunda, waktunya makin sempit. Tahun ini aku mendaftar PPDS jalur RS. Aku tetap digaji Rp5–10 juta per bulan dan tidak perlu membayar Rp46 juta per tahun seperti jalur universitas. Hitunganku, dengan gaji Bayu, gaji PPDS, dan tabungan, keluarga kami tetap aman bertahun-tahun meski hidup lebih hemat. Bayu mendukung. Jam belajar kutambah untuk persiapan seleksi. Anak kedua kami tunda sampai PPDS berjalan stabil. Di keuangan, porsi pelunasan KPR kukurangi supaya lebih banyak dana likuid untuk masa pendidikan. Emas sedikit kutambah sebagai penyangga, dan saham tetap kucicil walau IHSG turun. Bitcoin anjlok 73%; aku lega dari dulu tidak ikut-ikutan."
+  "journal": "I'm 30. My life is going well: our child is 2, my happiness is 88, stress is low, and our net worth is Rp690 million. Last year we set aside almost Rp150 million, and the remaining mortgage (KPR) fell to Rp230 million. But since college I've always dreamed of becoming a specialist doctor, and if I keep postponing, the time gets tighter. This year I'm applying for a specialist residency (PPDS) through the hospital route. I'd still be paid Rp5-10 million a month and wouldn't have to pay Rp46 million a year like the university route. By my calculation, with Bayu's salary, the residency pay, and savings, our family stays safe for years even while living more frugally. Bayu is supportive. I'm increasing study hours to prepare for selection. We're postponing a second child until the residency is running stably. On the finance side, I'm reducing the share going to mortgage prepayment so there's more liquid money for the training years. I'm adding a bit of gold as a buffer, and I'm still buying stocks in installments even though the IHSG (Jakarta Composite Index) fell. Bitcoin plunged 73%; I'm relieved I never jumped on that bandwagon."
 }
