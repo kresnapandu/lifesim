@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>lifesim frame (Reels 1080x1920)</title>
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f4efe6; font-family: "Segoe UI", Arial, sans-serif; color: #1d2433; }
+  #cards, #hud { position: absolute; inset: 0; }
+  canvas#gl { position: absolute; inset: 0; z-index: 1; }
+  #hud { z-index: 2; pointer-events: none; }
+  .card { position: absolute; border-radius: 20px; overflow: hidden; box-shadow: 0 5px 14px rgba(60,40,20,.12); background: #fffaf3; }
+  .sky { position: absolute; left: 0; right: 0; top: 0; }
+  header { position: absolute; left: 34px; right: 34px; top: 70px; display: flex; align-items: flex-end; justify-content: space-between; z-index: 3; }
+  .ep { font-size: 22px; font-weight: 700; letter-spacing: 3px; color: #b5651d; text-transform: uppercase; }
+  .ept { font-size: 48px; font-weight: 800; letter-spacing: -.5px; line-height: 1.05; }
+  .yr { text-align: right; }
+  .yr b { font-size: 76px; font-weight: 800; line-height: .9; display: block; }
+  .yr span { display: block; font-size: 20px; color: #6b6257; margin-top: 6px; }
+  .prog { position: absolute; left: 34px; right: 34px; top: 216px; height: 7px; background: #e3d9c9; border-radius: 4px; z-index: 3; }
+  .prog i { display: block; height: 100%; background: #b5651d; border-radius: 4px; }
+  .city { position: absolute; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #fff; background: rgba(29,36,51,.55); padding: 3px 9px; border-radius: 10px; }
+  .info { position: absolute; display: flex; flex-direction: column; gap: 6px; }
+  .top { display: flex; align-items: center; gap: 10px; height: 34px; }
+  .rank { flex: none; width: 34px; height: 34px; border-radius: 17px; background: #1d2433; color: #fff; font-weight: 800; font-size: 15px; display: grid; place-items: center; }
+  .rank.r1 { background: #e0a100; }
+  .who { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; overflow: hidden; }
+  .nm { font-size: 24px; font-weight: 800; line-height: 1; }
+  .jr { font-size: 14px; font-weight: 600; color: #6b6257; overflow: hidden; text-overflow: ellipsis; }
+  .wv { flex: none; font-size: 24px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; color: #8a5a00; }
+  .st { font-size: 15px; font-weight: 700; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .st.bad { color: #c1121f; }
+  .sub { font-size: 13.5px; line-height: 1.2; color: #6b6257; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  footer { position: absolute; left: 34px; right: 34px; top: 1712px; font-size: 16px; color: #8a8073; z-index: 3; line-height: 1.5; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="cards"></div>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="hud"></div>
+<script>document.write('<script src="' + (new URLSearchParams(location.search).get('data') || 'out/run2_2036/frame_data.js') + '"><\/script>');</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const W = 1080, H = 1920;
+const { meta, people } = window.FRAME;
+const EPISODES = [
+  { n: 1, title: 'University', from: 2027, to: 2031 },
+  { n: 2, title: 'Graduating & Job Hunting', from: 2032, to: 2035 },
+  { n: 3, title: 'Careers & Marriage', from: 2036, to: 2039 },
+  { n: 4, title: 'Houses & Kids', from: 2040, to: 2044 },
+  { n: 5, title: 'Settled: Who Wins?', from: 2045, to: 2049 },
+];
+const ep = EPISODES.find(e => meta.year >= e.from && meta.year <= e.to) || EPISODES[0];
+// sky per city: [top, horizon]
+const SKY = { jakarta: ['#c9dbea', '#f2e4cc'], midsize: ['#a9d6f2', '#e6f3f8'], rural: ['#a6d8f2', '#e9f5e3'] };
+
+// ---------- Reels layout: 2 columns x 4 rows, inside the safe zone (top 240, bottom ~230)
+const M = 30, TOP = 244, GAP = 16, BOT_Y = 1700;
+const cw = (W - 2 * M - GAP) / 2, ch = (BOT_Y - TOP - 3 * GAP) / 4;
+const INFO = 104;                 // height of the text panel under each diorama
+const vh = ch - INFO, vw = cw;    // 3D area
+const cells = people.map((p, i) => ({ p, x: M + (i % 2) * (cw + GAP), y: TOP + Math.floor(i / 2) * (ch + GAP) }));
+
+// ---------- HTML
+const rp = v => (v < 0 ? '-' : '') + 'Rp' + (Math.abs(v) >= 1000
+  ? (Math.abs(v) / 1000).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' bn'
+  : Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' mn');
+const HOME = { house: 'Own house (mortgage)', parents: 'Living with parents', rented: 'Rented house', kos: 'AC boarding room', kos_budget: 'Budget boarding room', apartment: 'Rented apartment' };
+const CITY = { jakarta: 'Jakarta', midsize: 'Mid-sized city', rural: 'Rural district' };
+const kidsTxt = n => n ? ` · ${n} ${n === 1 ? 'child' : 'children'}` : '';
+function familyTxt(p) {
+  if (p.spouse) return 'Married' + kidsTxt(p.kids.length);
+  if (p.divorced) return 'Divorced' + (p.partner ? ', dating' : '') + kidsTxt(p.kids.length);
+  if (p.partner) return 'Dating';
+  return 'Single';
+}
+function shortStatus(s) {
+  if (/unemployed/i.test(s)) return 'Unemployed, job hunting';
+  let part = s.includes(' — ') ? s.split(' — ')[1] : s;
+  part = part.replace(/\s*\((Jakarta|Mid-sized city|Rural district)\)\s*$/, '');
+  return part.charAt(0).toUpperCase() + part.slice(1);
+}
+let cards = '', hud = '';
+for (const { p, x, y } of cells) {
+  const [a, b] = SKY[p.city];
+  cards += `<div class="card" style="left:${x}px;top:${y}px;width:${cw}px;height:${ch}px">
+      <div class="sky" style="height:${vh}px;background:linear-gradient(${a},${b})"></div></div>`;
+  hud += `<div class="city" style="left:${x + 14}px;top:${y + 12}px">${CITY[p.city]}</div>
+    <div class="info" style="left:${x + 16}px;top:${y + vh + 14}px;width:${cw - 32}px">
+      <div class="top"><div class="rank ${p.rank === 1 ? 'r1' : ''}">#${p.rank}</div>
+        <div class="who"><span class="nm">${p.name}</span><span class="jr">${p.major}</span></div>
+        <div class="wv">${rp(p.wealth_real_mn)}</div></div>
+      <div class="st ${p.work === 'unemployed' ? 'bad' : ''}">${shortStatus(p.status)}</div>
+      <div class="sub">${HOME[p.home]} · ${familyTxt(p)}</div>
+    </div>`;
+}
+document.getElementById('cards').innerHTML = cards;
+document.getElementById('hud').innerHTML = hud + `
+  <header>
+    <div><div class="ep">Episode ${ep.n} of 5</div><div class="ept">${ep.title}</div></div>
+    <div class="yr"><b>${meta.year}</b><span>Age ${meta.age} · year ${meta.turn}/${meta.turn_total}</span></div>
+  </header>
+  <div class="prog"><i style="width:${(meta.turn / meta.turn_total * 100).toFixed(1)}%"></i></div>
+  <footer>Figure = net worth in 2027 rupiah · 1 gold coin = Rp10 mn<br>#rank by net worth · lifesim ${meta.run}</footer>`;
+
+// ---------- three.js
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H, false);
+renderer.setClearColor(0x000000, 0);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.autoClear = false;
+
+const loader = new GLTFLoader();
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)).buffer;
+const parse = buf => new Promise((res, rej) => loader.parse(buf, '', res, rej));
+const VIEW_H = 3.0;   // half frustum height, same for every cell so rooms share one scale
+
+const views = [];
+for (const c of cells) {
+  const g = await parse(b64(c.p.glb));
+  const s = new THREE.Scene();
+  s.fog = new THREE.Fog(new THREE.Color(SKY[c.p.city][1]), 23, 40);
+  g.scene.traverse(o => {
+    if (!o.isMesh) return;
+    const bg = /^bg\d/.test(o.name) || /^bg\d/.test(o.parent?.name || '');
+    o.castShadow = o.receiveShadow = !bg;
+    const m = o.material;
+    m.metalness = 0; m.roughness = 0.88;
+    if (m.emissive && m.emissive.getHex() !== 0) m.emissiveIntensity = 0.55;
+  });
+  s.add(g.scene);
+  s.add(new THREE.HemisphereLight(0xffffff, 0xc9b79c, 1.25));
+  const d = new THREE.DirectionalLight(0xfff4e0, 2.1);
+  d.position.set(4, 9, 6); d.castShadow = true; d.shadow.mapSize.set(2048, 2048);
+  Object.assign(d.shadow.camera, { left: -5, right: 5, top: 5, bottom: -5, near: 0.5, far: 30 });
+  d.shadow.bias = -0.0004; d.shadow.normalBias = 0.02;
+  s.add(d);
+  const a = vw / vh;
+  const cam = new THREE.OrthographicCamera(-VIEW_H * a, VIEW_H * a, VIEW_H, -VIEW_H, 0.1, 100);
+  const t = new THREE.Vector3(0.15, 0.62, 0.15), az = Math.PI / 4, el = THREE.MathUtils.degToRad(30), r = 20;
+  cam.position.set(t.x + r * Math.cos(el) * Math.sin(az), t.y + r * Math.sin(el), t.z + r * Math.cos(el) * Math.cos(az));
+  cam.lookAt(t);
+  views.push({ s, cam, x: c.x, y: c.y });
+}
+renderer.clear();
+renderer.setScissorTest(true);
+for (const v of views) {
+  const gy = H - v.y - vh;
+  renderer.setViewport(v.x, gy, vw, vh);
+  renderer.setScissor(v.x, gy, vw, vh);
+  renderer.render(v.s, v.cam);
+}
+// layout check: text clipped or spilling out of its card
+const issues = [];
+document.querySelectorAll('.info').forEach((el, i) => {
+  const card = document.querySelectorAll('.card')[i].getBoundingClientRect();
+  const r = el.getBoundingClientRect();
+  if (r.bottom > card.bottom - 6) issues.push(`${people[i].id}: info overflows card (${Math.round(r.bottom - card.bottom)}px)`);
+  el.querySelectorAll('.st,.sub,.who').forEach(t => { if (t.scrollWidth > t.clientWidth + 1) issues.push(`${people[i].id}: text clipped "${t.textContent.trim()}"`); });
+  const who = el.querySelector('.who').getBoundingClientRect(), wv = el.querySelector('.wv').getBoundingClientRect();
+  if (who.right > wv.left) issues.push(`${people[i].id}: name overlaps figure`);
+});
+document.body.dataset.check = issues.length ? issues.join(' | ') : 'OK';
+document.body.dataset.done = '1';
+</script>
+</body>
+</html>

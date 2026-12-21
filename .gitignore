@@ -6,3 +6,5 @@ runs/run1_v2/
 runs/run1_v3/
 runs/bot_test/
 runs/mc_*/
+# rendered frames and sculta models (regenerate with video/render.ps1)
+video/out/

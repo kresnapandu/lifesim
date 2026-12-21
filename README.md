@@ -19,7 +19,39 @@ A life simulation of eight people with the same intelligence from the same famil
   - `mc_jitter.py`: agent clones with slightly shifted decisions (variants) × many worlds.
   - `mc_monthly.py`: replays mc_jitter exactly, recording end-of-month wealth along the way, then averages it per major (CSV).
   - `whatif.py`: per-decision what-if for agents (cancel/postpone), with draws recorded per event type so luck does not shift.
-- `tools/`: `replay.py` (replay a run with the recorded decisions), `turn.sh`, `make_memory.py`, `fix_partners.py`.
+- `tools/`: `replay.py` (replay a run with the recorded decisions), `turn.sh`, `make_memory.py`, `fix_partners.py`, `plot_illustrations.py` (the README charts).
+- `video/`: isometric diorama frames for a timelapse (one room per person per year), modelled with [sculta](https://github.com/wrong-nebula/sculta) and rendered with three.js.
+- `docs/img/`: the illustrations below.
+
+## Illustrations
+
+### One life in five episodes (run2, seed 1030)
+
+Each frame shows the eight people in the same year, one isometric room each. Everything in a room comes from that year's report: the home (budget boarding room, rented house, parents' house, own house with a fence), the city behind it (Jakarta, a mid-sized city or a rural district), the job (uniform, white coat, or crumpled job applications when unemployed), the major (desk props), the partner and children, a motorbike, a grey cloud when stress is high, and a stack of gold coins for net worth (1 coin = Rp10 mn in 2027 rupiah).
+
+| Ep 1 · University (2027, age 18) | Ep 2 · Graduating & job hunting (2033, age 24) | Ep 3 · Careers & marriage (2036, age 27) |
+|---|---|---|
+| ![2027](docs/img/run2_2027.png) | ![2033](docs/img/run2_2033.png) | ![2036](docs/img/run2_2036.png) |
+
+| Ep 4 · Houses & kids (2042, age 33) | Ep 5 · Settled: who wins? (2048, age 39) |
+|---|---|
+| ![2042](docs/img/run2_2042.png) | ![2048](docs/img/run2_2048.png) |
+
+Render any year of any run (needs `sculta` from npm, Python, Microsoft Edge, and internet for three.js):
+
+```powershell
+.\video\render.ps1 -Run run2 -Years 2027,2033,2036,2042,2048   # -> video/out/<run>_<year>/frame_<year>.png
+```
+
+### What 30,000 lives per major look like
+
+From `runs/mc_monthly/` (see [MONTE_CARLO_EXPLAINED.md](MONTE_CARLO_EXPLAINED.md)): each agent's personality clone, with small decision variations, lived through many random worlds.
+
+![Median net worth by age and major](docs/img/wealth_by_age.png)
+
+![Net worth at 40 by major: median and 10th to 90th percentile](docs/img/age40_range.png)
+
+Redraw with `python tools/plot_illustrations.py` (needs matplotlib).
 
 ## Commands
 
