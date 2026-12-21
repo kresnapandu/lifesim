@@ -17,6 +17,7 @@ Simulasi hidup delapan orang dengan kecerdasan sama dari keluarga yang sama, tap
   - `mc2.py`, `mc2_report.py`: Monte Carlo dunia × kepribadian acak.
   - `mc_player.py`, `mc_player_report.py`: klon kepribadian tiap agent, diuji di banyak dunia.
   - `mc_jitter.py`: klon agent dengan keputusan digeser sedikit (variasi) × banyak dunia.
+  - `mc_bulanan.py`: mengulang mc_jitter persis, sambil mencatat kekayaan akhir tiap bulan, lalu merata-ratakannya per jurusan (CSV).
   - `whatif.py`: bagaimana-kalau per keputusan agent (batal/tunda), undian direkam per jenis kejadian supaya hoki tidak bergeser.
 - `tools/`: `replay.py` (putar ulang run dengan keputusan tercatat), `turn.sh`, `make_memory.py`, `fix_partners.py`.
 
@@ -34,6 +35,7 @@ python -m engine mc2 --worlds 60 --personas 30  # Monte Carlo dua lapis: dunia �
 python -m engine mc2 --report-only --compare-run runs/run1,runs/run2  # tulis ulang laporan; bagian 4+ = agent tiap run
 python -m engine.mc_player --worlds 200         # klon agent run1/run2 di 200 dunia → runs/mc_player/laporan.md
 python -m engine.mc_jitter --variants 50 --worlds 200  # 50 variasi keputusan per klon × 200 dunia (±2,5 jam, bisa dilanjutkan)
+python -m engine.mc_bulanan                           # kekayaan per bulan per jurusan, rata-rata 30.000 hidup (±3 jam) → runs/mc_bulanan/
 python -m engine.whatif                          # bagaimana-kalau: nilai tiap keputusan besar agent → runs/whatif/laporan.md
 python tools/replay.py runs/run1 runs/replay_run1  # putar ulang run1 dengan aturan/parameter sekarang, keputusan sama
 python tools/compare_runs.py                    # laporan perbandingan semua run agent → runs/banding_run.md

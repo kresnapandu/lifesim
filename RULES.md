@@ -668,3 +668,5 @@ python -m engine summary runs/run1              # ringkasan + grafik harian
 - **Perbaikan (20 Des 2026), fit klon mc_player:** lihat catatan klon run3 di atas.
 
 - **Hasil (20 Des 2026), Monte Carlo dengan pinjol dan pasangan luar kota:** mc_player dan mc_jitter (klon serta variasinya memakai `serumah`) diulang dengan kedua fitur aktif. Median tanpa hoki turun 0–6% (Gita run3 2,37 → 2,25 M; Fajar run1 2,39 → 2,29 M; Hadi run3 1,00 → 0,98 M); Andi run2 tetap 3,21 M. Penyebab utamanya mutasi pasangan: pilihan `serumah` membuat sebagian rumah tangga kehilangan gaji kedua. Urutan peringkat hampir tidak berubah; Eka run1 naik melewati Fajar run1, dan Andi run1 melewati Gita run3. Bot default jurusan turun 3–6%.
+
+- **Catatan (21 Des 2026), peringkat jurusan dan kekayaan per bulan (`runs/mc_bulanan`, `python -m engine.mc_bulanan`):** 30.000 simulasi mc_jitter (3 gaya × 50 variasi × 200 dunia) diulang sambil mencatat kekayaan riil akhir tiap bulan. Rata-rata per jurusan di umur 40 (juta): Informatika 2.812, Akuntansi 2.453, Hukum 2.361, Manajemen 2.173, DKV 2.111, Kedokteran 1.929, Teknik Sipil 1.652, Guru 1.172. Penjelasan lengkap di `PENJELASAN_MONTE_CARLO.md`.
