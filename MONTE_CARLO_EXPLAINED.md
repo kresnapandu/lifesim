@@ -46,6 +46,8 @@ As a result, each major has **3 play styles**.
 
 ### Layer 2: randomized decisions (50 variants per style)
 
+![3 styles, 150 variants and 200 worlds become 30,000 lives](docs/anim/many_lives.webp)
+
 Each clone is turned into 50 variants with slightly shifted decisions, so that the result does not depend on one decision value that happened to fit:
 
 | Decision | Shift |
@@ -73,6 +75,8 @@ Each clone is turned into 50 variants with slightly shifted decisions, so that t
 These shifts are deterministic from the name (for example, variant 7 of Andi's run2 style is always the same), so they can be repeated exactly.
 
 ### Layer 3: randomized worlds (200 worlds)
+
+![Three random worlds and what they do to the same clone](docs/anim/worlds.webp)
 
 Each variant is run in the same **200 worlds** (seeds 1000 to 1199). A seed is the starting number of a random generator: the same seed always produces the same story, and a different seed produces a different story. Within one world, the eight people live together and compete for the same job openings.
 
@@ -105,6 +109,8 @@ Each variant is run in the same **200 worlds** (seeds 1000 to 1199). A seed is t
 An analogy: eight recipes, each cooked 30,000 times by cooks with slightly different styles in kitchens whose conditions are random. The best recipe is the one whose average tastes best, not the one that happened to be cooked well once.
 
 ## 3. Results: the major ranking
+
+![Median net worth by age for the eight majors](docs/anim/race.webp)
 
 Million 2027 rupiah, real net worth at age 40. Source: `runs/mc_monthly/major_ranking.csv`.
 

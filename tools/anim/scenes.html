@@ -1,0 +1,400 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>lifesim animations</title>
+<style>body{margin:0;background:#ddd6c8;font:15px "Segoe UI",sans-serif}canvas{display:block}#ui{padding:10px}</style>
+<canvas id="c" width="1200" height="675"></canvas>
+<div id="ui"></div>
+<script src="data.js"></script>
+<script>
+"use strict";
+// Every scene is a pure function of time: draw(t). render.py steps t and saves the frames.
+// Open this file in a browser to preview; pick a scene with the buttons.
+const W = 1200, H = 675, D = window.DATA, FPS = 20;
+const cv = document.getElementById("c"), g = cv.getContext("2d", {willReadFrequently: true});
+const BG = "#fbf8f3", CARD = "#fffdf9", INK = "#1d2433", MUTED = "#6b6257", GRID = "#e6dfd3", ACC = "#bf5f22", FAINT = "#b9afa0";
+const SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"];
+const REG = {normal: "#dfe8dc", stress: "#f3cf6d", recession: "#ea8a3c", crisis: "#b3261e"};
+const FONT = '"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif';
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const out = x => 1 - Math.pow(1 - x, 3);
+const lerp = (a, b, k) => a + (b - a) * k;
+const bn = v => { const a = Math.abs(v), s = v < 0 ? "−" : ""; return a >= 1000 ? `${s}Rp${(a / 1000).toFixed(2)} bn` : `${s}Rp${Math.round(a)} mn`; };
+const num = n => Math.round(n).toLocaleString("en-US");
+const alpha = (a, f) => { const o = g.globalAlpha; g.globalAlpha = o * clamp(a); if (a > 0.003) f(); g.globalAlpha = o; };
+
+function text(s, x, y, {size = 18, w = 400, c = INK, a = "left", b = "alphabetic"} = {}) {
+  g.font = `${w} ${size}px ${FONT}`; g.fillStyle = c; g.textAlign = a; g.textBaseline = b; g.fillText(s, x, y);
+  return g.measureText(s).width;
+}
+function wrap(s, x, y, width, lh, o) {
+  g.font = `${o.w || 400} ${o.size}px ${FONT}`;
+  let line = "";
+  for (const word of s.split(" ")) {
+    if (line && g.measureText(line + " " + word).width > width) { text(line, x, y, o); y += lh; line = word; }
+    else line = line ? line + " " + word : word;
+  }
+  text(line, x, y, o);
+  return y + lh;
+}
+function box(x, y, w, h, r, fill, stroke, lw = 1.5) {
+  g.beginPath(); g.roundRect(x, y, w, h, r);
+  if (fill) { g.fillStyle = fill; g.fill(); }
+  if (stroke) { g.strokeStyle = stroke; g.lineWidth = lw; g.stroke(); }
+}
+function dot(x, y, r, c, ring = BG) {
+  g.beginPath(); g.arc(x, y, r + 2, 0, 7); g.fillStyle = ring; g.fill();
+  g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = c; g.fill();
+}
+function hline(x1, x2, y, c = GRID, lw = 1) { g.strokeStyle = c; g.lineWidth = lw; g.beginPath(); g.moveTo(x1, y); g.lineTo(x2, y); g.stroke(); }
+function vline(x, y1, y2, c = GRID, lw = 1, dash = []) { g.setLineDash(dash); g.strokeStyle = c; g.lineWidth = lw; g.beginPath(); g.moveTo(x, y1); g.lineTo(x, y2); g.stroke(); g.setLineDash([]); }
+// polyline of ys up to a fractional index k; returns the head position
+function curve(n, k, fx, fy, c, lw = 2.5, from = 0) {
+  g.strokeStyle = c; g.lineWidth = lw; g.lineJoin = g.lineCap = "round"; g.beginPath();
+  const m = Math.floor(k); let x = fx(from), y = fy(from); g.moveTo(x, y);
+  for (let i = from + 1; i <= m && i < n; i++) { x = fx(i); y = fy(i); g.lineTo(x, y); }
+  if (m < n - 1 && k > m && k > from) { const f = k - m; x = lerp(fx(m), fx(m + 1), f); y = lerp(fy(m), fy(m + 1), f); g.lineTo(x, y); }
+  g.stroke();
+  return [x, y];
+}
+function header(step, title, caps, t) {
+  text(step, 48, 46, {size: 16, w: 700, c: ACC});
+  text(title, 48, 86, {size: 34, w: 800});
+  caps.forEach(([a, b, s]) => {                       // captions hand over without overlapping
+    const k = Math.min(seg(t, a, a + .3), 1 - seg(t, b - .3, b));
+    alpha(k, () => text(s, 48, 119, {size: 20, c: MUTED}));
+  });
+}
+const INF = 1e9;
+const pct = (xs, q) => { const s = [...xs].sort((a, b) => a - b), i = (s.length - 1) * q, l = Math.floor(i); return lerp(s[l], s[Math.min(l + 1, s.length - 1)], i - l); };
+
+// ------------------------------------------------------------------ 0. the race
+const race = (() => {
+  const S = D.race.series, n = 264, T0 = 0.8, T1 = 11.2, dur = 18;
+  const X0 = 96, X1 = 830, Y0 = 600, Y1 = 160;
+  const kAt = t => ease(seg(t, T0, T1)) * .25 * (n - 1) + seg(t, T0, T1) * .75 * (n - 1);
+  const val = (s, k) => { const m = Math.min(Math.floor(k), n - 2); return lerp(s.med[m], s.med[m + 1], k - m); };
+  const top = k => Math.max(80, 1.12 * Math.max(...S.map(s => val(s, k))));
+  const fy = (v, k) => Y0 - v / top(k) * (Y0 - Y1);
+  const labels = [];                                  // label positions, smoothed frame by frame
+  let prev = null, order = null;
+  for (let f = 0; f <= dur * FPS; f++) {
+    const k = kAt(f / FPS), all = S.map((s, i) => ({i, y: fy(val(s, k), k), v: val(s, k)}));
+    if (!order || k < 48) order = all.slice().sort((a, b) => b.v - a.v).map(o => o.i);
+    const slack = k > 245 ? 1 : 1.025;                // near-ties keep their order, so labels do not flicker
+    for (let z = 0; z < 7; z++) for (let q = 0; q < 7; q++) if (all[order[q + 1]].v > all[order[q]].v * slack) [order[q], order[q + 1]] = [order[q + 1], order[q]];
+    const want = order.map(i => all[i]);
+    const pos = [];
+    let y = -INF;
+    want.forEach(o => { y = Math.max(o.y, y + 30); pos[o.i] = y; });
+    const over = Math.max(0, y - (Y0 + 6));
+    if (over) { let lim = Y0 + 6; [...want].reverse().forEach(o => { pos[o.i] = Math.min(pos[o.i], lim); lim = pos[o.i] - 30; }); }
+    prev = prev ? prev.map((p, i) => lerp(p, pos[i], .4)) : pos;
+    labels.push(prev);
+  }
+  const RX0 = 330, RX1 = 1090, rmax = 4600, rx = v => RX0 + v / rmax * (RX1 - RX0), ry = i => 178 + i * 52;
+  return {dur, draw(t) {
+    const k = kAt(t), m = ease(seg(t, 12.4, 13.8)), age = 18 + (k + 1) / 12;
+    header("LIFESIM INDONESIA", "Same brain, eight majors. Who is richest at 40?", [
+      [0, 3.2, "University: all eight are level."],
+      [3.2, 5.6, "First jobs. Medicine is still in training."],
+      [5.6, 8.6, "Careers and savings start to compound."],
+      [8.6, 12.4, "Law is the late sprinter: 7th at age 30, 3rd at 40."],
+      [12.4, INF, "But luck is wide. Bar = the middle 80% of lives, dot = the median life."]], t);
+    alpha(1 - m * 1.6, () => {
+      const tp = top(k), step = [20, 50, 100, 250, 500, 1000].find(s => tp / s < 6);
+      for (let v = 0; v <= tp; v += step) { const y = fy(v, k); hline(X0, X1, y); text(v ? bn(v).replace(".00", "").replace(/(\.\d)0 /, "$1 ") : "0", X0 - 10, y + 5, {size: 14, c: MUTED, a: "right"}); }
+      for (let a = 18; a <= 40; a += 2) text(a, lerp(X0, X1, (a - 18) / 22), Y0 + 26, {size: 14, c: MUTED, a: "center"});
+      text("Age", X1 + 16, Y0 + 26, {size: 14, c: MUTED});
+      S.forEach((s, i) => curve(n, k, j => lerp(X0, X1, j / (n - 1)), j => fy(s.med[j], k), SERIES[i], 3));
+      const hx = lerp(X0, X1, k / (n - 1));
+      const split = seg(age, 22, 22.6);
+      alpha(1 - split * 2, () => { text("All eight", hx + 20, fy(val(S[0], k), k) + 6, {size: 18, w: 700}); text(bn(val(S[0], k)), hx + 100, fy(val(S[0], k), k) + 6, {size: 18, c: MUTED}); });
+      alpha(split * 2 - 1, () => S.forEach((s, i) => {
+        const y = labels[Math.min(labels.length - 1, Math.round(t * FPS))][i], hy = fy(val(s, k), k);
+        g.strokeStyle = SERIES[i]; g.globalAlpha *= .5; g.lineWidth = 1.2; g.beginPath(); g.moveTo(hx + 7, hy); g.lineTo(hx + 26, y); g.stroke(); g.globalAlpha *= 2;
+        dot(hx + 32, y, 5, SERIES[i]);
+        const w = text(s.major, hx + 44, y + 6, {size: 17, w: 700});
+        text(bn(val(s, k)), hx + 52 + w, y + 6, {size: 17, c: MUTED});
+      }));
+      text("age " + Math.floor(age + .001), W - 48, 86, {size: 34, w: 800, c: ACC, a: "right"});
+    });
+    alpha(m * 2 - 1, () => {
+      for (let v = 0; v <= 4000; v += 1000) { vline(rx(v), 152, 590); text(v ? `Rp${v / 1000} bn` : "0", rx(v), 614, {size: 14, c: MUTED, a: "center"}); }
+      text("Real net worth at age 40, in 2027 rupiah", RX0, 642, {size: 15, c: MUTED});
+      text("median", 1152, 158, {size: 14, c: MUTED, a: "right"});
+      S.forEach((s, i) => {
+        text(s.major, RX0 - 24, ry(i) + 6, {size: 18, w: 700, a: "right"});
+        const e = out(seg(t, 13.6 + i * .07, 14.5 + i * .07));
+        g.globalAlpha *= .32; box(rx(lerp(s.med[n - 1], s.p10, e)), ry(i) - 7, rx(lerp(s.med[n - 1], s.p90, e)) - rx(lerp(s.med[n - 1], s.p10, e)), 14, 7, SERIES[i]); g.globalAlpha /= .32;
+        text((s.med[n - 1] / 1000).toFixed(2) + " bn", 1152, ry(i) + 6, {size: 17, w: 700, a: "right"});
+      });
+    });
+    const hx = lerp(X0, X1, k / (n - 1));
+    S.forEach((s, i) => dot(lerp(hx, rx(s.med[n - 1]), m), lerp(fy(val(s, k), k), ry(i), m), lerp(6, 9, m), SERIES[i]));
+    alpha(seg(t, 0, .6), () => text(`${num(D.race.lives)} simulated lives per major`, m > .5 ? 48 : X0, 660, {size: 14, c: FAINT}));
+  }};
+})();
+
+// ------------------------------------------------------------------ 1. one year, 22 times
+const loop = (() => {
+  const Y = D.year, dur = 21, img = {};
+  for (const y in Y.rooms) { img[y] = new Image(); img[y].src = Y.rooms[y]; }
+  const cx = [48, 424, 800], cw = 352, cy = 150, ch = 440;
+  const card = (i, n, title, on) => {
+    box(cx[i], cy, cw, ch, 18, CARD, on ? ACC : GRID, on ? 3 : 1.5);
+    g.beginPath(); g.arc(cx[i] + 34, cy + 36, 16, 0, 7); g.fillStyle = on ? ACC : FAINT; g.fill();
+    text(n, cx[i] + 34, cy + 42, {size: 17, w: 800, c: "#fff", a: "center"});
+    text(title, cx[i] + 60, cy + 43, {size: 20, w: 800});
+  };
+  const arrow = (x, k) => alpha(k, () => { g.strokeStyle = ACC; g.lineWidth = 3; g.lineCap = "round"; g.beginPath(); g.moveTo(x - 8, cy + 212); g.lineTo(x + 1, cy + 220); g.lineTo(x - 8, cy + 228); g.stroke(); });
+  const REPORT = [["Job", "Civil servant, systems analyst"], ["Lives in", "Own small house, Jakarta"], ["Net worth", "Rp301 mn, in 2027 rupiah"],
+                  ["Markets", "Stocks −4%, gold +21%"], ["News", "AI wave cuts junior design jobs"], ["Feels", "Happiness 73, stress 23"]];
+  const ALLOC = [["stocks", 50, "#257de0"], ["bonds", 35, "#00b894"], ["gold", 10, "#f2a600"], ["deposit", 5, "#b9afa0"]];
+  const ys = Y.yearly, jobs = [[2027, "Computer Science student"], [2030, "Unemployed, job hunting"], [2031, "UI/UX designer"], [2032, "Junior engineer"],
+    [2033, "Civil servant"], [2038, "Mid engineer, Jakarta"], [2039, "Senior engineer, Jakarta"], [2048, "Engineering manager, Jakarta"]];
+  return {dur, ready: () => Promise.all(Object.values(img).map(i => i.decode())), draw(t) {
+    const m = ease(seg(t, 12.6, 13.4));
+    header("HOW IT WORKS · 1 OF 5", m < .5 ? "One year in one life" : "Then do it 22 times", [
+      [0, 3.4, "Every August each person gets a report about their own life. Nothing about the future."],
+      [3.4, 7.6, "A Claude agent plays that person, and decides the whole year ahead."],
+      [7.6, 12.6, "The engine then lives the year day by day. No AI here, only rules and dice."],
+      [13.4, INF, "One continuous story from 18 to 40. This is Andi in run 2."]], t);
+    const kk = 1 - m;
+    alpha(kk * 2 - 1, () => {
+      text("2036", W - 48, 86, {size: 40, w: 800, a: "right"}); text("Andi, age 27", W - 48, 119, {size: 18, c: MUTED, a: "right"});
+      [1, 2].forEach(i => alpha(.6 * seg(t, .1, .6), () => box(cx[i], cy, cw, ch, 18, null, GRID)));
+      alpha(seg(t, .1, .6), () => {
+        card(0, "1", "The report", t < 3.4);
+        g.save(); g.beginPath(); g.roundRect(cx[0] + 18, cy + 66, cw - 36, 128, 10); g.clip(); g.drawImage(img[2036], cx[0] + 18, cy + 38, cw - 36, (cw - 36) * 246 / 500); g.restore();
+        REPORT.forEach(([a, b], i) => alpha(seg(t, .7 + i * .3, 1 + i * .3), () => { text(a, cx[0] + 20, cy + 228 + i * 36, {size: 15, c: MUTED}); text(b, cx[0] + 100, cy + 228 + i * 36, {size: 16, w: 600}); }));
+      });
+      arrow(cx[1] - 10, seg(t, 3, 3.4));
+      alpha(seg(t, 3.3, 3.8), () => {
+        card(1, "2", "The agent decides", t >= 3.4 && t < 7.6);
+        const x = cx[1] + 20;
+        alpha(seg(t, 3.9, 4.2), () => { text("Spare money goes to", x, cy + 88, {size: 15, c: MUTED}); });
+        let ax = x; const full = cw - 40, e = out(seg(t, 4, 5));
+        ALLOC.forEach(([n, p, c], i) => { const w = full * p / 100 * e; box(ax, cy + 100, Math.max(0, w - 2), 26, 4, c); if (p > 8) alpha(seg(t, 4.7, 5), () => text(p + "%", ax + 1, cy + 146, {size: 15, w: 700})); if (p > 8) alpha(seg(t, 4.7, 5), () => text(n, ax + 1, cy + 164, {size: 14, c: MUTED})); ax += w; });
+        [["Career", "Apply for 2 engineer jobs"], ["Family", "Send Rp1 mn a month home"], ["Lifestyle", "Stay frugal, take the bus"]].forEach(([a, b], i) =>
+          alpha(seg(t, 5 + i * .3, 5.3 + i * .3), () => { text(a, x, cy + 206 + i * 32, {size: 15, c: MUTED}); text(b, x + 78, cy + 206 + i * 32, {size: 16, w: 600}); }));
+        alpha(seg(t, 5.9, 6.2), () => {
+          box(x - 4, cy + 298, cw - 32, 122, 12, "#f4ece0");
+          text("From Andi's journal", x + 10, cy + 322, {size: 14, c: ACC, w: 700});
+          const q = "“Luckily I'm already on the engineering and civil servant (PNS) track, so my position is relatively safe. I still don't want to stop growing.”";
+          wrap(q.slice(0, Math.ceil(q.length * seg(t, 5.9, 7.3))), x + 10, cy + 344, cw - 58, 20, {size: 15});
+        });
+      });
+      arrow(cx[2] - 10, seg(t, 7.2, 7.6));
+      alpha(seg(t, 7.5, 8), () => {
+        card(2, "3", "365 days happen", t >= 7.6);
+        const x = cx[2] + 20, w = cw - 40, k = seg(t, 8, 11.6) * 364, lo = 280, hi = 430, fx = i => x + 40 + i / 364 * (w - 48), fy = i => cy + 330 - (Y.days[i] - lo) / (hi - lo) * 200;
+        const dt = new Date(Date.UTC(2036, 7, 1 + Math.floor(k)));
+        text(dt.toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"}), x, cy + 88, {size: 16, w: 700});
+        const di = Math.floor(k); text(bn(Y.days[di]), x + w, cy + 88, {size: 20, w: 800, c: ACC, a: "right"});
+        [300, 350, 400].forEach(v => { const y = cy + 330 - (v - lo) / (hi - lo) * 200; hline(x + 36, x + w, y); text(v, x, y + 5, {size: 14, c: MUTED}); });
+        const [hx, hy] = curve(365, k, fx, fy, "#257de0", 2.5); dot(hx, hy, 5, "#257de0", CARD);
+        text("Rp million, daily", x, cy + 116, {size: 14, c: MUTED});
+        alpha(seg(t, 8.3, 8.7), () => { text("Job application", x, cy + 370, {size: 15, c: MUTED}); text("2nd of 8, one seat. No.", x + 118, cy + 370, {size: 16, w: 600}); });
+        alpha(seg(t, 11.5, 11.9), () => { text("Career", x, cy + 402, {size: 15, c: MUTED}); text("Promoted, one grade up", x + 118, cy + 402, {size: 16, w: 600}); });
+      });
+    });
+    alpha(m * 2 - 1, () => {
+      const k = ease(seg(t, 13.8, 19.2)) * 21, yi = Math.min(21, Math.floor(k + .02)), yr = 2027 + yi;
+      text(String(yr), W - 48, 86, {size: 40, w: 800, a: "right"}); text(`Andi, age ${18 + yi}`, W - 48, 119, {size: 18, c: MUTED, a: "right"});
+      const keys = [2027, 2033, 2036, 2042, 2048], ph = 188, pw = ph * 500 / 246;
+      const cur = keys.filter(y => y <= yr).pop();
+      box(48, 156, 408, 270, 18, CARD, GRID); g.save(); g.beginPath(); g.roundRect(61, 169, pw, ph, 10); g.clip(); g.drawImage(img[cur], 61, 169, pw, ph); g.restore();
+      text(jobs.filter(j => j[0] <= yr).pop()[1], 64, 388, {size: 19, w: 700}); text(`Room in ${cur}`, 64, 412, {size: 15, c: MUTED});
+      for (let i = 0; i < 22; i++) { const x = 62 + (i % 11) * 36, y = 470 + Math.floor(i / 11) * 38; box(x - 10, y - 14, 28, 28, 7, i <= yi ? ACC : "#eee6d8"); text(i + 1, x + 4, y + 5, {size: 14, w: 700, c: i <= yi ? "#fff" : MUTED, a: "center"}); }
+      text(`${yi + 1} of 22 turns, one decision file each`, 52, 562, {size: 16, c: MUTED});
+      const X0 = 560, X1 = 1030, Y0 = 590, Y1 = 176, mx = 3500, fx = i => lerp(X0, X1, i / 21), fy = v => Y0 - v / mx * (Y0 - Y1);
+      [0, 1000, 2000, 3000].forEach(v => { hline(X0, X1, fy(v)); text(v ? `Rp${v / 1000} bn` : "0", X0 - 10, fy(v) + 5, {size: 14, c: MUTED, a: "right"}); });
+      for (let a = 0; a < 22; a += 4) text(2027 + a, fx(a), Y0 + 26, {size: 14, c: MUTED, a: "center"});
+      const [hx, hy] = curve(22, k, fx, i => fy(ys[i]), "#257de0", 3.5); dot(hx, hy, 7, "#257de0");
+      text(bn(ys[yi]), hx + 14, hy + 6, {size: 20, w: 800});
+      text("Real net worth, 2027 rupiah", X0, 640, {size: 14, c: MUTED});
+    });
+  }};
+})();
+
+// ------------------------------------------------------------------ 2. worlds
+const worlds = (() => {
+  const Ws = D.worlds, dur = 15, X0 = 250, X1 = 930, n = Ws[0].stocks.length, L = D.lives;
+  const NAME = ["A kind world", "An ordinary world", "A harsh world"], COL = ["#257de0", "#00b894", "#f47230"];
+  const Y0 = 424, Y1 = 156, l0 = Math.log10(Math.min(...Ws.flatMap(w => w.stocks)) * .8), ly = v => Y0 - (Math.log10(v) - l0) / (Math.log10(16) - l0) * (Y0 - Y1);
+  return {dur, draw(t) {
+    header("HOW IT WORKS · 2 OF 5", "The world rolls its own dice", [
+      [0, 4.4, "Each year the economy is normal, stressed, in recession or in crisis. One year leans on the next."],
+      [4.4, 8.8, "The regime drives stocks, prices, layoffs and how many jobs are open."],
+      [8.8, INF, "Same habits, harsh world: half the wealth. Jobs, love and illness roll dice too."]], t);
+    const k = seg(t, .7, 9.2) * 22, yi = Math.min(21, Math.floor(k));
+    text(String(2027 + yi), W - 48, 86, {size: 40, w: 800, a: "right"});
+    [[.01, "0.01×"], [.1, "0.1×"], [1, "1×"], [10, "10×"]].forEach(([v, s]) => { hline(X0, X1, ly(v), v === 1 ? FAINT : GRID); text(s, X0 - 12, ly(v) + 5, {size: 14, c: MUTED, a: "right"}); });
+    text("Stocks,", 48, 176, {size: 16, w: 700}); text("after inflation", 48, 197, {size: 16, w: 700}); text("(log scale)", 48, 218, {size: 14, c: MUTED});
+    const heads = Ws.map((w, i) => curve(n, k / 22 * (n - 1), j => lerp(X0, X1, j / (n - 1)), j => ly(w.stocks[j]), COL[i], 2.5));
+    heads.forEach(([x, y], i) => { dot(x, y, 5, COL[i]); });
+    alpha(seg(t, 9.2, 9.7), () => Ws.forEach((w, i) => { const v = w.stocks[n - 1]; text(v >= 1 ? v.toFixed(1) + "×" : v.toFixed(3) + "×", X1 + 14, heads[i][1] + 6, {size: 17, w: 700}); }));
+    const cwid = (X1 - X0) / 22;
+    Ws.forEach((w, r) => {
+      const y = 456 + r * 48;
+      dot(56, y + 15, 6, COL[r]); text(NAME[r], 72, y + 15, {size: 17, w: 700}); text(`seed ${w.seed}`, 72, y + 33, {size: 14, c: MUTED});
+      w.regime.forEach((q, j) => {
+        const e = out(clamp((k - j) * 1.6)); box(X0 + j * cwid + 1, y, cwid - 2, 32, 5, "#f1eadf");
+        if (e > 0) { const h = 32 * e; box(X0 + j * cwid + 1, y + 16 - h / 2, cwid - 2, h, 5, REG[q]); if (q !== "normal") alpha(e, () => text(q[0].toUpperCase(), X0 + (j + .5) * cwid, y + 21, {size: 14, w: 800, c: q === "crisis" ? "#fff" : INK, a: "center"})); }
+      });
+      alpha(seg(t, 9.6 + r * .35, 10.1 + r * .35), () => text(bn(L.one_final[L.chosen[r]]), W - 48, y + 23, {size: 21, w: 800, a: "right"}));
+    });
+    alpha(seg(t, 9.4, 9.8), () => { text("Andi at 40,", W - 48, 420, {size: 15, c: MUTED, a: "right"}); text("same habits", W - 48, 440, {size: 15, c: MUTED, a: "right"}); });
+    let x = X0; [["normal", "Normal"], ["stress", "S  Stress"], ["recession", "R  Recession"], ["crisis", "C  Crisis"]].forEach(([q, s]) => { box(x, 614, 18, 18, 4, REG[q]); x += 26; x += text(s, x, 628, {size: 15, c: MUTED}) + 26; });
+  }};
+})();
+
+// ------------------------------------------------------------------ 3. one life, 200 worlds
+const lives = (() => {
+  const L = D.lives, dur = 15, X0 = 110, X1 = 760, Y0 = 600, Y1 = 165, mx = 7000, n = L.months.length;
+  const fx = j => lerp(X0, X1, L.months[j] / 263), fy = v => Y0 - v / mx * (Y0 - Y1), one = L.one, med = pct(L.one_final, .5);
+  const order = [L.chosen[2], L.chosen[0], L.chosen[1], ...one.map((_, i) => i).filter(i => !L.chosen.includes(i))];
+  const start = order.map((_, i) => i < 1 ? .6 : i < 3 ? 3.2 + (i - 1) * .8 : 5.6 + 3.6 * Math.pow((i - 3) / 197, .6)), len = i => i < 1 ? 2.4 : i < 3 ? 1.6 : 1.1;
+  const bin = 250, cnt = {}, slot = order.map(i => { const b = Math.floor(L.one_final[i] / bin); cnt[b] = (cnt[b] || 0) + 1; return [b, cnt[b] - 1]; });
+  return {dur, draw(t) {
+    header("HOW IT WORKS · 3 OF 5", "One story proves nothing. So replay the life.", [
+      [0, 3, "One life in one world. Good decisions, or just luck?"],
+      [3, 5.4, "Keep every habit the same, change only the world."],
+      [5.4, 10.6, "200 worlds. Each line is the same person with the same habits."],
+      [10.6, INF, "Now luck has a shape, and the middle life is a fair score."]], t);
+    [0, 2000, 4000, 6000].forEach(v => { hline(X0, X1, fy(v)); text(v ? `Rp${v / 1000} bn` : "0", X0 - 10, fy(v) + 5, {size: 14, c: MUTED, a: "right"}); });
+    for (let a = 18; a <= 40; a += 4) text(a === 18 ? "age 18" : a, lerp(X0, X1, (a - 18) / 22), Y0 + 26, {size: 14, c: MUTED, a: "center"});
+    let done = 0;
+    for (let q = order.length - 1; q >= 0; q--) {
+      const k = seg(t, start[q], start[q] + len(q)); if (k <= 0) continue;
+      const crowd = seg(t, 5.6, 7), first = q < 3, c = first ? "#1d5fae" : "#257de0";
+      if (k >= 1) done++;
+      alpha(first ? lerp(1, .5, crowd) : .17, () => { const [x, y] = curve(n, k * (n - 1), fx, j => fy(one[order[q]][j]), c, first ? 2.6 : 1.4); if (k < 1 && first) dot(x, y, 5, c); });
+      const e = out(seg(t, start[q] + len(q), start[q] + len(q) + .4)), [b, h] = slot[q];
+      if (e > 0) alpha(Math.min(1, e * 2), () => { const y = fy((b + .5) * bin); g.beginPath(); g.arc(lerp(X1, X1 + 20 + h * 10.6, e), y, 4.7, 0, 7); g.fillStyle = "#257de0"; g.fill(); });
+    }
+    done = Math.max(1, done); text(num(done) + (done === 1 ? " world" : " worlds"), W - 48, 86, {size: 34, w: 800, c: ACC, a: "right"});
+    alpha(seg(t, 10.6, 11.2), () => {
+      const y = fy(med); g.setLineDash([7, 5]); hline(X0, 1152, y, INK, 2); g.setLineDash([]);
+      text("the middle life", 1152, y - 40, {size: 16, c: MUTED, a: "right"}); text(bn(med), 1152, y - 12, {size: 25, w: 800, a: "right"});
+    });
+    alpha(seg(t, 11.4, 12), () => {
+      text(`luckiest ${bn(Math.max(...L.one_final))}`, 1152, fy(Math.max(...L.one_final)) + 6, {size: 16, c: MUTED, a: "right"});
+      text(`unluckiest ${bn(Math.min(...L.one_final))}`, 1152, fy(Math.min(...L.one_final)) + 6, {size: 16, c: MUTED, a: "right"});
+    });
+    text("Andi's clone from run 2. Real net worth, 2027 rupiah", X0, 654, {size: 14, c: FAINT});
+  }};
+})();
+
+// ------------------------------------------------------------------ 4. thirty thousand lives
+const many = (() => {
+  const A = D.lives.all, V = 150, C = 200, dur = 18, N = A.length, med = D.lives.median;
+  const RAMP = ["#d9e8f8", "#a9ccf2", "#6fa9ea", "#3c87e0", "#1f63b8", "#12407c"], hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const lo = pct(A, .02), hi = pct(A, .97), level = v => clamp((v - lo) / (hi - lo));
+  const LV = 24, cols = [...Array(LV)].map((_, i) => { const x = i / (LV - 1) * (RAMP.length - 1), j = Math.min(Math.floor(x), RAMP.length - 2), a = hex(RAMP[j]), b = hex(RAMP[j + 1]); return `rgb(${a.map((q, z) => Math.round(lerp(q, b[z], x - j)))})`; });
+  const colMean = [...Array(C)].map((_, w) => { let s = 0; for (let v = 0; v < V; v++) s += A[v * C + w]; return s; });
+  const corder = [...Array(C).keys()].sort((a, b) => colMean[a] - colMean[b]), cpos = []; corder.forEach((w, i) => cpos[w] = i);
+  const rpos = []; for (let s = 0; s < 3; s++) { const m = [...Array(50).keys()].map(v => [v, A.slice((s * 50 + v) * C, (s * 50 + v + 1) * C).reduce((a, b) => a + b, 0)]).sort((a, b) => b[1] - a[1]); m.forEach(([v], i) => rpos[s * 50 + v] = s * 50 + i); }
+  const GX = 170, GY = 158, cw = 4.9, rh = 2.75, gap = 12, gy = r => GY + r * rh + Math.floor(r / 50) * gap;
+  const HX0 = 96, HX1 = 1130, mx = 7000, bin = 100, hx = v => HX0 + v / mx * (HX1 - HX0), HY = 600, bw = (HX1 - HX0) / (mx / bin), PER = 6;
+  const idx = [...A.keys()].sort((a, b) => A[a] - A[b]), cnt = {}, P = new Array(N);
+  let tall = 0;
+  idx.forEach(i => { const b = Math.min(mx / bin - 1, Math.floor(A[i] / bin)); cnt[b] = (cnt[b] || 0) + 1; tall = Math.max(tall, cnt[b]); P[i] = [b, cnt[b] - 1]; });
+  const vh = 405 / Math.ceil(tall / PER), dw = (bw - 2) / PER;
+  const rnd = i => { const x = Math.sin(i * 12.9898) * 43758.5453; return x - Math.floor(x); };
+  const buckets = [...Array(LV)].map(() => []);
+  for (let i = 0; i < N; i++) { const v = Math.floor(i / C), w = i % C, [b, h] = P[i]; buckets[Math.min(LV - 1, Math.floor(level(A[i]) * LV))].push({x: GX + cpos[w] * cw, y: gy(rpos[v]), c: cpos[w], r: rpos[v], X: hx(b * bin) + (h % PER) * dw + 1, Y: HY - (Math.floor(h / PER) + 1) * vh, d: b / (mx / bin) * .9 + rnd(i) * .5}); }
+  return {dur, draw(t) {
+    const fly = t > 10.4;
+    const count = t < 2 ? 1 + 2 * seg(t, .8, 1.6) : t < 4.8 ? lerp(3, 150, ease(seg(t, 2.8, 4.4))) : lerp(150, 30000, ease(seg(t, 5.4, 8.6)));
+    header("HOW IT WORKS · 4 OF 5", "Now shake the decisions too", [
+      [0, 2.6, "Start from three play styles: how the agent really lived in run 1, run 2 and run 3."],
+      [2.6, 5.2, "Nudge each style 50 ways: save a bit more, marry a year later, chase another career."],
+      [5.2, 10.2, "Drop every variant into the same 200 worlds. Darker = richer at 40."],
+      [10.2, INF, "Let all 30,000 lives fall where they ended up. The middle one is the score."]], t);
+    text(num(count) + (count < 1.5 ? " life" : " lives"), W - 48, 86, {size: 34, w: 800, c: ACC, a: "right"});
+    alpha(1 - seg(t, 10.2, 10.8), () => {
+      for (let s = 0; s < 3; s++) alpha(seg(t, .3 + s * .5, .7 + s * .5), () => { const y = gy(s * 50) + 25 * rh; text("Style of", 48, y - 4, {size: 15, c: MUTED}); text("run " + (s + 1), 48, y + 18, {size: 20, w: 800}); });
+      alpha(seg(t, 5.6, 6.2), () => { text("← harsh worlds", GX, 630, {size: 16, c: MUTED}); text("kind worlds →", GX + C * cw, 630, {size: 16, c: MUTED, a: "right"}); text("200 worlds, one column each", GX + C * cw / 2, 630, {size: 16, c: MUTED, a: "center"}); });
+      const e = ease(seg(t, 2.8, 4.4));
+      if (t < 8.6) for (let r = 0; r < V; r++) {        // rows (variants) spread out of each style's single bar
+        const s = Math.floor(r / 50), a = seg(t, .3 + s * .5, .7 + s * .5); if (!a) continue;
+        const mid = gy(s * 50) + 25 * rh, y = lerp(mid, gy(r), e), h = lerp(10, 1.7, e), w = lerp(40, 1, 0) + 940 * out(a) - 40;
+        g.globalAlpha = a; g.fillStyle = e > .02 ? "#e6ddcd" : ["#cbbfa9", "#cbbfa9", "#cbbfa9"][s]; g.fillRect(GX, y - (e < 1 ? h / 2 * (1 - e) : 0), Math.max(0, w + 80 > C * cw ? C * cw : w), h); g.globalAlpha = 1;
+      }
+    });
+    alpha(seg(t, 11.2, 12), () => {
+      for (let v = 0; v <= 6000; v += 1000) { vline(hx(v), 180, HY); text(v ? `Rp${v / 1000} bn` : "0", hx(v), HY + 24, {size: 14, c: MUTED, a: "center"}); }
+      text("7 bn +", HX1 - 6, HY + 24, {size: 14, c: MUTED, a: "center"});
+      text("Andi (Computer Science): real net worth at 40, 2027 rupiah", HX0, 652, {size: 14, c: FAINT});
+    });
+    const reveal = ease(seg(t, 5.4, 8.6)) * (C + 30);
+    if (t > 5.4) buckets.forEach((B, li) => {
+      g.fillStyle = cols[li];
+      for (const p of B) {
+        if (!fly) { if (p.c + (p.r % 50) * .5 < reveal) g.fillRect(p.x, p.y, 4, 2.1); }
+        else { const e = ease(seg(t, 10.5 + p.d, 12.2 + p.d)), x = lerp(p.x, p.X, e), y = lerp(p.y, p.Y, e) - Math.sin(e * Math.PI) * 30; g.fillRect(x, y, lerp(4, dw - .25, e), lerp(2.1, vh - .2, e)); }
+      }
+    });
+    alpha(seg(t, 14.2, 14.8), () => {
+      vline(hx(med), 170, HY, INK, 2.5, [7, 5]);
+      text("median life", hx(med) + 14, 182, {size: 16, c: MUTED}); text(bn(med), hx(med) + 14, 212, {size: 28, w: 800});
+    });
+    alpha(seg(t, 14.9, 15.5), () => text("Repeat for all eight majors, in the same worlds.", 1130, 262, {size: 18, w: 700, a: "right"}));
+  }};
+})();
+
+// ------------------------------------------------------------------ 5. what if
+const whatif = (() => {
+  const Q = D.whatif, dur = 17, X0 = 110, X1 = 830, Y0 = 600, Y1 = 170, mx = 7600, n = 264;
+  const fx = j => lerp(X0, X1, j / 263), fy = v => Y0 - v / mx * (Y0 - Y1);
+  const pick = s => Q.alts.find(a => a.label.startsWith(s)), adv = pick("2031: further"), job = pick("2034: applied"), mar = pick("2039: married");
+  const f0 = adv.t * 12, BLUE = "#257de0", ORG = "#f47230";
+  const show = (a, t, t0, name, dy = 0) => {
+    const from = a.t * 12, k = lerp(from - 1, 263, ease(seg(t, t0, t0 + 1.8))); if (t < t0) return;
+    g.setLineDash([]); const [x, y] = curve(n, k, fx, j => j < from ? fy(Q.base[j]) : fy(a.y[j - from]), ORG, 3, from - 1); dot(x, y, 6, ORG);
+    dot(fx(from - 1), fy(Q.base[from - 1]), 6, INK);
+    alpha(seg(t, t0 + 1.7, t0 + 2.1), () => { const v = a.y[a.y.length - 1], yy = fy(v) + dy; text(bn(v), X1 + 18, yy + 2, {size: 20, w: 800}); text(name, X1 + 18, yy + 23, {size: 16, c: MUTED}); });
+  };
+  return {dur, draw(t) {
+    header("HOW IT WORKS · 5 OF 5", "What was one decision worth?", [
+      [0, 3.2, "Eka, Law, run 1. In 2031 Eka took the course to become an advocate."],
+      [3.2, 8.2, "Rewind, cancel only that, and replay with the same recorded luck."],
+      [8.2, 13, "Now Eka's other big decisions, one at a time."],
+      [13, INF, `Done for ${Q.total} big decisions, across eight people and three runs.`]], t);
+    [0, 2000, 4000, 6000].forEach(v => { hline(X0, X1, fy(v)); text(v ? `Rp${v / 1000} bn` : "0", X0 - 10, fy(v) + 5, {size: 14, c: MUTED, a: "right"}); });
+    for (let a = 0; a <= 22; a += 4) text(2027 + a, lerp(X0, X1, a / 22), Y0 + 26, {size: 14, c: MUTED, a: "center"});
+    const k = ease(seg(t, .5, 3)) * 263;
+    const [x, y] = curve(n, k, fx, j => fy(Q.base[j]), BLUE, 3.5); dot(x, y, 6, BLUE);
+    alpha(seg(t, 2.8, 3.2), () => { text(bn(Q.base[263]), X1 + 18, fy(Q.base[263]) + (t > 11 ? 14 : 2), {size: 20, w: 800}); text("as it happened", X1 + 18, fy(Q.base[263]) + (t > 11 ? 35 : 23), {size: 16, c: MUTED}); });
+    if (t > 3.2) {
+      const mark = seg(t, 3.3, 3.8);
+      alpha(mark * (1 - seg(t, 8, 8.4)), () => { vline(fx(f0 - 1), 260, fy(Q.base[f0 - 1]) - 10, INK, 1.5, [4, 4]); text("2031", fx(f0 - 1), 228, {size: 18, w: 800, a: "center"}); text("no advocate course", fx(f0 - 1), 250, {size: 16, c: MUTED, a: "center"}); });
+      show(adv, t, 4, "without the advocate course");
+      alpha(seg(t, 6.4, 6.9) * (1 - seg(t, 8, 8.4)), () => { const a = fy(Q.base[263]) + 42, b = fy(adv.y[adv.y.length - 1]) - 24; vline(X1 + 26, a, b, ACC, 3); text(`${bn(adv.value)}`, X1 + 44, (a + b) / 2 - 2, {size: 30, w: 800, c: ACC}); text("from one decision", X1 + 44, (a + b) / 2 + 24, {size: 17, c: MUTED}); });
+      show(job, t, 8.4, "without the 2034 job hunt");
+      show(mar, t, 10.6, "without the 2039 wedding", -18);
+    }
+    alpha(seg(t, 13.2, 13.8), () => text("Marrying cost Eka money. It also made life happier: score 100 with, 89 without.", X0, 160, {size: 17, w: 600}));
+    text("Real net worth, 2027 rupiah", X0, 654, {size: 14, c: FAINT});
+  }};
+})();
+
+const SCENES = {race, one_year: loop, worlds, one_life: lives, many_lives: many, what_if: whatif};
+function frame(name, t) {
+  const s = SCENES[name]; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.setLineDash([]);
+  g.fillStyle = BG; g.fillRect(0, 0, W, H); s.draw(t);
+  const f = 1 - seg(t, s.dur - .35, s.dur - .05);                 // soft loop
+  if (f < 1) { g.globalAlpha = 1 - f; g.fillStyle = BG; g.fillRect(0, 0, W, H); g.globalAlpha = 1; }
+}
+window.ready = async () => { await document.fonts.ready; for (const s of Object.values(SCENES)) if (s.ready) await s.ready(); return Object.fromEntries(Object.entries(SCENES).map(([k, s]) => [k, s.dur])); };
+window.shot = (name, t) => { frame(name, t); return cv.toDataURL("image/png"); };
+if (!navigator.webdriver) window.ready().then(() => {
+  let cur = location.hash.slice(1) in SCENES ? location.hash.slice(1) : "race", t0 = performance.now();
+  Object.keys(SCENES).forEach(k => { const b = document.createElement("button"); b.textContent = k; b.onclick = () => { cur = k; t0 = performance.now(); }; document.getElementById("ui").append(b, " "); });
+  (function go() { frame(cur, ((performance.now() - t0) / 1000) % SCENES[cur].dur); requestAnimationFrame(go); })();
+});
+</script>
