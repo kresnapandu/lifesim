@@ -207,7 +207,13 @@ PRACTICE = {
 
 def entry_exp_required(track: Track, level_idx: int) -> float:
     """Minimum experience (years) to apply for a given level from outside."""
-    return 0.7 * sum(lv.min_years for lv in track.levels[:level_idx] if lv.min_years < 99)
+    k = (track.id, level_idx)
+    if k not in _ENTRY_EXP:
+        _ENTRY_EXP[k] = 0.7 * sum(lv.min_years for lv in track.levels[:level_idx] if lv.min_years < 99)
+    return _ENTRY_EXP[k]
+
+
+_ENTRY_EXP = {}
 
 
 def eligible(person, track: Track, level_idx: int) -> tuple:

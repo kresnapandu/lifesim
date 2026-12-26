@@ -852,6 +852,8 @@ class Year:
 
     # ------------------------------------------------------------------ 4. daily loop
     def run_days(self, writer):
+        if getattr(writer, "month_end_only", False):
+            return self._run_days_fast(writer)
         days = self.yr["days"]
         n = len(days)
         path = self.yr["path"]
@@ -891,6 +893,103 @@ class Year:
                 month_idx += 1
             prev_prices = prices
         self.end_prices = prev_prices
+
+    def _run_days_fast(self, writer):
+        """Same arithmetic as run_days (identical results, bit for bit), but net worth is only valued on the last day
+        of each month: writer.month_end(day, pid, real). Quiet stretches, where only daily interest accrues, run in
+        tight loops. Used by the million-life Monte Carlo (engine/mc_million.py --verify checks it)."""
+        days = self.yr["days"]
+        n = len(days)
+        stops = [di for di, day in enumerate(days)
+                 if day.day in (1, 25) or di in (120, 240) or di + 1 == n or days[di + 1].day == 1]
+        month_idx = nxt = 0
+        for di in stops:
+            if nxt < di:
+                for pid, p in self.people.items():
+                    sch = self.ctx[pid]["schedule"]
+                    a = nxt
+                    while sch and a <= sch[0][0] < di:
+                        e = sch[0][0]
+                        self._accrue_quiet(p, self.ctx[pid], e - a)
+                        self._one_day(pid, p, e, month_idx, None)
+                        a = e + 1
+                    self._accrue_quiet(p, self.ctx[pid], di - a)
+            if di in (120, 240):
+                self.job_market(di)
+            for pid, p in self.people.items():
+                self._one_day(pid, p, di, month_idx, writer)
+            if days[di].day == 25:
+                month_idx += 1
+            nxt = di + 1
+        self.end_prices = {a: self.yr["path"][a][-1] for a in E.ASSETS}
+
+    def _accrue_quiet(self, p, c, k):
+        """k days with nothing but interest (F.accrue_daily) and the month counters. Cash is never negative here."""
+        if k <= 0:
+            return
+        yr, f = self.yr, p["fin"]
+        u = f["debt"]
+        n = len(yr["days"])
+        d = 1.0 / n
+        ks = range(k)
+        x = f["cash"]
+        if x > 0:
+            r = P.SAVINGS_RATE
+            for _ in ks:
+                x += x * r * d
+            f["cash"] = x
+        x = f["deposit"]
+        if x:
+            r, keep = yr["deposit_rate"], 1 - P.DEPOSIT_TAX
+            for _ in ks:
+                x += x * r * keep * d
+            f["deposit"] = x
+        for key, r in (("personal_loan", P.PERSONAL_LOAN["rate"]), ("cc", P.CC["rate"])):
+            x = u[key]
+            if x:
+                for _ in ks:
+                    x += x * r * d
+                u[key] = x
+        x = u["online_loan"]
+        if x:
+            r = 1 + P.ONLINE_LOAN_POLICY[yr.get("online_loan", P.ONLINE_LOAN_POLICY_START)]["rate"] * d
+            cap = u.get("online_loan_max", 0.0)
+            for _ in ks:
+                x = min(x * r, max(cap, x))
+            u["online_loan"] = x
+        key = ("months_worked" if p["job"] or p["status"] in ("internship", "self_employed") else
+               "unemployed_months" if p["status"] == "unemployed" else None)
+        if key:
+            x, s = c[key], 12 / n
+            for _ in ks:
+                x += s
+            c[key] = x
+
+    def _one_day(self, pid, p, di, month_idx, writer):
+        """One person's full day, in the same order as run_days."""
+        yr, c, f = self.yr, self.ctx[pid], p["fin"]
+        days, path, cpi = yr["days"], yr["path"], yr["cpi_path"][di]
+        n, dom = len(days), days[di].day
+        prices = {a: path[a][di] for a in E.ASSETS}
+        sch = c["schedule"]
+        while sch and sch[0][0] == di:
+            _, kind, data = sch.pop(0)
+            self._event(pid, p, kind, prices, cpi, di, n, data)
+        if dom == 1:
+            self._monthly_costs(pid, p, prices, cpi, month_idx)
+        if dom == 25:
+            self._monthly_income(pid, p, prices, cpi, month_idx)
+            self._invest_surplus(pid, p, prices, cpi)
+        F.accrue_daily(f, yr, di, n)
+        if f["cash"] < 0:
+            F.cover_shortfall(f, prices, max(job_monthly_gross(p, prices), 3e6), self.turn,
+                              lambda m: self.log(pid, m))
+        if writer is not None and (di + 1 == n or days[di + 1].day == 1):
+            writer.month_end(days[di], pid, F.net_worth(f, prices)[0] / (cpi / self.eco["cpi_start"]))
+        if p["job"] or p["status"] in ("internship", "self_employed"):
+            c["months_worked"] += 12 / n
+        elif p["status"] == "unemployed":
+            c["unemployed_months"] += 12 / n
 
     def _ldr_rule(self):
         return self.turn >= (self.st.get("rules") or {}).get("partner_away_from_turn", 0)

@@ -77,16 +77,17 @@ def cross_mult(p, track):
 
 def visible_openings(p, openings, limit=30):
     """Openings this person may apply for, sorted: own field first, then salary."""
-    rows = []
+    rows, group = [], {}        # eligibility depends only on (track, level), so check each pair once
     for o in openings:
-        t = TRACK[o["track"]]
-        ok, _ = eligible(p, t, o["level"])
-        if not ok:
-            continue
-        home = p["major"] in t.majors
-        if not home and o["level"] > 0:
-            continue
-        rows.append((0 if home else 1, -o["salary_hi"], o))
+        k = (o["track"], o["level"])
+        g = group.get(k)
+        if g is None:
+            t = TRACK[k[0]]
+            home = p["major"] in t.majors
+            ok = eligible(p, t, k[1])[0] and (home or k[1] == 0)
+            g = group[k] = (0 if home else 1) if ok else -1
+        if g >= 0:
+            rows.append((g, -o["salary_hi"], o))
     rows.sort(key=lambda r: (r[0], r[1]))
     return [r[2] for r in rows[:limit]]
 
